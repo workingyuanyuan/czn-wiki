@@ -1,0 +1,165 @@
+{
+ "_about": "Memory Fragment sets on the global service: a general set (piece_set_option set_public_*) is listed only where an update notice adds it or a second source lists it: Prydwen's set list (https://www.prydwen.gg/chaos-zero-nightmare/memory-fragments, read 2026-12-11) or BWIKI's 模块:Piece/data (the mainland service, read 2026-12-11). pipeline/build_systems.py writes nothing for a set that is not here (fail closed).",
+ "sets": {
+  "set_public_006": {
+   "name": "Conqueror’s Aspect",
+   "evidence": [
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_007": {
+   "name": "Tetra’s Authority",
+   "evidence": [
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_008": {
+   "name": "Healer’s Journey",
+   "evidence": [
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_009": {
+   "name": "Black Wing",
+   "evidence": [
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_010": {
+   "name": "Seth’s Scarab",
+   "evidence": [
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_011": {
+   "name": "Executioner’s Tool",
+   "evidence": [
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_012": {
+   "name": "Instinctual Growth",
+   "evidence": [
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_015": {
+   "name": "Bullet of Order",
+   "evidence": [
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_016": {
+   "name": "Offering of the Void",
+   "evidence": [
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_018": {
+   "name": "Spark of Passion",
+   "evidence": [
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_019": {
+   "name": "Cursed Corpse",
+   "evidence": [
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_020": {
+   "name": "Line of Justice",
+   "evidence": [
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_022": {
+   "name": "Orb of Inhibition",
+   "evidence": [
+    "notice 11402378",
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_023": {
+   "name": "Judgment’s Flames",
+   "evidence": [
+    "notice 11402378",
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_024": {
+   "name": "Beast's Yearning",
+   "evidence": [
+    "notice 12012929",
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_025": {
+   "name": "Glory's Reign",
+   "evidence": [
+    "notice 12012929",
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_026": {
+   "name": "Prelude to a Hero",
+   "evidence": [
+    "notice 13168282",
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_027": {
+   "name": "Starlight and Dreams",
+   "evidence": [
+    "notice 13168282",
+    "Prydwen",
+    "BWIKI"
+   ]
+  },
+  "set_public_028": {
+   "name": "Battlefield Evolution",
+   "evidence": [
+    "notice 14123773",
+    "Prydwen"
+   ]
+  },
+  "set_public_029": {
+   "name": "Sanguine Thorn",
+   "evidence": [
+    "notice 14123773",
+    "Prydwen"
+   ]
+  },
+  "set_public_030": {
+   "name": "Veiled Radiance",
+   "evidence": [
+    "notice 14593128",
+    "Prydwen"
+   ]
+  },
+  "set_public_031": {
+   "name": "Snowflake of Our First Meeting",
+   "evidence": [
+    "notice 14593128",
+    "Prydwen"
+   ]
+  }
+ }
+}

@@ -1,0 +1,41 @@
+# Pipeline
+
+Steps, in order:
+
+1. `python3 -I pipeline/cdn.py <build> manifest` reads the build's manifest into `cache/cdn/<build>/files.txt`.
+2. `python3 -I pipeline/cdn.py <build> get <file> ...` writes each named table as JSON rows into the same folder. The tables the pages use: `db/char_base@char_base.db`, `db/char_base@char_combatant.db`, `db/ego_type@ego_type.db`, `db/base_class_define@base_class_define.db`, `db/partner_base@char_base.db`, `db/partner_base@char_partner.db`, every `db/partner_passive(*)@partner_passive.db`, every `db/card(*)@card.db`, `@card_r_spark.db` and `@skill_eff.db`, every `db/cs(*)@cs.db`, `@tooltip.db` and `@skill_eff.db`, and `text/{en,zht,ja,ko}/text.db`.
+3. `python3 -I pipeline/bwiki.py` reads BWIKI's mainland Simplified Chinese names, card and passive text and its Memory Fragment sets (`模块:Piece/data`) into `cache/bwiki/pages.json` (about 35 requests, 12 s apart; `--refresh` reads everything again).
+4. `python3 -I pipeline/build_systems.py` writes `systems/` (Memory Fragments, sets, rescue rates, Save Data points) from `db/piece_option@piece_option.db`, `db/piece_reinforce@piece_reinforce.db`, `db/piece_set_option@piece_set_option.db`, `db/gacha_pity@gacha_pity.db`, `db/gacha_list@gacha_list.db`, `db/gacha_type@gacha_type.db` and `db/savedata_point_define@savedata_point_define.db`; it checks the help texts' numbers against these tables and stops on a difference. `python3 -I pipeline/build_updates.py` writes `updates/` from `records/updates.json`. Both write the sidebar order (`src/systems.json`, `src/updates.json`); run them before `build_pages.py`, whose home page links them.
+5. `python3 -I pipeline/build_pages.py` writes the combatant and partner pages, their indexes, the home page in every language, `src/sidebar.json` (newest first) and `cache/candidates.json` (every named combatant of the client, for the unreleased-name check).
+
+## Records
+
+- `records/pins.json`: the build folder every page cites.
+- `records/released.json`: released combatants, each with its slug and the official notice that dates it; `kind` is `rate-up`, `seasonal` or `launch` (`_doc` says how launch combatants are dated).
+- `records/partners.json`: released partners: those an official notice names. `date` and `kind` only where an update notice adds the partner; the others cite the first notice that names them.
+- `records/updates.json`: the Galactic Disaster seasons and, per update notice, what it adds for good (story chapters, Memory Fragment sets, modes opening for the first time, names of things the pinned build lacks); combatants and partners come from the two records above by the notice they cite. `build_updates.py` stops for a notice that dates a combatant or partner but is missing here.
+- `records/sets.json`: the general Memory Fragment sets on the global service, each with its evidence (an update notice, Prydwen, BWIKI); `build_systems.py` lists no other set.
+- `records/names-zh-cn.json`: mainland Simplified Chinese names that BWIKI's pages lack, each with its source.
+
+## Simplified Chinese text
+
+BWIKI keys its pages by the client's ids, so a mainland card text belongs to the global card of the same id. `pipeline/wikitext.py` turns its markup into lines and refuses markup it does not know. `build_pages.py` shows a mainland card or passive text only where its percentages (and a card's cost) equal the global text's; the mainland service runs other values for some cards.
+
+## Card text
+
+`pipeline/gametext.py` fills a card's placeholders from its skill effects; its header lists what each placeholder means. Run `cd pipeline && python3 probe.py` to count the cards it renders and the placeholders it cannot fill. An Epiphany whose `desc` is `none` shows the text of the card it varies, with its own values.
+
+## Partner text
+
+A partner's Ego skill is its card (`link_card_id`), rendered like a combatant's. Its passive (`partner_passive`, group `link_partner_passive_group`) has class 1, the passive under its own name, and class 2, the game's "{class} Additional Effect" for the support class (`passive_condition_link_base_class_define_id`); levels 1 to 5 carry their values in the text. A text with a `#` or `{` placeholder is left out.
+
+## Community section
+
+The section 社群攻略 (`/community/`, `../../COMMUNITY.md`) is written from `records/community/` only.
+
+1. `python3 -I pipeline/community_terms.py` writes `cache/community/terms.json` and `terms.tsv`: every name a claim may use, as a placeholder (`{com:id}`, `{par:id}`, `{card:id}`, `{ep:id}`, `{relic:id}`, `{set:id}`), in each language.
+2. `python3 -I pipeline/check_claims.py <guide.json>` and `python3 -I pipeline/build_community.py --check <guide.json>` check one guide's claims before they join the records; the second also resolves every sentence in every language.
+3. `python3 -I pipeline/build_community.py` writes one page per combatant that a guide is about, and the index, in every language, and `src/community-guides.json` (the sidebar). It needs OpenCC for zh-cn and runs itself under `uv run --with opencc-python-reimplemented` when the module is missing. `--records DIR` reads another folder (a test fixture). With no guide it writes no page.
+4. `build_pages.py` links the section from the home page once `community/index.md` exists: run it after `build_community.py` when the first guide arrives.
+
+Records: `sources.json` (one per guide video: creator, platform, title, address, dates, server, season `S1`..`S5`, the combatant), `claims.json` (one per piece of advice: kind, topic, sentences in en, zh-tw, ja, ko with placeholders), `names.json` (mainland names BWIKI lacks, with the guide frame that shows them), `watch.json` and `seen.json` (`pnpm scout`). Each record file's `_about` gives its fields. A page shows only the newest season that has a guide for the combatant; zh-cn sentences are the zh-tw ones converted by OpenCC tw2s, and a term without a mainland name shows its English name.

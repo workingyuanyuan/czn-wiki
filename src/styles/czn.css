@@ -1,0 +1,853 @@
+/* Skin for the Chaos Zero Nightmare wiki, taken from the game's own screens as the global
+   client shows them in play (the combatant Details screen with its Stats, Cards, Save Data,
+   Potential, Memory Fragments and Ego Manifestation tabs; the battle card and its keyword
+   tooltips; the Memory Fragment list), not from its website:
+   - the menus: pale grey-white panels set in a deep blue starry sky (the ground, the header);
+   - the Details screen's left menu: plain dark labels, the current one a charcoal pill with
+     white text (sidebar, theme buttons);
+   - the black square back button beside the screen's name (the mark before the site name,
+     holding an orange rarity triangle);
+   - the orange of highlighted numbers, the Change button and the Legendary pill; the rarity row
+     drawn as orange triangles (section headings, the rule under the title);
+   - stat rows of light grey, a charcoal "+5" strip (tables);
+   - Memory Fragment cards: white, rounded, lightly shadowed (the answer line, page notes);
+   - the battle tooltip: a dark translucent panel under an orange rule, its title in orange
+     (card text, card names);
+   - in battle and in the dark theme, a deep violet night.
+   No wordmark, image or font of the publisher is used: Saira, Noto Sans and Noto Sans TC, SC,
+   JP and KR (all SIL OFL 1.1) stand in for the game's faces.
+   Rule: every mark here is drawn with CSS and is never written into the page text, so the
+   text an agent extracts from a page stays clean. Motion is at the end of this file. */
+
+:root,
+::backdrop {
+	--czn-ground: #191631;
+	--czn-ground-2: #120f24;
+	--czn-nebula: rgb(140 72 220 / 0.26);
+	--czn-nebula-2: rgb(220 70 170 / 0.12);
+	--czn-ink: #f2f1f7;
+	--czn-panel: rgb(255 255 255 / 0.065);
+	--czn-panel-line: rgb(255 255 255 / 0.10);
+	--czn-shadow: 0 1px 0 rgb(255 255 255 / 0.04);
+	--czn-row: rgb(255 255 255 / 0.055);
+	--czn-row-alt: rgb(255 255 255 / 0.03);
+	--czn-strip: #2d2a48;
+	--czn-pill: #f4f3f8;
+	--czn-pill-ink: #1d1b2c;
+	--czn-hover: rgb(255 255 255 / 0.08);
+	--czn-orange: #ff8a3d;
+	--czn-orange-ink: #ffa564;
+	--czn-link: #a9bfff;
+	--czn-line: rgb(255 255 255 / 0.12);
+	--czn-muted: #a8a5bd;
+	--czn-tip: rgb(14 12 26 / 0.9);
+	--czn-tip-line: rgb(255 255 255 / 0.09);
+	--czn-tip-rule: #f0952e;
+	--czn-tip-ink: #f1f0f4;
+	--czn-star: #ffffff;
+	--czn-sky: linear-gradient(100deg, #101a4e 0%, #1f3a96 52%, #3d66cc 100%);
+	--czn-tri: polygon(50% 0, 100% 100%, 0 100%);
+	--czn-display: 'Saira Variable', 'Noto Sans Variable', 'Noto Sans TC', system-ui, sans-serif;
+	--czn-cjk: 'Noto Sans TC';
+
+	--sl-color-accent-low: #3b2418;
+	--sl-color-accent: #ff8a3d;
+	--sl-color-accent-high: #ffd2b0;
+	--sl-color-white: #f4f3f8;
+	--sl-color-gray-1: #e6e4ef;
+	--sl-color-gray-2: #c9c6d8;
+	--sl-color-gray-3: #a8a5bd;
+	--sl-color-gray-4: #6e6a86;
+	--sl-color-gray-5: #3c3858;
+	--sl-color-gray-6: #24213c;
+	--sl-color-black: #191631;
+
+	--sl-color-bg-nav: transparent;
+	--sl-color-bg-sidebar: #1a1733;
+
+	--sl-font: 'Noto Sans Variable', var(--czn-cjk), 'Noto Sans TC', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', system-ui, sans-serif;
+	--sl-content-width: 50rem;
+	--sl-text-h1: 2.2rem;
+	--sl-text-h2: 1.45rem;
+	--sl-text-h3: 1.15rem;
+	--sl-text-h4: 1rem;
+}
+/* Each script takes its own Noto Sans, so kanji never take Chinese glyph forms and hangul
+   never falls back to a Chinese font. */
+:root[lang='zh-CN'] {
+	--czn-cjk: 'Noto Sans SC';
+}
+:root[lang='ja'] {
+	--czn-cjk: 'Noto Sans JP';
+	line-break: strict;
+}
+:root[lang='ko'] {
+	--czn-cjk: 'Noto Sans KR';
+	word-break: keep-all;
+	overflow-wrap: break-word;
+}
+:root {
+	--czn-display: 'Saira Variable', 'Noto Sans Variable', var(--czn-cjk), system-ui, sans-serif;
+}
+body :not(:root)[lang='ja'] {
+	font-family: 'Noto Sans Variable', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans TC', 'Noto Sans SC', sans-serif;
+	line-break: strict;
+}
+body :not(:root)[lang='ko'] {
+	font-family: 'Noto Sans Variable', 'Noto Sans KR', 'Noto Sans TC', 'Noto Sans JP', 'Noto Sans SC', sans-serif;
+	word-break: keep-all;
+}
+
+/* The light theme: the pale panels of the Details screen, charcoal ink, the orange darkened
+   so that it reads as text on the pale ground. */
+:root[data-theme='light'],
+[data-theme='light'] ::backdrop {
+	--czn-ground: #eef0f4;
+	--czn-ground-2: #e3e7ef;
+	--czn-nebula: rgb(70 110 220 / 0.14);
+	--czn-nebula-2: rgb(120 150 235 / 0.10);
+	--czn-ink: #23252c;
+	--czn-panel: #ffffff;
+	--czn-panel-line: rgb(35 37 44 / 0.07);
+	--czn-shadow: 0 1px 2px rgb(30 40 80 / 0.08), 0 4px 14px rgb(30 40 80 / 0.06);
+	--czn-row: #ffffff;
+	--czn-row-alt: #f4f5f8;
+	--czn-strip: #2a2c33;
+	--czn-pill: #2a2c33;
+	--czn-pill-ink: #ffffff;
+	--czn-hover: rgb(35 37 44 / 0.07);
+	--czn-orange: #f26b1d;
+	--czn-orange-ink: #b4470b;
+	--czn-link: #2449b8;
+	--czn-line: rgb(35 37 44 / 0.13);
+	--czn-muted: #5b606d;
+	--czn-star: #6f8fe0;
+
+	--sl-color-accent-low: #fde3d2;
+	--sl-color-accent: #b4470b;
+	--sl-color-accent-high: #5a2304;
+	--sl-color-white: #1f2127;
+	--sl-color-gray-1: #2a2c33;
+	--sl-color-gray-2: #3d404a;
+	--sl-color-gray-3: #5b606d;
+	--sl-color-gray-4: #8d919c;
+	--sl-color-gray-5: #c9ccd4;
+	--sl-color-gray-6: #e2e5eb;
+	--sl-color-gray-7: #f4f5f8;
+	--sl-color-black: #eef0f4;
+	--sl-color-bg-sidebar: #e9ecf1;
+}
+
+/* The ground: in the dark theme the violet night of battle, a nebula above; in the light
+   theme the pale menu ground with the blue of the sky showing at its top. */
+body {
+	background:
+		radial-gradient(ellipse 70% 45% at 75% 0%, var(--czn-nebula), transparent 70%),
+		radial-gradient(ellipse 55% 40% at 10% 100%, var(--czn-nebula-2), transparent 70%),
+		linear-gradient(180deg, var(--czn-ground) 0%, var(--czn-ground-2) 100%);
+	background-attachment: fixed;
+	background-color: var(--czn-ground);
+}
+::selection {
+	background: var(--czn-orange);
+	color: #fff;
+}
+:focus-visible {
+	outline: 2px solid var(--czn-orange);
+	outline-offset: 2px;
+}
+
+/* Wide windows: the table of contents keeps the width of the left sidebar and the text
+   column sits in the middle of the space between the two. Starlight's default gives the
+   table of contents all the spare width and pushes the text column against it. */
+@media (min-width: 72rem) {
+	.right-sidebar-container {
+		width: var(--sl-sidebar-width);
+	}
+	[data-has-sidebar][data-has-toc] .main-pane {
+		--sl-content-margin-inline: auto;
+		width: calc(100% - var(--sl-sidebar-width));
+	}
+}
+/* The text column: 50rem, 60rem from 110rem, as on every site. */
+@media (min-width: 110rem) {
+	:root {
+		--sl-content-width: 60rem;
+	}
+}
+
+/* Frame (root AGENTS.md, Visible page): no line between the text and either sidebar or
+   beside nested sidebar items, no visible heading over the table of contents, sidebar
+   scrollbars only under the pointer, a fade on the edge that has more to scroll, one
+   header row, and one centred frame on very wide windows. Shared by every skin; see the
+   "Frame" row in STACK.md. */
+@media (min-width: 50rem) {
+	.sidebar-pane {
+		border-inline-end: 0;
+		scroll-padding-block: 1rem;
+	}
+}
+.sidebar-content ul ul li {
+	border-inline-start: 0;
+}
+/* The heading names the nav for screen readers (aria-labelledby), so it is hidden, not removed.
+   The phone's "On this page" toggle is its only control and stays. */
+starlight-toc h2 {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+/* The current heading: a static bar at the list edge, drawn as a border so that it survives
+   forced colours. Indentation is padding, so the bar sits at the same edge at every depth. */
+starlight-toc a {
+	border-inline-start: 2px solid transparent;
+}
+starlight-toc a[aria-current='true'] {
+	border-inline-start-color: var(--sl-color-accent);
+}
+@media (forced-colors: active) {
+	starlight-toc a:not([aria-current='true']) {
+		border-inline-start-color: Canvas;
+	}
+}
+@media (min-width: 72rem) {
+	.right-sidebar {
+		border-inline-start: 0;
+		width: var(--sl-sidebar-width);
+		scroll-padding-block: calc(var(--sl-nav-height) + 1rem) 1rem;
+	}
+}
+/* Scrollbar only while the pointer is over a sidebar or focus is in it. Below 50rem the
+   pane is the phone menu and keeps the system scrollbar; the table of contents is a
+   sidebar from 72rem (Starlight hides its scrollbar altogether). Forced colours reset
+   scrollbar-color to the system scrollbar. */
+@media (min-width: 50rem) and (hover: hover) {
+	.sidebar-pane {
+		scrollbar-width: thin;
+		scrollbar-color: transparent transparent;
+	}
+	.sidebar-pane:is(:hover, :focus-within) {
+		scrollbar-color: var(--sl-color-gray-3) transparent;
+	}
+}
+@media (min-width: 72rem) and (hover: hover) {
+	.right-sidebar {
+		scrollbar-width: thin;
+		scrollbar-color: transparent transparent;
+		scrollbar-gutter: stable;
+	}
+	.right-sidebar:is(:hover, :focus-within) {
+		scrollbar-color: var(--sl-color-gray-3) transparent;
+	}
+}
+/* Edge fade, only where the browser drives it by scroll position: the top edge fades once
+   the list has moved, the bottom edge until its end. A list that does not scroll has no
+   timeline, keeps 0px and shows no fade. No static fallback: it would dim the last item. */
+@property --fade-top {
+	syntax: '<length>';
+	inherits: false;
+	initial-value: 0px;
+}
+@property --fade-bottom {
+	syntax: '<length>';
+	inherits: false;
+	initial-value: 0px;
+}
+@keyframes edge-fade {
+	0% {
+		--fade-top: 0px;
+		--fade-bottom: 1rem;
+	}
+	8% {
+		--fade-top: 1rem;
+	}
+	92% {
+		--fade-bottom: 1rem;
+	}
+	100% {
+		--fade-top: 1rem;
+		--fade-bottom: 0px;
+	}
+}
+/* The right sidebar only from 72rem: below that it holds the phone's fixed "On this page" bar
+   in a box of no height, and a mask on it hides the bar. */
+@supports (animation-timeline: scroll()) {
+	@media (min-width: 50rem) {
+		.sidebar-pane {
+			--fade-start: 0px;
+			mask-image: linear-gradient(
+				to bottom,
+				transparent var(--fade-start),
+				#000 calc(var(--fade-start) + var(--fade-top)),
+				#000 calc(100% - var(--fade-bottom)),
+				transparent
+			);
+			/* Longhands only: with the `animation` shorthand the build folds the timeline into it,
+			   which Chromium rejects, and the fade never runs. */
+			animation-name: edge-fade;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: scroll(self);
+		}
+	}
+	@media (min-width: 72rem) {
+		/* The table of contents starts behind the fixed header; its visible top edge is below it. */
+		.right-sidebar {
+			--fade-start: var(--sl-nav-height);
+			mask-image: linear-gradient(
+				to bottom,
+				transparent var(--fade-start),
+				#000 calc(var(--fade-start) + var(--fade-top)),
+				#000 calc(100% - var(--fade-bottom)),
+				transparent
+			);
+			animation-name: edge-fade;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: scroll(self);
+		}
+	}
+	/* Keyboard focus is never dimmed, and forced colours show the lists plain. */
+	.sidebar-pane:has(:focus-visible),
+	.right-sidebar:has(:focus-visible) {
+		mask-image: none;
+	}
+	@media (forced-colors: active) {
+		.sidebar-pane,
+		.right-sidebar {
+			mask-image: none;
+		}
+	}
+}
+/* Header: the site name on the left, the section links in the middle, the buttons on the right,
+   and search at the top of the left sidebar. The side tracks never shrink below their content,
+   so where the left side is wide the links move right instead of being cut. Search stays the
+   one instance Starlight renders (one dialog, one Ctrl+K), moved by position only: in the tab
+   order it follows the section links. The sidebar's ground is the page's (see above), so the
+   band under it needs none. Pages without a sidebar (404) keep search in the header's middle. */
+@media screen and (min-width: 50rem) {
+	:root[data-has-sidebar] {
+		--search-band: 3.5rem;
+	}
+	:root[data-has-sidebar] header.header > .header > :has(> site-search) {
+		position: absolute;
+		inset-block-start: var(--sl-nav-height);
+		inset-inline-start: var(--frame-gap, 0px);
+		box-sizing: border-box;
+		width: var(--sl-sidebar-width);
+		height: var(--search-band);
+		align-items: flex-end;
+		padding-inline: var(--sl-sidebar-pad-x);
+	}
+	:root[data-has-sidebar] header.header > .header > .right-group {
+		grid-column: 3;
+		justify-self: end;
+	}
+	:root[data-has-sidebar] .sidebar-pane {
+		inset-block-start: calc(var(--sl-nav-height) + var(--search-band));
+	}
+}
+@media (min-width: 72rem) {
+	header.header > .header {
+		grid-template-columns: minmax(max-content, 1fr) minmax(10rem, 22rem) minmax(max-content, 1fr);
+	}
+	header.header > .header > .right-group {
+		justify-self: end;
+	}
+}
+@media screen and (min-width: 72rem) {
+	:root[data-has-sidebar] header.header > .header {
+		grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr);
+	}
+	:root[data-has-sidebar] header.header > .header > .title-wrapper {
+		display: contents;
+	}
+	:root[data-has-sidebar] header.header > .header > .title-wrapper > .site-title {
+		grid-column: 1;
+		justify-self: start;
+	}
+	:root[data-has-sidebar] header.header > .header > .title-wrapper > nav {
+		grid-column: 2;
+		margin-inline: 0;
+	}
+}
+/* Very wide windows: header, sidebar, text and table of contents in one centred frame.
+   --frame-gap is 0 up to 120rem (1920 px); % resolves against the viewport (fixed boxes) or the page. */
+@media (min-width: 72rem) {
+	:root {
+		--frame-gap: max(0px, (100% - 120rem) / 2);
+	}
+	header.header {
+		padding-inline: calc(var(--sl-nav-pad-x) + var(--frame-gap));
+	}
+	.sidebar-pane {
+		inset-inline-start: var(--frame-gap);
+	}
+	.main-frame {
+		padding-inline: calc(var(--sl-content-inline-start, 0rem) + var(--frame-gap)) var(--frame-gap);
+	}
+}
+
+/* Header: the deep blue sky that frames the menus, with a few fixed stars, in both themes. */
+header.header {
+	background:
+		radial-gradient(1px 1px at 12% 30%, rgb(255 255 255 / 0.8), transparent),
+		radial-gradient(1px 1px at 37% 72%, rgb(255 255 255 / 0.6), transparent),
+		radial-gradient(1.5px 1.5px at 58% 22%, rgb(255 255 255 / 0.7), transparent),
+		radial-gradient(1px 1px at 81% 64%, rgb(255 255 255 / 0.6), transparent),
+		radial-gradient(1.5px 1.5px at 93% 28%, rgb(255 255 255 / 0.75), transparent),
+		var(--czn-sky);
+	border-bottom: 0;
+	--sl-color-white: #ffffff;
+	--sl-color-gray-2: #dbe3ff;
+	--sl-color-gray-3: #b9c6f0;
+	--sl-color-gray-5: #5871c0;
+	color: #eef2ff;
+}
+/* Search sits in the header's markup but below the bar on wide windows: there it takes the
+   theme's colours, not the bar's. */
+@media screen and (min-width: 50rem) {
+	:root[data-has-sidebar] header.header > .header > :has(> site-search) {
+		--sl-color-white: #f4f3f8;
+		--sl-color-gray-2: #c9c6d8;
+		--sl-color-gray-3: #a8a5bd;
+		--sl-color-gray-5: #3c3858;
+		color: #e6e4ef;
+	}
+	:root[data-has-sidebar][data-theme='light'] header.header > .header > :has(> site-search) {
+		--sl-color-white: #1f2127;
+		--sl-color-gray-2: #3d404a;
+		--sl-color-gray-3: #5b606d;
+		--sl-color-gray-5: #c9ccd4;
+		color: #2a2c33;
+	}
+}
+/* Search: a rounded white field, as the search fields of the card lists. */
+site-search button[data-open-modal] {
+	border-radius: 999px;
+	border: 1px solid var(--czn-panel-line);
+	background: var(--czn-panel);
+	box-shadow: var(--czn-shadow);
+}
+starlight-lang-select select {
+	width: auto;
+}
+header.header starlight-lang-select,
+header.header .sl-flex svg {
+	color: #dbe3ff;
+}
+
+/* Page title: the heavy sans of the screen names, charcoal on the pale ground. */
+.content-panel h1#_top {
+	font-family: var(--czn-display);
+	font-weight: 700;
+	font-stretch: 92%;
+	letter-spacing: 0.005em;
+	color: var(--czn-ink);
+}
+.content-panel + .content-panel {
+	border-top: 0;
+}
+/* The rule under the title spans the text column: a short orange bar, then a hairline. */
+.content-panel + .content-panel > .sl-container {
+	position: relative;
+}
+.content-panel + .content-panel > .sl-container::before {
+	content: '';
+	position: absolute;
+	inset-inline: 0;
+	top: -1.15rem;
+	height: 3px;
+	background:
+		linear-gradient(var(--czn-orange), var(--czn-orange)) 0 0 / 3.5rem 3px no-repeat,
+		linear-gradient(var(--czn-line), var(--czn-line)) 0 1px / 100% 1px no-repeat;
+}
+[dir='rtl'] .content-panel + .content-panel > .sl-container::before {
+	background-position: 100% 0, 0 1px;
+}
+
+/* The one-sentence answer: a Memory Fragment card, white and rounded, with the orange of a
+   highlighted value at its start. */
+.sl-markdown-content .answer.answer {
+	padding: 0.65rem 1rem 0.7rem;
+	border-inline-start: 4px solid var(--czn-orange);
+	border-radius: 10px;
+	background: var(--czn-panel);
+	box-shadow: var(--czn-shadow);
+	color: var(--sl-color-white);
+}
+
+/* Section headings: the rarity row's orange triangle before the label. */
+.sl-markdown-content {
+	--sl-heading-gap: 1.1rem;
+}
+.sl-markdown-content :is(h2, h3, h4) {
+	font-family: var(--czn-display);
+	color: var(--czn-ink);
+}
+.sl-markdown-content h2 {
+	font-weight: 700;
+	font-stretch: 95%;
+}
+.sl-markdown-content h2::before {
+	content: '';
+	display: inline-block;
+	width: 0.62em;
+	height: 0.54em;
+	margin-inline-end: 0.5em;
+	background: var(--czn-orange);
+	clip-path: var(--czn-tri);
+	vertical-align: 0.08em;
+}
+/* Third level: a card name, orange as a keyword title in the battle tooltip. */
+.sl-markdown-content h3 {
+	font-weight: 650;
+	color: var(--czn-orange-ink);
+}
+.sl-markdown-content h4 {
+	font-weight: 600;
+	color: var(--sl-color-gray-2);
+}
+
+/* Links in the text: the blue of the sky, with a thin underline. */
+.sl-markdown-content a:not(:where(.not-content *)) {
+	color: var(--czn-link);
+	text-decoration-color: color-mix(in srgb, var(--czn-link) 45%, transparent);
+	text-underline-offset: 0.2em;
+}
+.sl-markdown-content a:not(:where(.not-content *)):hover {
+	text-decoration-color: var(--czn-link);
+}
+
+/* Tables: the Stats tab. A charcoal strip on top, white rows that alternate with pale grey,
+   rounded at the corners; the row under the pointer turns orange at its start. */
+.sl-markdown-content table:not(:where(.not-content *)) {
+	display: block;
+	width: max-content;
+	max-width: 100%;
+	overflow-x: auto;
+	border-collapse: separate;
+	border-spacing: 0;
+	border-radius: 10px;
+	box-shadow: var(--czn-shadow);
+	font-size: var(--sl-text-sm);
+	font-variant-numeric: tabular-nums;
+}
+.sl-markdown-content :is(th, td):not(:where(.not-content *)) {
+	border: 0;
+	padding: 0.55rem 0.95rem;
+	vertical-align: top;
+}
+.sl-markdown-content td:not(:where(.not-content *)) {
+	background: var(--czn-row);
+	border-top: 1px solid var(--czn-panel-line);
+}
+.sl-markdown-content tbody tr:nth-child(even) td:not(:where(.not-content *)) {
+	background: var(--czn-row-alt);
+}
+.sl-markdown-content th:not(:where(.not-content *)) {
+	background: var(--czn-strip);
+	color: #ffffff;
+	font-family: var(--czn-display);
+	font-size: 0.82rem;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-align: start;
+}
+.sl-markdown-content :is(th, td):first-child:not(:where(.not-content *)) {
+	white-space: nowrap;
+	border-inline-start: 3px solid transparent;
+}
+.sl-markdown-content td:first-child:not(:where(.not-content *)) {
+	color: var(--czn-muted);
+	font-weight: 500;
+}
+.sl-markdown-content tbody tr:hover td:first-child:not(:where(.not-content *)) {
+	border-inline-start-color: var(--czn-orange);
+	color: var(--czn-orange-ink);
+}
+.sl-markdown-content td code {
+	white-space: nowrap;
+}
+
+/* Card text: the battle tooltip, a dark translucent panel under an orange rule, in both
+   themes. */
+.sl-markdown-content blockquote:not(:where(.not-content *)) {
+	display: flow-root;
+	margin-inline: 0;
+	padding: 0.7rem 1.1rem 0.75rem;
+	border: 1px solid var(--czn-tip-line);
+	border-top: 2px solid var(--czn-tip-rule);
+	border-radius: 2px;
+	background: var(--czn-tip);
+	color: var(--czn-tip-ink);
+	font-style: normal;
+}
+.sl-markdown-content blockquote p + p {
+	margin-top: 0.35rem;
+}
+.sl-markdown-content blockquote a:not(:where(.not-content *)) {
+	color: #c4d3ff;
+}
+/* A card's line of category, rarity and cost, and an Epiphany's label, sit close above its
+   text. */
+.sl-markdown-content .sl-heading-wrapper.level-h3 + p,
+.sl-markdown-content p:has(+ blockquote) {
+	margin-bottom: 0.4rem;
+	color: var(--czn-muted);
+	font-size: var(--sl-text-sm);
+}
+.sl-markdown-content .sl-heading-wrapper.level-h3 + p {
+	margin-top: 0.3rem;
+}
+.sl-markdown-content p:has(+ blockquote) + blockquote {
+	margin-top: 0;
+}
+.sl-markdown-content p:has(+ blockquote) strong {
+	color: var(--sl-color-white);
+	font-family: var(--czn-display);
+	font-weight: 600;
+}
+
+/* Art stands as it is, with no frame. A combatant's portrait is cut at its foot by the
+   source canvas, so its last fifth fades out. */
+.sl-markdown-content img[src*='/art/'] {
+	display: block;
+}
+.sl-markdown-content img[src*='/art/key-visual.'] {
+	width: 100%;
+	height: auto;
+}
+.sl-markdown-content img[src*='/art/combatants/'] {
+	margin-inline: auto;
+	max-height: 30rem;
+	width: auto;
+	-webkit-mask-image: linear-gradient(180deg, #000 80%, transparent);
+	mask-image: linear-gradient(180deg, #000 80%, transparent);
+}
+@media (max-width: 50rem) {
+	.sl-markdown-content img[src*='/art/combatants/'] {
+		max-height: 26rem;
+	}
+}
+@media (min-width: 50rem) {
+	.sl-markdown-content p:has(> img[src*='/art/combatants/']) {
+		float: right;
+		width: min(42%, 24rem);
+		margin: 0.25rem 0 1.25rem 1.75rem;
+	}
+	.sl-markdown-content p:has(> img[src*='/art/combatants/']) + .sl-heading-wrapper.level-h2 {
+		clear: none;
+		display: flow-root;
+	}
+	.sl-markdown-content p:has(> img[src*='/art/combatants/']) ~ table:first-of-type:not(:where(.not-content *)) {
+		display: table;
+	}
+	@supports (width: -webkit-fill-available) {
+		.sl-markdown-content p:has(> img[src*='/art/combatants/']) ~ table:first-of-type:not(:where(.not-content *)) {
+			width: -webkit-fill-available;
+		}
+	}
+	@supports (width: stretch) {
+		.sl-markdown-content p:has(> img[src*='/art/combatants/']) ~ table:first-of-type:not(:where(.not-content *)) {
+			width: stretch;
+		}
+	}
+}
+.sl-markdown-content p:has(> img[src*='/art/combatants/']) + .sl-heading-wrapper.level-h2 {
+	margin-top: 1.5rem;
+}
+
+/* The page notes: a Memory Fragment card, white and rounded. */
+.sl-markdown-content .facts.facts {
+	clear: both;
+	border: 1px solid var(--czn-panel-line);
+	border-radius: 12px;
+	background: var(--czn-panel);
+	box-shadow: var(--czn-shadow);
+}
+.sl-markdown-content .facts dt {
+	color: var(--czn-muted);
+	font-family: var(--czn-display);
+	font-size: 0.8rem;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	line-height: 1.9;
+}
+.sl-markdown-content .facts a {
+	color: var(--sl-color-gray-1);
+	text-decoration-color: var(--czn-muted);
+	text-underline-offset: 0.2em;
+}
+
+/* Sidebar: the left menu of the Details screen. Plain labels on the ground; the current page
+   a charcoal pill with white text (white with dark text in the dark theme). */
+@media (min-width: 50rem) {
+	.sidebar-pane {
+		background: transparent;
+	}
+}
+.sidebar-content .large,
+.sidebar-content summary .large {
+	font-family: var(--czn-display);
+	font-size: 0.85rem;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	color: var(--czn-muted);
+}
+.sidebar-content ul ul li {
+	margin-block: 2px;
+	border: 0;
+	padding: 0;
+}
+.sidebar-content ul ul {
+	padding: 0;
+	margin-inline-start: 0;
+	border: 0;
+}
+.sidebar-content a {
+	border-radius: 999px;
+	font-size: var(--sl-text-sm);
+	padding: 0.4rem 0.95rem;
+	color: var(--sl-color-gray-1);
+}
+.sidebar-content a[aria-current='page'],
+.sidebar-content a[aria-current='page']:hover,
+.sidebar-content a[aria-current='page']:focus {
+	background: var(--czn-pill);
+	color: var(--czn-pill-ink);
+	font-weight: 600;
+}
+.sidebar-content a:not([aria-current='page']):hover {
+	background: var(--czn-hover);
+	color: var(--sl-color-white);
+}
+
+/* Table of contents. */
+mobile-starlight-toc .toggle {
+	font-family: var(--czn-display);
+	color: var(--czn-muted);
+}
+starlight-toc a[aria-current='true'] {
+	border-inline-start-color: var(--czn-orange);
+	color: var(--sl-color-white);
+	font-weight: 600;
+}
+
+/* Footnotes: the brackets around the mark and the glyph of the back link are drawn here. */
+.sl-markdown-content section.footnotes {
+	margin-top: 2rem;
+	border-top: 1px solid var(--czn-line);
+	padding-top: 0.75rem;
+	font-size: var(--sl-text-sm);
+}
+.sl-markdown-content sup > a[data-footnote-ref] { text-decoration: none; padding-inline: 0.1em; }
+.sl-markdown-content sup > a[data-footnote-ref]::before { content: '['; }
+.sl-markdown-content sup > a[data-footnote-ref]::after { content: ']'; }
+.sl-markdown-content .data-footnote-backref { text-decoration: none; margin-inline-start: 0.4em; }
+.sl-markdown-content .data-footnote-backref::after { content: '↩'; }
+
+/* A table, a paragraph or a card right under a section heading follows it closely. */
+.sl-markdown-content .sl-heading-wrapper.level-h2 + :is(table, p, blockquote) {
+	margin-top: 0.85rem;
+}
+
+/* On a phone the menu and search buttons sit on the sky: outlined white circles. */
+@media (max-width: 50rem) {
+	button.sl-menu-button {
+		background: transparent;
+		border: 1px solid rgb(255 255 255 / 0.5);
+		border-radius: 999px;
+		box-shadow: none;
+		color: #ffffff;
+	}
+	header.header site-search button[data-open-modal] {
+		border: 1px solid rgb(255 255 255 / 0.5);
+		background: transparent;
+		box-shadow: none;
+		color: #ffffff;
+	}
+}
+
+/* Motion, from the game's sky and the official site (its planets turn once in 20 s, linear,
+   without end): stars drift slowly across the ground and twinkle, and a thin orbit with one
+   planet turns behind the foot of the left menu. Both run only behind the two sidebars
+   (masked out of the text column), dim enough that the links read as on a still ground; the
+   article never moves. Each star layer is its own tile, moved a whole number of its own tiles
+   per loop, so the layers drift at different speeds and no grid shows. */
+@media (prefers-reduced-motion: no-preference) and (min-width: 50rem) {
+	body::before,
+	body::after {
+		content: '';
+		position: fixed;
+		z-index: -1;
+		pointer-events: none;
+	}
+	body::before {
+		inset: 0;
+		background-image:
+			url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='410' height='530'%3E%3Cpath d='M70 83 71.5 88.5 77 90 71.5 91.5 70 97 68.5 91.5 63 90 68.5 88.5Z' fill='%23fff'/%3E%3Ccircle cx='300' cy='40' r='1.4' fill='%23fff'/%3E%3Ccircle cx='190' cy='260' r='1' fill='%23fff'/%3E%3Ccircle cx='350' cy='410' r='1.6' fill='%23fff'/%3E%3Ccircle cx='40' cy='470' r='1.1' fill='%23fff'/%3E%3C/svg%3E"),
+			url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='530' height='670'%3E%3Ccircle cx='120' cy='180' r='1.3' fill='%23fff'/%3E%3Ccircle cx='420' cy='330' r='1' fill='%23fff'/%3E%3Cpath d='M260 555 261.1 558.9 265 560 261.1 561.1 260 565 258.9 561.1 255 560 258.9 558.9Z' fill='%23fff'/%3E%3Ccircle cx='480' cy='610' r='1.2' fill='%23c9b6ff'/%3E%3C/svg%3E"),
+			url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='290' height='370'%3E%3Ccircle cx='210' cy='90' r='1.1' fill='%23fff'/%3E%3Ccircle cx='60' cy='300' r='1.5' fill='%23c9b6ff'/%3E%3C/svg%3E"),
+			url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='770' height='950'%3E%3Cpath d='M520 230 522.2 237.8 530 240 522.2 242.2 520 250 517.8 242.2 510 240 517.8 237.8Z' fill='%23ffc79a'/%3E%3Ccircle cx='150' cy='700' r='1.8' fill='%23ffc79a'/%3E%3C/svg%3E");
+		background-size: 410px 530px, 530px 670px, 290px 370px, 770px 950px;
+		opacity: 0.5;
+		-webkit-mask-image: var(--czn-sides);
+		mask-image: var(--czn-sides);
+		animation:
+			czn-drift 120s linear infinite,
+			czn-twinkle 4s ease-in-out infinite alternate;
+	}
+	/* The orbit: a thin ring with one planet on it, at the foot of the left menu. */
+	body::after {
+		inset-inline-start: calc(var(--frame-gap, 0px) + var(--sl-sidebar-width) * 0.5 - 11rem);
+		bottom: -9rem;
+		width: 22rem;
+		height: 22rem;
+		border: 1px solid color-mix(in srgb, var(--czn-star) 30%, transparent);
+		border-radius: 50%;
+		background: radial-gradient(circle at 50% 0.35rem, var(--czn-orange) 0 0.28rem, transparent 0.32rem);
+		opacity: 0.55;
+		animation: czn-orbit 20s linear infinite;
+	}
+	:root {
+		--czn-sides: linear-gradient(90deg, #000 0, #000 var(--sl-sidebar-width), transparent calc(var(--sl-sidebar-width) + 3rem));
+	}
+	:root[data-theme='light'] body::before {
+		filter: brightness(0) saturate(100%) invert(48%) sepia(60%) hue-rotate(195deg);
+		--czn-twinkle-low: 0.22;
+		--czn-twinkle-high: 0.42;
+	}
+}
+@media (prefers-reduced-motion: no-preference) and (min-width: 72rem) {
+	:root {
+		--czn-sides: linear-gradient(90deg, #000 0, #000 calc(var(--frame-gap) + var(--sl-sidebar-width)), transparent calc(var(--frame-gap) + var(--sl-sidebar-width) + 3rem), transparent calc(100% - var(--frame-gap) - var(--sl-sidebar-width) - 3rem), #000 calc(100% - var(--frame-gap) - var(--sl-sidebar-width)));
+	}
+}
+/* Each layer drifts a whole number of its own tiles per loop (up to 3 tiles up and one
+   sideways in 120 s), so the loop has no seam. */
+@keyframes czn-drift {
+	from {
+		background-position: 0 0, 0 0, 0 0, 0 0;
+	}
+	to {
+		background-position: 410px -1060px, -530px -670px, 290px -1110px, -770px -950px;
+	}
+}
+@keyframes czn-twinkle {
+	from {
+		opacity: var(--czn-twinkle-low, 0.3);
+	}
+	to {
+		opacity: var(--czn-twinkle-high, 0.55);
+	}
+}
+@keyframes czn-orbit {
+	to {
+		transform: rotate(1turn);
+	}
+}

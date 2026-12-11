@@ -1,0 +1,383 @@
+{
+ "_doc": "Partners on the global service. date and kind come from the update notice that adds the partner (kind: rate-up joins the standard pool, seasonal does not, launch is the launch rate-up); a partner with date null is named by the official notice given, which does not date it. pipeline/build_pages.py writes a page only for an id listed here (fail closed).",
+ "partners": {
+  "1025": {
+   "slug": "ivy",
+   "date": "2026-03-18",
+   "kind": "rate-up",
+   "notice": {
+    "title": "03/18 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12440443"
+   }
+  },
+  "1058": {
+   "slug": "solia",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "04/08 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12945661"
+   }
+  },
+  "1070": {
+   "slug": "aria",
+   "date": "2026-06-17",
+   "kind": "rate-up",
+   "notice": {
+    "title": "06/17 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/13671850"
+   }
+  },
+  "20002": {
+   "slug": "gaya",
+   "date": "2026-01-14",
+   "kind": "rate-up",
+   "notice": {
+    "title": "01/14 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11778007"
+   }
+  },
+  "20003": {
+   "slug": "alyssa",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "12/03 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11402378"
+   }
+  },
+  "20004": {
+   "slug": "janet",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "04/08 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12945661"
+   }
+  },
+  "20005": {
+   "slug": "eishlen",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "11/12 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11202695"
+   }
+  },
+  "20006": {
+   "slug": "nyx",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "04/08 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12945661"
+   }
+  },
+  "20007": {
+   "slug": "akad",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "02/04 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12012929"
+   }
+  },
+  "20008": {
+   "slug": "anteia",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "11/12 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11202695"
+   }
+  },
+  "20009": {
+   "slug": "zeta",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "04/08 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12945661"
+   }
+  },
+  "20014": {
+   "slug": "serithea",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "04/08 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12945661"
+   }
+  },
+  "20019": {
+   "slug": "priscilla",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "04/08 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12945661"
+   }
+  },
+  "20021": {
+   "slug": "bria",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "11/15 (Sat) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11268346"
+   }
+  },
+  "20025": {
+   "slug": "rosaria",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "12/24 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11585211"
+   }
+  },
+  "20026": {
+   "slug": "yvonne",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "11/12 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11202695"
+   }
+  },
+  "20027": {
+   "slug": "eloise",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "11/15 (Sat) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11268346"
+   }
+  },
+  "20030": {
+   "slug": "kiara",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "11/12 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11202695"
+   }
+  },
+  "20032": {
+   "slug": "rachel",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "11/12 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11202695"
+   }
+  },
+  "20033": {
+   "slug": "lillian",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "11/12 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11202695"
+   }
+  },
+  "20034": {
+   "slug": "scarlet",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "11/12 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11202695"
+   }
+  },
+  "20035": {
+   "slug": "ritochka",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "11/12 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11202695"
+   }
+  },
+  "20037": {
+   "slug": "marianne",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "04/08 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12945661"
+   }
+  },
+  "20038": {
+   "slug": "tina",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "04/08 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12945661"
+   }
+  },
+  "30044": {
+   "slug": "westmacott",
+   "date": "2025-11-12",
+   "kind": "rate-up",
+   "notice": {
+    "title": "11/12 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11202695"
+   }
+  },
+  "30045": {
+   "slug": "asteria",
+   "date": "2025-10-22",
+   "kind": "launch",
+   "notice": {
+    "title": "Haru / Asteria Rescue",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11134585"
+   }
+  },
+  "30046": {
+   "slug": "itsuku",
+   "date": "2025-12-03",
+   "kind": "rate-up",
+   "notice": {
+    "title": "12/03 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11402378"
+   }
+  },
+  "30051": {
+   "slug": "marin",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "11/12 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11202695"
+   }
+  },
+  "30052": {
+   "slug": "noel",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "04/08 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12945661"
+   }
+  },
+  "30053": {
+   "slug": "sophia",
+   "date": "2026-04-08",
+   "kind": "rate-up",
+   "notice": {
+    "title": "04/08 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12945661"
+   }
+  },
+  "30054": {
+   "slug": "erica",
+   "date": null,
+   "kind": null,
+   "notice": {
+    "title": "11/12 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11202695"
+   }
+  },
+  "30076": {
+   "slug": "peko",
+   "date": "2025-12-24",
+   "kind": "seasonal",
+   "notice": {
+    "title": "12/24 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11585211"
+   }
+  },
+  "30085": {
+   "slug": "tiana",
+   "date": "2026-02-25",
+   "kind": "rate-up",
+   "notice": {
+    "title": "02/25 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12221239"
+   }
+  },
+  "30091": {
+   "slug": "alcea",
+   "date": "2026-02-04",
+   "kind": "rate-up",
+   "notice": {
+    "title": "02/04 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12012929"
+   }
+  },
+  "30092": {
+   "slug": "ruixiang",
+   "date": "2026-07-08",
+   "kind": "rate-up",
+   "notice": {
+    "title": "07/08(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/13895976"
+   }
+  },
+  "30094": {
+   "slug": "sylvia",
+   "date": "2026-04-29",
+   "kind": "seasonal",
+   "notice": {
+    "title": "04/29 (Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/13168282"
+   }
+  },
+  "30095": {
+   "slug": "clara",
+   "date": "2026-05-27",
+   "kind": "rate-up",
+   "notice": {
+    "title": "05/27 (Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/13456678"
+   }
+  },
+  "30114": {
+   "slug": "eunie",
+   "date": "2026-07-29",
+   "kind": "rate-up",
+   "notice": {
+    "title": "07/29(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14123773"
+   }
+  },
+  "30116": {
+   "slug": "licinia",
+   "date": "2026-08-19",
+   "kind": "seasonal",
+   "notice": {
+    "title": "08/19(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14344032"
+   }
+  },
+  "30118": {
+   "slug": "emilie",
+   "date": "2026-09-09",
+   "kind": "rate-up",
+   "notice": {
+    "title": "09/09(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14502236"
+   }
+  },
+  "30135": {
+   "slug": "sig",
+   "date": "2026-10-21",
+   "kind": "seasonal",
+   "notice": {
+    "title": "10/21(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14593128"
+   }
+  },
+  "30137": {
+   "slug": "vivian",
+   "date": "2026-11-11",
+   "kind": "rate-up",
+   "notice": {
+    "title": "11/11(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14625528"
+   }
+  }
+ }
+}

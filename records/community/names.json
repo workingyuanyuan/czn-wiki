@@ -1,0 +1,95 @@
+{
+ "_about": "Mainland (Simplified Chinese) names of terms that BWIKI does not give (equipment, memory fragment sets): key `<kind>:<id>` as in cache/community/terms.json, `zh-CN` as the mainland client shows it in a guide's frame, and `source` the id of that guide in sources.json with `at`, the second of the frame. pipeline/community_terms.py reads it.",
+ "names": {
+  "set:set_public_031": {
+   "zh-CN": "初遇雪花",
+   "source": "songshu-blazebell",
+   "at": 345
+  },
+  "set:set_public_007": {
+   "zh-CN": "利特郎的权威",
+   "source": "songshu-blazebell",
+   "at": 345
+  },
+  "relic:eq_ds05_001": {
+   "zh-CN": "符文纹样锤",
+   "source": "songshu-blazebell",
+   "at": 300
+  },
+  "relic:eq_ds05_004": {
+   "zh-CN": "忏悔之盾",
+   "source": "songshu-blazebell",
+   "at": 303
+  },
+  "relic:eq_g05_008": {
+   "zh-CN": "终极指令",
+   "source": "songshu-blazebell",
+   "at": 309
+  },
+  "relic:eq_p_nih_001": {
+   "zh-CN": "迷雾水晶球",
+   "source": "nathan-fei",
+   "at": 0
+  },
+  "relic:eq_g05_002": {
+   "zh-CN": "凝结的光辉残片",
+   "source": "nathan-rossweisse",
+   "at": 231
+  },
+  "relic:eq_pub_036": {
+   "zh-CN": "宝石之心",
+   "source": "songshu-fei",
+   "at": 162
+  },
+  "set:set_public_029": {
+   "zh-CN": "绯红荆棘",
+   "source": "songshu-arabella",
+   "at": 243
+  },
+  "set:set_public_011": {
+   "zh-CN": "执行者的工具",
+   "source": "songshu-arabella",
+   "at": 243
+  },
+  "relic:eq_p_sec_001": {
+   "zh-CN": "欺骗暗影的匕首",
+   "source": "songshu-rossweisse",
+   "at": 231
+  },
+  "relic:eq_p_sec_006": {
+   "zh-CN": "精灵王的金冠",
+   "source": "songshu-rossweisse",
+   "at": 240
+  },
+  "relic:eq_ds05_005": {
+   "zh-CN": "堕落之冠",
+   "source": "songshu-rossweisse",
+   "at": 243
+  },
+  "relic:eq_ds05_007": {
+   "zh-CN": "过载动力机关",
+   "source": "songshu-rossweisse",
+   "at": 246
+  },
+  "relic:eq_g05_007": {
+   "zh-CN": "破碎核心",
+   "source": "songshu-rossweisse",
+   "at": 258
+  },
+  "set:set_public_030": {
+   "zh-CN": "笼罩面纱的光辉",
+   "source": "songshu-rossweisse",
+   "at": 279
+  },
+  "relic:eq_pub_038": {
+   "zh-CN": "混沌指控",
+   "source": "songshu-rossweisse",
+   "at": 255
+  },
+  "relic:eq_pub_027": {
+   "zh-CN": "量子收集器",
+   "source": "songshu-rossweisse",
+   "at": 255
+  }
+ }
+}

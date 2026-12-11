@@ -1,0 +1,365 @@
+{
+ "_doc": "Combatants on the global service, each with the official notice that dates it; pipeline/build_pages.py writes a page only for an id listed here (fail closed). kind: rate-up (joins the standard pool), seasonal (does not), launch (in the client and added by none of the update notices of 2025-11-12 to 2026-12-02; dated by the launch notice).",
+ "combatants": {
+  "1003": {
+   "slug": "nia",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1004": {
+   "slug": "luke",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1005": {
+   "slug": "selena",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1008": {
+   "slug": "khalipe",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1009": {
+   "slug": "tressa",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1010": {
+   "slug": "magna",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1012": {
+   "slug": "anika",
+   "date": "2026-09-30",
+   "notice": {
+    "title": "09/30 (Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14555091"
+   },
+   "kind": "rate-up"
+  },
+  "1017": {
+   "slug": "amir",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1018": {
+   "slug": "rin",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1021": {
+   "slug": "lucas",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1024": {
+   "slug": "orlea",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1027": {
+   "slug": "mei-lin",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1028": {
+   "slug": "maribell",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1033": {
+   "slug": "veronica",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1039": {
+   "slug": "mika",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1040": {
+   "slug": "beryl",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1041": {
+   "slug": "renoa",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1043": {
+   "slug": "hugo",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1049": {
+   "slug": "cassius",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1050": {
+   "slug": "owen",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1052": {
+   "slug": "narja",
+   "date": "2026-01-14",
+   "notice": {
+    "title": "01/14 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11778007"
+   },
+   "kind": "rate-up"
+  },
+  "1055": {
+   "slug": "adelheid",
+   "date": "2026-05-27",
+   "notice": {
+    "title": "05/27 (Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/13456678"
+   },
+   "kind": "rate-up"
+  },
+  "1056": {
+   "slug": "rei",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1057": {
+   "slug": "yuki",
+   "date": "2025-11-12",
+   "notice": {
+    "title": "11/12 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11202695"
+   },
+   "kind": "rate-up"
+  },
+  "1060": {
+   "slug": "chizuru",
+   "date": "2025-12-03",
+   "notice": {
+    "title": "12/03 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11402378"
+   },
+   "kind": "rate-up"
+  },
+  "1061": {
+   "slug": "diana",
+   "date": "2026-04-08",
+   "notice": {
+    "title": "04/08 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12945661"
+   },
+   "kind": "rate-up"
+  },
+  "1062": {
+   "slug": "haru",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1064": {
+   "slug": "kayron",
+   "date": "2025-10-22",
+   "notice": {
+    "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+   },
+   "kind": "launch"
+  },
+  "1069": {
+   "slug": "tenebria",
+   "date": "2026-06-17",
+   "notice": {
+    "title": "06/17 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/13671850"
+   },
+   "kind": "rate-up"
+  },
+  "30047": {
+   "slug": "nine",
+   "date": "2026-02-04",
+   "notice": {
+    "title": "02/04 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12012929"
+   },
+   "kind": "rate-up"
+  },
+  "30048": {
+   "slug": "fei",
+   "date": "2026-07-08",
+   "notice": {
+    "title": "07/08(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/13895976"
+   },
+   "kind": "rate-up"
+  },
+  "30075": {
+   "slug": "sereniel",
+   "date": "2025-12-24",
+   "notice": {
+    "title": "12/24 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11585211"
+   },
+   "kind": "seasonal"
+  },
+  "30084": {
+   "slug": "tiphera",
+   "date": "2026-02-25",
+   "notice": {
+    "title": "02/25 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12221239"
+   },
+   "kind": "rate-up"
+  },
+  "30093": {
+   "slug": "heidemarie",
+   "date": "2026-04-29",
+   "notice": {
+    "title": "04/29 (Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/13168282"
+   },
+   "kind": "seasonal"
+  },
+  "30097": {
+   "slug": "rita",
+   "date": "2026-03-18",
+   "notice": {
+    "title": "03/18 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12440443"
+   },
+   "kind": "rate-up"
+  },
+  "30113": {
+   "slug": "hilde",
+   "date": "2026-07-29",
+   "notice": {
+    "title": "07/29(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14123773"
+   },
+   "kind": "rate-up"
+  },
+  "30115": {
+   "slug": "arabella",
+   "date": "2026-08-19",
+   "notice": {
+    "title": "08/19(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14344032"
+   },
+   "kind": "seasonal"
+  },
+  "30117": {
+   "slug": "olga",
+   "date": "2026-09-09",
+   "notice": {
+    "title": "09/09(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14502236"
+   },
+   "kind": "rate-up"
+  },
+  "30134": {
+   "slug": "rossweisse",
+   "date": "2026-10-21",
+   "notice": {
+    "title": "10/21(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14593128"
+   },
+   "kind": "seasonal"
+  },
+  "30136": {
+   "slug": "blazebell",
+   "date": "2026-11-11",
+   "notice": {
+    "title": "11/11(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14625528"
+   },
+   "kind": "rate-up"
+  }
+ }
+}

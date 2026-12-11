@@ -1,0 +1,64 @@
+---
+title: "卡厄思梦境"
+description: "《卡厄思梦境》是 Super Creative 开发的 Roguelike 牌组构筑 RPG，2025-10-22 全球上线。"
+appliesTo: "《卡厄思梦境》国际服"
+caveat: "腾讯自 2026-05-28 运营的国服，许多战斗员的名称与国际服不同。"
+lastVerified: 2026-12-11
+aliases:
+  - "Chaos Zero Nightmare"
+  - "卡厄思夢境"
+  - "カオスゼロナイトメア"
+  - "카오스 제로 나이트메어"
+  - "CZN"
+  - "卡厄斯夢境"
+art:
+  - title: "Official site: Characters"
+    url: https://chaoszeronightmare.onstove.com/en
+  - title: "Image file"
+    url: https://static-pubcomm.onstove.com/live/czn/brand/images/common/bg_main.webp
+sources:
+  - title: "Chaos Zero Nightmare officially launches today!"
+    url: https://page.onstove.com/chaoszeronightmare/en/view/11126001
+  - title: "17173: 腾讯代理《卡厄思梦境》官宣定档5月28日"
+    url: https://news.17173.com/content/05052026/000021623.shtml
+  - title: "Official site"
+    url: https://chaoszeronightmare.onstove.com/
+---
+
+![《卡厄思梦境》主视觉](/art/key-visual.webp)
+
+## 运营服务
+
+| 服务 | 运营 | 上线 |
+| --- | --- | --- |
+| 国际服 | Smilegate | 2025-10-22 |
+| 国服 | Tencent | 2026-05-28 |
+
+## 战斗员与伙伴
+
+| 类别 | 国际服 |
+| --- | --- |
+| [战斗员](/zh-cn/combatants/) | 40 名战斗员，2025-10-22 至 2026-11-11 推出 |
+| [伙伴](/zh-cn/partners/) | 42 名伙伴 |
+
+## 系统
+
+- [系统](/zh-cn/systems/)
+- [记忆碎片](/zh-cn/systems/memory-fragments/)
+- [记忆碎片套装](/zh-cn/systems/memory-fragment-sets/)
+- [救援概率与保底](/zh-cn/systems/recruitment/)
+- [存档点数](/zh-cn/systems/save-data/)
+
+## 更新记录
+
+- [更新记录](/zh-cn/updates/)
+- [上线](/zh-cn/updates/launch/)
+- [第 1 季：Forbidden Catalyst](/zh-cn/updates/season-1/)
+- [第 2 季：Seed of Karmic Fire](/zh-cn/updates/season-2/)
+- [第 3 季：A Song Rippling Through the Stars](/zh-cn/updates/season-3/)
+- [第 4 季：Shattered Light and Claw](/zh-cn/updates/season-4/)
+- [第 5 季：A Promise Upon the Snow](/zh-cn/updates/season-5/)
+
+## 社群攻略
+
+- [社群攻略](/zh-cn/community/)

@@ -1,0 +1,109 @@
+---
+// Override of Starlight's SiteTitle: the site name, a mark that the site is not the
+// publisher's, and a link to the first page of each top-level sidebar group (combatants),
+// in the sidebar's order and labels, where there is more than one. The Markdown twin,
+// llms.txt and index.json are linked from the page notes (MarkdownContent.astro).
+import { LABELS, pageId, localeOf } from '../lib/site.mjs';
+
+const { siteTitle, siteTitleHref, id: routeId, sidebar } = Astro.locals.starlightRoute;
+// The header follows the address: on Starlight's English fallback at a Japanese or Korean
+// address it stays Japanese or Korean.
+const t = LABELS[localeOf(pageId(routeId)).lang];
+const links = (entries) => entries.flatMap((e) => (e.type === 'link' ? [e] : links(e.entries)));
+const sections = sidebar
+	.filter((entry) => entry.type === 'group')
+	.map((group) => {
+		const inner = links(group.entries);
+		return { label: group.label, href: inner[0]?.href, current: inner.some((e) => e.isCurrent) };
+	})
+	.filter((s) => s.href);
+---
+
+<a href={siteTitleHref} class="site-title" translate="no">
+	<span class="name">{siteTitle}</span>
+	<span class="unofficial">{t.unofficial}</span>
+</a>
+{sections.length > 1 && <nav class="sections" aria-label={t.sections}>
+	{sections.map((s) => <a href={s.href} aria-current={s.current ? 'true' : undefined}>{s.label}</a>)}
+</nav>}
+
+<style>
+	/* The header copies the top of the Details screen: a black square back button, here
+	   holding an orange rarity triangle, then the screen's name; on the sky of the frame it is
+	   white. A site with one section shows no section links. */
+	.site-title {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.7rem;
+		font-family: var(--czn-display);
+		font-size: 1.25rem;
+		font-weight: 700;
+		font-stretch: 92%;
+		line-height: 1;
+		color: #ffffff;
+		text-decoration: none;
+		white-space: nowrap;
+	}
+	/* The mark: the black rounded square of the back button, an orange rarity triangle in it. */
+	.site-title::before {
+		content: '';
+		flex: none;
+		width: 2rem;
+		height: 2rem;
+		background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2315161a'/%3E%3Crect x='.5' y='.5' width='31' height='31' rx='5.5' fill='none' stroke='%23fff' stroke-opacity='.2'/%3E%3Cpath d='M16 8.5 24 22.5H8Z' fill='%23f26b1d'/%3E%3C/svg%3E") center / contain no-repeat;
+	}
+	.unofficial {
+		padding: 0.22em 0.6em;
+		border: 1px solid rgb(255 255 255 / 0.45);
+		border-radius: 999px;
+		color: #e4eaff;
+		font-family: var(--sl-font);
+		font-size: 0.66rem;
+		font-weight: 600;
+		font-stretch: 100%;
+		letter-spacing: 0.04em;
+	}
+	@media (max-width: 50rem) {
+		.site-title {
+			gap: 0.45rem;
+			font-size: 1rem;
+		}
+		.site-title::before {
+			width: 1.6rem;
+			height: 1.6rem;
+		}
+		.unofficial {
+			padding: 0.18em 0.45em;
+			font-size: 0.6rem;
+			letter-spacing: 0;
+		}
+	}
+	.sections {
+		display: none;
+		gap: 0.35rem;
+		margin-inline-start: 1.75rem;
+		font-family: var(--czn-display);
+		font-size: 1rem;
+		font-weight: 600;
+		white-space: nowrap;
+	}
+	@media (min-width: 72rem) {
+		.sections {
+			display: flex;
+		}
+	}
+	.sections a {
+		padding: 0.3rem 1rem;
+		border-radius: 999px;
+		color: #dbe3ff;
+		text-decoration: none;
+	}
+	.sections a[aria-current] {
+		background: #ffffff;
+		color: #1d2a63;
+	}
+	.sections a:not([aria-current]):hover {
+		background: rgb(255 255 255 / 0.12);
+		color: #ffffff;
+	}
+</style>

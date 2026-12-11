@@ -1,0 +1,30 @@
+{
+ "_doc": "Combatant art from the official site, trimmed of empty margin and resized into public/art/combatants/<slug>.webp.",
+ "page": {
+  "title": "Official site: Characters",
+  "url": "https://chaoszeronightmare.onstove.com/en"
+ },
+ "combatants": {
+  "1004": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_1004/portrait.webp",
+  "1008": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_1008/portrait.webp",
+  "1010": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_1010/portrait.webp",
+  "1021": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_1021/portrait.webp",
+  "1028": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_1028/portrait.webp",
+  "1033": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_1033/portrait.webp",
+  "1039": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_1039/portrait.webp",
+  "1040": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_1040/portrait.webp",
+  "1041": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_1041/portrait.webp",
+  "1043": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_1043/portrait.webp",
+  "1049": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_1049/portrait.webp",
+  "1050": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_1050/portrait.webp",
+  "1052": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_1052/portrait.webp",
+  "1057": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_1057/portrait.webp",
+  "1060": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_1060/portrait.webp",
+  "1062": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_1062/portrait.webp",
+  "30075": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_30075/portrait.webp",
+  "30093": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_30093/portrait.webp",
+  "30115": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_30115/portrait.webp",
+  "30134": "https://static-pubcomm.onstove.com/live/czn/resources/images/common/characters/char_30134/portrait.webp"
+ },
+ "key_visual": "https://static-pubcomm.onstove.com/live/czn/brand/images/common/bg_main.webp"
+}

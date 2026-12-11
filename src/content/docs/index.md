@@ -1,0 +1,64 @@
+---
+title: "Chaos Zero Nightmare"
+description: "Chaos Zero Nightmare is a roguelike deck-building RPG by Super Creative, launched globally on 2025-10-22."
+appliesTo: "Chaos Zero Nightmare, global service"
+caveat: "The mainland China service, run by Tencent from 2026-05-28, gives many combatants other names than the global service."
+lastVerified: 2026-12-11
+aliases:
+  - "卡厄思夢境"
+  - "卡厄思梦境"
+  - "カオスゼロナイトメア"
+  - "카오스 제로 나이트메어"
+  - "CZN"
+  - "卡厄斯夢境"
+art:
+  - title: "Official site: Characters"
+    url: https://chaoszeronightmare.onstove.com/en
+  - title: "Image file"
+    url: https://static-pubcomm.onstove.com/live/czn/brand/images/common/bg_main.webp
+sources:
+  - title: "Chaos Zero Nightmare officially launches today!"
+    url: https://page.onstove.com/chaoszeronightmare/en/view/11126001
+  - title: "17173: 腾讯代理《卡厄思梦境》官宣定档5月28日"
+    url: https://news.17173.com/content/05052026/000021623.shtml
+  - title: "Official site"
+    url: https://chaoszeronightmare.onstove.com/
+---
+
+![Chaos Zero Nightmare key visual](/art/key-visual.webp)
+
+## Services
+
+| Service | Operator | Launch |
+| --- | --- | --- |
+| Global | Smilegate | 2025-10-22 |
+| Mainland China | Tencent | 2026-05-28 |
+
+## Combatants and partners
+
+| Kind | Global service |
+| --- | --- |
+| [Combatants](/combatants/) | 40 combatants, released 2025-10-22 to 2026-11-11 |
+| [Partners](/partners/) | 42 partners |
+
+## Systems
+
+- [Systems](/systems/)
+- [Memory Fragments](/systems/memory-fragments/)
+- [Memory Fragment sets](/systems/memory-fragment-sets/)
+- [Rescue rates and pity](/systems/recruitment/)
+- [Save Data points](/systems/save-data/)
+
+## Update history
+
+- [Update history](/updates/)
+- [Launch](/updates/launch/)
+- [Season 1: Forbidden Catalyst](/updates/season-1/)
+- [Season 2: Seed of Karmic Fire](/updates/season-2/)
+- [Season 3: A Song Rippling Through the Stars](/updates/season-3/)
+- [Season 4: Shattered Light and Claw](/updates/season-4/)
+- [Season 5: A Promise Upon the Snow](/updates/season-5/)
+
+## Community guides
+
+- [Community guides](/community/)

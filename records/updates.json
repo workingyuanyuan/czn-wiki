@@ -1,0 +1,330 @@
+{
+ "_about": "Update history by Galactic Disaster season, from the official STOVE update notices (read 2026-12-11). seasons: id, the client's season id (its name is the text chaos@title@<season>), the date the notice that opens it gives and the date the season's own notice gives for its end (null where no notice gives one), its Chaos (a client text key). updates: one per update notice that adds something for good (AGENTS.md); date is the notice's title date; chapters are story_map_chapter ids that open on that date (from the season's opening notice); sets are piece_set_option ids the notice names; modes are client text keys of modes opening for the first time; unlinked lists names the notice gives for things missing from the pinned build. Combatants and partners come from records/released.json and records/partners.json by the notice they cite. pipeline/build_updates.py writes the pages.",
+ "launch": {
+  "date": "2025-10-22",
+  "notice": {
+   "title": "[Notice] Chaos Zero Nightmare: Official Launch",
+   "url": "https://page.onstove.com/chaoszeronightmare/en/view/11118158"
+  }
+ },
+ "seasons": [
+  {
+   "id": "season-1",
+   "season": "disaster_s01",
+   "opened": "2025-11-12",
+   "ended": "2026-01-13",
+   "chaos": "story_map_chaos@name_06"
+  },
+  {
+   "id": "season-2",
+   "season": "disaster_s02",
+   "opened": "2026-02-04",
+   "ended": "2026-04-08",
+   "chaos": "disaster_chaos_list@title@disaster_s02"
+  },
+  {
+   "id": "season-3",
+   "season": "disaster_s03",
+   "opened": "2026-04-29",
+   "ended": "2026-07-08",
+   "chaos": "disaster_chaos_list@title@disaster_s03"
+  },
+  {
+   "id": "season-4",
+   "season": "disaster_s04",
+   "opened": "2026-07-29",
+   "ended": "2026-09-30",
+   "chaos": "disaster_chaos_list@title@disaster_s04"
+  },
+  {
+   "id": "season-5",
+   "season": "disaster_s05",
+   "opened": "2026-09-30",
+   "ended": null,
+   "chaos": "disaster_chaos_list@title@disaster_s05"
+  }
+ ],
+ "updates": [
+  {
+   "date": "2025-11-12",
+   "season": "season-1",
+   "notice": {
+    "title": "11/12 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11202695"
+   },
+   "chapters": [
+    "m0106"
+   ],
+   "sets": [],
+   "modes": [
+    "top_menu@scene_name@page_disaster_boss_penalty"
+   ],
+   "chaos": true
+  },
+  {
+   "date": "2025-12-03",
+   "season": "season-1",
+   "notice": {
+    "title": "12/03 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11402378"
+   },
+   "chapters": [
+    "m0107"
+   ],
+   "sets": [
+    "set_public_023",
+    "set_public_022"
+   ],
+   "modes": [
+    "top_menu@scene_name@page_disaster_boss_rank"
+   ]
+  },
+  {
+   "date": "2025-12-24",
+   "season": "season-1",
+   "notice": {
+    "title": "12/24 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11585211"
+   },
+   "chapters": [
+    "m0108"
+   ],
+   "sets": [],
+   "modes": []
+  },
+  {
+   "date": "2026-01-14",
+   "season": "season-1",
+   "notice": {
+    "title": "01/14 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/11778007"
+   },
+   "chapters": [],
+   "sets": [],
+   "modes": [
+    "top_menu@scene_name@page_tower_main"
+   ]
+  },
+  {
+   "date": "2026-02-04",
+   "season": "season-2",
+   "notice": {
+    "title": "02/04 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12012929"
+   },
+   "chapters": [
+    "m0109"
+   ],
+   "sets": [
+    "set_public_024",
+    "set_public_025"
+   ],
+   "modes": [],
+   "chaos": true
+  },
+  {
+   "date": "2026-02-25",
+   "season": "season-2",
+   "notice": {
+    "title": "02/25 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12221239"
+   },
+   "chapters": [
+    "m0110"
+   ],
+   "sets": [],
+   "modes": []
+  },
+  {
+   "date": "2026-03-18",
+   "season": "season-2",
+   "notice": {
+    "title": "03/18 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12440443"
+   },
+   "chapters": [
+    "m0111"
+   ],
+   "sets": [],
+   "modes": []
+  },
+  {
+   "date": "2026-04-08",
+   "season": "season-2",
+   "notice": {
+    "title": "04/08 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/12945661"
+   },
+   "chapters": [],
+   "sets": [],
+   "modes": [
+    "top_menu@scene_name@remnants_boss_main"
+   ]
+  },
+  {
+   "date": "2026-04-29",
+   "season": "season-3",
+   "notice": {
+    "title": "04/29 (Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/13168282"
+   },
+   "chapters": [
+    "m0112"
+   ],
+   "sets": [
+    "set_public_026",
+    "set_public_027"
+   ],
+   "modes": [
+    "top_menu@scene_name@page_chaos_assault_main"
+   ],
+   "chaos": true
+  },
+  {
+   "date": "2026-05-27",
+   "season": "season-3",
+   "notice": {
+    "title": "05/27 (Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/13456678"
+   },
+   "chapters": [
+    "m0113"
+   ],
+   "sets": [],
+   "modes": []
+  },
+  {
+   "date": "2026-06-17",
+   "season": "season-3",
+   "notice": {
+    "title": "06/17 (Wed) Update",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/13671850"
+   },
+   "chapters": [
+    "m0114"
+   ],
+   "sets": [],
+   "modes": []
+  },
+  {
+   "date": "2026-07-08",
+   "season": "season-3",
+   "notice": {
+    "title": "07/08(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/13895976"
+   },
+   "chapters": [],
+   "sets": [],
+   "modes": []
+  },
+  {
+   "date": "2026-07-29",
+   "season": "season-4",
+   "notice": {
+    "title": "07/29(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14123773"
+   },
+   "chapters": [
+    "m0115"
+   ],
+   "sets": [
+    "set_public_028",
+    "set_public_029"
+   ],
+   "modes": [],
+   "chaos": true
+  },
+  {
+   "date": "2026-08-19",
+   "season": "season-4",
+   "notice": {
+    "title": "08/19(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14344032"
+   },
+   "chapters": [
+    "m0116"
+   ],
+   "sets": [],
+   "modes": []
+  },
+  {
+   "date": "2026-09-09",
+   "season": "season-4",
+   "notice": {
+    "title": "09/09(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14502236"
+   },
+   "chapters": [
+    "m0117"
+   ],
+   "sets": [],
+   "modes": []
+  },
+  {
+   "date": "2026-09-30",
+   "season": "season-5",
+   "notice": {
+    "title": "09/30 (Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14555091"
+   },
+   "chapters": [
+    "m0118"
+   ],
+   "sets": [],
+   "modes": []
+  },
+  {
+   "date": "2026-10-21",
+   "season": "season-5",
+   "notice": {
+    "title": "10/21(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14593128"
+   },
+   "chapters": [
+    "m0119"
+   ],
+   "sets": [
+    "set_public_030",
+    "set_public_031"
+   ],
+   "modes": [],
+   "chaos": true
+  },
+  {
+   "date": "2026-11-11",
+   "season": "season-5",
+   "notice": {
+    "title": "11/11(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14625528"
+   },
+   "chapters": [
+    "m0120"
+   ],
+   "sets": [],
+   "modes": []
+  },
+  {
+   "date": "2026-12-02",
+   "season": "season-5",
+   "notice": {
+    "title": "12/02(Wed) Update Notice",
+    "url": "https://page.onstove.com/chaoszeronightmare/en/view/14659038"
+   },
+   "chapters": [
+    "m0121"
+   ],
+   "sets": [],
+   "modes": [],
+   "unlinked": [
+    {
+     "kind": "combatant",
+     "en": "Dahlia"
+    },
+    {
+     "kind": "partner",
+     "en": "Edelyn"
+    }
+   ]
+  }
+ ]
+}
