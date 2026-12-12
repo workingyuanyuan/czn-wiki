@@ -6,7 +6,11 @@
 //   pnpm upstream --write    also record the notices seen in upstream/manifest.json (exit 0 whatever it reports)
 //
 // A line whose `kind: id` is a key of upstream/held.json is printed as `held: <line> — <reason>`,
-// does not count as a difference, and --write does not record its notice.
+// does not count as a difference, and --write does not record its notice. A key whose line is no
+// longer reported prints as `note: held, not reported: <key>`.
+//
+// upstream/manifest.json maps each post seen to its board (`update` or `rescue`), in the form the
+// daily watch reads (`notices` keyed by id; ../site-watch-classify.mjs, manifestIds).
 //
 // A line names only a notice id, a slug or a file: never a title, which can name a combatant
 // that is not released (AGENTS.md, Decisions).
@@ -16,10 +20,13 @@
 //      that no page cites and the manifest does not know (`notice`). A new update can add
 //      combatants and partners or change cards.
 //   2. The English event board (139241), where each rate-up rescue is announced: a post the
-//      manifest does not know is a note (`note`).
+//      manifest does not know is a note (`note: rescue`).
 //   3. Every notice a page cites still answers (`gone`).
 //   4. The pinned client build's manifest still answers (`build`).
 //   5. Every image of records/art.json still answers (`art`).
+//   6. The community section has a guide for each combatant released after its newest guide (`community`).
+//   7. An update notice whose additions the pinned build lacks (records/updates.json `unlinked`):
+//      `unpinned`, until a build that has them is pinned and the pages link them.
 
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -80,7 +87,8 @@ function citedUrls() {
 }
 
 async function main() {
-	const manifest = json(MANIFEST, { notices: [], rescue: [] });
+	const manifest = json(MANIFEST, { notices: {} });
+	const known = (id) => Object.hasOwn(manifest.notices, id);
 	const held = json(HELD, {});
 	const cited = citedUrls();
 	const citedNotices = new Set([...cited].map((u) => VIEW.exec(u)?.[1]).filter(Boolean));
@@ -88,9 +96,9 @@ async function main() {
 
 	// 1, 2. New posts.
 	const updates = await board(UPDATE_BOARD);
-	for (const id of updates) if (!citedNotices.has(id) && !manifest.notices.includes(id)) lines.push({ kind: 'notice', id, diff: true });
+	for (const id of updates) if (!citedNotices.has(id) && !known(id)) lines.push({ kind: 'notice', id, diff: true });
 	const rescue = await board(RESCUE_BOARD);
-	for (const id of rescue) if (!citedNotices.has(id) && !manifest.rescue.includes(id)) lines.push({ kind: 'note', id, diff: false });
+	for (const id of rescue) if (!citedNotices.has(id) && !known(id)) lines.push({ kind: 'note: rescue', id, diff: false });
 
 	// 3. Cited notices still answer.
 	for (const id of citedNotices) {
@@ -122,6 +130,12 @@ async function main() {
 		}
 	}
 
+	// 7. Additions the pinned build lacks.
+	for (const u of json(join(ROOT, 'records/updates.json')).updates) {
+		const id = VIEW.exec(u.notice?.url ?? '')?.[1];
+		if (id && u.unlinked?.length) lines.push({ kind: 'unpinned', id, diff: true });
+	}
+
 	let diffs = 0;
 	for (const l of lines) {
 		const key = `${l.kind}: ${l.id}`;
@@ -131,10 +145,11 @@ async function main() {
 			if (l.diff) diffs++;
 		}
 	}
+	const reported = new Set(lines.map((l) => `${l.kind}: ${l.id}`));
+	for (const key of Object.keys(held)) if (!reported.has(key)) console.log(`note: held, not reported: ${key}`);
 	if (write) {
-		const isHeld = (kind, id) => Boolean(held[`${kind}: ${id}`]);
-		manifest.notices = [...new Set([...manifest.notices, ...updates.filter((id) => !isHeld('notice', id))])].sort();
-		manifest.rescue = [...new Set([...manifest.rescue, ...rescue.filter((id) => !isHeld('note', id))])].sort();
+		for (const id of updates) if (!held[`notice: ${id}`]) manifest.notices[id] ??= 'update';
+		for (const id of rescue) manifest.notices[id] ??= 'rescue';
 		mkdirSync(dirname(MANIFEST), { recursive: true });
 		writeFileSync(MANIFEST, JSON.stringify(manifest, null, '\t') + '\n');
 		process.exit(0);

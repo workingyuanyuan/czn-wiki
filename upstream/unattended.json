@@ -1,0 +1,17 @@
+{
+  "_about": "What the daily watch (../site-watch.sh, ../WATCH.md) needs to know of this site. A kind matches a report line that starts with it. autoKinds: lines whose run may go live by itself when site-watch-classify.mjs passes the diff; none here, because whether page.onstove.com answers 404 for a notice that is gone, which the classifier needs, has not been checked. versionKinds: lines of a new game version; their pull request is labelled version and the community stage waits until it is merged. noteFlush: how many notes that start with one of flushNotes make the watch run `pnpm upstream --write` without an agent. pins: files a new version edits, where only lines that match the pattern before and after may change; the pattern matches a whole line (^...$).",
+  "autoKinds": [],
+  "versionKinds": [
+    "notice: ",
+    "build: ",
+    "unpinned: ",
+    "community: "
+  ],
+  "noteFlush": 8,
+  "flushNotes": [
+    "note: rescue"
+  ],
+  "pins": {
+    "records/pins.json": "^ *\"(build|build_number)\": (\"[^\"]*\"|[0-9]+),?$"
+  }
+}

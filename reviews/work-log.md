@@ -2,6 +2,13 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-12: the daily watch for this site
+
+- Written by a cloud session (Claude Opus 5.5): `upstream/unattended.json`, so that the daily watch (`../WATCH.md`) runs the upstream stage here. `upstream/manifest.json` now maps each post id to its board (`update`, `rescue`), the form `site-watch-classify.mjs` reads: with the two string lists, its check for posts recorded during a run read every notice as one id and would have stopped each run. The rescue note is now `note: rescue: <id>`, so the classifier reads its id.
+- `scripts/upstream.mjs`: a new line `unpinned: <id>` for an update notice whose additions the pinned build lacks (`unlinked` in `records/updates.json`), and `note: held, not reported` for a stale held entry. The held entry `notice: 14659038` was stale (the update pages cite that notice since 2026-12-11, so it was no longer reported); it is now held as `unpinned: 14659038`.
+- Left out: `autoKinds` is empty, since whether `page.onstove.com` answers 404 for a gone notice could not be checked from the cloud session (the host is not reachable there); nor could the STOVE API or the download server be read, so no later build was looked for and Dahlia and Edelyn stay unlinked.
+- Checked with a mocked fetch (new, held and stale lines; `--write`) and against `site-watch-classify.mjs` (`manifestIds`, `manifestNew`, `manifestDrop`, `parseReport` and `pinViolations` on a build bump and a host change). No page changed.
+
 ## 2026-12-11: update history and systems
 
 - Written by Claude Opus 5.5: `records/updates.json` (from all 20 update notices, read whole), `records/sets.json`, `pipeline/build_updates.py`, `pipeline/build_systems.py`; 12 pages in five languages. Season 5's start moved to 2026-09-30, the community section's ordering with it.
