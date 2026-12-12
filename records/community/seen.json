@@ -1,4 +1,53 @@
 {
- "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, so the watch stops listing them: id (BV id, yt:<video id>, nga:<thread id>), publication date, the date of the decision, creator, title and the reason. Written by `pnpm scout seen`, which drops entries published more than twice the watch window ago.",
- "seen": []
+ "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds (\"held\": true) until a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published more than twice the watch window ago unless held; `pnpm scout release` deletes one.",
+ "seen": [
+  {
+   "id": "BV1FGx76JEKC",
+   "published": "2026-10-28",
+   "decided": "2026-12-12 12:57",
+   "creator": "小赛放映姬",
+   "title": "二游策划，怎么还得给玩家端茶送水?",
+   "reason": "not a guide: industry commentary"
+  },
+  {
+   "id": "BV1tZxD6dES3",
+   "published": "2026-11-04",
+   "decided": "2026-12-12 12:57",
+   "creator": "未来可惜rrr",
+   "title": "[卡厄思梦境]纯色队专辅，布雷兹贝尔，预计新增玩法双人共斗",
+   "reason": "a kind of guide the section does not carry: the site's AGENTS.md limits the section to 松鼠年糕鱼's 保姆级一图流 and 是Nathan鸭's 角色简评 series"
+  },
+  {
+   "id": "BV1av4t6TEK2",
+   "published": "2026-11-05",
+   "decided": "2026-12-12 12:57",
+   "creator": "一条乐色桶",
+   "title": "二游大逃杀下的幸存者！25年开服熬过一周年的二游都有谁？",
+   "reason": "not a guide: industry commentary on several games"
+  },
+  {
+   "id": "BV1V8Wj6cEEh",
+   "published": "2026-11-11",
+   "decided": "2026-12-12 12:57",
+   "creator": "Veacle今天喝咖啡了吗",
+   "title": "【卡厄思梦境】超强正义专辅 布蕾兹贝尔一图流+大龟裂轮椅攻略！",
+   "reason": "a kind of guide the section does not carry: the site's AGENTS.md limits the section to 松鼠年糕鱼's 保姆级一图流 and 是Nathan鸭's 角色简评 series"
+  },
+  {
+   "id": "BV1sWWL6LES1",
+   "published": "2026-11-11",
+   "decided": "2026-12-12 12:57",
+   "creator": "丸子",
+   "title": "【卡厄思】大龟裂130w分构筑教学 布蕾兹贝尔详细攻略，存档构筑.队友构筑.中立卡推荐.养成作业.输出流程.强度评价",
+   "reason": "a kind of guide the section does not carry: the site's AGENTS.md limits the section to 松鼠年糕鱼's 保姆级一图流 and 是Nathan鸭's 角色简评 series"
+  },
+  {
+   "id": "BV1gX1HzjEdM",
+   "published": "2026-11-27",
+   "decided": "2026-12-12 12:57",
+   "creator": "松鼠年糕鱼",
+   "title": "【卡厄思梦境】最新玩法联合作战是否拉完了？",
+   "reason": "not a combatant guide: commentary on a game mode; the section carries only the combatant guides of two series (AGENTS.md)"
+  }
+ ]
 }
