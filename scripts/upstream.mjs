@@ -3,7 +3,7 @@
 // update the pages.
 //
 //   pnpm upstream            report. Exit 0: no difference. 1: differences. 2: the check could not be made
-//   pnpm upstream --write    also record the notices seen in upstream/manifest.json (exit 0 whatever it reports)
+//   pnpm upstream --write    also record the notices seen that no page cites in upstream/manifest.json (exit 0 whatever it reports)
 //
 // A line whose `kind: id` is a key of upstream/held.json is printed as `held: <line> — <reason>`,
 // does not count as a difference, and --write does not record its notice. A key whose line is no
@@ -148,8 +148,10 @@ async function main() {
 	const reported = new Set(lines.map((l) => `${l.kind}: ${l.id}`));
 	for (const key of Object.keys(held)) if (!reported.has(key)) console.log(`note: held, not reported: ${key}`);
 	if (write) {
-		for (const id of updates) if (!held[`notice: ${id}`]) manifest.notices[id] ??= 'update';
-		for (const id of rescue) manifest.notices[id] ??= 'rescue';
+		// A cited post is not recorded: it prints no line, so the watch would take it for a post that
+		// arrived during the run (site-watch-classify.mjs, manifestNew).
+		for (const id of updates) if (!citedNotices.has(id) && !held[`notice: ${id}`]) manifest.notices[id] ??= 'update';
+		for (const id of rescue) if (!citedNotices.has(id)) manifest.notices[id] ??= 'rescue';
 		mkdirSync(dirname(MANIFEST), { recursive: true });
 		writeFileSync(MANIFEST, JSON.stringify(manifest, null, '\t') + '\n');
 		process.exit(0);

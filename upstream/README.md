@@ -1,6 +1,6 @@
 # Following the sources
 
-`pnpm upstream` (`scripts/upstream.mjs`) compares the sources with what the pages were written from and changes no page. Exit 0: no difference; 1: differences, one line each; 2: the comparison could not be made. `pnpm upstream --write` records the posts seen in `upstream/manifest.json`, which maps each post's id to its board (`update` or `rescue`), the form the daily watch reads (`../WATCH.md`; `upstream/unattended.json` names its kinds).
+`pnpm upstream` (`scripts/upstream.mjs`) compares the sources with what the pages were written from and changes no page. Exit 0: no difference; 1: differences, one line each; 2: the comparison could not be made. `pnpm upstream --write` records the posts seen that no page cites in `upstream/manifest.json`, which maps each post's id to its board (`update` or `rescue`), the form the daily watch reads (`../WATCH.md`; `upstream/unattended.json` names its kinds).
 
 ## What each line means and what to do
 
