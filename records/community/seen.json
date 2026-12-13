@@ -48,6 +48,23 @@
    "creator": "松鼠年糕鱼",
    "title": "【卡厄思梦境】最新玩法联合作战是否拉完了？",
    "reason": "not a combatant guide: commentary on a game mode; the section carries only the combatant guides of two series (AGENTS.md)"
+  },
+  {
+   "id": "BV1Yx1rziEus",
+   "published": "2026-12-02",
+   "decided": "2026-12-14 04:35",
+   "creator": "丸子",
+   "title": "卡厄思梦境达莉安攻略！逆天数值的天降青梅，颜值机制兼备，4套构筑助你扫平大龟裂",
+   "reason": "a kind of guide the section does not carry: the site's AGENTS.md limits the section to 松鼠年糕鱼's 保姆级一图流 and 是Nathan鸭's 角色简评 series"
+  },
+  {
+   "id": "BV1er16ziEcz",
+   "published": "2026-12-02",
+   "decided": "2026-12-14 04:35",
+   "creator": "松鼠年糕鱼",
+   "title": "【卡厄思梦境】正义舰队起飞！达莉安保姆级一图流攻略：记忆碎片/删卡/灵光一闪/装备/配队/伙伴全指南",
+   "reason": "waits on Dahlia (达莉安, added by the 2026-12-02 update notice 14659038) in records/released.json: the pinned build 166 lacks her, and pinning a later build needs a device's patch-meta.json, which an unattended run cannot read (upstream/held.json: unpinned: 14659038)",
+   "held": true
   }
  ]
 }
