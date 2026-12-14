@@ -31,6 +31,7 @@
 // 14. Prose ledger: every unit of the site's own prose has been read against
 //     scripts/prose-rubric.md and is recorded in reviews/prose-ledger.json (scripts/prose-review.mjs).
 // Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
+// Heading levels: h2, h3 and h4 get smaller in that order at every width (scripts/check-headings.mjs).
 //
 // Speed (scripts/check-pool.mjs): the checks that parse a page's HTML run in worker threads, and
 // their result is kept under a hash of the page's files and these scripts, so an unchanged page
@@ -45,6 +46,7 @@ import { SITE, LOCALES, LLMS_NOTES, localeOf, bareId, idInLocale, htmlPath, mdPa
 import { bundlePath } from '../src/lib/llms.mjs';
 import { readPages, readPending } from '../src/lib/content-index.mjs';
 import { checkFound, headFacts } from './check-found.mjs';
+import { checkHeadings } from './check-headings.mjs';
 import { checkHeaderAndOutputs, checkSelfReference, checkOpening, checkFootnotes, checkCommunity } from './check-page-text.mjs';
 import { checkProse } from './prose-review.mjs';
 import { runPool, servePool, poolTask, PageCache, hash, fileHash, codeHash } from './check-pool.mjs';
@@ -606,6 +608,7 @@ async function main() {
 	failures.push(...prose);
 
 	checkFound(DIST, pages, fail, { heads });
+	checkHeadings(fail);
 	cache.save();
 	console.log(`note: ${work.length - todo.length} of ${work.length} page checks came from the cache (node_modules/.cache/check-dist/; CHECK_CACHE=0 runs them all)`);
 
