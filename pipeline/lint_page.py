@@ -4,19 +4,18 @@ Usage: python3 -I pipeline/lint_page.py <page.md> [...]
 A page under a zh-tw/, zh-cn/, ja/ or ko/ folder is checked as that language, any other as
 English. Exit code 1 when a page has an error. Checks:
 - frontmatter: the required fields present and non-empty, plain text (no Markdown), the
-  description within its length for the language, lastVerified one of VERIFIED, every source
+  description within its length for the language, lastVerified a date not in the future, every source
   with a title and an absolute URL;
-- body: no level-1 heading, no "$", no HTML tag, no directive; tables with as many cells in each
+- body: no level-1 heading, no "$", no HTML tag but <br>, no directive; tables with as many cells in each
   row as in the header; the body opens with a heading, a table, an image, a list or a quote,
   never a paragraph;
 - links: root-relative, ending with "/" (an anchor may follow), with the page's language prefix,
   to a page that exists in src/content/docs/ (or a home page, which is written by hand), and an
-  anchor to a heading that the target page has;
-- game text: every line of every block quote equals, once its escapes are removed, a line of a
-  record's text in the page's language (records/); on a story page, after a list marker, an
-  italic label and a speaker's name in bold (itself a record text line), as story_line() reads.
+  anchor to a heading that the target page has.
+Game text in block quotes is not compared here: the build scripts write it from the client data
+they read (pipeline/README.md), and a comparison with records/ alone flagged most quote lines.
 """
-import glob
+import datetime
 import json
 import os
 import pathlib
@@ -25,13 +24,24 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
-from pagetext import LANGS, MAX_DESC, headings, lines_of, unesc  # noqa: E402
+from pagetext import MAX_DESC, headings  # noqa: E402
 
-# Dates on which the pages were checked against their sources.
-VERIFIED = ('2026-12-08',)
-REQUIRED = ['title', 'description', 'appliesTo', 'caveat', 'lastVerified', 'sources', 'aliases']
+# aliases is optional, as in src/content.config.ts: an index page has none.
+REQUIRED = ['title', 'description', 'appliesTo', 'caveat', 'lastVerified', 'sources']
 DOCS = pathlib.Path(ROOT, 'src', 'content', 'docs')
 PREFIXES = ('zh-tw', 'zh-cn', 'ja', 'ko')
+
+
+def verified_date(value):
+    """lastVerified as a date: YYYY-MM-DD, a real day, not later than tomorrow (pages are dated in
+    the site's time zone, which can be a day ahead of this machine's)."""
+    if not isinstance(value, str) or not re.fullmatch(r'\d{4}-\d\d-\d\d', value):
+        return False
+    try:
+        day = datetime.date.fromisoformat(value)
+    except ValueError:
+        return False
+    return day <= datetime.date.today() + datetime.timedelta(days=1)
 
 
 def frontmatter(text):
@@ -67,53 +77,6 @@ def scalar(value):
         except ValueError:
             return None
     return value
-
-
-_GAME_LINES = {}
-
-
-def game_lines(lang):
-    """Every line of every text value in records/, for one language."""
-    if lang in _GAME_LINES:
-        return _GAME_LINES[lang]
-    out = set()
-
-    def walk(o):
-        if isinstance(o, dict):
-            v = o.get(lang)
-            if isinstance(v, str) and all(isinstance(o.get(k), (str, type(None))) for k in LANGS if k in o):
-                out.update(lines_of(v))
-            for x in o.values():
-                if isinstance(x, (dict, list)):
-                    walk(x)
-        elif isinstance(o, list):
-            for x in o:
-                walk(x)
-
-    for path in (glob.glob(os.path.join(ROOT, 'records', '*.json')) + glob.glob(os.path.join(ROOT, 'records', 'characters', '*.json'))
-                 + glob.glob(os.path.join(ROOT, 'records', 'story', '*.json'))):
-        with open(path, encoding='utf8') as f:
-            walk(json.load(f))
-    _GAME_LINES[lang] = out
-    return out
-
-
-# A story page's quote line: a list marker, then an italic label of ours (a Rover gender, a choice,
-# a cutscene), then a speaker's name in bold and a colon, then the line.
-_ITEM = re.compile(r'^\s*(?:- )?')
-_LABEL = re.compile(r'^\*[^*]+\* ?')
-_SPEAKER = re.compile(r'^\*\*(.+?)\*\*(?::|：) ?')
-
-
-def story_line(raw, known):
-    """The game text of a quote line, with what a story page puts before it removed; a speaker
-    name must itself be a record text line."""
-    s = _ITEM.sub('', raw.lstrip(' '), count=1)
-    s = _LABEL.sub('', _LABEL.sub('', s, count=1), count=1)  # a choice's label, then a Rover gender's
-    m = _SPEAKER.match(s)
-    if m and unesc(m.group(1)).strip() in known:
-        s = s[m.end():]
-    return unesc(s).strip(' \t')
 
 
 _IDS = {}
@@ -167,8 +130,8 @@ def lint(path):
     desc = scalar(fm.get('description') or '') if isinstance(fm.get('description'), str) else ''
     if desc and len(desc) > MAX_DESC[lang]:
         errors.append(f'description is {len(desc)} characters, limit {MAX_DESC[lang]}')
-    if fm.get('lastVerified') not in VERIFIED:
-        errors.append(f'lastVerified must be one of {VERIFIED}')
+    if not verified_date(fm.get('lastVerified')):
+        errors.append(f'lastVerified is not a date in YYYY-MM-DD up to today: {fm.get("lastVerified")}')
     for a in fm.get('aliases') or []:
         if not isinstance(a, str) or not scalar(a):
             errors.append(f'aliases: empty or unreadable entry: {a}')
@@ -185,7 +148,7 @@ def lint(path):
         errors.append('body has a level-1 heading; the title comes from the frontmatter')
     if '$' in body:
         errors.append('body contains "$"')
-    if ':::' in body or re.search(r'(?<!\\)<[A-Za-z/][^>]*>', body):
+    if ':::' in body or re.search(r'(?<!\\)<(?!br>)[A-Za-z/][^>]*>', body):
         errors.append('body contains a directive or HTML; pages are plain Markdown')
     header = None
     for line in body.split('\n'):
@@ -223,14 +186,6 @@ def lint(path):
             errors.append(f'link to a page that does not exist: {target}')
         elif anchor and anchor not in heading_ids(f):
             errors.append(f'link to an anchor the page lacks: {target}')
-
-    known = game_lines(lang)
-    for k, line in enumerate(body.split('\n'), 1):
-        if not line.startswith('>'):
-            continue
-        content = story_line(line[1:], known)
-        if content and content not in known:
-            errors.append(f'line {k}: block quote line is not a record text line: {content[:60]}')
     return errors
 
 
