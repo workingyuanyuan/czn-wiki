@@ -34,3 +34,4 @@ Who wrote and checked what. Newest first.
 - `pnpm verify` passes (425 pages). `pnpm upstream` exits 0 with one held line: the 2026-12-02 notice adds Dahlia and Edelyn, which build 166 lacks.
 
 - 2026-12-18: site-review end-to-end test of the merge path, on the test branch site-review-test only (head side).
+- 2026-12-18: site-review end-to-end test of the merge path, on the test branch site-review-test only (base side).
