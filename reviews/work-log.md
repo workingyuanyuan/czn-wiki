@@ -33,3 +33,4 @@ Who wrote and checked what. Newest first.
 - Prose reader (Claude Sonnet via `claude -p`): 505 units; 18 flagged. 12 rewritten (index descriptions that listed columns, the home section table, a zh-CN caveat about the page); 6 accepted (zh-TW partner caveat judged a restatement, which the same sentence in en, ja and ko passed).
 - `pnpm verify` passes (425 pages). `pnpm upstream` exits 0 with one held line: the 2026-12-02 notice adds Dahlia and Edelyn, which build 166 lacks.
 - 2026-12-18 site-review e2e: a run that started from main
+- 2026-12-18 site-review e2e: a line on the test base
