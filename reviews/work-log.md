@@ -2,6 +2,10 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-20: leveling and promotions
+
+Codex wrote the systems generator extension and five localized growth pages, checked the April 29 STOVE notice, and reviewed 189 prose units across the initial build and revisions. Independent GPT-6.2 Sol readers checked all 40 combatants and 42 partners, the EXP rows by rarity, every promotion cost, all 25 localized mission entries, and the 43 BWIKI item names against the rendered catalog. Prydwen provided a second check on one combatant promotion and the partner cap. The final tables separate mission entry from promotion requirements and distinguish leveling EXP from Sortie score. The local Firefox check covered all five pages at 390, 1440, 1920 and 2560 pixels. No live deployment.
+
 ## 2026-12-12: the daily watch for this site
 
 - Written by a cloud session (Claude Opus 5.5): `upstream/unattended.json`, so that the daily watch (`../WATCH.md`) runs the upstream stage here. `upstream/manifest.json` now maps each post id to its board (`update`, `rescue`), the form `site-watch-classify.mjs` reads: with the two string lists, its check for posts recorded during a run read every notice as one id and would have stopped each run. The rescue note is now `note: rescue: <id>`, so the classifier reads its id.

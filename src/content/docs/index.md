@@ -44,6 +44,7 @@ sources:
 ## Systems
 
 - [Systems](/systems/)
+- [Leveling and promotions](/systems/growth/)
 - [Memory Fragments](/systems/memory-fragments/)
 - [Memory Fragment sets](/systems/memory-fragment-sets/)
 - [Rescue rates and pity](/systems/recruitment/)

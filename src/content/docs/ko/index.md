@@ -44,6 +44,7 @@ sources:
 ## 시스템
 
 - [시스템](/ko/systems/)
+- [레벨 업과 진급](/ko/systems/growth/)
 - [기억의 조각](/ko/systems/memory-fragments/)
 - [기억의 조각 세트](/ko/systems/memory-fragment-sets/)
 - [구출 확률과 천장](/ko/systems/recruitment/)

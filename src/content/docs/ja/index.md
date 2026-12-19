@@ -44,6 +44,7 @@ sources:
 ## システム
 
 - [システム](/ja/systems/)
+- [レベルアップと昇格](/ja/systems/growth/)
 - [記憶の欠片](/ja/systems/memory-fragments/)
 - [記憶の欠片のセット](/ja/systems/memory-fragment-sets/)
 - [救出の確率と天井](/ja/systems/recruitment/)

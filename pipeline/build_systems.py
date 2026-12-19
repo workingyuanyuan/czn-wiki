@@ -2,7 +2,7 @@
 
   python3 -I pipeline/build_systems.py
 
-Pages: Memory Fragments (piece_option, piece_reinforce), Memory Fragment sets (piece_set_option, the
+Pages: leveling and promotions (growth.py), Memory Fragments (piece_option, piece_reinforce), Memory Fragment sets (piece_set_option, the
 general sets `set_public_*`), rescue rates (gacha_pity, gacha_list, gacha_type) and Save Data points
 (savedata_point_define). Numbers that the client's help text states are checked against the table
 that holds them, and the build stops when they differ (AGENTS.md: help texts are not shown).
@@ -16,6 +16,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_pages as B
+import growth as GROWTH
 import tables as T
 import wikitext as W
 
@@ -38,11 +39,11 @@ def g(key, lang):
 
 L = {
     "idx_title": {"en": "Systems", "zh-TW": "系統", "zh-CN": "系统", "ja": "システム", "ko": "시스템"},
-    "idx_desc": {"en": "Chaos Zero Nightmare's systems: Memory Fragments and their {n} general sets, rescue rates and Save Data points.",
-                 "zh-TW": "《卡厄思夢境》的遊戲系統：記憶碎片與 {n} 種共用套裝、救援機率、存檔資料點數。",
-                 "zh-CN": "《卡厄思梦境》的游戏系统：记忆碎片与 {n} 种共用套装、救援概率、存档点数。",
-                 "ja": "『カオスゼロナイトメア』のシステム：記憶の欠片と共用セット {n} 種、救出の確率、セーブデータのポイント。",
-                 "ko": "《카오스 제로 나이트메어》의 시스템: 기억의 조각과 공용 세트 {n}종, 구출 확률, 세이브 데이터 포인트."},
+    "idx_desc": {"en": "Chaos Zero Nightmare has five promotion stages, {n} general Memory Fragment sets, Rescue and Save Data.",
+                 "zh-TW": "《卡厄思夢境》有 5 次升階、{n} 種記憶碎片共用套裝、救援與存檔資料。",
+                 "zh-CN": "《卡厄思梦境》有 5 次升阶、{n} 种记忆碎片共用套装、救援和存档。",
+                 "ja": "『カオスゼロナイトメア』には5段階の昇格、記憶の欠片の共用セット{n}種、救出、セーブデータがある。",
+                 "ko": "《카오스 제로 나이트메어》에는 5단계 진급, 기억의 조각 공용 세트 {n}종, 구출, 세이브 데이터가 있다."},
     "idx_caveat": {"en": "Values are those of the global client data build {b}; updates have changed some of them.",
                    "zh-TW": "數值取自國際服客戶端資料 build {b}；部分數值曾在更新中調整。",
                    "zh-CN": "数值取自国际服客户端数据 build {b}；部分数值曾在更新中调整。",
@@ -428,15 +429,22 @@ def sd_page(lang):
     return page(title, desc, L["sd_caveat"][lang].format(s=h["step"]), srcs, aliases, body, lang)
 
 
+def growth_page(lang):
+    srcs = [src(GROWTH.TABLES), text_src(lang), GROWTH.NOTICE, GROWTH.CN["source"]]
+    return page(GROWTH.TITLE[lang], GROWTH.DESC[lang], GROWTH.CAVEAT[lang], srcs,
+                list(GROWTH.TITLE.values()), GROWTH.body(lang, prefix(lang)), lang)
+
+
 # ---- Index ----
 
-SUBPAGES = ["memory-fragments", "memory-fragment-sets", "recruitment", "save-data"]
+SUBPAGES = ["growth", "memory-fragments", "memory-fragment-sets", "recruitment", "save-data"]
 
 
 def index_page(lang):
     p = prefix(lang)
     h, s = help_numbers(), sd_numbers()
     facts = {
+        "growth": (GROWTH.TITLE[lang], {"en": "Combatants up to Lv. 62, partners up to Lv. 60", "zh-TW": "戰鬥員最高 62 級，夥伴最高 60 級", "zh-CN": "战斗员最高 62 级，伙伴最高 60 级", "ja": "戦闘員は最大レベル62、パートナーは最大レベル60", "ko": "전투원 최대 62레벨, 파트너 최대 60레벨"}[lang]),
         "memory-fragments": (g("ui_piece", lang), {"en": "6 slots, 5 rarities", "zh-TW": "6 個欄位、5 種稀有度", "zh-CN": "6 个栏位、5 种稀有度", "ja": "6 枠、レアリティ 5 段階", "ko": "슬롯 6개, 등급 5단계"}[lang]),
         "memory-fragment-sets": (L["set_title"][lang], {"en": "{n} general sets", "zh-TW": "{n} 種共用套裝", "zh-CN": "{n} 种共用套装", "ja": "共用セット {n} 種", "ko": "공용 세트 {n}종"}[lang].format(n=len(PUBLIC))),
         "recruitment": (L["gr_title"][lang], {"en": "★5 base {b}%, guaranteed at the {n}th", "zh-TW": "★5 基礎 {b}%，第 {n} 抽必得", "zh-CN": "★5 基础 {b}%，第 {n} 抽必得", "ja": "★5 基本 {b}%、{n} 回目で確定", "ko": "★5 기본 {b}%, {n}번째 확정"}[lang].format(b=h["base5"], n=h["hard"])),
@@ -444,13 +452,13 @@ def index_page(lang):
     }
     body = [f"| {L['page'][lang]} | {L['fact'][lang]} |", "| --- | --- |"]
     body += [f"| [{facts[k][0]}]({p}/systems/{k}/) | {facts[k][1]} |" for k in SUBPAGES]
-    srcs = [src("piece_option, piece_reinforce, piece_set_option, gacha_pity, gacha_list, gacha_type, savedata_point_define"), text_src(lang)]
+    srcs = [src("piece_option, piece_reinforce, piece_set_option, gacha_pity, gacha_list, gacha_type, savedata_point_define, char_ascend, char_exp, proficiency"), text_src(lang), GROWTH.NOTICE]
     return page(L["idx_title"][lang], L["idx_desc"][lang].format(n=len(PUBLIC)), L["idx_caveat"][lang].format(b=PINS["build_number"]), srcs,
                 [L["idx_title"][l2] for l2 in LANGS], body, lang)
 
 
 def main():
-    builders = {"memory-fragments": mf_page, "memory-fragment-sets": sets_page, "recruitment": rescue_page, "save-data": sd_page}
+    builders = {"growth": growth_page, "memory-fragments": mf_page, "memory-fragment-sets": sets_page, "recruitment": rescue_page, "save-data": sd_page}
     for lang, (folder, _) in LANGS.items():
         d = (DOCS / folder if folder else DOCS) / "systems"
         d.mkdir(parents=True, exist_ok=True)

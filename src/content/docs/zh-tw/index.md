@@ -44,6 +44,7 @@ sources:
 ## 系統
 
 - [系統](/zh-tw/systems/)
+- [升級與升階](/zh-tw/systems/growth/)
 - [記憶碎片](/zh-tw/systems/memory-fragments/)
 - [記憶碎片套裝](/zh-tw/systems/memory-fragment-sets/)
 - [救援機率與保底](/zh-tw/systems/recruitment/)
