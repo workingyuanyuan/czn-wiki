@@ -20,7 +20,8 @@ const json = (file, fallback) => {
 const lists = json('./src/sidebar.json', { combatants: [] });
 // Written by pipeline/build_community.py: the combatants with a community guide page, in records/released.json order.
 const guides = json('./src/community-guides.json', []);
-// Written by pipeline/build_systems.py and build_updates.py: the pages of each section in order.
+// Each section generator writes its pages in sidebar order.
+const enemies = json('./src/enemies.json', { areas: [], enemies: [] });
 const systems = json('./src/systems.json', []);
 const updates = json('./src/updates.json', []);
 /** Sidebar items for the slugs whose page exists; a group without pages is left out. */
@@ -62,6 +63,12 @@ export default defineConfig({
 					'Partners',
 					{ 'zh-TW': '夥伴', 'zh-CN': '伙伴', ja: 'パートナー', ko: '파트너' },
 					['partners', ...(lists.partners ?? []).map((s) => `partners/${s}`)],
+					true,
+				),
+				...group(
+					'Enemies',
+					{ 'zh-TW': '敵人', 'zh-CN': '敌人', ja: '敵', ko: '적' },
+					['enemies', ...[...enemies.areas, ...enemies.enemies].map((s) => `enemies/${s}`)],
 					true,
 				),
 				...group(

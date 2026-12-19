@@ -1,0 +1,3041 @@
+{
+ "_about": "Simplified Chinese display names only, matched by id to the pinned client. Each source is a BWIKI revision (CC BY-NC-SA 3.0). Missing keys use English.",
+ "sources": {
+  "https://wiki.biligame.com/czn/?oldid=37684": {
+   "title": "Data:Monster/入侵者.json",
+   "revision": 37684,
+   "timestamp": "2026-06-05T09:04:14Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=37683": {
+   "title": "Data:Monster/模式怪物.json",
+   "revision": 37683,
+   "timestamp": "2026-06-05T09:03:40Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=37689": {
+   "title": "Data:Monster/卡厄思使团.json",
+   "revision": 37689,
+   "timestamp": "2026-06-05T09:15:54Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=37688": {
+   "title": "Data:Monster/迪亚洛斯.json",
+   "revision": 37688,
+   "timestamp": "2026-06-05T09:15:26Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=37682": {
+   "title": "Data:Monster/尼希勒姆.json",
+   "revision": 37682,
+   "timestamp": "2026-06-05T09:03:12Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=37681": {
+   "title": "Data:Monster/瑟克洛斯.json",
+   "revision": 37681,
+   "timestamp": "2026-06-05T09:02:48Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=37691": {
+   "title": "Data:Monster/剧情怪物.json",
+   "revision": 37691,
+   "timestamp": "2026-06-05T09:16:55Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=37709": {
+   "title": "Data:Monster/变异体.json",
+   "revision": 37709,
+   "timestamp": "2026-06-07T06:21:05Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=37686": {
+   "title": "Data:Monster/遭遇战.json",
+   "revision": 37686,
+   "timestamp": "2026-06-05T09:05:03Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42765": {
+   "title": "Card:card mon 00001",
+   "revision": 42765,
+   "timestamp": "2026-07-07T06:00:09Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42766": {
+   "title": "Card:card mon 00002",
+   "revision": 42766,
+   "timestamp": "2026-07-07T06:00:09Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42767": {
+   "title": "Card:card mon 00003",
+   "revision": 42767,
+   "timestamp": "2026-07-07T06:00:10Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42768": {
+   "title": "Card:card mon 00004",
+   "revision": 42768,
+   "timestamp": "2026-07-07T06:00:10Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42769": {
+   "title": "Card:card mon 00005",
+   "revision": 42769,
+   "timestamp": "2026-07-07T06:00:10Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42770": {
+   "title": "Card:card mon 00006",
+   "revision": 42770,
+   "timestamp": "2026-07-07T06:00:11Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42771": {
+   "title": "Card:card mon 00007",
+   "revision": 42771,
+   "timestamp": "2026-07-07T06:00:11Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42772": {
+   "title": "Card:card mon 00008",
+   "revision": 42772,
+   "timestamp": "2026-07-07T06:00:11Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42773": {
+   "title": "Card:card mon 00009",
+   "revision": 42773,
+   "timestamp": "2026-07-07T06:00:12Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42774": {
+   "title": "Card:card mon 00010",
+   "revision": 42774,
+   "timestamp": "2026-07-07T06:00:12Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42775": {
+   "title": "Card:card mon 00011",
+   "revision": 42775,
+   "timestamp": "2026-07-07T06:00:12Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42776": {
+   "title": "Card:card mon 00012",
+   "revision": 42776,
+   "timestamp": "2026-07-07T06:00:13Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42777": {
+   "title": "Card:card mon 00013",
+   "revision": 42777,
+   "timestamp": "2026-07-07T06:00:13Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42779": {
+   "title": "Card:card mon 00015",
+   "revision": 42779,
+   "timestamp": "2026-07-07T06:00:14Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42780": {
+   "title": "Card:card mon 00016",
+   "revision": 42780,
+   "timestamp": "2026-07-07T06:00:14Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42781": {
+   "title": "Card:card mon 00017",
+   "revision": 42781,
+   "timestamp": "2026-07-07T06:00:15Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42966": {
+   "title": "Card:card mon 00018",
+   "revision": 42966,
+   "timestamp": "2026-07-08T03:24:46Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42783": {
+   "title": "Card:card mon 00019",
+   "revision": 42783,
+   "timestamp": "2026-07-07T06:00:15Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42784": {
+   "title": "Card:card mon 00020",
+   "revision": 42784,
+   "timestamp": "2026-07-07T06:00:16Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42785": {
+   "title": "Card:card mon 00021",
+   "revision": 42785,
+   "timestamp": "2026-07-07T06:00:16Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42786": {
+   "title": "Card:card mon 00022",
+   "revision": 42786,
+   "timestamp": "2026-07-07T06:00:16Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42787": {
+   "title": "Card:card mon 00023",
+   "revision": 42787,
+   "timestamp": "2026-07-07T06:00:17Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42788": {
+   "title": "Card:card mon 00024",
+   "revision": 42788,
+   "timestamp": "2026-07-07T06:00:17Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42789": {
+   "title": "Card:card mon 00025",
+   "revision": 42789,
+   "timestamp": "2026-07-07T06:00:17Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42790": {
+   "title": "Card:card mon 00026",
+   "revision": 42790,
+   "timestamp": "2026-07-07T06:00:18Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42791": {
+   "title": "Card:card mon 00027",
+   "revision": 42791,
+   "timestamp": "2026-07-07T06:00:18Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42792": {
+   "title": "Card:card mon 00028",
+   "revision": 42792,
+   "timestamp": "2026-07-07T06:00:18Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=42793": {
+   "title": "Card:card mon 00029",
+   "revision": 42793,
+   "timestamp": "2026-07-07T06:00:19Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=51739": {
+   "title": "模块:Encounter/蓝罐",
+   "revision": 51739,
+   "timestamp": "2026-07-29T14:19:26Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=51740": {
+   "title": "模块:Encounter/双星的暗影",
+   "revision": 51740,
+   "timestamp": "2026-07-29T14:22:54Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=51741": {
+   "title": "模块:Encounter/雾之都市",
+   "revision": 51741,
+   "timestamp": "2026-07-29T14:23:15Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=51742": {
+   "title": "模块:Encounter/裁决之沼",
+   "revision": 51742,
+   "timestamp": "2026-07-29T14:23:38Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=51743": {
+   "title": "模块:Encounter/降临的混沌",
+   "revision": 51743,
+   "timestamp": "2026-07-29T14:24:00Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=51744": {
+   "title": "模块:Encounter/第零研究所",
+   "revision": 51744,
+   "timestamp": "2026-07-29T14:24:17Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=51745": {
+   "title": "模块:Encounter/无间烬土",
+   "revision": 51745,
+   "timestamp": "2026-07-29T14:24:31Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=51746": {
+   "title": "模块:Encounter/幻象剧场",
+   "revision": 51746,
+   "timestamp": "2026-07-29T14:24:46Z"
+  },
+  "https://wiki.biligame.com/czn/?oldid=51752": {
+   "title": "模块:Encounter/万花筒孵化场",
+   "revision": 51752,
+   "timestamp": "2026-07-29T14:30:02Z"
+  }
+ },
+ "names": {
+  "card@name@1001001_01_pt1_10": {
+   "name": "双手斩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001001_01_pt1_11": {
+   "name": "撕裂",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001001_01_pt1_12": {
+   "name": "威胁",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001001_01_pt1_13": {
+   "name": "重振旗鼓",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001002_01_pt1_10": {
+   "name": "连接输血管",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001002_01_pt1_11": {
+   "name": "血球乱射",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001002_01_pt1_12": {
+   "name": "浑身浴血",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001003_01_pt1_10": {
+   "name": "上挑",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001003_01_pt1_11": {
+   "name": "散播毒素",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001004_01_pt1_10": {
+   "name": "脆弱拳",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001005_01_pt1_10": {
+   "name": "刺击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001005_01_pt1_11": {
+   "name": "注入毒刺",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001005_01_pt1_12": {
+   "name": "连续刺击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001006_01_pt1_10": {
+   "name": "弱点攻击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001006_01_pt1_11": {
+   "name": "连环攻击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001006_01_pt1_12": {
+   "name": "开始的咆哮",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001006_01_pt1_13": {
+   "name": "愤怒咆哮",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001007_03_pt1_10": {
+   "name": "刃潮",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001007_03_pt1_11": {
+   "name": "突袭准备",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001007_03_pt1_12": {
+   "name": "猛烈突袭",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001008_01_pt1_10": {
+   "name": "刺击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001008_01_pt1_11": {
+   "name": "连续刺击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001008_01_pt1_12": {
+   "name": "嗡嗡作响",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001009_01_pt1_10": {
+   "name": "上斩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001009_01_pt1_11": {
+   "name": "下斩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001010_01_pt1_10": {
+   "name": "上斩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001010_01_pt1_11": {
+   "name": "保护斩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001011_01_pt1_10": {
+   "name": "尾部挥击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001011_01_pt1_11": {
+   "name": "飓风",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001012_01_pt1_10": {
+   "name": "战斗宣言",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001012_01_pt1_11": {
+   "name": "横斩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001012_01_pt1_12": {
+   "name": "压制攻击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001013_01_pt1_10": {
+   "name": "刺杀",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001013_01_pt2_10": {
+   "name": "召唤增援",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001013_01_pt3_10": {
+   "name": "下砍",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001013_01_pt4_10": {
+   "name": "重整旗鼓",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001013_01_pt6_10": {
+   "name": "召唤增援",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001014_01_pt1_10": {
+   "name": "野蛮头锤",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001014_01_pt1_11": {
+   "name": "铁制盔甲",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001014_01_pt1_12": {
+   "name": "铁牙",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001015_01_pt1_10": {
+   "name": "隐藏的利齿",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001015_01_pt1_11": {
+   "name": "披甲",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001015_01_pt1_12": {
+   "name": "猛冲",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001016_01_pt1_10": {
+   "name": "蜂蜜护盾",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001016_01_pt2_11": {
+   "name": "碾碎",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001017_01_pt1_10": {
+   "name": "碾碎",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001018_01_pt1_10": {
+   "name": "损伤拳",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001019_01_pt1_10": {
+   "name": "削弱拳",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001019_01_pt1_11": {
+   "name": "凝聚气力",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001019_01_pt1_12": {
+   "name": "甲壳拳",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001020_01_pt1_10": {
+   "name": "戳击躯干",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001020_01_pt1_11": {
+   "name": "受咒术的哭嚎",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001020_01_pt1_12": {
+   "name": "深渊哭嚎",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001020_01_pt2_10": {
+   "name": "深渊哭嚎",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001020_01_pt2_11": {
+   "name": "戳击躯干",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001020_01_pt2_12": {
+   "name": "受咒术的哭嚎",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001021_01_pt1_10": {
+   "name": "仇恨恢复",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001021_01_pt1_11": {
+   "name": "肃清",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001021_01_pt1_12": {
+   "name": "鲜红掠夺",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001021_01_pt2_10": {
+   "name": "凝聚气力",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001021_01_pt2_11": {
+   "name": "即刻处决",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001023_01_pt1_10": {
+   "name": "冲撞",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001023_01_pt1_11": {
+   "name": "翻滚",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@1001024_01_pt1_10": {
+   "name": "双手斩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37683"
+  },
+  "card@name@1001024_01_pt1_11": {
+   "name": "防御",
+   "source": "https://wiki.biligame.com/czn/?oldid=37683"
+  },
+  "card@name@1001024_01_pt1_12": {
+   "name": "积攒愤怒",
+   "source": "https://wiki.biligame.com/czn/?oldid=37683"
+  },
+  "card@name@1001025_01_pt1_10": {
+   "name": "单刃斩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37683"
+  },
+  "card@name@1001025_01_pt1_11": {
+   "name": "防御",
+   "source": "https://wiki.biligame.com/czn/?oldid=37683"
+  },
+  "card@name@1001025_01_pt1_12": {
+   "name": "赤红斩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37683"
+  },
+  "card@name@1002001_01_pt1_10": {
+   "name": "扒窃",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002001_01_pt1_11": {
+   "name": "披上斗篷",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002001_01_pt1_12": {
+   "name": "双刃斩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002002_01_pt1_10": {
+   "name": "舔舐刀刃",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002002_01_pt1_11": {
+   "name": "跳跃重击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002002_01_pt1_12": {
+   "name": "重振旗鼓",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002003_01_pt1_10": {
+   "name": "进行嘲讽",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002003_01_pt1_11": {
+   "name": "挥舞菜刀",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002003_01_pt1_12": {
+   "name": "爽朗声援",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002004_01_pt1_10": {
+   "name": "亡者怨念",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002004_01_pt1_11": {
+   "name": "哀乐",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002005_01_pt1_10": {
+   "name": "枷锁打击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002005_01_pt1_11": {
+   "name": "服从性",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002006_01_pt1_10": {
+   "name": "判决",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002006_01_pt1_11": {
+   "name": "噬业",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002006_01_pt1_12": {
+   "name": "强制劳役",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002006_01_pt1_13": {
+   "name": "执行",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002007_01_pt1_10": {
+   "name": "召唤陷阱",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002007_01_pt1_11": {
+   "name": "猛烈打击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002007_01_pt1_12": {
+   "name": "硬化",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002007_01_pt2_10": {
+   "name": "召唤陷阱",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002007_01_pt2_11": {
+   "name": "猛烈打击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002007_01_pt2_12": {
+   "name": "硬化",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002008_01_pt1_10": {
+   "name": "破坏之镰",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002008_01_pt1_11": {
+   "name": "寄生爆破",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002008_01_pt2_10": {
+   "name": "咆哮",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002008_01_pt2_11": {
+   "name": "苦痛之镰",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002009_01_pt1_10": {
+   "name": "准备追击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002009_01_pt1_11": {
+   "name": "不悦袭击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002009_01_pt1_12": {
+   "name": "砸碎",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002010_01_pt1_10": {
+   "name": "怨魂尖啸",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002010_01_pt1_11": {
+   "name": "灵魂之锤",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002011_01_pt1_10": {
+   "name": "就是现在！",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002011_01_pt1_11": {
+   "name": "美食家之手",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002011_01_pt1_12": {
+   "name": "自我吞噬",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002012_01_pt1_10": {
+   "name": "亡者伤痕",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002012_01_pt1_11": {
+   "name": "盲目咆哮",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002013_01_pt1_10": {
+   "name": "幼虫集结",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002013_01_pt1_11": {
+   "name": "寄生打击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002014_01_pt1_10": {
+   "name": "欢愉尖啸",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002014_01_pt1_11": {
+   "name": "猛击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002014_01_pt1_12": {
+   "name": "苦痛悲鸣",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002014_01_pt2_10": {
+   "name": "第七件收藏品",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002017_01_pt1_10": {
+   "name": "解放食腐者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002017_01_pt1_11": {
+   "name": "救赎尖叫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002017_01_pt1_12": {
+   "name": "灵魂斩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002017_01_pt1_13": {
+   "name": "散播咒术",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002017_01_pt1_14": {
+   "name": "灵魂悲鸣",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002017_01_pt2_10": {
+   "name": "收割灵魂",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002019_01_pt1_10": {
+   "name": "下劈",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002020_01_pt1_10": {
+   "name": "下砸",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002020_01_pt1_11": {
+   "name": "狂暴的怪声",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002021_01_pt1_10": {
+   "name": "双重斩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1002021_01_pt1_11": {
+   "name": "刺耳的怪声",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@1003001_01_pt1_10": {
+   "name": "坚定的信念",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003001_01_pt1_11": {
+   "name": "连续斩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003001_01_pt1_12": {
+   "name": "旋转斩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003002_01_pt1_10": {
+   "name": "力量分析",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003002_01_pt1_11": {
+   "name": "执行攻防程序",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003003_01_pt1_10": {
+   "name": "吸收攻击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003003_01_pt2_10": {
+   "name": "抓挠",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003003_01_pt2_11": {
+   "name": "连续划击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003004_01_pt1_10": {
+   "name": "猛烈压迫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003004_01_pt1_11": {
+   "name": "守护意志",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003004_01_pt1_12": {
+   "name": "连续刺击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003004_01_pt1_13": {
+   "name": "压迫攻击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003005_01_pt1_10": {
+   "name": "分析护盾",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003005_01_pt2_10": {
+   "name": "分析战况",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003005_01_pt3_10": {
+   "name": "执行自爆程序",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003006_01_pt1_10": {
+   "name": "火之誓言",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003006_01_pt1_11": {
+   "name": "执行者臂铠",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003006_01_pt2_10": {
+   "name": "严惩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003007_01_pt1_10": {
+   "name": "攻击序列",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003007_01_pt1_11": {
+   "name": "保护序列",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003007_01_pt1_12": {
+   "name": "警戒序列",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003007_01_pt2_10": {
+   "name": "破坏序列",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003007_01_pt3_10": {
+   "name": "焚烧序列",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003008_01_pt1_10": {
+   "name": "广域护盾",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003008_01_pt1_11": {
+   "name": "机关炮",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003008_01_pt1_12": {
+   "name": "惩罚之光",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003008_01_pt2_10": {
+   "name": "前方护盾",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003008_01_pt2_11": {
+   "name": "召唤维亚",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003008_01_pt3_10": {
+   "name": "广域护盾",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003009_01_pt1_10": {
+   "name": "赤红魔力",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003009_01_pt1_11": {
+   "name": "火焰魔法",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003010_01_pt1_10": {
+   "name": "厄运之镰",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003010_01_pt1_11": {
+   "name": "亡者之镰",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003010_01_pt1_12": {
+   "name": "亡者凝视",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003011_01_pt1_10": {
+   "name": "罪人之鞭",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003011_01_pt1_11": {
+   "name": "罪人之鞭",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003011_01_pt1_12": {
+   "name": "罪孽之重",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003012_01_pt1_10": {
+   "name": "危险信号",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003012_01_pt1_11": {
+   "name": "沉重一击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003012_01_pt1_12": {
+   "name": "压缩拳",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003013_01_pt1_10": {
+   "name": "防护光束",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003013_01_pt1_11": {
+   "name": "弱点分析",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003013_01_pt2_10": {
+   "name": "大地能量光束",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003014_01_pt1_10": {
+   "name": "重新充能",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003014_01_pt1_11": {
+   "name": "护盾光束",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003014_01_pt2_10": {
+   "name": "重新启动",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003014_01_pt2_11": {
+   "name": "重新启动",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003015_01_pt1_10": {
+   "name": "惩罚之锤",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003015_01_pt1_11": {
+   "name": "钢铁呼吸",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003015_01_pt2_10": {
+   "name": "连续处决",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003015_01_pt2_11": {
+   "name": "即刻处决",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003017_01_pt1_10": {
+   "name": "守护之剑",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003017_01_pt2_10": {
+   "name": "光明剑舞",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003017_01_pt3_10": {
+   "name": "宣泄愤怒",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003017_01_pt3_11": {
+   "name": "狂乱之剑",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003018_01_pt1_10": {
+   "name": "注入幻象",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003018_01_pt1_11": {
+   "name": "精神攻击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003018_01_pt1_12": {
+   "name": "靛蓝魔力",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003019_01_pt1_10": {
+   "name": "维亚闪光",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1003019_01_pt1_11": {
+   "name": "保护母舰",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "card@name@1004001_01_pt1_10": {
+   "name": "抓挠",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004001_01_pt1_11": {
+   "name": "结茧",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004002_01_pt1_10": {
+   "name": "吸收力量",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004002_01_pt1_11": {
+   "name": "身体撞击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004003_01_pt1_10": {
+   "name": "用餐准备",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004003_01_pt1_11": {
+   "name": "挑食抱怨",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004003_01_pt1_12": {
+   "name": "美食鉴赏之眼",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004004_01_pt1_10": {
+   "name": "狂乱暴食",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004004_01_pt1_11": {
+   "name": "暴食",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004004_01_pt2_10": {
+   "name": "大量饮食",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004004_01_pt3_10": {
+   "name": "正常饮食",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004004_01_pt4_10": {
+   "name": "少量饮食",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004005_01_pt1_10": {
+   "name": "乱砍",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004005_01_pt1_11": {
+   "name": "注视",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004005_01_pt1_12": {
+   "name": "狂乱",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004006_01_pt1_10": {
+   "name": "掠夺之爪",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004006_01_pt1_11": {
+   "name": "虚空的掠食",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004006_01_pt1_12": {
+   "name": "下砸",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004006_01_pt1_13": {
+   "name": "弱化粉末",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004006_01_pt1_14": {
+   "name": "捕食者的咆哮",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004007_01_pt1_10": {
+   "name": "召唤猎犬",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004007_01_pt1_11": {
+   "name": "星坠",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004007_01_pt1_12": {
+   "name": "抓挠",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004007_01_pt1_13": {
+   "name": "力量凝聚",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004008_01_pt1_10": {
+   "name": "家主的咆哮",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004008_01_pt1_11": {
+   "name": "击退",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004008_01_pt1_12": {
+   "name": "粉碎",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004008_01_pt1_13": {
+   "name": "威胁",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004008_01_pt2_10": {
+   "name": "重生的咆哮",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004008_01_pt2_11": {
+   "name": "肃清",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004009_01_pt1_10": {
+   "name": "空虚追击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004009_01_pt1_11": {
+   "name": "震碎地面",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004009_01_pt1_12": {
+   "name": "虚无环绕",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004009_01_pt2_10": {
+   "name": "空虚追击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004009_01_pt2_11": {
+   "name": "震碎地面",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004009_01_pt2_12": {
+   "name": "虚空尖啸",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004009_01_pt2_13": {
+   "name": "虚无环绕",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004010_01_pt1_10": {
+   "name": "偏食",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004010_01_pt1_11": {
+   "name": "呻吟",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004011_01_pt1_10": {
+   "name": "粉碎",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004011_01_pt1_11": {
+   "name": "吸收",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004011_01_pt1_12": {
+   "name": "破坏",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004012_01_pt1_10": {
+   "name": "翅膀切割",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004012_01_pt1_11": {
+   "name": "引发耳鸣",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004015_01_pt1_10": {
+   "name": "抓挠",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004015_01_pt1_11": {
+   "name": "保护",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004015_01_pt2_10": {
+   "name": "假死状态",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004016_01_pt1_10": {
+   "name": "狂乱抓挠",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004016_01_pt1_11": {
+   "name": "投掷炸弹",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004017_01_pt1_10": {
+   "name": "逆流",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004017_01_pt1_11": {
+   "name": "拳击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004017_01_pt1_12": {
+   "name": "痛苦呐喊",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004017_01_pt1_13": {
+   "name": "狂暴一击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004020_01_pt1_10": {
+   "name": "盛宴时间",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004020_01_pt1_11": {
+   "name": "磨牙",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004020_01_pt1_12": {
+   "name": "成长",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004021_01_pt1_10": {
+   "name": "胃口大开",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004021_01_pt1_11": {
+   "name": "释放食欲",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1004021_01_pt1_12": {
+   "name": "准备捕食",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@1005001_01_pt1_10": {
+   "name": "挥舞花苞",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005001_01_pt1_11": {
+   "name": "麻痹孢子",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005002_01_pt1_10": {
+   "name": "恢复精力",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005002_01_pt1_11": {
+   "name": "敏捷斩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005002_01_pt1_12": {
+   "name": "一击即退",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005003_01_pt1_10": {
+   "name": "灵魂呐喊",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005003_01_pt1_11": {
+   "name": "共鸣",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005003_01_pt2_10": {
+   "name": "点燃灵魂",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005003_01_pt3_10": {
+   "name": "灵魂焚烧",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005004_01_pt1_10": {
+   "name": "精灵魔法",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005004_01_pt1_11": {
+   "name": "冲击波",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005004_01_pt1_12": {
+   "name": "波动共鸣",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005005_01_pt1_10": {
+   "name": "监视目光",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005005_01_pt1_11": {
+   "name": "狂乱抓挠",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005005_01_pt1_12": {
+   "name": "脆弱目光",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005005_01_pt1_13": {
+   "name": "快速抓挠",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005006_01_pt1_10": {
+   "name": "狂吼",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005006_01_pt1_11": {
+   "name": "下劈",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005006_01_pt1_12": {
+   "name": "连续下劈",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005006_01_pt1_13": {
+   "name": "狂暴嚎叫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005006_01_pt2_10": {
+   "name": "猛烈咆哮",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005006_01_pt3_10": {
+   "name": "切割",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005006_01_pt4_10": {
+   "name": "净化攻击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005007_01_pt1_10": {
+   "name": "恐惧逼近",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005007_01_pt2_10": {
+   "name": "恐惧面具",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005007_01_pt3_10": {
+   "name": "恢复面具",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005007_01_pt4_10": {
+   "name": "崩溃面具",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005007_01_pt5_10": {
+   "name": "观望",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005007_01_pt6_10": {
+   "name": "怒",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005007_01_pt6_11": {
+   "name": "逆",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005008_01_pt1_10": {
+   "name": "利爪抓挠",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005008_01_pt1_11": {
+   "name": "群体战术",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005008_01_pt2_10": {
+   "name": "烈焰抓挠",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005010_01_pt1_10": {
+   "name": "未知",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005010_01_pt2_10": {
+   "name": "火山弹爆炸",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005011_01_pt1_10": {
+   "name": "火山弹",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005011_01_pt1_11": {
+   "name": "火山弹",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005011_01_pt1_12": {
+   "name": "火山击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005011_01_pt1_13": {
+   "name": "火山守护",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005012_01_pt1_10": {
+   "name": "火焰盾",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005012_01_pt1_11": {
+   "name": "啃咬",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005012_01_pt1_12": {
+   "name": "激活火焰",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005012_01_pt2_10": {
+   "name": "钳爪连击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005012_01_pt2_11": {
+   "name": "激活火焰",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005014_01_pt1_10": {
+   "name": "孵化",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005015_01_pt1_10": {
+   "name": "敏捷斩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005015_01_pt1_11": {
+   "name": "吸收精气",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005016_01_pt1_10": {
+   "name": "触手攻击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005016_01_pt1_11": {
+   "name": "触手连击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005016_01_pt1_12": {
+   "name": "共鸣触手",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005017_01_pt1_10": {
+   "name": "尾部攻击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005017_01_pt1_11": {
+   "name": "撒粉",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005017_20_pt1_10": {
+   "name": "尾部攻击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005017_20_pt1_11": {
+   "name": "撒粉",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005020_01_pt1_10": {
+   "name": "锐利之爪",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005020_01_pt1_11": {
+   "name": "龙之咆哮",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005021_01_pt1_10": {
+   "name": "荒芜吐息",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005021_01_pt1_11": {
+   "name": "引发混乱",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005021_01_pt1_12": {
+   "name": "尾部挥击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005021_01_pt1_13": {
+   "name": "强力下劈",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005021_01_pt2_10": {
+   "name": "狂暴",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005022_01_pt1_10": {
+   "name": "锐利茎条",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005022_01_pt1_11": {
+   "name": "茎条鞭打",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005022_01_pt1_12": {
+   "name": "防御姿态",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1005022_01_pt1_13": {
+   "name": "撼地",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@1006001_01_pt1_10": {
+   "name": "尾部挥击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "card@name@1006001_01_pt1_11": {
+   "name": "尾部守护",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "card@name@1006002_01_pt1_10": {
+   "name": "下劈",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006002_01_pt2_10": {
+   "name": "上劈",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006002_01_pt2_11": {
+   "name": "生产剧毒",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006003_01_pt1_10": {
+   "name": "猛冲",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006003_01_pt1_11": {
+   "name": "开放瞳孔",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006004_01_pt1_10": {
+   "name": "撕咬",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006004_01_pt1_11": {
+   "name": "咬击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006004_01_pt1_12": {
+   "name": "滚动锯齿",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006005_01_pt1_10": {
+   "name": "连续拆解",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006005_01_pt1_11": {
+   "name": "野性咆哮",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006005_01_pt2_10": {
+   "name": "宣泄野性",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006006_01_pt1_10": {
+   "name": "喷射酸液",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006006_01_pt1_11": {
+   "name": "抓挠",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006007_01_pt1_10": {
+   "name": "生成水球",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006007_01_pt1_11": {
+   "name": "螯足连击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006007_01_pt1_12": {
+   "name": "生成大量水球",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006007_01_pt1_13": {
+   "name": "下砸",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006008_01_pt1_10": {
+   "name": "手爪攻击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "card@name@1006008_01_pt1_11": {
+   "name": "嘲笑",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "card@name@1006008_01_pt2_10": {
+   "name": "双手击打",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006009_01_pt1_10": {
+   "name": "窃取阴影",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006009_01_pt1_11": {
+   "name": "暗影之迹",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006010_01_pt1_10": {
+   "name": "斩击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006010_01_pt1_11": {
+   "name": "闪烁视线",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006011_01_pt1_10": {
+   "name": "披上阴影",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006011_01_pt2_10": {
+   "name": "晕眩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006011_01_pt3_10": {
+   "name": "披上阴影",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006012_01_pt1_10": {
+   "name": "忧郁咒术",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006012_01_pt1_11": {
+   "name": "猛击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006012_01_pt1_12": {
+   "name": "唤醒野性",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006013_01_pt1_10": {
+   "name": "嘲讽",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006013_01_pt1_11": {
+   "name": "风锥",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006013_01_pt1_12": {
+   "name": "吸收灵魂",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006015_01_pt1_10": {
+   "name": "守护之回响",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006015_01_pt1_11": {
+   "name": "破坏之翼",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006015_01_pt1_12": {
+   "name": "翅膀挥击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006015_01_pt2_10": {
+   "name": "光明之翼",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006015_01_pt2_11": {
+   "name": "展翅",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006017_01_pt1_10": {
+   "name": "下劈",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006017_01_pt1_11": {
+   "name": "震地击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006017_01_pt1_12": {
+   "name": "咆哮",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "card@name@1006017_01_pt2_10": {
+   "name": "猛击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "card@name@1006018_01_pt1_10": {
+   "name": "下劈",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006018_01_pt1_11": {
+   "name": "飘散的孢子",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006018_01_pt1_12": {
+   "name": "孢子守护",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006019_01_pt1_10": {
+   "name": "水盾",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006019_01_pt1_11": {
+   "name": "水之守护",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006020_01_pt1_10": {
+   "name": "刮伤",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006020_01_pt1_11": {
+   "name": "放电",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006026_01_pt1_10": {
+   "name": "喷火",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006026_01_pt1_11": {
+   "name": "喷火",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006026_01_pt1_12": {
+   "name": "喷火",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1006026_01_pt2_10": {
+   "name": "火焰爆发",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@1007004_01_pt1_10": {
+   "name": "留痕",
+   "source": "https://wiki.biligame.com/czn/?oldid=37683"
+  },
+  "card@name@1007004_01_pt1_11": {
+   "name": "疯狂撕扯",
+   "source": "https://wiki.biligame.com/czn/?oldid=37683"
+  },
+  "card@name@1007004_01_pt1_12": {
+   "name": "屠戮准备",
+   "source": "https://wiki.biligame.com/czn/?oldid=37683"
+  },
+  "card@name@1007008_01_pt1_10": {
+   "name": "沉重碾压",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@2300002_01_pt1_10": {
+   "name": "狂信",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2300002_01_pt1_11": {
+   "name": "连续刺击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2300002_01_pt2_10": {
+   "name": "信念之力",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2300002_01_pt2_11": {
+   "name": "连续刺击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2300003_01_pt1_10": {
+   "name": "狂信",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2300003_01_pt1_11": {
+   "name": "连续刺击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2300003_01_pt2_10": {
+   "name": "守护",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2300003_01_pt2_11": {
+   "name": "连续刺击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2300004_01_pt1_10": {
+   "name": "狂信",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2300004_01_pt1_11": {
+   "name": "连续刺击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2300004_01_pt2_10": {
+   "name": "强化身体",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2300004_01_pt2_11": {
+   "name": "连续刺击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2300006_01_pt1_10": {
+   "name": "处理异象",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2300006_01_pt1_11": {
+   "name": "审问异象",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2300007_01_pt1_10": {
+   "name": "处理异象",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2300007_01_pt1_11": {
+   "name": "信念之火",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302001_01_pt1_10": {
+   "name": "魅惑之翼",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302001_01_pt1_11": {
+   "name": "鞭笞",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302001_01_pt1_12": {
+   "name": "衰弱粉末",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302001_01_pt1_13": {
+   "name": "挥鞭",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302001_01_pt2_10": {
+   "name": "晕眩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302001_01_pt2_11": {
+   "name": "魅惑之翼",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302001_01_pt2_12": {
+   "name": "鞭笞",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302001_01_pt2_13": {
+   "name": "衰弱粉末",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302001_01_pt2_14": {
+   "name": "挥鞭",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302004_01_pt1_10": {
+   "name": "身体撞击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302005_01_pt1_10": {
+   "name": "请求支援",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302005_01_pt1_11": {
+   "name": "散播衰弱孢子",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302005_01_pt1_12": {
+   "name": "散播腐蚀孢子",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302005_01_pt1_13": {
+   "name": "请求支援",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302007_01_pt1_10": {
+   "name": "逃跑",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302101_02_pt1_10": {
+   "name": "不稳定药物",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302101_02_pt1_11": {
+   "name": "不可预测的打击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302101_02_pt2_10": {
+   "name": "药物副作用",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302104_01_pt1_00": {
+   "name": "手杖价格",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302104_01_pt1_10": {
+   "name": "呼唤护卫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302106_01_pt1_10": {
+   "name": "举盾",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302106_01_pt1_11": {
+   "name": "特殊破坏弹",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302106_01_pt1_12": {
+   "name": "重新组装",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302107_01_pt1_10": {
+   "name": "三连射",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302107_01_pt1_11": {
+   "name": "重新装填",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302107_04_pt1_10": {
+   "name": "幻觉状态",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2302108_01_pt1_11": {
+   "name": "孵化",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2905001_01_pt1_10": {
+   "name": "观察",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2905001_01_pt1_11": {
+   "name": "逃跑",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2905001_06_pt1_10": {
+   "name": "神木之香",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@2905001_06_pt1_11": {
+   "name": "神木之火",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000183_10_pt2_10": {
+   "name": "大自然的因果",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@3000183_10_pt3_10": {
+   "name": "蜂拥而至",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@3000183_10_pt3_11": {
+   "name": "怒吼",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@3000190_01_pt1_10": {
+   "name": "自爆序列启动",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "card@name@3000190_01_pt1_11": {
+   "name": "倒计时",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "card@name@3000190_01_pt1_12": {
+   "name": "序列终止",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "card@name@3000247_02_pt2_10": {
+   "name": "切割",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@3000248_01_pt1_10": {
+   "name": "消化不良",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000248_01_pt1_11": {
+   "name": "严重的消化不良",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000248_01_pt1_12": {
+   "name": "无法忍受的消化不良",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000252_01_pt1_10": {
+   "name": "逃跑",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000252_01_pt2_10": {
+   "name": "逃跑",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000252_01_pt3_10": {
+   "name": "逃跑",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000256_01_pt1_10": {
+   "name": "空虚之触",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000256_01_pt1_11": {
+   "name": "填饱饥饿",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000280_50_pt1_10": {
+   "name": "先导",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000280_50_pt1_11": {
+   "name": "启示",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000281_50_pt1_10": {
+   "name": "攻击信号",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000281_50_pt1_11": {
+   "name": "随机信号",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000281_50_pt1_12": {
+   "name": "随机信号",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000281_50_pt1_13": {
+   "name": "随机信号",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000281_50_pt1_14": {
+   "name": "不明信号",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000286_50_pt1_10": {
+   "name": "令人不快的存在",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000286_50_pt1_11": {
+   "name": "腐烂的存在",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000316_50_pt1_10": {
+   "name": "森林之音",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000316_50_pt1_11": {
+   "name": "下劈",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000318_50_pt1_10": {
+   "name": "研究成果",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000318_50_pt1_11": {
+   "name": "战斗辅助",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000318_50_pt1_12": {
+   "name": "分析结果",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@3000320_01_pt1_10": {
+   "name": "粉碎",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@3000320_01_pt1_11": {
+   "name": "连续粉碎",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@3000320_01_pt2_10": {
+   "name": "积攒愤怒",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@3000320_01_pt2_11": {
+   "name": "积攒愤怒",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@3000320_01_pt3_10": {
+   "name": "粉碎",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@3000320_01_pt3_11": {
+   "name": "连续粉碎",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@3000320_01_pt3_12": {
+   "name": "愤怒爆发",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@3000339_01_pt1_10": {
+   "name": "执念凝集",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000339_01_pt1_11": {
+   "name": "乱打",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000339_01_pt1_12": {
+   "name": "摄取",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000339_01_pt1_13": {
+   "name": "挣扎",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000339_01_pt2_10": {
+   "name": "抑制",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000339_10_pt2_10": {
+   "name": "解放",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000340_01_pt1_10": {
+   "name": "复制体生成",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000340_01_pt1_11": {
+   "name": "无尽的饥饿",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000340_01_pt1_12": {
+   "name": "愤怒",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000340_01_pt2_10": {
+   "name": "真正的解放",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000340_10_pt5_10": {
+   "name": "次元扭曲",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000353_01_pt1_10": {
+   "name": "潜藏的恐惧",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000353_01_pt1_11": {
+   "name": "愤恨爆发",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000353_01_pt1_12": {
+   "name": "愤慨",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000354_01_pt1_10": {
+   "name": "舐嘴",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000354_01_pt2_10": {
+   "name": "餐后甜点",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000354_01_pt3_10": {
+   "name": "前菜",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000354_01_pt4_10": {
+   "name": "配菜",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000354_01_pt5_10": {
+   "name": "主菜",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "card@name@3000384_01_pt1_10": {
+   "name": "过载",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@3000384_01_pt1_11": {
+   "name": "剁碎",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@3000384_01_pt1_12": {
+   "name": "撕裂",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@3000384_01_pt2_10": {
+   "name": "药物投入",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "card@name@3000385_01_pt1_10": {
+   "name": "激烈演奏",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@3000385_01_pt2_10": {
+   "name": "热情指挥",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@3000385_01_pt4_10": {
+   "name": "严肃指挥",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@3000385_01_pt5_10": {
+   "name": "普通指挥",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@3000385_01_pt6_10": {
+   "name": "丧气指挥",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@3000385_01_pt7_11": {
+   "name": "细腻演奏",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@3000421_01_pt1_10": {
+   "name": "茎干抽打",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@3000421_01_pt1_11": {
+   "name": "茎干连击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@3000421_01_pt1_12": {
+   "name": "共鸣之茎",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@3000424_01_pt1_10": {
+   "name": "苍炎击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@3000424_01_pt1_11": {
+   "name": "苍炎连击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@3000424_01_pt1_12": {
+   "name": "火山爆发",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "card@name@3000443_01_pt1_10": {
+   "name": "沉睡",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@3000443_01_pt1_11": {
+   "name": "强击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@3000443_01_pt1_12": {
+   "name": "节制愤怒",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@3000443_01_pt1_13": {
+   "name": "实际的痛苦",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@3000461_01_pt1_10": {
+   "name": "怨魂尖啸",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@3000461_01_pt1_11": {
+   "name": "灵魂之锤",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@3000462_01_pt1_10": {
+   "name": "亡者伤痕",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@3000462_01_pt1_11": {
+   "name": "瑟缩姿势",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@3000463_01_pt1_10": {
+   "name": "扣紧枷锁",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@3000463_01_pt1_11": {
+   "name": "枷锁打击",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "card@name@card_mon_00001": {
+   "name": "虚无吞噬者",
+   "source": "https://wiki.biligame.com/czn/?oldid=42765"
+  },
+  "card@name@card_mon_00002": {
+   "name": "害羞的园丁",
+   "source": "https://wiki.biligame.com/czn/?oldid=42766"
+  },
+  "card@name@card_mon_00003": {
+   "name": "忧郁的契父",
+   "source": "https://wiki.biligame.com/czn/?oldid=42767"
+  },
+  "card@name@card_mon_00004": {
+   "name": "阴森的契母",
+   "source": "https://wiki.biligame.com/czn/?oldid=42768"
+  },
+  "card@name@card_mon_00005": {
+   "name": "卡瓦利机兵",
+   "source": "https://wiki.biligame.com/czn/?oldid=42769"
+  },
+  "card@name@card_mon_00006": {
+   "name": "主宰者",
+   "source": "https://wiki.biligame.com/czn/?oldid=42770"
+  },
+  "card@name@card_mon_00007": {
+   "name": "毁灭者",
+   "source": "https://wiki.biligame.com/czn/?oldid=42771"
+  },
+  "card@name@card_mon_00008": {
+   "name": "光束射手",
+   "source": "https://wiki.biligame.com/czn/?oldid=42772"
+  },
+  "card@name@card_mon_00009": {
+   "name": "翅翼人面兽",
+   "source": "https://wiki.biligame.com/czn/?oldid=42773"
+  },
+  "card@name@card_mon_00010": {
+   "name": "狼群韦恩",
+   "source": "https://wiki.biligame.com/czn/?oldid=42774"
+  },
+  "card@name@card_mon_00011": {
+   "name": "暗影之爪",
+   "source": "https://wiki.biligame.com/czn/?oldid=42775"
+  },
+  "card@name@card_mon_00012": {
+   "name": "受难使徒",
+   "source": "https://wiki.biligame.com/czn/?oldid=42776"
+  },
+  "card@name@card_mon_00013": {
+   "name": "恶灵火蜥蜴",
+   "source": "https://wiki.biligame.com/czn/?oldid=42777"
+  },
+  "card@name@card_mon_00015": {
+   "name": "精灵凯福克斯",
+   "source": "https://wiki.biligame.com/czn/?oldid=42779"
+  },
+  "card@name@card_mon_00016": {
+   "name": "恶灵杜拉汉",
+   "source": "https://wiki.biligame.com/czn/?oldid=42780"
+  },
+  "card@name@card_mon_00017": {
+   "name": "深渊虫",
+   "source": "https://wiki.biligame.com/czn/?oldid=42781"
+  },
+  "card@name@card_mon_00018": {
+   "name": "阿比图姆",
+   "source": "https://wiki.biligame.com/czn/?oldid=42966"
+  },
+  "card@name@card_mon_00019": {
+   "name": "甲虫",
+   "source": "https://wiki.biligame.com/czn/?oldid=42783"
+  },
+  "card@name@card_mon_00020": {
+   "name": "尖兵统领",
+   "source": "https://wiki.biligame.com/czn/?oldid=42784"
+  },
+  "card@name@card_mon_00021": {
+   "name": "七臂怪",
+   "source": "https://wiki.biligame.com/czn/?oldid=42785"
+  },
+  "card@name@card_mon_00022": {
+   "name": "捕兽者",
+   "source": "https://wiki.biligame.com/czn/?oldid=42786"
+  },
+  "card@name@card_mon_00023": {
+   "name": "使徒仲裁者",
+   "source": "https://wiki.biligame.com/czn/?oldid=42787"
+  },
+  "card@name@card_mon_00024": {
+   "name": "腐烂收割者",
+   "source": "https://wiki.biligame.com/czn/?oldid=42788"
+  },
+  "card@name@card_mon_00025": {
+   "name": "幽灵",
+   "source": "https://wiki.biligame.com/czn/?oldid=42789"
+  },
+  "card@name@card_mon_00026": {
+   "name": "冷酷的契父",
+   "source": "https://wiki.biligame.com/czn/?oldid=42790"
+  },
+  "card@name@card_mon_00027": {
+   "name": "失落吞噬者",
+   "source": "https://wiki.biligame.com/czn/?oldid=42791"
+  },
+  "card@name@card_mon_00028": {
+   "name": "维因罗德",
+   "source": "https://wiki.biligame.com/czn/?oldid=42792"
+  },
+  "card@name@card_mon_00029": {
+   "name": "机械人偶士兵",
+   "source": "https://wiki.biligame.com/czn/?oldid=42793"
+  },
+  "card@name@mon_groggy": {
+   "name": "晕眩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "card@name@mon_nothing": {
+   "name": "无法行动",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@mon_run": {
+   "name": "逃跑",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "card@name@mon_wait": {
+   "name": "待机状态",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "chaos@title@chaos_01": {
+   "name": "蓝罐",
+   "source": "https://wiki.biligame.com/czn/?oldid=51739"
+  },
+  "chaos@title@chaos_02": {
+   "name": "双星的暗影",
+   "source": "https://wiki.biligame.com/czn/?oldid=51740"
+  },
+  "chaos@title@chaos_03": {
+   "name": "雾之都市",
+   "source": "https://wiki.biligame.com/czn/?oldid=51741"
+  },
+  "chaos@title@chaos_04": {
+   "name": "裁决之沼",
+   "source": "https://wiki.biligame.com/czn/?oldid=51742"
+  },
+  "chaos@title@chaos_05": {
+   "name": "降临的混沌",
+   "source": "https://wiki.biligame.com/czn/?oldid=51743"
+  },
+  "chaos@title@chaos_06": {
+   "name": "第零研究所",
+   "source": "https://wiki.biligame.com/czn/?oldid=51744"
+  },
+  "chaos@title@chaos_07": {
+   "name": "无间烬土",
+   "source": "https://wiki.biligame.com/czn/?oldid=51745"
+  },
+  "chaos@title@chaos_08": {
+   "name": "幻象剧场",
+   "source": "https://wiki.biligame.com/czn/?oldid=51746"
+  },
+  "chaos@title@chaos_09": {
+   "name": "万花筒孵化场",
+   "source": "https://wiki.biligame.com/czn/?oldid=51752"
+  },
+  "monster@name@1001001_01": {
+   "name": "刀刃士兵",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001002_01": {
+   "name": "飞行吸血鬼",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001003_01": {
+   "name": "爆裂虫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001004_01": {
+   "name": "甲虫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001005_01": {
+   "name": "棘刺赤生虫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001006_01": {
+   "name": "重装兵尉",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001007_01": {
+   "name": "暗影士兵",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001008_01": {
+   "name": "赤生虫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001009_01": {
+   "name": "库勒提",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001010_01": {
+   "name": "装甲库勒提",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001011_01": {
+   "name": "阿比图姆",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001012_01": {
+   "name": "尖兵统领",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001013_01": {
+   "name": "波勒米卡",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001014_01": {
+   "name": "钢铁重甲虫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001015_01": {
+   "name": "重甲虫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001016_01": {
+   "name": "蜜罐波尔德",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001017_01": {
+   "name": "波尔德",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001018_01": {
+   "name": "翼甲虫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001019_01": {
+   "name": "岩甲虫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001020_01": {
+   "name": "深渊虫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001021_01": {
+   "name": "贝勒库拉",
+   "source": "https://wiki.biligame.com/czn/?oldid=37684"
+  },
+  "monster@name@1001023_01": {
+   "name": "裸壳虫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37683"
+  },
+  "monster@name@1001024_01": {
+   "name": "双刃莱塔图斯",
+   "source": "https://wiki.biligame.com/czn/?oldid=37683"
+  },
+  "monster@name@1001025_01": {
+   "name": "单刃莱塔图斯",
+   "source": "https://wiki.biligame.com/czn/?oldid=37683"
+  },
+  "monster@name@1002001_01": {
+   "name": "窃取者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@1002002_01": {
+   "name": "嗅探者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@1002003_01": {
+   "name": "疾电奔袭者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@1002004_01": {
+   "name": "食腐入殓师",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@1002005_01": {
+   "name": "食腐苦力",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@1002006_01": {
+   "name": "邪教仲裁者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@1002007_01": {
+   "name": "捕兽者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@1002008_01": {
+   "name": "腐烂收割者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@1002009_01": {
+   "name": "跟踪者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@1002010_01": {
+   "name": "赫克斯",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@1002011_01": {
+   "name": "掠食兽",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@1002012_01": {
+   "name": "驼背兽",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@1002013_01": {
+   "name": "马格特",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@1002014_01": {
+   "name": "七臂怪",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@1002017_01": {
+   "name": "灵魂收割者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@1002019_01": {
+   "name": "食腐者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@1002020_01": {
+   "name": "狂暴食腐者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@1002021_01": {
+   "name": "凶戾食腐者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@1003001_01": {
+   "name": "狂信者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@1003002_01": {
+   "name": "镀漆者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "monster@name@1003003_01": {
+   "name": "光轮机兵",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@1003004_01": {
+   "name": "光明殿骑士",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "monster@name@1003005_01": {
+   "name": "龟甲兵",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@1003006_01": {
+   "name": "主宰者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "monster@name@1003007_01": {
+   "name": "毁灭者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "monster@name@1003008_01": {
+   "name": "维亚迪乌斯",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "monster@name@1003009_01": {
+   "name": "绯红祝祷者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "monster@name@1003010_01": {
+   "name": "收割机兵",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "monster@name@1003011_01": {
+   "name": "圣犬",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "monster@name@1003012_01": {
+   "name": "魔像机兵",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "monster@name@1003013_01": {
+   "name": "光束射手",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "monster@name@1003014_01": {
+   "name": "充能机兵",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "monster@name@1003015_01": {
+   "name": "卡瓦利机兵",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@1003017_01": {
+   "name": "塞拉菲翁",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@1003018_01": {
+   "name": "靛蓝祝祷者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "monster@name@1003019_01": {
+   "name": "维亚",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  },
+  "monster@name@1004001_01": {
+   "name": "苍白猎犬",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@1004002_01": {
+   "name": "狂噬巨口",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@1004003_01": {
+   "name": "不详食客",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@1004004_01": {
+   "name": "无常巨口",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@1004005_01": {
+   "name": "虚无家人",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@1004006_01": {
+   "name": "虚无吞噬者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@1004007_01": {
+   "name": "害羞的园丁",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@1004008_01": {
+   "name": "家主",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@1004009_01": {
+   "name": "美梦",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@1004010_01": {
+   "name": "挑食巨口",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@1004011_01": {
+   "name": "虚无门卫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@1004012_01": {
+   "name": "苍白仆从",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@1004015_01": {
+   "name": "白骨猎犬",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@1004016_01": {
+   "name": "阴森的契母",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@1004017_01": {
+   "name": "忧郁的契父",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@1004020_01": {
+   "name": "贪噬巨口",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@1004021_01": {
+   "name": "暴噬巨口",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@1005001_01": {
+   "name": "精灵诺克",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1005002_01": {
+   "name": "精灵斯普里根",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1005003_01": {
+   "name": "恶灵杜拉汉",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1005004_01": {
+   "name": "精灵博格特",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1005005_01": {
+   "name": "恶灵阿尔戈斯",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1005006_01": {
+   "name": "山神",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1005007_01": {
+   "name": "瘟神",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1005008_01": {
+   "name": "精灵凯福克斯",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1005010_01": {
+   "name": "火山弹",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1005011_01": {
+   "name": "精灵火山",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1005012_01": {
+   "name": "精灵岩浆",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1005014_01": {
+   "name": "换生灵种子",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1005015_01": {
+   "name": "精灵换生灵",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1005016_01": {
+   "name": "恶灵蛇妖",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1005017_01": {
+   "name": "精灵葛雷姆林",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1005019_01": {
+   "name": "精灵凤凰",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1005021_01": {
+   "name": "恶灵火蜥蜴",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1005022_01": {
+   "name": "恶灵阿劳涅",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@1006001_01": {
+   "name": "图斯特拉",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "monster@name@1006002_01": {
+   "name": "产卵虫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "monster@name@1006003_01": {
+   "name": "搜索识别者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "monster@name@1006004_01": {
+   "name": "埃图洛克",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "monster@name@1006005_01": {
+   "name": "狼群韦恩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "monster@name@1006006_01": {
+   "name": "暗影之爪",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "monster@name@1006007_01": {
+   "name": "肯特里斯",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "monster@name@1006008_01": {
+   "name": "黑色人面兽",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "monster@name@1006009_01": {
+   "name": "鹿之暗影",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "monster@name@1006010_01": {
+   "name": "弗洛普托",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "monster@name@1006011_01": {
+   "name": "人形暗影",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@1006012_01": {
+   "name": "阴郁首领",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "monster@name@1006013_01": {
+   "name": "翅翼人面兽",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "monster@name@1006015_01": {
+   "name": "受难使徒",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "monster@name@1006017_01": {
+   "name": "阴郁野兽",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "monster@name@1006018_01": {
+   "name": "粉尘虫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "monster@name@1006019_01": {
+   "name": "水球",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "monster@name@1006020_01": {
+   "name": "刀刃识别者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "monster@name@1006026_01": {
+   "name": "灯笼蟾蜍",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "monster@name@1007004_01": {
+   "name": "划伤怪",
+   "source": "https://wiki.biligame.com/czn/?oldid=37683"
+  },
+  "monster@name@1007008_01": {
+   "name": "迪贝伦",
+   "source": "https://wiki.biligame.com/czn/?oldid=37709"
+  },
+  "monster@name@2300001_01": {
+   "name": "被抓的俘虏",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2300002_01": {
+   "name": "初阶使徒",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2300003_01": {
+   "name": "中阶使徒",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2300004_01": {
+   "name": "高阶使徒",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2300006_01": {
+   "name": "异象监察官",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2300007_01": {
+   "name": "异象监察官",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2302001_01": {
+   "name": "蕾皮多拉",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2302004_01": {
+   "name": "普鲁伊德",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2302005_01": {
+   "name": "脑虫",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2302007_01": {
+   "name": "散布者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2302101_02": {
+   "name": "莫修斯博士",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2302104_01": {
+   "name": "赛尔卡克",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2302106_01": {
+   "name": "暗星帮盾兵",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2302106_05": {
+   "name": "被污染的暗星帮盾兵",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2302107_01": {
+   "name": "暗星帮突击兵",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2302107_04": {
+   "name": "被污染的暗星帮突击兵",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2302108_01": {
+   "name": "入侵者之卵",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2905001_01": {
+   "name": "露滴",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@2905001_04": {
+   "name": "露滴",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@3000183_01": {
+   "name": "金色鬃毛",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@3000190_01": {
+   "name": "特殊资产回收专家",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "monster@name@3000247_01": {
+   "name": "怒神",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@3000248_01": {
+   "name": "狂暴食客",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@3000250_50": {
+   "name": "莫斯机器人",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@3000252_01": {
+   "name": "贪食贝壳",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@3000256_01": {
+   "name": "被吞噬者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@3000280_50": {
+   "name": "启示使者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@3000286_50": {
+   "name": "巨孢蘑菇",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@3000287_50": {
+   "name": "巨型贪食贝壳",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@3000316_50": {
+   "name": "森林看守",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@3000318_50": {
+   "name": "暗星帮研究员",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@3000320_01": {
+   "name": "残忍骨头",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@3000340_01": {
+   "name": "执念之魔",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@3000353_01": {
+   "name": "冷酷的契父",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@3000354_01": {
+   "name": "失落吞噬者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@3000384_01": {
+   "name": "机械人偶士兵",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "monster@name@3000385_01": {
+   "name": "维因罗德",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@3000417_01": {
+   "name": "被禁锢的仆从",
+   "source": "https://wiki.biligame.com/czn/?oldid=37682"
+  },
+  "monster@name@3000421_01": {
+   "name": "藤蔓恶灵蛇妖",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@3000422_01": {
+   "name": "花朵精灵葛雷姆林",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@3000423_01": {
+   "name": "苍炎弹",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@3000424_01": {
+   "name": "苍炎精灵火山",
+   "source": "https://wiki.biligame.com/czn/?oldid=37681"
+  },
+  "monster@name@3000438_01": {
+   "name": "埋怨定罪者",
+   "source": "https://wiki.biligame.com/czn/?oldid=37691"
+  },
+  "monster@name@3000443_01": {
+   "name": "未答之物",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@3000457_50": {
+   "name": "策展人朱利安",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "monster@name@3000461_01": {
+   "name": "幻象赞歌赫克斯",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@3000462_01": {
+   "name": "幻象赞歌驼背兽",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@3000463_01": {
+   "name": "幻象赞歌食腐苦力",
+   "source": "https://wiki.biligame.com/czn/?oldid=37689"
+  },
+  "monster@name@3000464_50": {
+   "name": "摊贩",
+   "source": "https://wiki.biligame.com/czn/?oldid=37686"
+  },
+  "tooltip@title@cs_temporary_pub_1250": {
+   "name": "模式：警戒",
+   "source": "https://wiki.biligame.com/czn/?oldid=37688"
+  }
+ }
+}

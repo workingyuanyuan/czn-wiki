@@ -179,6 +179,8 @@ def page(title, desc, caveat, srcs, aliases, body, lang):
     aliases = [a for a in dict.fromkeys(aliases) if a and a != title]
     if aliases:
         out += ["aliases:"] + [f"  - {B.yaml_str(a)}" for a in aliases]
+    else:
+        out.append("aliases: []")
     out += ["sources:"]
     for s in srcs:
         out += [f"  - title: {B.yaml_str(s['title'])}", f"    url: {s['url']}"]

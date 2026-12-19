@@ -56,7 +56,7 @@ const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const LIMIT = 5000;
 // The top-level sidebar groups, in order, by the id of their first page (astro.config.mjs).
 const hasPage = (id) => ['.md', '/index.md'].some((ext) => existsSync(new URL(`../src/content/docs/${id}${ext}`, import.meta.url)));
-const SECTIONS = ['combatants', 'partners', 'systems', 'updates', 'community'].filter(hasPage);
+const SECTIONS = ['combatants', 'partners', 'enemies', 'systems', 'updates', 'community'].filter(hasPage);
 
 const read = (path) => readFileSync(join(DIST, path), 'utf8');
 const normalize = (text) => text.replace(/\s+/g, ' ').trim();
@@ -463,7 +463,7 @@ async function main() {
 			const loc = localeOf(id);
 			const bare = loc.dir && id.startsWith(loc.dir + '/') ? id.slice(loc.dir.length + 1) : id;
 			const home = byId.get(loc.dir || 'index')?.data;
-			if (home && /^(combatants|partners)\/./.test(bare)) {
+			if (home && /^(combatants|partners|enemies)\/./.test(bare)) {
 				const names = [home.title, ...(home.aliases ?? [])].map((n) => String(n).replace(/\s*(wiki|위키)$/i, '')).filter((n) => n.length >= 3);
 				const hit = names.find((n) => String(data.description).includes(n));
 				if (hit) failHere(id, `the answer line repeats the game's name (${hit}); the page is about one thing of the game`);

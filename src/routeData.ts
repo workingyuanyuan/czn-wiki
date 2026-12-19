@@ -1,9 +1,14 @@
 import { defineRouteMiddleware } from '@astrojs/starlight/route-data';
 import { getCollection } from 'astro:content';
-import { SITE, BASE, LOCALES, pageId, localeOf, idInLocale, htmlPath, mdPath, isoDate } from './lib/site.mjs';
+import { SITE, BASE, LOCALES, bareId, pageId, localeOf, idInLocale, htmlPath, mdPath, isoDate } from './lib/site.mjs';
+import enemies from './enemies.json';
 
 /** Ids of every page that exists, in every language (`index`, `zh-tw`, `ja/agents/ellen`). */
 const existing = new Set((await getCollection('docs', (doc) => !doc.data.draft)).map((doc) => doc.id));
+
+// Outside Enemies, keep its area indexes but omit the long roster so the answer
+// stays within 5,000 characters even when a fetch includes the whole sidebar.
+const enemyDetails = new Set(enemies.enemies.map((slug) => `enemies/${slug}`));
 
 /** Page id behind a site path such as `/czn-wiki/ja/combatants/` (with or without BASE). */
 function idFromPath(path: string): string {
@@ -18,14 +23,16 @@ type SidebarEntry = { type: 'link'; href: string } | { type: 'group'; entries: S
  * Drops links to pages a language does not have, and groups left empty. Starlight would
  * otherwise list its English fallback for a page that Japanese or Korean lack.
  */
-function pruneSidebar(entries: SidebarEntry[]): SidebarEntry[] {
+function pruneSidebar(entries: SidebarEntry[], showEnemies: boolean): SidebarEntry[] {
 	return entries.flatMap((entry) => {
 		if (entry.type === 'group') {
-			const kept = pruneSidebar(entry.entries);
+			const kept = pruneSidebar(entry.entries, showEnemies);
 			return kept.length ? [{ ...entry, entries: kept }] : [];
 		}
 		if (/^[a-z]+:/i.test(entry.href)) return [entry];
-		return existing.has(idFromPath(entry.href)) ? [entry] : [];
+		const id = idFromPath(entry.href);
+		if (!showEnemies && enemyDetails.has(bareId(id))) return [];
+		return existing.has(id) ? [entry] : [];
 	});
 }
 
@@ -35,7 +42,8 @@ function pruneSidebar(entries: SidebarEntry[]): SidebarEntry[] {
  */
 export const onRequest = defineRouteMiddleware((context) => {
 	const route = context.locals.starlightRoute;
-	route.sidebar = pruneSidebar(route.sidebar as SidebarEntry[]) as typeof route.sidebar;
+	const showEnemies = bareId(route.entry.id).split('/')[0] === 'enemies';
+	route.sidebar = pruneSidebar(route.sidebar as SidebarEntry[], showEnemies) as typeof route.sidebar;
 
 	const { data } = route.entry;
 	const id = pageId(route.entry.id);

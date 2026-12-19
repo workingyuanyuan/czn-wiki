@@ -41,6 +41,20 @@ sources:
 | [戰鬥員](/zh-tw/combatants/) | 40 名戰鬥員，2025-10-22 至 2026-11-11 推出 |
 | [夥伴](/zh-tw/partners/) | 42 名夥伴 |
 
+## 敵人
+
+- [敵人](/zh-tw/enemies/)
+- [藍壺](/zh-tw/enemies/the-blue-pot/)
+- [雙星之影](/zh-tw/enemies/twin-stars-shadow/)
+- [霧之城市](/zh-tw/enemies/city-of-mist/)
+- [審判之沼](/zh-tw/enemies/swamp-of-judgment/)
+- [降臨的混沌](/zh-tw/enemies/the-foretold-ruin/)
+- [第0研究所](/zh-tw/enemies/laboratory-0/)
+- [燃燒的生命](/zh-tw/enemies/burning-life/)
+- [虛像劇場](/zh-tw/enemies/theater-of-illusions/)
+- [萬花筒孵化場](/zh-tw/enemies/the-kaleidoscope-hatchery/)
+- [天上防護牆](/zh-tw/enemies/celestial-bulwark/)
+
 ## 系統
 
 - [系統](/zh-tw/systems/)

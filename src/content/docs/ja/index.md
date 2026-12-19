@@ -41,6 +41,20 @@ sources:
 | [戦闘員](/ja/combatants/) | 戦闘員 40 人（2025-10-22〜2026-11-11 実装） |
 | [パートナー](/ja/partners/) | パートナー 42 人 |
 
+## 敵
+
+- [敵](/ja/enemies/)
+- [青い壺](/ja/enemies/the-blue-pot/)
+- [連星の影](/ja/enemies/twin-stars-shadow/)
+- [霧の都市](/ja/enemies/city-of-mist/)
+- [裁きの沼](/ja/enemies/swamp-of-judgment/)
+- [到来した混沌](/ja/enemies/the-foretold-ruin/)
+- [第0研究所](/ja/enemies/laboratory-0/)
+- [燃ゆる生命](/ja/enemies/burning-life/)
+- [虚像の劇場](/ja/enemies/theater-of-illusions/)
+- [万華鏡の孵化場](/ja/enemies/the-kaleidoscope-hatchery/)
+- [天上の防壁](/ja/enemies/celestial-bulwark/)
+
 ## システム
 
 - [システム](/ja/systems/)

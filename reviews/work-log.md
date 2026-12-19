@@ -2,6 +2,13 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-19 — Chaos enemies
+
+- Codex wrote the enemy generator, integrated the section, and generated 174 enemy profiles, ten area lists and the index in each of five languages. An independent Sol reader checked the area releases against five STOVE notices and compared all 925 pages with build 166 by script (2,060 area rows, 3,330 phase/action pairs and 145 monster card/cost pairs across the languages). The check separates the two variants of each shared name.
+- A second Sol reader matched BWIKI names. Codex independently checked all 701 names against the 46 cited revisions and rechecked the five languages including the final Simplified Chinese area names. No new story text, descriptions of moves, weakness attributes or encounter probabilities were used.
+- A third Sol reader reviewed the code. Codex and the three readers reviewed 693 prose units including existing sentences whose masked names changed. Six flags concerned two community claims. Removed the clauses about what the Rei and Tressa guides skipped, keeping the advice and its attribution in all five languages. All 11 revised units passed the second read.
+- Checked the local build in Chromium and Firefox, including 390, 1,152, 1,920 and 2,560 px in each language. Adjusted header spacing to keep the language control and unofficial label visible. Outside the enemy section the sidebar links its areas, keeping the answers to the English Blazebell and Rossweisse guides within 5,000 characters.
+
 ## 2026-12-12: the daily watch for this site
 
 - Written by a cloud session (Claude Opus 5.5): `upstream/unattended.json`, so that the daily watch (`../WATCH.md`) runs the upstream stage here. `upstream/manifest.json` now maps each post id to its board (`update`, `rescue`), the form `site-watch-classify.mjs` reads: with the two string lists, its check for posts recorded during a run read every notice as one id and would have stopped each run. The rescue note is now `note: rescue: <id>`, so the classifier reads its id.
