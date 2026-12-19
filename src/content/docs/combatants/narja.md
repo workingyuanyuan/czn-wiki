@@ -36,6 +36,8 @@ sources:
 | Faction | Peltion (Company 110) |
 | Global release | 2026-01-14 (rate-up, then the standard pool) |
 
+- [Trauma Code · Narja](/trauma-code/narja/)
+
 ## Basic Card
 
 ### NA: Attack Response

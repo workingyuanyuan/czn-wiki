@@ -39,6 +39,7 @@ sources:
 | Kind | Global service |
 | --- | --- |
 | [Combatants](/combatants/) | 40 combatants, released 2025-10-22 to 2026-11-11 |
+| [Trauma Code](/trauma-code/) | [Renoa](/trauma-code/renoa/) · [Haru](/trauma-code/haru/) · [Luke](/trauma-code/luke/) · [Narja](/trauma-code/narja/) · [Fei](/trauma-code/fei/) · [Rossweisse](/trauma-code/rossweisse/) |
 | [Partners](/partners/) | 42 partners |
 
 ## Systems

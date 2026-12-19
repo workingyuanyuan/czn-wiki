@@ -2,6 +2,12 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-20: Trauma Code
+
+- Codex generated one index and six campaign pages in each of five languages. Added links from home and combatant profiles and checked phone and desktop layouts locally in Chromium and Firefox. The narrow header uses the same spacing as the enemy and story changes.
+- Independent readers checked the English STOVE update notices, BWIKI name coverage and the build 166 tables. Compared 500 localized episode, ending and battle rows, all 87 battle objectives and 240 localized item rows. Verified each combatant link and all five home pages. Luke's token choice and Narja's two reversed map hints are qualified in the page notes. Synchronization requires collecting all battle mission rewards.
+- Codex read 221 prose units, with zero remaining after the last build. The unreleased-name scan also matches a shopkeeper in the shop name, so the purchase location uses the city and a link to the notice. `pnpm verify` passed on 690 pages. `pnpm upstream` reported the existing rescue note and held update 14659038.
+
 ## 2026-12-12: the daily watch for this site
 
 - Written by a cloud session (Claude Opus 5.5): `upstream/unattended.json`, so that the daily watch (`../WATCH.md`) runs the upstream stage here. `upstream/manifest.json` now maps each post id to its board (`update`, `rescue`), the form `site-watch-classify.mjs` reads: with the two string lists, its check for posts recorded during a run read every notice as one id and would have stopped each run. The rescue note is now `note: rescue: <id>`, so the classifier reads its id.

@@ -37,6 +37,8 @@ sources:
 | Faction | Terrascion (Special Investigations Department) |
 | Global release | 2025-10-22 (at launch) |
 
+- [Trauma Code · Renoa](/trauma-code/renoa/)
+
 ## Basic Card
 
 ### Annihilation Shot

@@ -36,6 +36,8 @@ sources:
 | 所属 | 希安联邦 (乐园号) |
 | 国际服推出 | 2025-10-22 (上线时登场) |
 
+- [Trauma Code · 小春](/zh-cn/trauma-code/haru/)
+
 ## 基本卡牌
 
 ### 锚

@@ -30,6 +30,8 @@ sources:
 | Faction | Wanderer |
 | Global release | 2026-07-08 (rate-up, then the standard pool) |
 
+- [Trauma Code · Fei](/trauma-code/fei/)
+
 ## Basic Card
 
 ### Azure Flame

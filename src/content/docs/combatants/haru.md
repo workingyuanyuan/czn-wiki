@@ -36,6 +36,8 @@ sources:
 | Faction | Terrascion (Planet-Born) |
 | Global release | 2025-10-22 (at launch) |
 
+- [Trauma Code · Haru](/trauma-code/haru/)
+
 ## Basic Card
 
 ### Anchor

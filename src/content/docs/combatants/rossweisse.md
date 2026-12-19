@@ -34,6 +34,8 @@ sources:
 | Faction | Wanderer |
 | Global release | 2026-10-21 (seasonal combatant, outside the standard pool) |
 
+- [Trauma Code · Rossweisse](/trauma-code/rossweisse/)
+
 ## Basic Card
 
 ### Sword Slash

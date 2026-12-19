@@ -31,6 +31,8 @@ sources:
 | 稀有度 | 5 星 |
 | 国际服推出 | 2026-10-21 (赛季战斗员，不进入常驻卡池) |
 
+- [Trauma Code · Rossweisse](/zh-cn/trauma-code/rossweisse/)
+
 ## 基本卡牌
 
 ### Sword Slash

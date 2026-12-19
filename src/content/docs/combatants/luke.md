@@ -37,6 +37,8 @@ sources:
 | Faction | Ironrain (Wolf Platoon) |
 | Global release | 2025-10-22 (at launch) |
 
+- [Trauma Code · Luke](/trauma-code/luke/)
+
 ## Basic Card
 
 ### Single Shot

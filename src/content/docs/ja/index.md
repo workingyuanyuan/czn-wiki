@@ -39,6 +39,7 @@ sources:
 | 種類 | グローバル版 |
 | --- | --- |
 | [戦闘員](/ja/combatants/) | 戦闘員 40 人（2025-10-22〜2026-11-11 実装） |
+| [トラウマコード](/ja/trauma-code/) | [レノア](/ja/trauma-code/renoa/) · [ハル](/ja/trauma-code/haru/) · [ルーク](/ja/trauma-code/luke/) · [ナージャ](/ja/trauma-code/narja/) · [フェイ](/ja/trauma-code/fei/) · [ロスヴァイセ](/ja/trauma-code/rossweisse/) |
 | [パートナー](/ja/partners/) | パートナー 42 人 |
 
 ## システム

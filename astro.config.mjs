@@ -18,6 +18,7 @@ const json = (file, fallback) => {
 };
 // Written by pipeline/build_pages.py: combatant slugs in release order.
 const lists = json('./src/sidebar.json', { combatants: [] });
+const trauma = json('./src/trauma-code.json', []);
 // Written by pipeline/build_community.py: the combatants with a community guide page, in records/released.json order.
 const guides = json('./src/community-guides.json', []);
 // Written by pipeline/build_systems.py and build_updates.py: the pages of each section in order.
@@ -56,7 +57,8 @@ export default defineConfig({
 				...group(
 					'Combatants',
 					{ 'zh-TW': '戰鬥員', 'zh-CN': '战斗员', ja: '戦闘員', ko: '전투원' },
-					['combatants', ...lists.combatants.map((s) => `combatants/${s}`)],
+					['combatants', 'trauma-code', ...lists.combatants.map((s) => `combatants/${s}`),
+						...trauma.map((s) => `trauma-code/${s}`)],
 				),
 				...group(
 					'Partners',

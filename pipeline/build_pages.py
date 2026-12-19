@@ -282,6 +282,11 @@ def page(cid, lang):
         body += [f"| {L['released'][lang]} | {rel['date']} ({kind}) |"]
     body += [""]
 
+    trauma = DOCS / folder / "trauma-code" / (rel["slug"] + ".md")
+    if trauma.exists():
+        prefix = f"/{folder}" if folder else ""
+        body += [f"- [{page_title(trauma)}]({prefix}/trauma-code/{rel['slug']}/)", ""]
+
     if True:
         tx = T.text(tl) if tl else None
         label = (lambda k: tx.get(GAME_LABEL[k])) if tl else (lambda k: ZHCN_LABEL[k])
@@ -404,10 +409,20 @@ def home(lang):
     fm += ["sources:", f"  - title: {yaml_str(LAUNCH['title'])}", f"    url: {LAUNCH['url']}",
            f"  - title: {yaml_str(CN_LAUNCH['title'])}", f"    url: {CN_LAUNCH['url']}",
            "  - title: \"Official site\"", "    url: https://chaoszeronightmare.onstove.com/", "---", ""]
+    trauma = DOCS / folder / "trauma-code" / "index.md"
+    trauma_rows = []
+    if trauma.exists():
+        order = json.loads((ROOT / "src/trauma-code.json").read_text())
+        links = []
+        for slug in order:
+            name = page_title(DOCS / folder / "combatants" / (slug + ".md"))
+            links.append(f"[{name}]({prefix}/trauma-code/{slug}/)")
+        trauma_rows.append(f"| [{page_title(trauma)}]({prefix}/trauma-code/) | {' · '.join(links)} |")
     body = [f"![{h['kv']}](/art/key-visual.webp)", "", f"## {h['svc']}", "", f"| {h['service']} | {h['operator']} | {h['launch']} |", "| --- | --- | --- |",
             f"| {h['global']} | Smilegate | 2025-10-22 |", f"| {h['mainland']} | Tencent | 2026-05-28 |", "",
             f"## {SEC['title'][lang]}", "", f"| {SEC['section'][lang]} | {SEC['count'][lang]} |", "| --- | --- |",
             f"| [{h['combatants']}]({prefix}/combatants/) | {SEC['n_comb'][lang].format(n=len(RELEASED), a=min(r['date'] for r in RELEASED.values()), b=max(r['date'] for r in RELEASED.values()))} |",
+            *trauma_rows,
             f"| [{PL['idx_title'][lang]}]({prefix}/partners/) | {SEC['n_part'][lang].format(n=len(PARTNERS))} |", ""]
     # The systems and update history sections, once build_systems.py and build_updates.py have written them.
     base = DOCS / folder if folder else DOCS

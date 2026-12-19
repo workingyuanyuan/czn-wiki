@@ -17,6 +17,23 @@ Steps, in order:
 - `records/sets.json`: the general Memory Fragment sets on the global service, each with its evidence (an update notice, Prydwen, BWIKI); `build_systems.py` lists no other set.
 - `records/names-zh-cn.json`: mainland Simplified Chinese names that BWIKI's pages lack, each with its source.
 
+## Trauma Code
+
+After the base, BWIKI and text tables above, fetch the following named files from the pinned build (Bash brace expansion).
+
+```bash
+python3 -I pipeline/cdn.py "$(node -p 'require("./records/pins.json").build')" get \
+  db/trauma_code@trauma_code.db db/unlock@unlock.db \
+  db/story_map@unlock_condition_state.db 'db/story_map(story)@story_map_node.db' \
+  db/'story_map(trauma)'@{story_map_chapter,story_map_node,story_map_ui_line}.db \
+  db/unlock_condition_state@unlock_condition_state.db \
+  db/'encounter(trauma)'@{encounter_option,encounter_option_eff}.db \
+  db/story_map_condition@story_map_condition.db db/story_map_reward@story_map_reward.db
+python3 -I pipeline/build_trauma.py
+```
+
+The generator checks each name against the combatant page, writes `trauma-code/` in each language and orders the chapters in `src/trauma-code.json`. Run `build_pages.py` again for links from the combatant profiles and home pages. On a build change, check the Luke and Narja hints again, including whether the repeat-choice messages still agree with the choice effects. Keep the access and branch conditions in sync with the update notices.
+
 ## Simplified Chinese text
 
 BWIKI keys its pages by the client's ids, so a mainland card text belongs to the global card of the same id. `pipeline/wikitext.py` turns its markup into lines and refuses markup it does not know. `build_pages.py` shows a mainland card or passive text only where its percentages (and a card's cost) equal the global text's; the mainland service runs other values for some cards.
