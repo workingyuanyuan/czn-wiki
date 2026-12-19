@@ -59,6 +59,10 @@ sources:
 - [第 4 季：破碎之光與利爪](/zh-tw/updates/season-4/)
 - [第 5 季：雪上凝結的約定](/zh-tw/updates/season-5/)
 
+## 劇情章節
+
+- [劇情章節](/zh-tw/story/)
+
 ## 社群攻略
 
 - [社群攻略](/zh-tw/community/)

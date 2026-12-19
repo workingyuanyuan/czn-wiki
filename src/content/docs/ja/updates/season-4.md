@@ -37,9 +37,9 @@ sources:
 
 | 章 | 開始 |
 | --- | --- |
-| 守れなかった拳銃 | 2026-07-29 |
-| 顧みない黒豹 | 2026-08-19 |
-| 奪うばかりの大鎌 | 2026-09-09 |
+| [守れなかった拳銃](/ja/story/the-pistol-that-failed-to-protect/) | 2026-07-29 |
+| [顧みない黒豹](/ja/story/the-black-panther-left-uncared-for/) | 2026-08-19 |
+| [奪うばかりの大鎌](/ja/story/the-scythe-that-only-takes/) | 2026-09-09 |
 
 ## アップデート
 

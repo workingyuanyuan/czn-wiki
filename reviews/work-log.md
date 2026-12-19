@@ -2,6 +2,12 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-20: story chapters
+
+- Codex generated the story index and 21 chapters per language from build 166 and the existing update records. Independent readers checked the July revision against STOVE, searched BWIKI for title mappings, and compared the five languages with the cached tables. No story dialogue or synopsis was published.
+- The independent comparison covered 105 chapter titles, dates and index entries, 1,385 episode rows, 115 prerequisites, 65 Chaos mission entries and 80 links from season pages. It found Korean particle errors and 12 extra speaker matches in three replay variants. The generator now uses the Korean topic helper and both scene groups. A second raw-table comparison checked the final 277 named episodes and 596 speaker links in each language. Build 166 leaves the Season 5 Chapter 3 episode names unresolved.
+- Codex read 189 prose units across four passes. Local Chromium and Firefox layout checks covered five languages at phone and desktop widths. `pnpm verify` passed for 765 pages and `pnpm upstream` reported the existing rescue note and held update 14659038.
+
 ## 2026-12-12: the daily watch for this site
 
 - Written by a cloud session (Claude Opus 5.5): `upstream/unattended.json`, so that the daily watch (`../WATCH.md`) runs the upstream stage here. `upstream/manifest.json` now maps each post id to its board (`update`, `rescue`), the form `site-watch-classify.mjs` reads: with the two string lists, its check for posts recorded during a run read every notice as one id and would have stopped each run. The rescue note is now `note: rescue: <id>`, so the classifier reads its id.

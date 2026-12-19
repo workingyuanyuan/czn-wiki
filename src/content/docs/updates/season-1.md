@@ -39,9 +39,9 @@ sources:
 
 | Chapter | Opened |
 | --- | --- |
-| Unwelcome Visitor from Afar | 2025-11-12 |
-| Seals and Forbidden | 2025-12-03 |
-| Catalyst of Evolution | 2025-12-24 |
+| [Unwelcome Visitor from Afar](/story/unwelcome-visitor-from-afar/) | 2025-11-12 |
+| [Seals and Forbidden](/story/seals-and-forbidden/) | 2025-12-03 |
+| [Catalyst of Evolution](/story/catalyst-of-evolution/) | 2025-12-24 |
 
 ## Updates
 

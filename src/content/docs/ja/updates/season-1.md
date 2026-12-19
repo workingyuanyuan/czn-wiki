@@ -39,9 +39,9 @@ sources:
 
 | 章 | 開始 |
 | --- | --- |
-| 異邦から来た招かれざる客 | 2025-11-12 |
-| 封印と禁忌 | 2025-12-03 |
-| 進化の触媒 | 2025-12-24 |
+| [異邦から来た招かれざる客](/ja/story/unwelcome-visitor-from-afar/) | 2025-11-12 |
+| [封印と禁忌](/ja/story/seals-and-forbidden/) | 2025-12-03 |
+| [進化の触媒](/ja/story/catalyst-of-evolution/) | 2025-12-24 |
 
 ## アップデート
 

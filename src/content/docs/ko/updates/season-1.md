@@ -39,9 +39,9 @@ sources:
 
 | 챕터 | 시작 |
 | --- | --- |
-| 외지에서 온 불청객 | 2025-11-12 |
-| 봉인과 금기 | 2025-12-03 |
-| 진화의 촉매 | 2025-12-24 |
+| [외지에서 온 불청객](/ko/story/unwelcome-visitor-from-afar/) | 2025-11-12 |
+| [봉인과 금기](/ko/story/seals-and-forbidden/) | 2025-12-03 |
+| [진화의 촉매](/ko/story/catalyst-of-evolution/) | 2025-12-24 |
 
 ## 업데이트
 

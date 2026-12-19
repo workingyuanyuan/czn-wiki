@@ -38,10 +38,10 @@ sources:
 
 | 章节 | 开始 |
 | --- | --- |
-| Escape from Judgment | 2026-09-30 |
-| Resolution Beyond Fate | 2026-10-21 |
-| Flames Rising Over a Snowfield | 2026-11-11 |
-| A Winter's Day Beyond Longing | 2026-12-02 |
+| [Escape from Judgment](/zh-cn/story/escape-from-judgment/) | 2026-09-30 |
+| [Resolution Beyond Fate](/zh-cn/story/resolution-beyond-fate/) | 2026-10-21 |
+| [Flames Rising Over a Snowfield](/zh-cn/story/flames-rising-over-a-snowfield/) | 2026-11-11 |
+| [A Winter's Day Beyond Longing](/zh-cn/story/a-winters-day-beyond-longing/) | 2026-12-02 |
 
 ## 更新
 

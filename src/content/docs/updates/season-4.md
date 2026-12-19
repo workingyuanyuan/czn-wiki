@@ -37,9 +37,9 @@ sources:
 
 | Chapter | Opened |
 | --- | --- |
-| The Pistol That Failed to Protect | 2026-07-29 |
-| The Black Panther Left Uncared For | 2026-08-19 |
-| The Scythe That Only Takes | 2026-09-09 |
+| [The Pistol That Failed to Protect](/story/the-pistol-that-failed-to-protect/) | 2026-07-29 |
+| [The Black Panther Left Uncared For](/story/the-black-panther-left-uncared-for/) | 2026-08-19 |
+| [The Scythe That Only Takes](/story/the-scythe-that-only-takes/) | 2026-09-09 |
 
 ## Updates
 

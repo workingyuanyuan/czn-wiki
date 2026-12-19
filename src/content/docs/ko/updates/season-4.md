@@ -37,9 +37,9 @@ sources:
 
 | 챕터 | 시작 |
 | --- | --- |
-| 지키지 못한 권총 | 2026-07-29 |
-| 돌보지 않는 흑표 | 2026-08-19 |
-| 앗아갈 뿐인 대낫 | 2026-09-09 |
+| [지키지 못한 권총](/ko/story/the-pistol-that-failed-to-protect/) | 2026-07-29 |
+| [돌보지 않는 흑표](/ko/story/the-black-panther-left-uncared-for/) | 2026-08-19 |
+| [앗아갈 뿐인 대낫](/ko/story/the-scythe-that-only-takes/) | 2026-09-09 |
 
 ## 업데이트
 

@@ -59,6 +59,10 @@ sources:
 - [Season 4: Shattered Light and Claw](/updates/season-4/)
 - [Season 5: A Promise Upon the Snow](/updates/season-5/)
 
+## Story chapters
+
+- [Story chapters](/story/)
+
 ## Community guides
 
 - [Community guides](/community/)

@@ -39,9 +39,9 @@ sources:
 
 | 章節 | 開始 |
 | --- | --- |
-| 競技場的戰士們 | 2026-02-04 |
-| 沙漠王國遺跡 | 2026-02-25 |
-| 心意與約定 | 2026-03-18 |
+| [競技場的戰士們](/zh-tw/story/warriors-of-the-arena/) | 2026-02-04 |
+| [沙漠王國遺跡](/zh-tw/story/desert-kingdom-ruins/) | 2026-02-25 |
+| [心意與約定](/zh-tw/story/heart-promise/) | 2026-03-18 |
 
 ## 更新
 

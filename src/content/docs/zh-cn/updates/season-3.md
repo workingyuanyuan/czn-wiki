@@ -39,9 +39,9 @@ sources:
 
 | 章节 | 开始 |
 | --- | --- |
-| Act of Atonement | 2026-04-29 |
-| A Girl's Nightmare | 2026-05-27 |
-| Starry Night | 2026-06-17 |
+| [Act of Atonement](/zh-cn/story/act-of-atonement/) | 2026-04-29 |
+| [A Girl's Nightmare](/zh-cn/story/a-girls-nightmare/) | 2026-05-27 |
+| [Starry Night](/zh-cn/story/starry-night/) | 2026-06-17 |
 
 ## 更新
 

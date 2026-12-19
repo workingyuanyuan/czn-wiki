@@ -23,6 +23,7 @@ const guides = json('./src/community-guides.json', []);
 // Written by pipeline/build_systems.py and build_updates.py: the pages of each section in order.
 const systems = json('./src/systems.json', []);
 const updates = json('./src/updates.json', []);
+const story = json('./src/story.json', []);
 /** Sidebar items for the slugs whose page exists; a group without pages is left out. */
 const items = (slugs) => slugs.filter(has).map((slug) => ({ slug }));
 const group = (label, translations, slugs, collapsed = false) => {
@@ -74,6 +75,12 @@ export default defineConfig({
 					'Update history',
 					{ 'zh-TW': '更新紀錄', 'zh-CN': '更新记录', ja: 'アップデート履歴', ko: '업데이트 기록' },
 					['updates', ...updates.map((s) => `updates/${s}`)],
+					true,
+				),
+				...group(
+					'Story',
+					{ 'zh-TW': '劇情', 'zh-CN': '剧情', ja: 'ストーリー', ko: '스토리' },
+					['story', ...story.map((s) => `story/${s}`)],
 					true,
 				),
 				...group(

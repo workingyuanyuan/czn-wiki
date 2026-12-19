@@ -38,10 +38,10 @@ sources:
 
 | Chapter | Opened |
 | --- | --- |
-| Escape from Judgment | 2026-09-30 |
-| Resolution Beyond Fate | 2026-10-21 |
-| Flames Rising Over a Snowfield | 2026-11-11 |
-| A Winter's Day Beyond Longing | 2026-12-02 |
+| [Escape from Judgment](/story/escape-from-judgment/) | 2026-09-30 |
+| [Resolution Beyond Fate](/story/resolution-beyond-fate/) | 2026-10-21 |
+| [Flames Rising Over a Snowfield](/story/flames-rising-over-a-snowfield/) | 2026-11-11 |
+| [A Winter's Day Beyond Longing](/story/a-winters-day-beyond-longing/) | 2026-12-02 |
 
 ## Updates
 

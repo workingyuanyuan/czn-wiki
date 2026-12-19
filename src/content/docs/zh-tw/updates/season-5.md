@@ -38,10 +38,10 @@ sources:
 
 | 章節 | 開始 |
 | --- | --- |
-| 背棄審判的逃亡 | 2026-09-30 |
-| 超越命運的決心 | 2026-10-21 |
-| 雪地上燃起的火焰 | 2026-11-11 |
-| 思念彼端的冬日 | 2026-12-02 |
+| [背棄審判的逃亡](/zh-tw/story/escape-from-judgment/) | 2026-09-30 |
+| [超越命運的決心](/zh-tw/story/resolution-beyond-fate/) | 2026-10-21 |
+| [雪地上燃起的火焰](/zh-tw/story/flames-rising-over-a-snowfield/) | 2026-11-11 |
+| [思念彼端的冬日](/zh-tw/story/a-winters-day-beyond-longing/) | 2026-12-02 |
 
 ## 更新
 

@@ -17,6 +17,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_pages as B
 import tables as T
+from pagetext import cell, slug
 
 ROOT = B.ROOT
 DOCS = B.DOCS
@@ -184,7 +185,11 @@ def season_page(s, lang):
     chapters = [(u["date"], c) for u in ups for c in u["chapters"]]
     if chapters:
         body += [f"## {L['story'][lang]}", "", f"| {L['chapter'][lang]} | {L['opened'][lang]} |", "| --- | --- |"]
-        body += [f"| {chapter_name(c, lang) or chapter_name(c, 'en')} | {d} |" for d, c in chapters] + [""]
+        for date, cid in chapters:
+            english = chapter_name(cid, "en")
+            label = cell(chapter_name(cid, lang) or english)
+            body.append(f"| [{label}]({p}/story/{slug(english)}/) | {date} |")
+        body.append("")
     cols = [("combatants", lambda u: [f"[{cname(cid, lang)}]({p}/combatants/{r['slug']}/)" for cid, r in combatants_of(u)] + [x["en"] for x in u.get("unlinked", []) if x["kind"] == "combatant"]),
             ("partners", lambda u: [f"[{pname(pid, lang)}]({p}/partners/{r['slug']}/)" for pid, r in partners_of(u)] + [x["en"] for x in u.get("unlinked", []) if x["kind"] == "partner"]),
             ("sets", lambda u: [set_name(x, lang) or set_name(x, "en") for x in u["sets"]]),

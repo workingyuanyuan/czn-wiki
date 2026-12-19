@@ -39,9 +39,9 @@ sources:
 
 | Chapter | Opened |
 | --- | --- |
-| Warriors of the Arena | 2026-02-04 |
-| Desert Kingdom Ruins | 2026-02-25 |
-| Heart, Promise | 2026-03-18 |
+| [Warriors of the Arena](/story/warriors-of-the-arena/) | 2026-02-04 |
+| [Desert Kingdom Ruins](/story/desert-kingdom-ruins/) | 2026-02-25 |
+| [Heart, Promise](/story/heart-promise/) | 2026-03-18 |
 
 ## Updates
 

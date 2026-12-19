@@ -59,6 +59,10 @@ sources:
 - [第 4 季：Shattered Light and Claw](/zh-cn/updates/season-4/)
 - [第 5 季：A Promise Upon the Snow](/zh-cn/updates/season-5/)
 
+## 剧情章节
+
+- [剧情章节](/zh-cn/story/)
+
 ## 社群攻略
 
 - [社群攻略](/zh-cn/community/)
