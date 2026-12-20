@@ -27,4 +27,4 @@ sources:
 | [所屬勢力](/zh-tw/systems/roster-factions/) | 7 個勢力 |
 | [屬性](/zh-tw/systems/roster-attributes/) | 5 種屬性 |
 | [夥伴培養](/zh-tw/systems/roster-partners/) | 42 名夥伴 |
-| [生日](/zh-tw/systems/roster-birthdays/) | 82 名角色 |
+| [生日](/zh-tw/systems/roster-birthdays/) | 80 名角色 |

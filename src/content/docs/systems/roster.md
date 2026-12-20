@@ -27,4 +27,4 @@ sources:
 | [Factions](/systems/roster-factions/) | 7 factions |
 | [Attributes](/systems/roster-attributes/) | 5 attributes |
 | [Partner growth](/systems/roster-partners/) | 42 partners |
-| [Birthdays](/systems/roster-birthdays/) | 82 characters |
+| [Birthdays](/systems/roster-birthdays/) | 80 characters |

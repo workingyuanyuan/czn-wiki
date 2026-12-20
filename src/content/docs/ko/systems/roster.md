@@ -27,4 +27,4 @@ sources:
 | [소속 세력](/ko/systems/roster-factions/) | 7개 세력 |
 | [속성](/ko/systems/roster-attributes/) | 5종 |
 | [파트너 육성](/ko/systems/roster-partners/) | 42명 |
-| [생일](/ko/systems/roster-birthdays/) | 82명 |
+| [생일](/ko/systems/roster-birthdays/) | 80명 |

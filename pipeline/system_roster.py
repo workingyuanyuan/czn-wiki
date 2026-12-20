@@ -588,7 +588,7 @@ def partners_page(lang):
 
 # ---- Birthdays ----
 
-def birthdays_page(lang):
+def birthday_rows(lang):
     tl = tl_of(lang)
     rows = []
     for kind, ids, info_of, link in (("combatant", released(), lambda c: B.CINFO.get(B.combatants[c].get("link_combatant_info_id")), comb_link),
@@ -603,7 +603,12 @@ def birthdays_page(lang):
                 continue
             race = T.text(tl).get(info.get("race_type", "").lower()) if tl else None
             rows.append(((B.MONTHS.index(m), int(d.group(1))), [B.birthday(info, lang), link(i, lang), lab(kind, lang)] + ([race or ""] if tl else [])))
-    rows.sort(key=lambda x: x[0])
+    return sorted(rows, key=lambda x: x[0])
+
+
+def birthdays_page(lang):
+    tl = tl_of(lang)
+    rows = birthday_rows(lang)
     heads = [lab("birthday", lang), lab("name", lang), lab("kind", lang)] + ([lab("race", lang)] if tl else [])
     body = table(heads, [r for _, r in rows]) + [""]
     nc = sum(1 for _, r in rows if r[2] == lab("combatant", lang))
@@ -643,8 +648,7 @@ FACTS = {
 def counts():
     kinds = {B.COLL[B.combatants[c]["link_collapse_passive_id"]]["link_collapse_type_id"] for c in B.RELEASED if B.combatants[c].get("link_collapse_passive_id") in B.COLL}
     talents = {B.combatants[c]["link_dice_technique_id"] for c in B.RELEASED if B.combatants[c].get("link_dice_technique_id") in B.DICE}
-    bd = sum(1 for c in B.RELEASED if B.CINFO.get(B.combatants[c].get("link_combatant_info_id"))) + \
-        sum(1 for p in B.PARTNERS if B.SINFO.get(B.pchar[p].get("link_supporter_info_id")))
+    bd = len(birthday_rows("en"))
     em = max(int(r["break_level"]) for c in B.RELEASED for r in B.limit_breaks(c))
     return {"max": max_level(), "p": promo_count(), "n_nodes": len(node_layout()), "s": em, "talents": len(talents), "kinds": len(kinds),
             "classes": len(B.classes), "factions": len({B.base[c]["link_faction_id"] for c in B.RELEASED} | {B.pbase[p]["link_faction_id"] for p in B.PARTNERS}),

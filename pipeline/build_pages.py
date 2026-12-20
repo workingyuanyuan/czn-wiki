@@ -257,6 +257,12 @@ def card_block(i, lang, tl, level=3):
                 continue
             out += [f"**{ep} {n}** · {L['cost'][lang]} {cards[vid]['cost']}", ""]
             out += quote(vl)
+            if vid == "c_30093_srt4_rsp3" and tl:
+                # The card-use effect caps targets at five. The mainland wording already says so.
+                out += [{"en": "At most 5 Effulgent Blades can activate.",
+                         "zh-TW": "最多啟動 5 張極光劍。",
+                         "ja": "起動する極光剣は最大5枚。",
+                         "ko": "극광검은 최대 5장까지 기동한다."}[lang], ""]
     return out
 
 
@@ -435,7 +441,7 @@ GL = {
     "values": {"en": "Value by level", "zh-TW": "各等級數值", "zh-CN": "各等级数值", "ja": "レベルごとの値", "ko": "레벨별 수치"},
     "promo": {"en": "Promotion", "zh-TW": "升階", "zh-CN": "升阶", "ja": "昇格", "ko": "진급"},
     "effect": {"en": "Effect", "zh-TW": "效果", "zh-CN": "效果", "ja": "効果", "ko": "효과"},
-    "effect_max": {"en": "Effect at the highest level", "zh-TW": "最高等級的效果", "zh-CN": "最高等级的效果", "ja": "最大レベルの効果", "ko": "최고 레벨의 효과"},
+    "effect_max": {"en": "Effect at the highest purchased level", "zh-TW": "升級效果（不含顯現自我意識加成）", "zh-CN": "升级效果（不含显现自我意识加成）", "ja": "強化上限での効果（エゴ発現を除く）", "ko": "강화 최대 레벨 효과(에고 발현 제외)"},
     "materials": {"en": "Materials", "zh-TW": "材料", "zh-CN": "材料", "ja": "素材", "ko": "재료"},
     "slot": {"en": "Material {n}", "zh-TW": "材料 {n}", "zh-CN": "材料 {n}", "ja": "素材 {n}", "ko": "재료 {n}"},
     "item": {"en": "Item", "zh-TW": "道具", "zh-CN": "道具", "ja": "アイテム", "ko": "아이템"},

@@ -220,6 +220,8 @@ def render(card, text, se, cs, tooltip_title, talent_name, parent=None, assigned
     if source is not card and [e and e.get("eff") for e in effs] != [e and e.get("eff") for e in _effects(source, se)]:
         raise Unresolved("variant effects differ from the text's card")
     raw = re.sub(r"\$([^$#]+)#\d+\$", r"$\1$", raw)  # $Morale#1$: a keyword's variant
+    # Anchor Shot's parenthesized counter tracks activations in battle only.
+    raw = re.sub(r"[(（]<cc>#cs_tv_cs01_0611#</>[)）]", "", raw)
     if assigned and assigned[0].isascii():  # "of#match_comb_char#'s": the client's outside text has "of the"
         raw = re.sub(r"(?<=[A-Za-z])(?=#(?:match_comb_char|own_char)#)", " ", raw)
     if re.search(r"\{cal\}[^{]*#condition_(?:count_)?value_stack_", raw):

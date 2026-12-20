@@ -27,4 +27,4 @@ sources:
 | [所属勢力](/ja/systems/roster-factions/) | 7 勢力 |
 | [属性](/ja/systems/roster-attributes/) | 5 種 |
 | [パートナーの育成](/ja/systems/roster-partners/) | 42 人 |
-| [誕生日](/ja/systems/roster-birthdays/) | 82 人 |
+| [誕生日](/ja/systems/roster-birthdays/) | 80 人 |

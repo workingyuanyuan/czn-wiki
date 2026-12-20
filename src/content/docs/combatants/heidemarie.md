@@ -97,6 +97,8 @@ Attack · Rare · Cost 1
 
 > Proc 5 Effulgent Blade in Graveyard against the target as an Extra Attack
 
+At most 5 Effulgent Blades can activate.
+
 **Epiphany 4** · Cost 1
 
 > Create 2 Effulgent Blade, then apply Retrieve to those cards
@@ -324,7 +326,7 @@ Attack · Mythic · Cost 0
 
 ## Potential
 
-| Node | Value by level | Promotion | Effect at the highest level |
+| Node | Value by level | Promotion | Effect at the highest purchased level |
 | --- | --- | --- | --- |
 | Epiphany Bonus |  | 1 | When entering Chaos, obtain 1 random Rare Card with an activated Epiphany. |
 | Basic Card Upgrade | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>Ego Manifestation stage 5: 22 / 24 / 26 | 1 (Lv. 1–5), 2 (Lv. 6–10) | Increase Damage, Shield Gain, and Heal Amounts of Basic Cards by 20% |
