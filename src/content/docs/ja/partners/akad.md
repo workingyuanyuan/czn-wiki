@@ -3,7 +3,7 @@ title: "アーカッド"
 description: "アーカッドはサポートクラスがハンターの★4パートナー。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "ハンター追加効果は、担当戦闘員がハンターのときだけ有効。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Akad"
   - "阿卡德"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E9%98%BF%E5%8D%A1
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | レアリティ | ★4 |
 | サポートクラス | ハンター |
 | 所属 | ペルティオン (カグヤ製薬) |
+| 種族 | アンドロイド |
+| 誕生日 | 5月1日 |
+| 異能力 | なし |
+| 声優（韓国語） | キム・ダン |
+| 声優（日本語） | 成家義哉 |
+| 声優（中国語） | Yang Chenfei |
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 攻撃力 | +16 |
 
 ## エゴスキル
 
@@ -57,6 +71,15 @@ sources:
 | 3 | 担当戦闘員が初めて会心攻撃を発生時、1ターンの間、弾丸カードのダメージ量が18%増加します。 |
 | 4 | 担当戦闘員が初めて会心攻撃を発生時、1ターンの間、弾丸カードのダメージ量が21%増加します。 |
 | 5 | 担当戦闘員が初めて会心攻撃を発生時、1ターンの間、弾丸カードのダメージ量が24%増加します。 |
+
+## 探査パッシブ
+
+| 名前 | レベル | エゴ発現 | 効果 |
+| --- | --- | --- | --- |
+| 資金調達 | 1 | 0 | カオス/出撃進入時、最初のクレジット所持量+30 |
+| 資金調達 | 2 | 2 | カオス/出撃進入時、最初のクレジット所持量+60 |
+| カリスマ | 1 | 0 | ストレス増加量6%減少 |
+| カリスマ | 2 | 4 | ストレス増加量12%減少 |
 
 ## 各言語の名前
 

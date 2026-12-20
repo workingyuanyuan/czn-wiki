@@ -3,7 +3,7 @@ title: "席薇亞"
 description: "席薇亞是支援職業為遊俠的5星夥伴。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "遊俠額外效果只在負責戰鬥員是遊俠時生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Sylvia"
   - "西尔维亚"
@@ -15,6 +15,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：西尔维亚（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E8%A5%BF%E5%B0%94%E7%BB%B4%E4%BA%9A
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -28,6 +30,18 @@ sources:
 | 支援職業 | 遊俠 |
 | 所屬 | 特拉西翁 (行星之骨) |
 | 機率提升 | 2026-04-29 (賽季夥伴，不進入常駐卡池) |
+| 種族 | 人類 |
+| 生日 | 8 月 17 日 |
+| 異能 | 創造系 |
+| 配音員（韓語） | 千智善（音譯） |
+| 配音員（日語） | 白石晴香 |
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 攻擊力 | +27 |
+| HP | +1 |
 
 ## 自我意識技能
 
@@ -52,6 +66,24 @@ sources:
 | 5 | 負責戰鬥員的攻擊力增加24%。 / 每次使用或丟棄負責戰鬥員的連結卡牌時，獲得【順風】1。 |
 
 ### 遊俠額外效果
+
+| 等級 | 效果 |
+| --- | --- |
+| 1 | 【順風】達到3時，負責戰鬥員的暴擊傷害+20%。 / 【順風】：負責戰鬥員的熱情攻擊卡牌傷害量+15%（最多疊加3） |
+| 2 | 【順風】達到3時，負責戰鬥員的暴擊傷害+25%。 / 【順風】：負責戰鬥員的熱情攻擊卡牌傷害量+19%（最多疊加3） |
+| 3 | 【順風】達到3時，負責戰鬥員的暴擊傷害+30%。 / 【順風】：負責戰鬥員的熱情攻擊卡牌傷害量+23%（最多疊加3） |
+| 4 | 【順風】達到3時，負責戰鬥員的暴擊傷害+35%。 / 【順風】：負責戰鬥員的熱情攻擊卡牌傷害量+27%（最多疊加3） |
+| 5 | 【順風】達到3時，負責戰鬥員的暴擊傷害+40%。 / 【順風】：負責戰鬥員的熱情攻擊卡牌傷害量+30%（最多疊加3） |
+
+## 探索被動
+
+| 名稱 | 等級 | 顯現自我意識 | 效果 |
+| --- | --- | --- | --- |
+| 戰術調整 | 1 | 0 | 進行卡厄思／出擊期間，負責戰鬥員的傷害量增加15% |
+| 卓越偵察 | 1 | 0 | 稀有級別未知區域出現機率增加6% |
+| 卓越偵察 | 2 | 2 | 稀有級別未知區域出現機率增加12% |
+| 籌措資金 | 1 | 0 | 進入卡厄思／出擊時，初始信用點數持有量+30 |
+| 籌措資金 | 2 | 4 | 進入卡厄思／出擊時，初始信用點數持有量+60 |
 
 ## 各語言名稱
 

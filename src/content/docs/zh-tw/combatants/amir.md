@@ -3,7 +3,7 @@ title: "艾美"
 description: "艾美是秩序屬性的4星先鋒戰鬥員，所屬特拉西翁。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "卡牌數值是基本卡牌的數值；靈光一閃與潛能會在卡厄思中改變它們。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Amir"
   - "艾米尔"
@@ -13,6 +13,8 @@ sources:
   - title: "[Notice] Chaos Zero Nightmare: Official Launch"
     url: https://page.onstove.com/chaoszeronightmare/en/view/11118158
   - title: "Client data build 166: char_base, char_combatant, card, card_r_spark, skill_eff, cs tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: combatant_info, stat_list, potential_node, potential_node_effect, potential_node_type_define, char_growth_material, combatant_limit_break, collapse_passive, dice_technique tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -29,6 +31,13 @@ sources:
 | 屬性 | 秩序 |
 | 所屬 | 特拉西翁 (朱斯提提亞號) |
 | 國際服推出 | 2025-10-22 (上線時登場) |
+| 種族 | 人類 |
+| 生日 | 4 月 20 日 |
+| 異能 | 鋼鐵化 |
+| 配音員（韓語） | 游泳 |
+| 配音員（日語） | 日笠陽子 |
+| 配音員（中文） | Xiao Gan |
+| 隊伍特性 | 分析 +2 |
 
 ## 基本卡牌
 
@@ -279,6 +288,60 @@ sources:
 > 移除金屬化
 >
 > 下一回合開始時，金屬化5
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 攻擊力 | 125 |
+| 防禦力 | 51 |
+| HP | 94 |
+| 暴擊率 | 3% |
+| 暴擊傷害 | 125% |
+| 弱點傷害量 | 125% |
+
+- [等級與升階的能力值成長](/zh-tw/systems/roster-levels/)
+
+## 潛力
+
+| 節點 | 各等級數值 | 升階 | 升級效果（不含顯現自我意識加成） |
+| --- | --- | --- | --- |
+| 靈光一閃加成獎勵 |  | 1 | 進入卡厄思時，透過靈光一閃獲得1張隨機稀有卡牌。 |
+| 強化基本卡牌 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>顯現自我意識第 3 階段：22 / 24 / 26<br>顯現自我意識第 5 階段：28 / 30 / 32 | 1 (Lv. 1–5), 2 (Lv. 6–10) | 基本卡牌的傷害量、護盾獲得量、治癒量增加20% |
+| 強化共用卡牌 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>顯現自我意識第 3 階段：22 / 24 / 26<br>顯現自我意識第 5 階段：28 / 30 / 32 | 2 (Lv. 1–2), 3 (Lv. 3–6), 4 (Lv. 7–10) | 共用卡牌的傷害量、護盾獲得量、治癒量增加20% |
+| 精通基本卡牌 |  | 2 | 鋼鐵護盾卡牌上附加金屬化1效果。 |
+| 強化獨特卡牌 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>顯現自我意識第 3 階段：22 / 24 / 26<br>顯現自我意識第 5 階段：28 / 30 / 32 | 3 (Lv. 1–5), 4 (Lv. 6–8), 5 (Lv. 9–10) | 獨特卡牌的傷害量、護盾獲得量、治癒量增加20% |
+| 精通暴擊率 | 2 / 4 / 6 / 8 / 10 | 4 (Lv. 1–2), 5 (Lv. 3–5) | 暴擊率+10% |
+| 精通基本卡牌 |  | 4 | 艾美的刺劍傷害量+5% / 若艾美的防禦力在250以上，該數值額外+5% |
+| 神之靈光一閃適應 |  | 4 | 神之靈光一閃的出現機率增加25%。 |
+| 精通HP | 1.6 / 3.2 / 4.8 / 6.4 / 8 | 5 | HP增加8% |
+| 強化獨特能力值 |  | 5 | 金屬化傷害量+10% / 若艾美的防禦力在300以上， / 該數值額外+10% |
+
+| 材料 | 道具 |
+| --- | --- |
+| 材料 1 | 初階秩序成長石 |
+| 材料 2 | 中階秩序成長石 |
+| 材料 3 | 高階秩序成長石 |
+| 材料 4 | 嚎叫浪子之眼 |
+| 材料 5 | 定罪殘片 |
+| 材料 6 | 未確立的自我意識結晶體 |
+
+- [潛力](/zh-tw/systems/roster-potential/)
+
+## 顯現自我意識
+
+| 階段 | 名稱 | 類型 |
+| --- | --- | --- |
+| 1 | 沉睡的記憶 | 強化神話卡牌 |
+| 2 | 甦醒的記憶 | 強化戰鬥被動效果 |
+| 3 | 鮮明的記憶 | 強化能力值 |
+| 4 | 內在的記憶 | 強化自我意識技能 |
+| 5 | 完整的記憶 | 強化能力值 |
+| 6 | 釋放的記憶 | 強化戰鬥被動效果 |
+
+## 崩潰
+
+### 呆滯
 
 ## 各語言名稱
 

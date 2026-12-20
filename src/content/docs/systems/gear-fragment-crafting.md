@@ -22,6 +22,7 @@ sources:
 
 | Material | Use | Count |
 | --- | --- | --- |
+| Basic currency (type unspecified) | Additional cost per craft | 10000 |
 | Traces of Memory | Random part | 50 |
 | Traces of Memory | Chosen part | 100 |
 | Multidimensional Alignment Material | Chosen main stat (Ideal, Desire, Imagination) | 1 |

@@ -3,7 +3,7 @@ title: "マリン"
 description: "マリンはサポートクラスがレンジャーの★5パートナー。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "レンジャー追加効果は、担当戦闘員がレンジャーのときだけ有効。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Marin"
   - "瑪琳"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%BC%AA
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | レアリティ | ★5 |
 | サポートクラス | レンジャー |
 | 所属 | ステラファミリア (ブラックスピカ) |
+| 種族 | ステラファミリア |
+| 誕生日 | 6月5日 |
+| 異能力 | 水を操る能力 |
+| 声優（韓国語） | ハン・イジョン |
+| 声優（日本語） | 桜谷理子 |
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 攻撃力 | +27 |
+| HP | +1 |
 
 ## エゴスキル
 
@@ -59,6 +73,16 @@ sources:
 | 3 | 担当戦闘員がターンごとに初めてスキルカードを発動すると、1ターンの間、追加攻撃ダメージ量が+38%になります。 |
 | 4 | 担当戦闘員がターンごとに初めてスキルカードを発動すると、1ターンの間、追加攻撃ダメージ量が+44%になります。 |
 | 5 | 担当戦闘員がターンごとに初めてスキルカードを発動すると、1ターンの間、追加攻撃ダメージ量が+50%になります。 |
+
+## 探査パッシブ
+
+| 名前 | レベル | エゴ発現 | 効果 |
+| --- | --- | --- | --- |
+| メンタルケア | 1 | 0 | カオス/出撃進行中、担当戦闘員の崩壊回復時に必要なカード数1枚減少 |
+| 奇妙な知識 | 1 | 0 | モンスターカード獲得率6%増加 |
+| 奇妙な知識 | 2 | 2 | モンスターカード獲得率12%増加 |
+| 戦利品確保 | 1 | 0 | クレジット獲得量4%増加 |
+| 戦利品確保 | 2 | 4 | クレジット獲得量8%増加 |
 
 ## 各言語の名前
 

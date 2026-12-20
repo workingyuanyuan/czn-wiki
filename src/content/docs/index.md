@@ -48,7 +48,11 @@ sources:
 - [Memory Fragment sets](/systems/memory-fragment-sets/)
 - [Rescue rates and pity](/systems/recruitment/)
 - [Save Data points](/systems/save-data/)
+- [Archive and jukebox](/systems/archive/)
+- [Affinity](/systems/bonds/)
+- [Captain](/systems/captain/)
 - [Equipment and battle](/systems/gear/)
+- [Combatant growth](/systems/roster/)
 
 ## Update history
 

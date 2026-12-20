@@ -1,8 +1,8 @@
 ---
 title: "Divine Epiphanies"
-description: "Divine Epiphanies are rare, with 90 general records and 75 Sortie records across 6 deities."
+description: "Divine Epiphanies are rare, with 90 general records and 74 Sortie records across 6 deities."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
-caveat: "Card cost and keywords can restrict a Divine Epiphany even when it has no card category filter."
+caveat: "A Divine Epiphany can have additional tags alongside its card category, cost and keyword filters."
 lastVerified: 2026-12-20
 aliases:
   - "神之靈光一閃"
@@ -19,13 +19,13 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
 
-## Divine Epiphanies per deity
+## Divine Epiphanies with positive selection weight
 
 | Divine Epiphanies | General | In Sortie |
 | --- | --- | --- |
 | Nihilum’s Epiphany | 15 | 13 |
 | Diallos’s Epiphany | 15 | 12 |
-| Sekred’s Epiphany | 15 | 13 |
+| Sekred’s Epiphany | 15 | 12 |
 | Kyrken’s Epiphany | 15 | 12 |
 | Vytor’s Epiphany | 15 | 12 |
 | Caligo's Epiphany | 15 | 13 |
@@ -121,7 +121,6 @@ sources:
 | All categories | ≥2 | Exhaust |  | 1 Evasion, and 1 Immunity |
 | Upgrade |  |  |  | 1 Evasion, and 1 Immunity |
 | All categories | ≥1 |  |  | If HP is full, change Cost to 0 |
-| Attack |  |  |  | When moved to Discard Pile, 100% Coordinated Attack to a random enemy |
 | Attack |  |  | Weakness Attack | Apply Weakness Attack to this card / Increase Tenacity Damage of this card by 100% |
 | Attack, Skill |  |  |  | 100% Coordinated Attack by all Combatants |
 | Skill, Upgrade | ≥0 |  | Lead | Apply Lead to this card, then proc a random Lead card from hand |

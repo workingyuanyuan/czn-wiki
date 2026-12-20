@@ -3,7 +3,7 @@ title: "Rosaria"
 description: "Rosaria is a 4-star partner whose support class is Ranger."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Ranger Additional Effect applies only while the assigned combatant is a Ranger."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "羅莎莉亞"
   - "蔷薇夫人"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%94%B7%E8%96%87%E5%A4%AB%E4%BA%BA
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | Rarity | 4-star |
 | Support class | Ranger |
 | Faction | Terrascion (Planet-Born) |
+| Race | Human |
+| Birthdate | October 25 |
+| Gift | None |
+| Voice actor (Korean) | Ahrong Kim |
+| Voice actor (Japanese) | Ru Thing |
+| Voice actor (Chinese) | Jin Miaoer |
+
+## Base stats
+
+| Stat | Value |
+| --- | --- |
+| Attack | +16 |
 
 ## Ego Skill
 
@@ -59,6 +73,15 @@ Skill · Normal · Cost 2
 | 3 | When the assigned Combatant activates an Upgrade or Skill Card, has a 38% chance to gain 1 Morale for 1 turn. |
 | 4 | When the assigned Combatant activates an Upgrade or Skill Card, has a 44% chance to gain 1 Morale for 1 turn. |
 | 5 | When the assigned Combatant activates an Upgrade or Skill Card, has a 50% chance to gain 1 Morale for 1 turn. |
+
+## Exploration Passive
+
+| Name | Level | Ego Manifestation | Effect |
+| --- | --- | --- | --- |
+| Flexible Negotiation | 1 | 0 | 4% discount at Dellang Shop in Chaos/Sortie |
+| Flexible Negotiation | 2 | 2 | 8% discount at Dellang Shop in Chaos/Sortie |
+| Fundraising | 1 | 0 | +30 Starting Credits when entering Chaos/Sortie |
+| Fundraising | 2 | 4 | +60 Starting Credits when entering Chaos/Sortie |
 
 ## Names
 

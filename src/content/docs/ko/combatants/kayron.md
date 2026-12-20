@@ -3,7 +3,7 @@ title: "카일론"
 description: "카일론은 공허 속성의 5성 사이오닉 전투원이며 소속은 방랑자이다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "카드 수치는 기본 카드의 값이며, 번뜩임과 잠재력이 카오스 안에서 바꾼다."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Kayron"
   - "凱隆"
@@ -13,6 +13,8 @@ sources:
   - title: "[Notice] Chaos Zero Nightmare: Official Launch"
     url: https://page.onstove.com/chaoszeronightmare/en/view/11118158
   - title: "Client data build 166: char_base, char_combatant, card, card_r_spark, skill_eff, cs tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: combatant_info, stat_list, potential_node, potential_node_effect, potential_node_type_define, char_growth_material, combatant_limit_break, collapse_passive, dice_technique tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -29,6 +31,13 @@ sources:
 | 속성 | 공허 |
 | 소속 | 방랑자 |
 | 글로벌 출시 | 2025-10-22 (출시 시점부터) |
+| 종족 | 인간 |
+| 생일 | 12월 31일 |
+| 이능력 | 공허 |
+| 성우 (한국어) | 정재헌 |
+| 성우 (일본어) | 미키 신이치로 |
+| 성우 (중국어) | Chen Runqiu |
+| 파티 특성 | 간파 +3 |
 
 ## 기본 카드
 
@@ -137,6 +146,14 @@ sources:
 > 소멸된 허무 수만큼
 >
 > 비용 감소
+
+**번뜩임 4** · 비용 1
+
+> 모든 적 피해 300%
+>
+> 이번 턴 소멸한 카드 수만큼
+>
+> 기본 피해량 +40%
 
 **번뜩임 5** · 비용 2
 
@@ -277,6 +294,60 @@ sources:
 > 피해 100%
 >
 > 치유 100%
+
+## 기본 능력치
+
+| 능력치 | 내용 |
+| --- | --- |
+| 공격력 | 150 |
+| 방어력 | 50 |
+| 체력 | 85 |
+| 치명확률 | 3% |
+| 치명피해 | 125% |
+| 약점 피해량 | 125% |
+
+- [레벨과 진급에 따른 능력치 성장](/ko/systems/roster-levels/)
+
+## 잠재력
+
+| 노드 | 레벨별 수치 | 진급 | 강화 최대 레벨 효과(에고 발현 제외) |
+| --- | --- | --- | --- |
+| 번뜩임 보너스 |  | 1 | 카오스 진입 시 임의의 희귀카드 중 1장을 번뜩임으로 획득합니다. |
+| 기본 카드 강화 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>에고 발현 5단계: 22 / 24 / 26 | 1 (Lv. 1–5), 2 (Lv. 6–10) | 기본 카드 피해량, 실드 획득량, 치유량 20% 증가 |
+| 공용 카드 강화 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>에고 발현 5단계: 22 / 24 / 26 | 2 (Lv. 1–2), 3 (Lv. 3–6), 4 (Lv. 7–10) | 공용 카드 피해량, 실드 획득량, 치유량 20% 증가 |
+| 기본 카드 숙련 |  | 2 | 멸, 구 카드의 피해량, 치유량이 +50% 되고, 허무 카드 1장 생성 효과가 추가됩니다. |
+| 고유 카드 강화 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>에고 발현 5단계: 22 / 24 / 26 | 3 (Lv. 1–5), 4 (Lv. 6–8), 5 (Lv. 9–10) | 고유 카드 피해량, 실드 획득량, 치유량 20% 증가 |
+| 치명확률 숙련 | 2 / 4 / 6 / 8 / 10 | 4 (Lv. 1–2), 5 (Lv. 3–5) | 치명확률 +10% |
+| 기본 카드 숙련 |  | 4 | 카일론의 멸 피해량 +5% / 카일론의 공격력이 500이상이라면 해당 수치가 추가로 +5% |
+| 신 번뜩임 적응 |  | 4 | 신 번뜩임 등장 확률이 25% 증가합니다. |
+| 치명피해 숙련 | 2.4 / 4.8 / 7.2 / 9.6 / 12 | 5 | 치명피해 +12% |
+| 고유 능력치 강화 |  | 5 | 카일론의 공격력이 600이상이라면 / 치명피해 +5% / 초과한 공격력 40 당 해당 수치가 추가로 +1% / (추가로 최대 +10%) |
+
+| 재료 | 아이템 |
+| --- | --- |
+| 재료 1 | 하급 공허의 성장석 |
+| 재료 2 | 중급 공허의 성장석 |
+| 재료 3 | 상급 공허의 성장석 |
+| 재료 4 | 울부짖는 탕아의 눈 |
+| 재료 5 | 단죄의 파편 |
+| 재료 6 | 미확정의 에고 결정체 |
+
+- [잠재력](/ko/systems/roster-potential/)
+
+## 에고 발현
+
+| 단계 | 이름 | 종류 |
+| --- | --- | --- |
+| 1 | 잠든 기억 | 신화 카드 강화 |
+| 2 | 깨어나는 기억 | 전투 패시브 강화 |
+| 3 | 선명한 기억 | 에고 스킬 강화 |
+| 4 | 내면의 기억 | 전투 패시브 강화 |
+| 5 | 완전한 기억 | 능력치 강화 |
+| 6 | 해방된 기억 | 전투 패시브 강화 |
+
+## 붕괴
+
+### 충동
 
 ## 언어별 이름
 

@@ -3,7 +3,7 @@ title: "佩可"
 description: "佩可是支援职业为猎人的5星伙伴。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "猎人追加效果只在负责战斗员是猎人时生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Peko"
   - "ペコ"
@@ -14,6 +14,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：佩可（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E4%BD%A9%E5%8F%AF
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -27,6 +29,16 @@ sources:
 | 支援职业 | 猎人 |
 | 所属 | 希安联邦 (航空宇宙防卫司令部) |
 | 概率提升 | 2025-12-24 (赛季伙伴，不进入常驻卡池) |
+| 生日 | 1 月 4 日 |
+| 配音演员（韩语） | Miso |
+| 配音演员（日语） | Yuno Azuma |
+
+## 基础数值
+
+| 能力值 | 内容 |
+| --- | --- |
+| Attack | +27 |
+| Health | +1 |
 
 ## 自我意识技能
 
@@ -41,6 +53,16 @@ sources:
 ### Peko’s Multi-Purpose Kit
 
 ### 猎人追加效果
+
+## 探索被动
+
+| 名称 | 等级 | 显现自我意识 |
+| --- | --- | --- |
+| Tactical Adjustment | 1 | 0 |
+| Danger Intuition | 1 | 0 |
+| Danger Intuition | 2 | 2 |
+| Thorough Preparation | 1 | 0 |
+| Thorough Preparation | 2 | 4 |
 
 ## 各语言名称
 

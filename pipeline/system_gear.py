@@ -34,6 +34,13 @@ RELEASED = json.loads((ROOT / "records" / "released.json").read_text())["combata
 SETS = json.loads((ROOT / "records" / "sets.json").read_text())["sets"]
 
 
+def required_rows(name):
+    rows = T.rows(name)
+    if not rows:
+        raise SystemExit(f"gear: no rows for db/{name} in cached build {PINS['build_number']}")
+    return rows
+
+
 def tx(lang):
     return T.text(LANGS[lang][1] or "en")
 
@@ -142,8 +149,13 @@ L = {
     # Divine Epiphanies
     "de_title": {"en": "Divine Epiphanies", "zh-TW": "神之靈光一閃", "zh-CN": "神之灵光一闪", "ja": "神のヒラメキ", "ko": "신의 번뜩임"},
     "de_desc": {"en": "Divine Epiphanies are rare, with {c} general records and {s} Sortie records across {g} deities.", "zh-TW": "神之靈光一閃較為罕見，{g} 位神共有 {c} 筆一般紀錄及 {s} 筆出擊紀錄。", "zh-CN": "神之灵光一闪较为罕见，{g} 位神共有 {c} 条一般记录及 {s} 条出击记录。", "ja": "神のヒラメキはまれで、{g} 柱の神に通常データが {c} 件、出撃データが {s} 件ある。", "ko": "신의 번뜩임은 드물며, 신 {g}명의 일반 데이터 {c}건과 출격 데이터 {s}건이 있다."},
-    "de_caveat": {"en": "Card cost and keywords can restrict a Divine Epiphany even when it has no card category filter.", "zh-TW": "即使沒有卡牌種類限制，神之靈光一閃仍可能限制費用或關鍵字。", "zh-CN": "即使没有卡牌类型限制，神之灵光一闪仍可能限制费用或关键词。", "ja": "カード種別を問わない神のヒラメキにも、コストやキーワードの条件がある場合がある。", "ko": "카드 종류 조건이 없어도 비용이나 키워드가 신의 번뜩임을 제한할 수 있다."},
-    "by_god": {"en": "Divine Epiphanies per deity", "zh-TW": "各神的神之靈光一閃數", "zh-CN": "各神的神之灵光一闪数", "ja": "神ごとの神のヒラメキの数", "ko": "신별 신의 번뜩임 수"},
+    "de_caveat": {"en": "A Divine Epiphany can have additional tags alongside its card category, cost and keyword filters.",
+                  "zh-TW": "除了卡牌種類、費用與關鍵字條件，神之靈光一閃還可能帶有其他標籤。",
+                  "zh-CN": "除了卡牌类型、费用与关键词条件，神之灵光一闪还可能带有其他标签。",
+                  "ja": "神のヒラメキには、カード種別・コスト・キーワードの条件に加えて、別のタグが設定されている場合もある。",
+                  "ko": "신의 번뜩임에는 카드 종류, 비용, 키워드 조건 외에 다른 태그도 붙을 수 있다."},
+    "by_god": {"en": "Divine Epiphanies with positive selection weight", "zh-TW": "抽選權重大於零的神之靈光一閃",
+               "zh-CN": "抽选权重大于零的神之灵光一闪", "ja": "抽選ウェイトが正の神のヒラメキ", "ko": "선택 가중치가 양수인 신의 번뜩임"},
     "target": {"en": "Card types", "zh-TW": "卡牌種類", "zh-CN": "卡牌种类", "ja": "対象カード", "ko": "대상 카드"},
     "requires": {"en": "Required keywords", "zh-TW": "必須具備的關鍵字", "zh-CN": "必需关键词", "ja": "必要なキーワード", "ko": "필수 키워드"},
     "excludes": {"en": "Excluded keywords", "zh-TW": "排除的關鍵字", "zh-CN": "排除的关键词", "ja": "除外キーワード", "ko": "제외 키워드"},
@@ -187,6 +199,10 @@ L = {
     "material": {"en": "Material", "zh-TW": "材料", "zh-CN": "材料", "ja": "素材", "ko": "재료"},
     "use": {"en": "Use", "zh-TW": "用途", "zh-CN": "用途", "ja": "用途", "ko": "용도"},
     "count": {"en": "Count", "zh-TW": "數量", "zh-CN": "数量", "ja": "数", "ko": "수량"},
+    "basic_currency": {"en": "Basic currency (type unspecified)", "zh-TW": "基礎貨幣（種類未明）",
+                       "zh-CN": "基础货币（类型未明）", "ja": "基本通貨（種類の指定なし）", "ko": "기본 화폐(종류 미확인)"},
+    "base_cost": {"en": "Additional cost per craft", "zh-TW": "每次製作的額外費用", "zh-CN": "每次制作的额外费用",
+                  "ja": "製作1回当たりの追加費用", "ko": "제작 1회당 추가 비용"},
     "random_part": {"en": "Random part", "zh-TW": "隨機部位", "zh-CN": "随机部位", "ja": "部位ランダム", "ko": "부위 무작위"},
     "fixed_part": {"en": "Chosen part", "zh-TW": "指定部位", "zh-CN": "指定部位", "ja": "部位指定", "ko": "부위 지정"},
     "main_pick": {"en": "Chosen main stat ({0})", "zh-TW": "指定主選項（{0}）", "zh-CN": "指定主属性（{0}）", "ja": "メインオプション指定（{0}）", "ko": "주 옵션 지정({0})"},
@@ -209,10 +225,12 @@ def lab(k, lang, game_key=None):
 
 # ---------------- Equipment ----------------
 
-REL = T.rows("relic*@relic.db")
-CHAOS = T.rows("chaos@chaos.db")
-CR = T.rows("chaos_collection_relic@chaos_collection_relic.db")
-AR = T.rows("assault_collection_relic@assault_collection_relic.db")
+REL = {}
+for table_name in ("relic@relic.db", "relic(disaster)@relic.db", "relic(assault)@relic.db"):
+    REL.update(required_rows(table_name))
+CHAOS = required_rows("chaos@chaos.db")
+CR = required_rows("chaos_collection_relic@chaos_collection_relic.db")
+AR = required_rows("assault_collection_relic@assault_collection_relic.db")
 ZONES = sorted(CHAOS, key=lambda k: int(CHAOS[k]["sort"]))
 TYPES = {"EQUIP_WEAPON": "equip_weapon", "EQUIP_ARMOR": "equip_armor", "EQUIP_ACC": "equip_accessory"}
 RAR_KEY = {"RARITY_UNIQUE": "rarity_unique", "RARITY_LEGEND": "rarity_legend", "RARITY_RARE": "rarity_rare",
@@ -288,9 +306,9 @@ def sortie_equipment_page(lang):
 
 # ---------------- Card archive: Neutral and Monster Cards ----------------
 
-AP = T.rows("archive_card(public)@archive_card.db")
-AM = T.rows("archive_card(monster)@archive_card.db")
-CLASSES = T.rows("base_class_define@base_class_define.db")
+AP = required_rows("archive_card(public)@archive_card.db")
+AM = required_rows("archive_card(monster)@archive_card.db")
+CLASSES = required_rows("base_class_define@base_class_define.db")
 assert all(r["show_server_type"] == "ALL" for r in list(AP.values()) + list(AM.values()))
 assert all(r["link_card_id"] in B.cards for r in list(AP.values()) + list(AM.values()))
 
@@ -340,9 +358,9 @@ def cards_page(lang):
 
 # ---------------- Fates ----------------
 
-FATE = T.rows("fate@fate.db")
-FATE_A = T.rows("fate(assault)@fate.db")
-AF = T.rows("assault_collection_fate@assault_collection_fate.db")
+FATE = required_rows("fate@fate.db")
+FATE_A = required_rows("fate(assault)@fate.db")
+AF = required_rows("assault_collection_fate@assault_collection_fate.db")
 GODS = ["NIHILUM", "DIALLOS", "SECRED", "CIRCEN", "VITOR", "CALIGO"]
 # The non-event Chaos records with default use enabled and a nonzero configured weight.
 CHAOS_FATES = [k for k, r in FATE.items() if r["default_use"] == "YES" and r["pick_ratio"] != "0" and not k.startswith("f_event")]
@@ -401,9 +419,9 @@ def fates_page(lang):
 
 # ---------------- Divine Epiphanies ----------------
 
-RS = T.rows("r_spark@r_spark.db")
-DIVINE = {god: [r for r in RS.values() if r["god_type"] == god] for god in GODS}
-assert sum(len(v) for v in DIVINE.values()) == sum(1 for r in RS.values() if r["god_type"] not in ("none", "NONE")), "a deity outside GODS"
+RS = required_rows("r_spark@r_spark.db")
+assert all(r["god_type"] in (*GODS, "none", "NONE") for r in RS.values()), "a deity outside GODS"
+DIVINE = {god: [r for r in RS.values() if r["god_type"] == god and int(r["r_spark_ratio"]) > 0] for god in GODS}
 assert all(T.text("en").get(f"fate_god_type_define@name@{god.lower()}") for god in GODS)
 
 
@@ -484,9 +502,9 @@ def divine_page(lang):
 
 # ---------------- Battle rules ----------------
 
-CM = T.rows("constant_metagame@constant_meta.db")
-CS = T.rows("cs(*)@cs.db")
-SE = T.rows("cs(*)@skill_eff.db")
+CM = required_rows("constant_metagame@constant_meta.db")
+CS = required_rows("cs(card1)@cs.db")
+SE = required_rows("cs(card1)@skill_eff.db")
 # (status id, label, how the tooltip states the number, the skill effect's math sign)
 STATUSES = [("cs00_0001", "dmg_add", "#ev_0#", "MATHSIGN_ADD"), ("cs00_0008", "shield_add", "#ev_0#", "MATHSIGN_ADD"),
             ("cs00_0012", "taken_sub", "-#ev_0#", "MATHSIGN_ADD"), ("cs00_0002", "taken_up", "#ev_0#", "MATHSIGN_ADD_HUND_MULTIPLY_PCT"),
@@ -551,15 +569,15 @@ def battle_page(lang):
 
 # ---------------- Memory Fragment crafting ----------------
 
-PC = T.rows("piece_craft@piece_craft.db")
-PV = T.rows("piece_valid_setting@piece_valid_setting.db")
-IPL = T.rows("item_piece_preset@item_piece_preset_list.db")
-PIECE_ITEMS = T.rows("item_piece@item_piece.db")
-IPP = T.rows("item_piece_preset@item_piece_preset.db")
+PC = required_rows("piece_craft@piece_craft.db")
+PV = required_rows("piece_valid_setting@piece_valid_setting.db")
+IPL = required_rows("item_piece_preset@item_piece_preset_list.db")
+PIECE_ITEMS = required_rows("item_piece@item_piece.db")
+IPP = required_rows("item_piece_preset@item_piece_preset.db")
 STAT = {}
 for r in S.PO.values():
     STAT.setdefault(r["link_stat_list_id"], r["stat_name"])
-COST_FIELDS = ["piece_craft_link_item_id", "piece_craft_random_count", "piece_craft_fix_count", "main_option_select_link_item_id",
+COST_FIELDS = ["basic_currency_count", "piece_craft_link_item_id", "piece_craft_random_count", "piece_craft_fix_count", "main_option_select_link_item_id",
                "main_option_select_count", "random_option_select_link_item_id", "random_option_select_1_count", "random_option_select_2_count"]
 
 
@@ -592,7 +610,8 @@ def crafting_page(lang):
     title = L["cr_title"][lang]
     item = lambda i: g(f"item@name@{i}", lang)
     parts = [g(f"ui_piece_category_{n}", lang) for n in (4, 5, 6)]
-    rows = [(item(c["piece_craft_link_item_id"]), L["random_part"][lang], c["piece_craft_random_count"]),
+    rows = [(L["basic_currency"][lang], L["base_cost"][lang], c["basic_currency_count"]),
+            (item(c["piece_craft_link_item_id"]), L["random_part"][lang], c["piece_craft_random_count"]),
             (item(c["piece_craft_link_item_id"]), L["fixed_part"][lang], c["piece_craft_fix_count"]),
             (item(c["main_option_select_link_item_id"]), L["main_pick"][lang].format(join(parts, lang)), c["main_option_select_count"]),
             (item(c["random_option_select_link_item_id"]), L["sub_pick1"][lang], c["random_option_select_1_count"]),
@@ -653,5 +672,14 @@ PAGES = {"gear": hub_page, "gear-equipment": equipment_page, "gear-sortie-equipm
          "gear-fates": fates_page, "gear-divine-epiphanies": divine_page, "gear-battle": battle_page, "gear-fragment-crafting": crafting_page}
 
 INDEX_TITLE = L["hub_title"]
-INDEX_FACT = {"en": "192 Chaos items, 242 Sortie items", "zh-TW": "卡厄思裝備 192 件、出擊裝備 242 件", "zh-CN": "卡厄思装备 192 件、出击装备 242 件", "ja": "カオス装備192種、出撃装備242種", "ko": "카오스 장비 192종, 출격 장비 242종"}
+INDEX_FACT = {
+    lang: fact.format(chaos=len(CHAOS_EQ), sortie=len(SORTIE_EQ))
+    for lang, fact in {
+        "en": "{chaos} Chaos items, {sortie} Sortie items",
+        "zh-TW": "卡厄思裝備 {chaos} 件、出擊裝備 {sortie} 件",
+        "zh-CN": "卡厄思装备 {chaos} 件、出击装备 {sortie} 件",
+        "ja": "カオス装備{chaos}種、出撃装備{sortie}種",
+        "ko": "카오스 장비 {chaos}종, 출격 장비 {sortie}종",
+    }.items()
+}
 INDEX_TABLES = "chaos_collection_relic, assault_collection_relic"

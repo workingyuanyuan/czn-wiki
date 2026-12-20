@@ -22,6 +22,7 @@ sources:
 
 | 材料 | 用途 | 数量 |
 | --- | --- | --- |
+| 基础货币（类型未明） | 每次制作的额外费用 | 10000 |
 | Traces of Memory | 随机部位 | 50 |
 | Traces of Memory | 指定部位 | 100 |
 | Multidimensional Alignment Material | 指定主属性（Ideal、Desire、Imagination） | 1 |

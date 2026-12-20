@@ -1,8 +1,8 @@
 ---
 title: "神之灵光一闪"
-description: "神之灵光一闪较为罕见，6 位神共有 90 条一般记录及 75 条出击记录。"
+description: "神之灵光一闪较为罕见，6 位神共有 90 条一般记录及 74 条出击记录。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
-caveat: "即使没有卡牌类型限制，神之灵光一闪仍可能限制费用或关键词。"
+caveat: "除了卡牌类型、费用与关键词条件，神之灵光一闪还可能带有其他标签。"
 lastVerified: 2026-12-20
 aliases:
   - "Divine Epiphanies"
@@ -19,13 +19,13 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
 
-## 各神的神之灵光一闪数
+## 抽选权重大于零的神之灵光一闪
 
 | 神之灵光一闪 | 一般 | 出击 |
 | --- | --- | --- |
 | Nihilum’s Epiphany | 15 | 13 |
 | Diallos’s Epiphany | 15 | 12 |
-| Sekred’s Epiphany | 15 | 13 |
+| Sekred’s Epiphany | 15 | 12 |
 | Kyrken’s Epiphany | 15 | 12 |
 | Vytor’s Epiphany | 15 | 12 |
 | Caligo's Epiphany | 15 | 13 |
@@ -121,7 +121,6 @@ sources:
 | 所有类型 | ≥2 | Exhaust |  |
 | Upgrade |  |  |  |
 | 所有类型 | ≥1 |  |  |
-| Attack |  |  |  |
 | Attack |  |  | Weakness Attack |
 | Attack、Skill |  |  |  |
 | Skill、Upgrade | ≥0 |  | Lead |
