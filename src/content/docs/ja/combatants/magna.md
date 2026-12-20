@@ -3,7 +3,7 @@ title: "マグナ"
 description: "マグナは正義属性の★5ヴァンガード戦闘員で、所属はステラファミリア。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "カードの数値は基本カードのもので、ヒラメキと潜在能力がカオスの中で変える。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Magna"
   - "麥格納"
@@ -18,6 +18,8 @@ sources:
   - title: "[Notice] Chaos Zero Nightmare: Official Launch"
     url: https://page.onstove.com/chaoszeronightmare/en/view/11118158
   - title: "Client data build 166: char_base, char_combatant, card, card_r_spark, skill_eff, cs tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: combatant_info, stat_list, potential_node, potential_node_effect, potential_node_type_define, char_growth_material, combatant_limit_break, collapse_passive, dice_technique tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -36,6 +38,13 @@ sources:
 | 属性 | 正義 |
 | 所属 | ステラファミリア (ホワイトアルタイル) |
 | グローバル版実装 | 2025-10-22 (リリース時から) |
+| 種族 | ステラファミリア |
+| 誕生日 | 3月25日 |
+| 異能力 | 氷 |
+| 声優（韓国語） | クォン・ヨンジ |
+| 声優（日本語） | 小林ゆう |
+| 声優（中国語） | Shen Yue |
+| パーティーの特性 | 見破り +3 |
 
 ## 基本カード
 
@@ -280,6 +289,60 @@ sources:
 > 防御依存ダメージ300%
 >
 > 自分の反撃数に応じて、ダメージ量30%増加
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 攻撃力 | 135 |
+| 防御力 | 55 |
+| HP | 102 |
+| 会心率 | 3% |
+| 会心ダメージ | 125% |
+| 弱点ダメージ量 | 125% |
+
+- [レベルと昇格によるステータス成長](/ja/systems/roster-levels/)
+
+## 潜在力
+
+| ノード | レベルごとの値 | 昇格 | 最大レベルの効果 |
+| --- | --- | --- | --- |
+| ヒラメキボーナス |  | 1 | カオス進入時、ランダムな希少カードのうち1枚をヒラメキで獲得します。 |
+| 基本カード強化 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>エゴ発現第5段階：22 / 24 / 26 | 1 (Lv. 1–5), 2 (Lv. 6–10) | 基本カードダメージ量、シールド獲得量、治癒量20%増加 |
+| 共用カード強化 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>エゴ発現第5段階：22 / 24 / 26 | 2 (Lv. 1–2), 3 (Lv. 3–6), 4 (Lv. 7–10) | 共用カードダメージ量、シールド獲得量、治癒量20%増加 |
+| 基本カード熟練 |  | 2 | 氷結の拳、霜の盾カードに反撃1効果を追加します。 |
+| 固有カード強化 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>エゴ発現第5段階：22 / 24 / 26 | 3 (Lv. 1–5), 4 (Lv. 6–8), 5 (Lv. 9–10) | 固有カードダメージ量、シールド獲得量、治癒量20%増加 |
+| 会心率熟練 | 2 / 4 / 6 / 8 / 10 | 4 (Lv. 1–2), 5 (Lv. 3–5) | 会心率+10% |
+| 基本カード熟練 |  | 4 | マグナの霜の盾シールド獲得量+5%、 / マグナの防御力が250以上なら、この数値を追加で+5% |
+| 神ヒラメキ適応 |  | 4 | 神ヒラメキの登場確率が25%増加します。 |
+| HP熟練 | 1.6 / 3.2 / 4.8 / 6.4 / 8 | 5 | HP8%増加 |
+| 固有能力値強化 |  | 5 | マグナの防御力が300以上なら、 / 正義属性ダメージ量+5% / 超過した防御力10につき、この数値を追加で+2% / (最大で追加+10%) |
+
+| 素材 | アイテム |
+| --- | --- |
+| 素材 1 | 正義の成長石(下級) |
+| 素材 2 | 正義の成長石(中級) |
+| 素材 3 | 正義の成長石(上級) |
+| 素材 4 | 泣き叫ぶ道楽者の目 |
+| 素材 5 | 断罪の破片 |
+| 素材 6 | 未確定のエゴ結晶体 |
+
+- [潜在力](/ja/systems/roster-potential/)
+
+## エゴ発現
+
+| 段階 | 名前 | 種類 |
+| --- | --- | --- |
+| 1 | 眠っている記憶 | 神話カード強化 |
+| 2 | 目覚める記憶 | 戦闘パッシブ強化 |
+| 3 | 鮮明な記憶 | エゴスキル強化 |
+| 4 | 内面の記憶 | 戦闘パッシブ強化 |
+| 5 | 完全な記憶 | ステータス強化 |
+| 6 | 解放された記憶 | 戦闘パッシブ強化 |
+
+## 崩壊
+
+### 衝動
 
 ## 各言語の名前
 

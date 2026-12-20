@@ -3,7 +3,7 @@ title: "Noel"
 description: "Noel is a 5-star partner whose support class is Controller."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Controller Additional Effect applies only while the assigned combatant is a Controller."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "諾艾爾"
   - "诺盈"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%AF%BA%E7%9B%88
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | Rarity | 5-star |
 | Support class | Controller |
 | Faction | The Holy Crusaders |
+| Race | Human |
+| Birthdate | March 25 |
+| Gift | Bless |
+| Voice actor (Korean) | Kim Yul |
+| Voice actor (Japanese) | Riku Shino |
+
+## Base stats
+
+| Stat | Value |
+| --- | --- |
+| Defense | +9 |
+| Health | +1 |
 
 ## Ego Skill
 
@@ -59,6 +73,16 @@ Skill · Normal · Cost 3
 | 3 | At the end of the turn, deal Fixed Damage to all enemies equal to 23% for each retained card of the assigned combatant. +5% Damage for enemies with the Instinct attribute. |
 | 4 | At the end of the turn, deal Fixed Damage to all enemies equal to 27% for each retained card of the assigned combatant. +5% Damage for enemies with the Instinct attribute. |
 | 5 | At the end of the turn, deal Fixed Damage to all enemies equal to 30% for each retained card of the assigned combatant. +5% Damage for enemies with the Instinct attribute. |
+
+## Exploration Passive
+
+| Name | Level | Ego Manifestation | Effect |
+| --- | --- | --- | --- |
+| Mood Maker | 1 | 0 | At the end of battle, decrease the assigned Combatant's Stress by 2 |
+| Thorough Preparation | 1 | 0 | On entering Chaos/Sortie, gain 1 Rare equipment |
+| Thorough Preparation | 2 | 2 | On entering Chaos/Sortie, gain 1 Legendary equipment |
+| Fundraising | 1 | 0 | +30 Starting Credits when entering Chaos/Sortie |
+| Fundraising | 2 | 4 | +60 Starting Credits when entering Chaos/Sortie |
 
 ## Names
 

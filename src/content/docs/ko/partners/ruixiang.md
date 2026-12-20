@@ -3,7 +3,7 @@ title: "루이샹"
 description: "루이샹은 지원 클래스가 레인저인 5성 파트너다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "레인저 추가 효과는 담당 전투원이 레인저일 때만 적용된다."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Ruixiang"
   - "瑞香"
@@ -15,6 +15,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：芮香（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E8%8A%AE%E9%A6%99
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -28,6 +30,18 @@ sources:
 | 지원 클래스 | 레인저 |
 | 소속 | 방랑자 |
 | 픽업 | 2026-07-08 (픽업 후 상시 풀) |
+| 종족 | 안드로이드 |
+| 이능력 | 없음 |
+| 성우 (한국어) | 김새해 |
+| 성우 (일본어) | 히다카 리나 |
+| 성우 (중국어) | 多多 |
+
+## 기본 능력치
+
+| 능력치 | 내용 |
+| --- | --- |
+| 공격력 | +27 |
+| 체력 | +1 |
 
 ## 에고 스킬
 
@@ -52,6 +66,24 @@ sources:
 | 5 | 담당 전투원의 공격력이 24% 증가합니다. / 담당 전투원이 뽑을 더미에 공허 속성 공격 카드를 생성 시마다 \[은은한 잔향\] 1을 획득합니다. |
 
 ### 레인저 추가 효과
+
+| 레벨 | 효과 |
+| --- | --- |
+| 1 | \[은은한 잔향\]이 5가 되면 담당 전투원의 치명피해가 +20% 됩니다. / \[은은한 잔향\] : 담당 전투원의 피해량 +5% (최대 5 중첩) |
+| 2 | \[은은한 잔향\]이 5가 되면 담당 전투원의 치명피해가 +25% 됩니다. / \[은은한 잔향\] : 담당 전투원의 피해량 +7% (최대 5 중첩) |
+| 3 | \[은은한 잔향\]이 5가 되면 담당 전투원의 치명피해가 +30% 됩니다. / \[은은한 잔향\] : 담당 전투원의 피해량 +8% (최대 5 중첩) |
+| 4 | \[은은한 잔향\]이 5가 되면 담당 전투원의 치명피해가 +35% 됩니다. / \[은은한 잔향\] : 담당 전투원의 피해량 +9% (최대 5 중첩) |
+| 5 | \[은은한 잔향\]이 5가 되면 담당 전투원의 치명피해가 +40% 됩니다. / \[은은한 잔향\] : 담당 전투원의 피해량 +10% (최대 5 중첩) |
+
+## 탐사 패시브
+
+| 이름 | 레벨 | 에고 발현 | 효과 |
+| --- | --- | --- | --- |
+| 무드 메이커 | 1 | 0 | 전투 종료 시 담당 전투원의 스트레스 2 감소 |
+| 기이한 지식 | 1 | 0 | 몬스터 카드 획득 확률 6% 증가 |
+| 기이한 지식 | 2 | 2 | 몬스터 카드 획득 확률 12% 증가 |
+| 전략적 조언 | 1 | 0 | 주사위 굴림 효과 +1 |
+| 전략적 조언 | 2 | 4 | 주사위 굴림 효과 +2 |
 
 ## 언어별 이름
 

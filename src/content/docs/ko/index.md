@@ -48,6 +48,7 @@ sources:
 - [기억의 조각 세트](/ko/systems/memory-fragment-sets/)
 - [구출 확률과 천장](/ko/systems/recruitment/)
 - [세이브 데이터 포인트](/ko/systems/save-data/)
+- [전투원 육성](/ko/systems/roster/)
 
 ## 업데이트 기록
 

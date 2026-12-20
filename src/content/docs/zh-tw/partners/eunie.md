@@ -3,7 +3,7 @@ title: "尤妮"
 description: "尤妮是支援職業為遊俠的5星夥伴。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "遊俠額外效果只在負責戰鬥員是遊俠時生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Eunie"
   - "温妮"
@@ -15,6 +15,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：温妮（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E6%B8%A9%E5%A6%AE
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -28,6 +30,19 @@ sources:
 | 支援職業 | 遊俠 |
 | 所屬 | 鋼鐵之雨 (狐狸小隊) |
 | 機率提升 | 2026-07-29 (機率提升招募後進入常駐卡池) |
+| 種族 | 人類 |
+| 生日 | 4 月 1 日 |
+| 異能 | 無 |
+| 配音員（韓語） | 朴信姬 |
+| 配音員（日語） | 長繩麻理亞 |
+| 配音員（中文） | Wang Yaxin |
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 攻擊力 | +27 |
+| HP | +1 |
 
 ## 自我意識技能
 
@@ -52,6 +67,24 @@ sources:
 | 5 | 負責戰鬥員的攻擊力增加24%。 / 負責戰鬥員在抽牌堆生成本能屬性攻擊卡牌時，至觸發前該卡牌的額外攻擊傷害量增加80%。 |
 
 ### 遊俠額外效果
+
+| 等級 | 效果 |
+| --- | --- |
+| 1 | 若該卡牌為無法使用的卡牌，獲得【實彈射擊準備】1。 / 【實彈射擊準備】：負責戰鬥員的暴擊率+10%（不可疊加） |
+| 2 | 若該卡牌為無法使用的卡牌，獲得【實彈射擊準備】1。 / 【實彈射擊準備】：負責戰鬥員的暴擊率+13%（不可疊加） |
+| 3 | 若該卡牌為無法使用的卡牌，獲得【實彈射擊準備】1。 / 【實彈射擊準備】：負責戰鬥員的暴擊率+15%（不可疊加） |
+| 4 | 若該卡牌為無法使用的卡牌，獲得【實彈射擊準備】1。 / 【實彈射擊準備】：負責戰鬥員的暴擊率+18%（不可疊加） |
+| 5 | 若該卡牌為無法使用的卡牌，獲得【實彈射擊準備】1。 / 【實彈射擊準備】：負責戰鬥員的暴擊率+20%（不可疊加） |
+
+## 探索被動
+
+| 名稱 | 等級 | 顯現自我意識 | 效果 |
+| --- | --- | --- | --- |
+| 氣氛製造者 | 1 | 0 | 戰鬥結束時，負責戰鬥員的壓力減少2 |
+| 獲取戰利品 | 1 | 0 | 信用點數獲得量增加4% |
+| 獲取戰利品 | 2 | 2 | 信用點數獲得量增加8% |
+| 卓越偵察 | 1 | 0 | 稀有級別未知區域出現機率增加6% |
+| 卓越偵察 | 2 | 4 | 稀有級別未知區域出現機率增加12% |
 
 ## 各語言名稱
 

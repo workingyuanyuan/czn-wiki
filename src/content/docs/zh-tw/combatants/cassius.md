@@ -3,7 +3,7 @@ title: "凱西烏斯"
 description: "凱西烏斯是本能屬性的4星控制師戰鬥員，所屬佩爾提翁。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "卡牌數值是基本卡牌的數值；靈光一閃與潛能會在卡厄思中改變它們。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Cassius"
   - "卡修斯"
@@ -18,6 +18,8 @@ sources:
   - title: "[Notice] Chaos Zero Nightmare: Official Launch"
     url: https://page.onstove.com/chaoszeronightmare/en/view/11118158
   - title: "Client data build 166: char_base, char_combatant, card, card_r_spark, skill_eff, cs tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: combatant_info, stat_list, potential_node, potential_node_effect, potential_node_type_define, char_growth_material, combatant_limit_break, collapse_passive, dice_technique tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -36,6 +38,13 @@ sources:
 | 屬性 | 本能 |
 | 所屬 | 佩爾提翁 (輝夜製藥) |
 | 國際服推出 | 2025-10-22 (上線時登場) |
+| 種族 | 生化人 |
+| 生日 | 7 月 7 日 |
+| 異能 | 空間移動 |
+| 配音員（韓語） | 金柱昊 |
+| 配音員（日語） | 鳥海浩輔 |
+| 配音員（中文） | Zhao Yang |
+| 隊伍特性 | 騙術 +2 |
 
 ## 基本卡牌
 
@@ -297,6 +306,14 @@ sources:
 
 攻擊 · 神話 · 費用 0
 
+> \[消滅\] \[蒸發\]
+>
+> 造成200%的傷害
+>
+> 依本回合觸發的攻擊卡牌數，基本傷害量+40%
+>
+> （最多4次）
+
 ### 「1」三連擊
 
 攻擊 · 神話 · 費用 0
@@ -328,6 +345,60 @@ sources:
 > 抽取1
 >
 > 隨機友軍壓力減少2
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 攻擊力 | 129 |
+| 防禦力 | 56 |
+| HP | 74 |
+| 暴擊率 | 3% |
+| 暴擊傷害 | 125% |
+| 弱點傷害量 | 125% |
+
+- [等級與升階的能力值成長](/zh-tw/systems/roster-levels/)
+
+## 潛力
+
+| 節點 | 各等級數值 | 升階 | 最高等級的效果 |
+| --- | --- | --- | --- |
+| 靈光一閃加成獎勵 |  | 1 | 進入卡厄思時，透過靈光一閃獲得1張隨機稀有卡牌。 |
+| 強化基本卡牌 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>顯現自我意識第 3 階段：22 / 24 / 26<br>顯現自我意識第 5 階段：28 / 30 / 32 | 1 (Lv. 1–5), 2 (Lv. 6–10) | 基本卡牌的傷害量、護盾獲得量、治癒量增加20% |
+| 強化共用卡牌 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>顯現自我意識第 3 階段：22 / 24 / 26<br>顯現自我意識第 5 階段：28 / 30 / 32 | 2 (Lv. 1–2), 3 (Lv. 3–6), 4 (Lv. 7–10) | 共用卡牌的傷害量、護盾獲得量、治癒量增加20% |
+| 精通基本卡牌 |  | 2 | 卡牌、萬用卡牌上附加以30%的機率抽取1的效果。 |
+| 強化獨特卡牌 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>顯現自我意識第 3 階段：22 / 24 / 26<br>顯現自我意識第 5 階段：28 / 30 / 32 | 3 (Lv. 1–5), 4 (Lv. 6–8), 5 (Lv. 9–10) | 獨特卡牌的傷害量、護盾獲得量、治癒量增加20% |
+| 精通HP | 1.6 / 3.2 / 4.8 / 6.4 / 8 | 4 (Lv. 1–2), 5 (Lv. 3–5) | HP增加8% |
+| 精通基本卡牌 |  | 4 | 凱西烏斯的卡牌、萬用卡牌傷害量+5% / 若凱西烏斯的HP在600以上，該數值額外+5% |
+| 神之靈光一閃適應 |  | 4 | 神之靈光一閃的出現機率增加25%。 |
+| 精通攻擊力 | 1.6 / 3.2 / 4.8 / 6.4 / 8 | 5 | 攻擊力增加8% |
+| 強化獨特能力值 |  | 5 | 達成任務時，持續1回合，士氣1 / 若凱西烏斯的HP在700以上， / 達成任務時，則持續1回合，不屈1。 |
+
+| 材料 | 道具 |
+| --- | --- |
+| 材料 1 | 初階本能成長石 |
+| 材料 2 | 中階本能成長石 |
+| 材料 3 | 高階本能成長石 |
+| 材料 4 | 嚎叫浪子之眼 |
+| 材料 5 | 定罪殘片 |
+| 材料 6 | 未確立的自我意識結晶體 |
+
+- [潛力](/zh-tw/systems/roster-potential/)
+
+## 顯現自我意識
+
+| 階段 | 名稱 | 類型 |
+| --- | --- | --- |
+| 1 | 沉睡的記憶 | 強化神話卡牌 |
+| 2 | 甦醒的記憶 | 強化戰鬥被動效果 |
+| 3 | 鮮明的記憶 | 強化能力值 |
+| 4 | 內在的記憶 | 強化自我意識技能 |
+| 5 | 完整的記憶 | 強化能力值 |
+| 6 | 釋放的記憶 | 強化戰鬥被動效果 |
+
+## 崩潰
+
+### 精神控制
 
 ## 各語言名稱
 

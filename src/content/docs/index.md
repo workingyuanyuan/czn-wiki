@@ -48,6 +48,7 @@ sources:
 - [Memory Fragment sets](/systems/memory-fragment-sets/)
 - [Rescue rates and pity](/systems/recruitment/)
 - [Save Data points](/systems/save-data/)
+- [Combatant growth](/systems/roster/)
 
 ## Update history
 

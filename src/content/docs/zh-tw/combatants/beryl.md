@@ -3,7 +3,7 @@ title: "百麗兒"
 description: "百麗兒是正義屬性的4星遊俠戰鬥員，所屬鋼鐵之雨。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "卡牌數值是基本卡牌的數值；靈光一閃與潛能會在卡厄思中改變它們。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Beryl"
   - "贝丽尔"
@@ -18,6 +18,8 @@ sources:
   - title: "[Notice] Chaos Zero Nightmare: Official Launch"
     url: https://page.onstove.com/chaoszeronightmare/en/view/11118158
   - title: "Client data build 166: char_base, char_combatant, card, card_r_spark, skill_eff, cs tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: combatant_info, stat_list, potential_node, potential_node_effect, potential_node_type_define, char_growth_material, combatant_limit_break, collapse_passive, dice_technique tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -36,6 +38,13 @@ sources:
 | 屬性 | 正義 |
 | 所屬 | 鋼鐵之雨 (沃爾夫小隊) |
 | 國際服推出 | 2025-10-22 (上線時登場) |
+| 種族 | 人類 |
+| 生日 | 10 月 24 日 |
+| 異能 | 怪力 |
+| 配音員（韓語） | 朴媐偦 |
+| 配音員（日語） | 赤尾光 |
+| 配音員（中文） | Liu Yilei |
+| 隊伍特性 | 識破 +2 |
 
 ## 基本卡牌
 
@@ -362,6 +371,60 @@ sources:
 > 造成140%×2的傷害
 >
 > 保留傷害量+80%
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 攻擊力 | 166 |
+| 防禦力 | 37 |
+| HP | 69 |
+| 暴擊率 | 3% |
+| 暴擊傷害 | 125% |
+| 弱點傷害量 | 125% |
+
+- [等級與升階的能力值成長](/zh-tw/systems/roster-levels/)
+
+## 潛力
+
+| 節點 | 各等級數值 | 升階 | 最高等級的效果 |
+| --- | --- | --- | --- |
+| 靈光一閃加成獎勵 |  | 1 | 進入卡厄思時，透過靈光一閃獲得1張隨機稀有卡牌。 |
+| 強化基本卡牌 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>顯現自我意識第 3 階段：22 / 24 / 26<br>顯現自我意識第 5 階段：28 / 30 / 32 | 1 (Lv. 1–5), 2 (Lv. 6–10) | 基本卡牌的傷害量、護盾獲得量、治癒量增加20% |
+| 強化共用卡牌 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>顯現自我意識第 3 階段：22 / 24 / 26<br>顯現自我意識第 5 階段：28 / 30 / 32 | 2 (Lv. 1–2), 3 (Lv. 3–6), 4 (Lv. 7–10) | 共用卡牌的傷害量、護盾獲得量、治癒量增加20% |
+| 精通基本卡牌 |  | 2 | 發射器、充能發射器卡牌傷害量+20%。 |
+| 強化獨特卡牌 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>顯現自我意識第 3 階段：22 / 24 / 26<br>顯現自我意識第 5 階段：28 / 30 / 32 | 3 (Lv. 1–5), 4 (Lv. 6–8), 5 (Lv. 9–10) | 獨特卡牌的傷害量、護盾獲得量、治癒量增加20% |
+| 精通暴擊傷害 | 2.4 / 4.8 / 7.2 / 9.6 / 12 | 4 (Lv. 1–2), 5 (Lv. 3–5) | 暴擊傷害+12% |
+| 精通基本卡牌 |  | 4 | 百麗兒的發射器、充能發射器卡牌傷害量+5% / 若百麗兒的暴擊傷害在160%以上，該數值額外增加5% |
+| 神之靈光一閃適應 |  | 4 | 神之靈光一閃的出現機率增加25%。 |
+| 精通暴擊率 | 2 / 4 / 6 / 8 / 10 | 5 | 暴擊率+10% |
+| 強化獨特能力值 |  | 5 | 百麗兒的破綻識破傷害量+10% / 若百麗兒的暴擊傷害在230%以上，充能彈傷害量+10% |
+
+| 材料 | 道具 |
+| --- | --- |
+| 材料 1 | 初階正義成長石 |
+| 材料 2 | 中階正義成長石 |
+| 材料 3 | 高階正義成長石 |
+| 材料 4 | 嚎叫浪子之眼 |
+| 材料 5 | 定罪殘片 |
+| 材料 6 | 未確立的自我意識結晶體 |
+
+- [潛力](/zh-tw/systems/roster-potential/)
+
+## 顯現自我意識
+
+| 階段 | 名稱 | 類型 |
+| --- | --- | --- |
+| 1 | 沉睡的記憶 | 強化神話卡牌 |
+| 2 | 甦醒的記憶 | 強化戰鬥被動效果 |
+| 3 | 鮮明的記憶 | 強化能力值 |
+| 4 | 內在的記憶 | 強化自我意識技能 |
+| 5 | 完整的記憶 | 強化能力值 |
+| 6 | 釋放的記憶 | 強化戰鬥被動效果 |
+
+## 崩潰
+
+### 呆滯
 
 ## 各語言名稱
 

@@ -2,6 +2,11 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-20: Combatant and partner growth
+
+- Claude Opus drafted the roster generators and compared the previous output with new profiles and card text. Codex reviewed the changes, removed unconfirmed substitutions and duplicate promotion cost tables, checked percentages across the four client languages and added the Tenebria discrepancy. The new indexes cover classes, factions, attributes, birthdays, Mental Breakdown names, Team Talents, levels, potentials, Ego Manifestation and partner growth.
+- Three GPT-6.2 Sol readers reviewed 1,800 prose units. Codex revised the flagged text and read the 30 follow-up units. Checks used the local build and the pinned client tables.
+
 ## 2026-12-12: the daily watch for this site
 
 - Written by a cloud session (Claude Opus 5.5): `upstream/unattended.json`, so that the daily watch (`../WATCH.md`) runs the upstream stage here. `upstream/manifest.json` now maps each post id to its board (`update`, `rescue`), the form `site-watch-classify.mjs` reads: with the two string lists, its check for posts recorded during a run read every notice as one id and would have stopped each run. The rescue note is now `note: rescue: <id>`, so the classifier reads its id.

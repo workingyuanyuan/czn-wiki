@@ -3,7 +3,7 @@ title: "伊万娜"
 description: "伊万娜是支援职业为操控师的3星伙伴。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "操控师追加效果只在负责战斗员是操控师时生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Yvonne"
   - "伊馮娜"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E4%BC%8A%E4%B8%87%E5%A8%9C
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,16 @@ sources:
 | 稀有度 | 3 星 |
 | 支援职业 | 操控师 |
 | 所属 | 晨曦会 (安息会) |
+| 生日 | 4 月 6 日 |
+| 配音演员（韩语） | Yujeong Jeong |
+| 配音演员（日语） | Yuri Usui |
+| 配音演员（中文） | Wang Yaxin |
+
+## 基础数值
+
+| 能力值 | 内容 |
+| --- | --- |
+| Defense | +5 |
 
 ## 自我意识技能
 

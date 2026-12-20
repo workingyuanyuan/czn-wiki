@@ -3,7 +3,7 @@ title: "Diana"
 description: "Diana is a 5-star Passion Hunter combatant of The Holy Crusaders faction."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Card values are those of the base card; Epiphanies and potentials change them during a Chaos run."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "黛安娜"
   - "ディアナ"
@@ -12,6 +12,8 @@ sources:
   - title: "04/08 (Wed) Update"
     url: https://page.onstove.com/chaoszeronightmare/en/view/12945661
   - title: "Client data build 166: char_base, char_combatant, card, card_r_spark, skill_eff, cs tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: combatant_info, stat_list, potential_node, potential_node_effect, potential_node_type_define, char_growth_material, combatant_limit_break, collapse_passive, dice_technique tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -28,6 +30,12 @@ sources:
 | Attribute | Passion |
 | Faction | The Holy Crusaders (Monastery) |
 | Global release | 2026-04-08 (rate-up, then the standard pool) |
+| Race | Human |
+| Birthdate | February 18 |
+| Gift | Milky Way Harmony |
+| Voice actor (Korean) | Ji-yeon Lim |
+| Voice actor (Japanese) | Manaka Iwami |
+| Team Talent | Eloquence +3 |
 
 ## Basic Card
 
@@ -308,6 +316,60 @@ Attack · Rare · Cost 1
 > 120% Damage
 >
 > 60% Extra Attack × Bullet card count in hand to a random enemy
+
+## Base stats
+
+| Stat | Value |
+| --- | --- |
+| Attack | 170 |
+| Defense | 45 |
+| Health | 78 |
+| Critical Chance | 3% |
+| Critical Damage | 125% |
+| Weakness Damage | 125% |
+
+- [Stat gains by level and Promotion](/systems/roster-levels/)
+
+## Potential
+
+| Node | Value by level | Promotion | Effect at the highest level |
+| --- | --- | --- | --- |
+| Epiphany Bonus |  | 1 | When entering Chaos, obtain 1 random Rare Card with an activated Epiphany. |
+| Basic Card Upgrade | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>Ego Manifestation stage 5: 22 / 24 / 26 | 1 (Lv. 1–5), 2 (Lv. 6–10) | Increase Damage, Shield Gain, and Heal Amounts of Basic Cards by 20% |
+| Common Card Upgrade | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>Ego Manifestation stage 5: 22 / 24 / 26 | 2 (Lv. 1–2), 3 (Lv. 3–6), 4 (Lv. 7–10) | Increase Damage, Shield Gain, and Heal Amounts of Common Cards by 20% |
+| Basic Card Proficiency |  | 2 | Adds the following effect to the Disruption Fire card: Discard 1 random card of this unit. |
+| Signature Card Upgrade | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>Ego Manifestation stage 5: 22 / 24 / 26 | 3 (Lv. 1–5), 4 (Lv. 6–8), 5 (Lv. 9–10) | Increase Damage, Shield Gain, and Heal Amounts of Signature Cards by 20% |
+| Critical Chance Proficiency | 2 / 4 / 6 / 8 / 10 | 4 (Lv. 1–2), 5 (Lv. 3–5) | +10% Critical Chance |
+| Basic Card Proficiency |  | 4 | +5% Damage Amount to Diana’s Disruption Fire, and if Diana’s Critical Chance is 20% or higher, add an additional +5% to the modifier. |
+| Divine Epiphany Adaptation |  | 4 | Increases the chance for a Divine Epiphany to appear by 25%. |
+| Critical Damage Proficiency | 2.4 / 4.8 / 7.2 / 9.6 / 12 | 5 | +12% Critical Damage |
+| Unique Stat Upgrade |  | 5 | If Diana's Critical Chance is 10% or higher, +4% Extra Damage / For every 5% Critical Chance above 10%, add an additional +1% to the modifier / (additional +8% max) |
+
+| Materials | Item |
+| --- | --- |
+| Material 1 | Common Growth Stone of Passion |
+| Material 2 | Great Growth Stone of Passion |
+| Material 3 | Premium Growth Stone of Passion |
+| Material 4 | Eye of Wailing Prodigal |
+| Material 5 | Shards of Condemnation |
+| Material 6 | Undetermined Ego Crystal |
+
+- [Potential](/systems/roster-potential/)
+
+## Ego Manifestation
+
+| Stage | Name | Kind |
+| --- | --- | --- |
+| 1 | Sleeping Memory | Mythic Card Upgrade |
+| 2 | Awakening Memory | Battle Passive Upgrade |
+| 3 | Vivid Memory | Ego Skill Upgrade |
+| 4 | Inner Memory | Battle Passive Upgrade |
+| 5 | Complete Memory | Stat Upgrade |
+| 6 | Liberated Memory | Battle Passive Upgrade |
+
+## Mental Breakdown
+
+### Gloom
 
 ## Names
 

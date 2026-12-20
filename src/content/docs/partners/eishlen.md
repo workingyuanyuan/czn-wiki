@@ -3,7 +3,7 @@ title: "Eishlen"
 description: "Eishlen is a 5-star partner whose support class is Vanguard."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Vanguard Additional Effect applies only while the assigned combatant is a Vanguard."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "艾蘇倫"
   - "艾舒伦"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%89%BE%E8%88%92%E4%BC%A6
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | Rarity | 5-star |
 | Support class | Vanguard |
 | Faction | Sileyma |
+| Race | Sileyma |
+| Birthdate | September 19 |
+| Gift | Energy Waves |
+| Voice actor (Korean) | Roah Oh |
+| Voice actor (Japanese) | Kana Yuuki |
+| Voice actor (Chinese) | Zhou Bin |
+
+## Base stats
+
+| Stat | Value |
+| --- | --- |
+| Defense | +7 |
 
 ## Ego Skill
 
@@ -59,6 +73,16 @@ Skill · Normal · Cost 4
 | 3 | When the assigned Combatant gains Counterattack for the first time, +23% Defense-Based Damage Amount. |
 | 4 | When the assigned Combatant gains Counterattack for the first time, +27% Defense-Based Damage Amount. |
 | 5 | When the assigned Combatant gains Counterattack for the first time, +30% Defense-Based Damage Amount. |
+
+## Exploration Passive
+
+| Name | Level | Ego Manifestation | Effect |
+| --- | --- | --- | --- |
+| Mental Care | 1 | 0 | Decrease the number of Break Recovery Cards required by the assigned Combatant by 1 in Chaos/Sortie |
+| Charisma | 1 | 0 | Decrease Stress Gain Amount by 6% |
+| Charisma | 2 | 2 | Decrease Stress Gain Amount by 12% |
+| Thorough Preparation | 1 | 0 | On entering Chaos/Sortie, gain 1 Rare equipment |
+| Thorough Preparation | 2 | 4 | On entering Chaos/Sortie, gain 1 Legendary equipment |
 
 ## Names
 

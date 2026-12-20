@@ -3,7 +3,7 @@ title: "ゼタ"
 description: "ゼタはサポートクラスがヴァンガードの★5パートナー。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "ヴァンガード追加効果は、担当戦闘員がヴァンガードのときだけ有効。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Zeta"
   - "澤塔"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%B3%BD%E5%A1%94
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,19 @@ sources:
 | レアリティ | ★5 |
 | サポートクラス | ヴァンガード |
 | 所属 | ペルティオン |
+| 種族 | サイボーグ |
+| 誕生日 | 1月26日 |
+| 異能力 | 毒 |
+| 声優（韓国語） | リュー·ジア |
+| 声優（日本語） | 榎吉麻弥 |
+| 声優（中国語） | Wang Yingying |
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 防御力 | +9 |
+| HP | +1 |
 
 ## エゴスキル
 
@@ -59,6 +74,16 @@ sources:
 | 3 | 担当戦闘員の天上カードの防御依存ダメージ量、シールド獲得量が+38%になります。 |
 | 4 | 担当戦闘員の天上カードの防御依存ダメージ量、シールド獲得量が+44%になります。 |
 | 5 | 担当戦闘員の天上カードの防御依存ダメージ量、シールド獲得量が+50%になります。 |
+
+## 探査パッシブ
+
+| 名前 | レベル | エゴ発現 | 効果 |
+| --- | --- | --- | --- |
+| 揺るぎない信頼 | 1 | 0 | 戦闘中、担当戦闘員のカードの神ヒラメキ率20%増加 |
+| 奇妙な知識 | 1 | 0 | モンスターカード獲得率6%増加 |
+| 奇妙な知識 | 2 | 2 | モンスターカード獲得率12%増加 |
+| 戦利品確保 | 1 | 0 | クレジット獲得量4%増加 |
+| 戦利品確保 | 2 | 4 | クレジット獲得量8%増加 |
 
 ## 各言語の名前
 

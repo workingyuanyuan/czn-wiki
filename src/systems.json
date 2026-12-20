@@ -2,5 +2,16 @@
  "memory-fragments",
  "memory-fragment-sets",
  "recruitment",
- "save-data"
+ "save-data",
+ "roster",
+ "roster-levels",
+ "roster-potential",
+ "roster-ego-manifestation",
+ "roster-team-talents",
+ "roster-mental-breakdown",
+ "roster-classes",
+ "roster-factions",
+ "roster-attributes",
+ "roster-partners",
+ "roster-birthdays"
 ]
