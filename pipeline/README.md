@@ -17,6 +17,16 @@ Steps, in order:
 - `records/sets.json`: the general Memory Fragment sets on the global service, each with its evidence (an update notice, Prydwen, BWIKI); `build_systems.py` lists no other set.
 - `records/names-zh-cn.json`: mainland Simplified Chinese names that BWIKI's pages lack, each with its source.
 
+## Captain levels, missions and rewards
+
+
+
+Run `python3 -I pipeline/build_systems.py` before `build_pages.py`. Each `system_*.py` module supplies its landing page, detail pages and index facts. The sidebar includes all pages. The home page links topic indexes, which link their own detail pages.
+
+Table inputs for captain levels, missions and rewards at build 166, fetched by `cdn.py get` as in step 2 above (quote names containing parentheses in the shell).
+
+`db/account_level@account_level.db`, `db/account_level_reward@account_level_reward.db`, `db/account_skill@account_skill.db`, `db/account_title@account_title.db`, `db/achievement@achievement.db`, `db/chaos@chaos.db`, `db/char_level_reward@char_level_reward.db`, `db/combatant_preset@combatant_preset.db`, `db/constant_metagame@constant_meta.db`, `db/currency_define@currency_define.db`, `db/currency_item_recharge@currency_item_recharge.db`, `db/daily_achievement@daily_achievement.db`, `db/gacha_list@gacha_list.db`, `db/gacha_pool@gacha_pool.db`, `db/gacha_type@gacha_type.db`, `db/guide_chapter@guide_chapter.db`, `db/guide_daily@guide_daily.db`, `db/guide_level_reward@guide_level_reward.db`, `db/guide_weekly@guide_weekly.db`, `db/guide_weekly@weekly_achievement.db`, `db/item_amount_limit@item_amount_limit.db`, `db/simulation_content_define@simulation_content_category.db`, `db/simulation_content_define@simulation_content_define.db`, `db/simulation_content_define@simulation_content_list.db`, `db/simulation_display_reward@simulation_display_reward.db`, `db/story_map(battle)@story_map_node.db`, `db/story_map(story)@story_map_node.db`, `db/story_map(story)@unlock_condition_state.db`, `db/story_map@story_map_node.db`, `db/story_map@unlock_condition_state.db`, `db/supporter_disassemble@supporter_disassemble.db`, `db/synchro@synchro.db`, `db/town_research_node_level@town_research_node_level.db`, `db/unlock@unlock.db`, `db/unlock_condition_state@unlock_condition_state.db`, `db/world_level@world_level.db`
+
 ## Simplified Chinese text
 
 BWIKI keys its pages by the client's ids, so a mainland card text belongs to the global card of the same id. `pipeline/wikitext.py` turns its markup into lines and refuses markup it does not know. `build_pages.py` shows a mainland card or passive text only where its percentages (and a card's cost) equal the global text's; the mainland service runs other values for some cards.

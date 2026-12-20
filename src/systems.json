@@ -2,5 +2,16 @@
  "memory-fragments",
  "memory-fragment-sets",
  "recruitment",
- "save-data"
+ "save-data",
+ "captain",
+ "captain-level",
+ "captain-tasks",
+ "captain-achievements",
+ "captain-simulation",
+ "captain-unlocks",
+ "captain-protos-synchronization",
+ "captain-aether",
+ "captain-standard-pool",
+ "captain-promotion-rewards",
+ "captain-partner-dismantling"
 ]

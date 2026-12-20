@@ -48,6 +48,7 @@ sources:
 - [记忆碎片套装](/zh-cn/systems/memory-fragment-sets/)
 - [救援概率与保底](/zh-cn/systems/recruitment/)
 - [存档点数](/zh-cn/systems/save-data/)
+- [舰长](/zh-cn/systems/captain/)
 
 ## 更新记录
 

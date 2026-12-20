@@ -13,6 +13,13 @@ What each source allows a program to fetch and what may be reused, read before f
 
 ## What was checked
 
+### Captain levels, missions and rewards (2026-12-20)
+
+- The 60 Captain levels require 2,800,000 EXP in total. The 300 achievement records in build 166 total 3,945 Crystals. Client inclusion alone does not establish that every achievement is attainable. Two mainland sign-in tasks are excluded. The standard pool uses its own client membership, not an inferred rate-up end date.
+- The 33 Simulation stages have 250 difficulty combinations across six categories. The Challenge limit is three free entries each week. The 20 corresponding rows have a base entry cost of zero and an additional entry cost of 30 Aether. For Basin of Hyperspace and Dimensional Twilight, the structured gates and the prompts disagree. All four client languages agree on the prompts. Three Prayer skills also require research ranks.
+- The Aether Cell item text in four languages states the full-Aether condition, the 18-minute interval and the limit of 2,400. The recharge table gives the 1:1 conversion. No other numeric table confirmed the interval or capacity.
+- The four client versions of ui_warning_synchro_desc agree on 72 hours after removal before reassignment. The level values agree with synchro, unlock_condition_state and combatant_preset. Simplified Chinese roster names use the existing BWIKI records. Client achievement titles and Prayer names flagged as possible editorial hedges are preserved in `records/captain-terms.json`.
+
 - Card text against Prydwen (English) for Renoa: base values of every starting, signature, Ego and generated card agree (2026-12-10).
 - Card text of every combatant against Prydwen's card list (English, the saved page of 2026-12-10), by number: of 1,065 cards matched by combatant and name, 984 agree. Of the 81 that differ, about 30 are Prydwen's own wording (hit counts, caps it adds); 50 differ in values, grouped by combatant (Chizuru, Haru, Magna, Sereniel, Yuki), cause unknown. Pages show the client's values at the pinned build (2026-12-10).
 - Release dates: every update notice of the English Update Notice board (21 posts, 2025-11-12 to 2026-12-02) and the launch-day posts were read; each combatant and partner date is the notice that adds it (2026-12-10).

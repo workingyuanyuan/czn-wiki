@@ -2,6 +2,11 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-20: Captain levels, missions and rewards
+
+- Claude Opus drafted the Captain generators. GPT-6.2 Sol checked build 166 and revised Simulation costs, Prayer research, contradictory gates, Aether Cells and recruitment timing. Codex integrated the five editions and checked the generated indexes. Neither unlock conflict was tested in a live game.
+- GPT-6.2 Sol reviewed 1,581 units across three readers. Codex reviewed eight edited units, checked the 72-hour reassignment warning in all four client languages and split long level tables after extraction tests. Local Firefox checks cover the five landing pages at 390, 1440, 1920 and 2560 pixels.
+
 ## 2026-12-12: the daily watch for this site
 
 - Written by a cloud session (Claude Opus 5.5): `upstream/unattended.json`, so that the daily watch (`../WATCH.md`) runs the upstream stage here. `upstream/manifest.json` now maps each post id to its board (`update`, `rescue`), the form `site-watch-classify.mjs` reads: with the two string lists, its check for posts recorded during a run read every notice as one id and would have stopped each run. The rescue note is now `note: rescue: <id>`, so the classifier reads its id.
