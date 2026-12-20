@@ -17,6 +17,16 @@ Steps, in order:
 - `records/sets.json`: the general Memory Fragment sets on the global service, each with its evidence (an update notice, Prydwen, BWIKI); `build_systems.py` lists no other set.
 - `records/names-zh-cn.json`: mainland Simplified Chinese names that BWIKI's pages lack, each with its source.
 
+## Equipment, battle and fragment crafting
+
+
+
+Run `python3 -I pipeline/build_systems.py` before `build_pages.py`. Each `system_*.py` module supplies its landing page, detail pages and index facts. The sidebar includes all pages. The home page links topic indexes, which link their own detail pages.
+
+Table inputs for equipment, battle and fragment crafting at build 166, fetched by `cdn.py get` as in step 2 above (quote names containing parentheses in the shell).
+
+`db/archive_card(monster)@archive_card.db`, `db/archive_card(public)@archive_card.db`, `db/assault_collection_fate@assault_collection_fate.db`, `db/assault_collection_relic@assault_collection_relic.db`, `db/base_class_define@base_class_define.db`, `db/chaos@chaos.db`, `db/chaos_collection_relic@chaos_collection_relic.db`, `db/constant_metagame@constant_meta.db`, `db/cs(*)@cs.db`, `db/cs(*)@skill_eff.db`, `db/fate(assault)@fate.db`, `db/fate@fate.db`, `db/item_piece@item_piece.db`, `db/item_piece_preset@item_piece_preset.db`, `db/item_piece_preset@item_piece_preset_list.db`, `db/piece_craft@piece_craft.db`, `db/piece_valid_setting@piece_valid_setting.db`, `db/r_spark@r_spark.db`, `db/relic*@relic.db`
+
 ## Simplified Chinese text
 
 BWIKI keys its pages by the client's ids, so a mainland card text belongs to the global card of the same id. `pipeline/wikitext.py` turns its markup into lines and refuses markup it does not know. `build_pages.py` shows a mainland card or passive text only where its percentages (and a card's cost) equal the global text's; the mainland service runs other values for some cards.

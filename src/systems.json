@@ -2,5 +2,13 @@
  "memory-fragments",
  "memory-fragment-sets",
  "recruitment",
- "save-data"
+ "save-data",
+ "gear",
+ "gear-equipment",
+ "gear-sortie-equipment",
+ "gear-cards",
+ "gear-fates",
+ "gear-divine-epiphanies",
+ "gear-battle",
+ "gear-fragment-crafting"
 ]

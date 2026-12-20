@@ -13,6 +13,13 @@ What each source allows a program to fetch and what may be reused, read before f
 
 ## What was checked
 
+### Equipment, battle and fragment crafting (2026-12-20)
+
+- Build 166 has 257 distinct Chaos and equipment pairs for 192 equipment IDs. Another 242 IDs are in the Sortie log. Six names occur in both logs. The card archive has 51 Neutral Cards linked to two classes and three linked to all six, plus 29 Monster Cards in six groups. All 83 global card effects resolve. The BWIKI cache has no matching card text for these IDs.
+- Chaos Fates use the default pool with positive weight, excluding events. This is not a claim about every way to obtain a Fate. The Sortie log has 94 entries. The localized name for f_assault_00017 is in `records/gear-terms.json`.
+- Of 165 Divine Epiphany records, 75 carry the ca01 tag. All four global languages resolve 114 common effect rows after dropping placeholders and raw triggers. Category and cost are separate constraints. An empty category is not proof of unrestricted use.
+- Status values match the tooltips and effect fields. Material counts come from the 22 crafting rows. Basic currency is not identified. Preset links resolve to 960 items. Rossweisse has different configured and preset sets.
+
 - Card text against Prydwen (English) for Renoa: base values of every starting, signature, Ego and generated card agree (2026-12-10).
 - Card text of every combatant against Prydwen's card list (English, the saved page of 2026-12-10), by number: of 1,065 cards matched by combatant and name, 984 agree. Of the 81 that differ, about 30 are Prydwen's own wording (hit counts, caps it adds); 50 differ in values, grouped by combatant (Chizuru, Haru, Magna, Sereniel, Yuki), cause unknown. Pages show the client's values at the pinned build (2026-12-10).
 - Release dates: every update notice of the English Update Notice board (21 posts, 2025-11-12 to 2026-12-02) and the launch-day posts were read; each combatant and partner date is the notice that adds it (2026-12-10).

@@ -2,6 +2,11 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-20: Equipment, battle and fragment crafting
+
+- Claude Opus drafted eight generators. GPT-6.2 Sol checked the two equipment logs, all 83 cards, Divine Epiphany eligibility, battle values and 40 preset groups and revised the joins and qualifiers. Codex integrated the generators and verified the output against the system index. Local Firefox layout checks cover the five landing pages at widths from 390 to 2560 pixels.
+- Three GPT-6.2 Sol readers read 2,026 units. Two flags on the Rei community guide describe the original creator’s recommendation and were accepted after checking the surrounding table.
+
 ## 2026-12-12: the daily watch for this site
 
 - Written by a cloud session (Claude Opus 5.5): `upstream/unattended.json`, so that the daily watch (`../WATCH.md`) runs the upstream stage here. `upstream/manifest.json` now maps each post id to its board (`update`, `rescue`), the form `site-watch-classify.mjs` reads: with the two string lists, its check for posts recorded during a run read every notice as one id and would have stopped each run. The rescue note is now `note: rescue: <id>`, so the classifier reads its id.
