@@ -3,7 +3,7 @@ title: "ロザリア"
 description: "ロザリアはサポートクラスがレンジャーの★4パートナー。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "レンジャー追加効果は、担当戦闘員がレンジャーのときだけ有効。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Rosaria"
   - "羅莎莉亞"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%94%B7%E8%96%87%E5%A4%AB%E4%BA%BA
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | レアリティ | ★4 |
 | サポートクラス | レンジャー |
 | 所属 | テラシオン (プラネットボーン) |
+| 種族 | 人間 |
+| 誕生日 | 10月25日 |
+| 異能力 | なし |
+| 声優（韓国語） | キム・アロン |
+| 声優（日本語） | ルゥティン |
+| 声優（中国語） | Jin Miaoer |
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 攻撃力 | +16 |
 
 ## エゴスキル
 
@@ -59,6 +73,15 @@ sources:
 | 3 | 担当戦闘員が強化またはスキルカード発動時、38%の確率で1ターンの間、士気1を獲得します。 |
 | 4 | 担当戦闘員が強化またはスキルカード発動時、44%の確率で1ターンの間、士気1を獲得します。 |
 | 5 | 担当戦闘員が強化またはスキルカード発動時、50%の確率で1ターンの間、士気1を獲得します。 |
+
+## 探査パッシブ
+
+| 名前 | レベル | エゴ発現 | 効果 |
+| --- | --- | --- | --- |
+| 柔軟な交渉 | 1 | 0 | カオス/出撃でデランショップ4%割引 |
+| 柔軟な交渉 | 2 | 2 | カオス/出撃でデランショップ8%割引 |
+| 資金調達 | 1 | 0 | カオス/出撃進入時、最初のクレジット所持量+30 |
+| 資金調達 | 2 | 4 | カオス/出撃進入時、最初のクレジット所持量+60 |
 
 ## 各言語の名前
 

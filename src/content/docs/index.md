@@ -50,6 +50,7 @@ sources:
 - [Save Data points](/systems/save-data/)
 - [Archive and jukebox](/systems/archive/)
 - [Affinity](/systems/bonds/)
+- [Combatant growth](/systems/roster/)
 
 ## Update history
 

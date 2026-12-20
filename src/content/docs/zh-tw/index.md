@@ -50,6 +50,7 @@ sources:
 - [存檔資料點數](/zh-tw/systems/save-data/)
 - [圖鑑與點唱機](/zh-tw/systems/archive/)
 - [好感度](/zh-tw/systems/bonds/)
+- [戰鬥員培養](/zh-tw/systems/roster/)
 
 ## 更新紀錄
 

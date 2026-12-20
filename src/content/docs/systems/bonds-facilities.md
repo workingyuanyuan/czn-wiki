@@ -39,6 +39,8 @@ sources:
 
 ## Starshine Diner
 
+Dish bonuses apply only in Chaos Mission, Chaos Manifestation and Codex.
+
 | Dish | Price | Effect on all combatants | Chaos entries |
 | --- | --- | --- | --- |
 | Warm steamed meat bun | Unit ×10000 | Health +10% | 2 |

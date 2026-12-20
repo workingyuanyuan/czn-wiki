@@ -7,6 +7,10 @@ Who wrote and checked what. Newest first.
 - Claude Opus drafted seven Affinity and Ark City page generators. Codex integrated them, wrote the Archive, matched 33 item names, added the set rewards, café amounts and story gates and fixed research and Excursion conditions.
 - GPT-6.2 Sol independently reviewed the Archive and the 35 Affinity and city pages against build 166. The city review checked the original 29 Chinese item names. The ID and icon match also ran for the four added shop names. The generator checks all 40 counseling sets and the four localized dish effects per dish.
 - GPT-6.2 Sol read 713 units for the Archive change and 917 on the second pass. Codex reviewed the follow-up edits. Two flags on the Rei community guide referred to the player's original chart. Local Firefox layout checks cover the two landing pages in all five languages.
+## 2026-12-20: Combatant and partner growth
+
+- Claude Opus drafted the roster generators and compared the previous output with new profiles and card text. Codex reviewed the changes, removed unconfirmed substitutions and duplicate promotion cost tables, checked percentages across the four client languages and added the Tenebria discrepancy. The new indexes cover classes, factions, attributes, birthdays, Mental Breakdown names, Team Talents, levels, potentials, Ego Manifestation and partner growth.
+- Three GPT-6.2 Sol readers reviewed 1,800 prose units. Codex revised the flagged text and read the 30 follow-up units. Checks used the local build and the pinned client tables.
 
 ## 2026-12-12: the daily watch for this site
 

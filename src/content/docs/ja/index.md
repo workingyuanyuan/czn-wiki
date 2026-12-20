@@ -50,6 +50,7 @@ sources:
 - [セーブデータのポイント](/ja/systems/save-data/)
 - [アーカイブとジュークボックス](/ja/systems/archive/)
 - [好感度](/ja/systems/bonds/)
+- [戦闘員の育成](/ja/systems/roster/)
 
 ## アップデート履歴
 

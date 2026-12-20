@@ -63,7 +63,7 @@ Hours stored at most: 24 at the start, up to 48
 
 ## Policy
 
-| Grade | Share at Administrative Index level 1–5 | Share at Administrative Index level 6–20 |
+| Grade | Base share at Administrative Index level 1–5 | Base share at Administrative Index level 6–20 |
 | --- | --- | --- |
 | C-Grade | 40% | 20% |
 | B-Grade | 32% | 50% |
@@ -88,4 +88,4 @@ Hours stored at most: 24 at the start, up to 48
 
 ## Unlock
 
-Clear Ark City
+Clear Wolf's Requiem · EP · Ark City

@@ -39,11 +39,11 @@ def g(key, lang):
 
 L = {
     "idx_title": {"en": "Systems", "zh-TW": "系統", "zh-CN": "系统", "ja": "システム", "ko": "시스템"},
-    "idx_desc": {"en": "Chaos Zero Nightmare's systems: Memory Fragments and their {n} general sets, rescue rates and Save Data points.",
-                 "zh-TW": "《卡厄思夢境》的遊戲系統：記憶碎片與 {n} 種共用套裝、救援機率、存檔資料點數。",
-                 "zh-CN": "《卡厄思梦境》的游戏系统：记忆碎片与 {n} 种共用套装、救援概率、存档点数。",
-                 "ja": "『カオスゼロナイトメア』のシステム：記憶の欠片と共用セット {n} 種、救出の確率、セーブデータのポイント。",
-                 "ko": "《카오스 제로 나이트메어》의 시스템: 기억의 조각과 공용 세트 {n}종, 구출 확률, 세이브 데이터 포인트."},
+    "idx_desc": {"en": "Chaos Zero Nightmare systems include combatant growth, Affinity, the Archive and {n} Memory Fragment sets.",
+                 "zh-TW": "《卡厄思夢境》的系統包含戰鬥員培養、好感度、收藏圖鑑與 {n} 種共用記憶碎片套裝。",
+                 "zh-CN": "《卡厄思梦境》的系统包括战斗员培养、好感度、收藏图鉴和 {n} 种通用记忆碎片套装。",
+                 "ja": "『カオスゼロナイトメア』のシステムには戦闘員の育成、好感度、図鑑、記憶の欠片の共用セット {n} 種がある。",
+                 "ko": "《카오스 제로 나이트메어》의 시스템에는 전투원 육성, 호감도, 도감과 기억의 조각 공용 세트 {n}종이 있다."},
     "idx_caveat": {"en": "Values are those of the global client data build {b}; updates have changed some of them.",
                    "zh-TW": "數值取自國際服客戶端資料 build {b}；部分數值曾在更新中調整。",
                    "zh-CN": "数值取自国际服客户端数据 build {b}；部分数值曾在更新中调整。",

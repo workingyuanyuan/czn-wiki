@@ -265,7 +265,8 @@ def story_gate(key, lang):
     assert cond["condition_type"] == "STORY_CLEAR"
     node = T.rows("story_map(story)@story_map_node.db")[cond["condition_multiple_link"]]
     assert node["id"] == "nw_story_node_01_02_09" and node["no_use"] != "YES"
-    return L5("Clear {}", "通關 {}", "通关 {}", "{}クリア", "{} 클리어")[lang].format(name(node["name"], lang))
+    return L5("Clear {}", "通關 {}", "通关 {}", "{}クリア", "{} 클리어")[lang].format(" · ".join([
+        name("nw_story_map_chapter@name@m0102", lang), name(node["code_title"], lang), name(node["name"], lang)]))
 
 
 def gifts_page(lang):
@@ -652,7 +653,7 @@ LK = {
     "guide": L5("Confirm all Excursions in one combatant’s Collection", "在圖鑑確認一名戰鬥員的全部外出", "在图鉴确认一名战斗员的全部外出", "戦闘員 1 人のお出かけを図鑑ですべて確認", "전투원 1명의 모든 외출을 도감에서 확인"),
     "policies": L5("Policies", "政策", "政策", "政策", "정책"),
     "grade": L5("Grade", "等級", "等级", "等級", "등급"),
-    "share": L5("Share at Administrative Index level {0}", "行政指數 {0} 級時的比例", "行政指数 {0} 级时的比例", "行政指数レベル {0} の割合", "행정 지수 {0}레벨 비율"),
+    "share": L5("Base share at Administrative Index level {0}", "行政指數 {0} 級時的基礎比例", "行政指数 {0} 级时的基础比例", "行政指数レベル {0} の基本割合", "행정 지수 {0}레벨 기본 비율"),
     "slots": L5("Policy slots", "政策欄位", "政策栏位", "政策枠", "정책 슬롯"),
     "charge": L5("Minutes per new policy", "產生新政策所需分鐘", "产生新政策所需分钟", "新しい政策までの分", "새 정책까지 분"),
     "start_max": L5("{0} at start, {1} with research", "初始 {0}，研究後 {1}", "初始 {0}，研究后 {1}", "最初 {0}、研究で {1}", "처음 {0}, 연구 후 {1}"),
@@ -832,7 +833,12 @@ def facilities_page(lang):
             effs.append((LD["dmg"][lang].format(w) if k.startswith("ego_") else w) + f" +{v}%")
         rows.append([name(f["name"], lang), f"{item(UNIT, lang)} ×{f['price']}", sep(lang).join(effs), f["buff_count"]])
     assert "{0} times" in plain("ui_facilities_restaurant_food_buff")
-    body += ["", f"## {diner}", ""] + table([LD["dish"][lang], LD["price"][lang], LD["effect"][lang], LD["uses"][lang]], rows)
+    scope = L5("Dish bonuses apply only in Chaos Mission, Chaos Manifestation and Codex.",
+               "料理加成只適用於卡厄思任務、卡厄思顯現與法典。",
+               "料理加成仅适用于卡厄思任务、卡厄思显现与法典。",
+               "料理の効果はカオス任務、カオス具現化、コデックス限定。",
+               "음식 효과는 카오스 임무, 카오스 구현, 코덱스에서만 적용된다.")
+    body += ["", f"## {diner}", "", scope[lang], ""] + table([LD["dish"][lang], LD["price"][lang], LD["effect"][lang], LD["uses"][lang]], rows)
     body += [""]
     desc = LD["desc"][lang].format(n=len(FOOD))
     srcs = [src("constant_metagame, cafe_cat, restaurant, stagecs, item_amount_limit, currency_item_recharge, town_facilities_define"), text_src(lang), BW_SOURCE]

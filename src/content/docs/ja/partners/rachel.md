@@ -3,7 +3,7 @@ title: "レイチェル"
 description: "レイチェルはサポートクラスがヴァンガードの★4パートナー。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "ヴァンガード追加効果は、担当戦闘員がヴァンガードのときだけ有効。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Rachel"
   - "瑞秋"
@@ -14,6 +14,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：瑞秋（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E7%91%9E%E7%A7%8B
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -26,6 +28,18 @@ sources:
 | レアリティ | ★4 |
 | サポートクラス | ヴァンガード |
 | 所属 | アイアンレイン |
+| 種族 | 人間 |
+| 誕生日 | 6月4日 |
+| 異能力 | なし |
+| 声優（韓国語） | ペ・ハギョン |
+| 声優（日本語） | 春坂あげは |
+| 声優（中国語） | Sakura Xiaowu |
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 防御力 | +6 |
 
 ## エゴスキル
 
@@ -58,6 +72,15 @@ sources:
 | 3 | 担当戦闘員がシールド獲得時、30%の確率で反撃1を獲得します。 |
 | 4 | 担当戦闘員がシールド獲得時、35%の確率で反撃1を獲得します。 |
 | 5 | 担当戦闘員がシールド獲得時、40%の確率で反撃1を獲得します。 |
+
+## 探査パッシブ
+
+| 名前 | レベル | エゴ発現 | 効果 |
+| --- | --- | --- | --- |
+| 戦利品確保 | 1 | 0 | クレジット獲得量4%増加 |
+| 戦利品確保 | 2 | 2 | クレジット獲得量8%増加 |
+| 柔軟な交渉 | 1 | 0 | カオス/出撃でデランショップ4%割引 |
+| 柔軟な交渉 | 2 | 4 | カオス/出撃でデランショップ8%割引 |
 
 ## 各言語の名前
 

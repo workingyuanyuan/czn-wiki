@@ -1,6 +1,6 @@
 ---
 title: "Systems"
-description: "Chaos Zero Nightmare's systems: Memory Fragments and their 22 general sets, rescue rates and Save Data points."
+description: "Chaos Zero Nightmare systems include combatant growth, Affinity, the Archive and 22 Memory Fragment sets."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Values are those of the global client data build 166; updates have changed some of them."
 lastVerified: 2026-12-20
@@ -18,6 +18,8 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: friendship_level, item_gift_material"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: char_ascend, combatant_ascend, combatant_level, char_exp, potential_node, potential_node_require, combatant_limit_break, char_limit_break_material, dice_technique, collapse_passive, char_partner, partner_level, partner_ascend, partner_ego_passive, combatant_info, supporter_info"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
 
 | System | Key values |
@@ -28,3 +30,4 @@ sources:
 | [Save Data points](/systems/save-data/) | limit at least 100 points |
 | [Archive and jukebox](/systems/archive/) | 48 lore entries, 87 story illustrations |
 | [Affinity](/systems/bonds/) | 40 levels, 20 gifts |
+| [Combatant growth](/systems/roster/) | Level 60, 5 Promotions |

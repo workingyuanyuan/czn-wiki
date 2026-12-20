@@ -50,6 +50,7 @@ sources:
 - [存档点数](/zh-cn/systems/save-data/)
 - [图鉴与点唱机](/zh-cn/systems/archive/)
 - [好感度](/zh-cn/systems/bonds/)
+- [战斗员培养](/zh-cn/systems/roster/)
 
 ## 更新记录
 

@@ -49,4 +49,4 @@ sources:
 
 ## 解锁条件
 
-通关 Ark City
+通关 Wolf's Requiem · EP · Ark City
