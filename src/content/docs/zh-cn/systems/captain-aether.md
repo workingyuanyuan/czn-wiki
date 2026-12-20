@@ -50,9 +50,9 @@ sources:
 | Reason | 1 | 60 | 9 |
 | Loot Certification Card | 1 | 60 | 4 |
 
-## 购买上限
+## 购买时的持有上限
 
-| 道具 | 购买上限 |
+| 道具 | 持有上限 |
 | --- | --- |
 | Aether | 999 |
 | Special Security Code | 3 |

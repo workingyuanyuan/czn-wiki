@@ -16,7 +16,7 @@ aliases:
   - "기원"
   - "account skills"
 sources:
-  - title: "Client data build 166: unlock, unlock_condition_state, story_map_node, account_title, account_skill, synchro, town_research_node_level, hyperspace_content_define"
+  - title: "Client data build 166: unlock, unlock_condition_state, story_map_node, account_title, account_skill, synchro, town_research, town_research_node_level, hyperspace_content_define"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -64,8 +64,8 @@ sources:
 | 名稱 | 條件 |
 | --- | --- |
 | 還原最後行動 | 一開始即可使用 |
-| 重新抽取EP技能 | 艦長等級 15、方舟都市研究（研究筆記 ×15） |
-| 重新擲骰 | 艦長等級 20、方舟都市研究（研究筆記 ×10） |
+| 重新抽取EP技能 | 艦長等級 15、方舟都市研究（研究筆記 ×15）、已完成 70 個研究階級、前置研究：意外的幸運 |
+| 重新擲骰 | 艦長等級 20、方舟都市研究（研究筆記 ×10）、已完成 55 個研究階級、前置研究：研究時間的發條 |
 | 還原目前回合 | 艦長等級 30、方舟都市研究（研究筆記 ×5） |
 
 ## 解鎖條件差異

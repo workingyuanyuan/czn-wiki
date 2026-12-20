@@ -3,7 +3,7 @@ title: "Scarlet"
 description: "Scarlet is a 5-star partner whose support class is Striker."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Striker Additional Effect applies only while the assigned combatant is a Striker."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "緋紅"
   - "斯嘉丽"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%96%AF%E5%98%89%E4%B8%BD
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,19 @@ sources:
 | Rarity | 5-star |
 | Support class | Striker |
 | Faction | Peltion (Company 110) |
+| Race | Human |
+| Birthdate | March 31 |
+| Gift | Twisted Charm |
+| Voice actor (Korean) | Jangmi |
+| Voice actor (Japanese) | Amane Makino |
+| Voice actor (Chinese) | Pei Zhiying |
+
+## Base stats
+
+| Stat | Value |
+| --- | --- |
+| Attack | +27 |
+| Health | +1 |
 
 ## Ego Skill
 
@@ -51,6 +66,24 @@ Attack · Normal · Cost 3
 | 5 | Increase the assigned Combatant’s Attack by 24%. / If the assigned Combatant’s card was activated just before, +30% Damage Amount to Attack Cards. Can stack up to 2 times and is removed when a different Combatant’s card is activated. |
 
 ### Striker Additional Effect
+
+| Level | Effect |
+| --- | --- |
+| 1 | Each time 2 of the assigned Combatant’s cards are activated, gain Focus. / Focus: Increase Damage Amount of the assigned Combatant’s Attack Cards by 20% / On effect activation, decrease Focus by 1, and when another Combatant's card is activated, remove Focus |
+| 2 | Each time 2 of the assigned Combatant’s cards are activated, gain Focus. / Focus: Increase Damage Amount of the assigned Combatant’s Attack Cards by 25% / On effect activation, decrease Focus by 1, and when another Combatant's card is activated, remove Focus |
+| 3 | Each time 2 of the assigned Combatant’s cards are activated, gain Focus. / Focus: Increase Damage Amount of the assigned Combatant’s Attack Cards by 30% / On effect activation, decrease Focus by 1, and when another Combatant's card is activated, remove Focus |
+| 4 | Each time 2 of the assigned Combatant’s cards are activated, gain Focus. / Focus: Increase Damage Amount of the assigned Combatant’s Attack Cards by 35% / On effect activation, decrease Focus by 1, and when another Combatant's card is activated, remove Focus |
+| 5 | Each time 2 of the assigned Combatant’s cards are activated, gain Focus. / Focus: Increase Damage Amount of the assigned Combatant’s Attack Cards by 40% / On effect activation, decrease Focus by 1, and when another Combatant's card is activated, remove Focus |
+
+## Exploration Passive
+
+| Name | Level | Ego Manifestation | Effect |
+| --- | --- | --- | --- |
+| Mood Maker | 1 | 0 | At the end of battle, decrease the assigned Combatant's Stress by 2 |
+| Arcane Knowledge | 1 | 0 | Increase chance of obtaining Monster Cards by 6% |
+| Arcane Knowledge | 2 | 2 | Increase chance of obtaining Monster Cards by 12% |
+| Flexible Negotiation | 1 | 0 | 4% discount at Dellang Shop in Chaos/Sortie |
+| Flexible Negotiation | 2 | 4 | 8% discount at Dellang Shop in Chaos/Sortie |
 
 ## Names
 

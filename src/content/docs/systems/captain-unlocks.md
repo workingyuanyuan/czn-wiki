@@ -16,7 +16,7 @@ aliases:
   - "기원"
   - "account skills"
 sources:
-  - title: "Client data build 166: unlock, unlock_condition_state, story_map_node, account_title, account_skill, synchro, town_research_node_level, hyperspace_content_define"
+  - title: "Client data build 166: unlock, unlock_condition_state, story_map_node, account_title, account_skill, synchro, town_research, town_research_node_level, hyperspace_content_define"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -64,8 +64,8 @@ sources:
 | Name | Requirement |
 | --- | --- |
 | Undo the Last Action | From the start |
-| EP Skill Redraw | Captain Lv. 15, Ark City research (Research Notes ×15) |
-| Reroll Dice | Captain Lv. 20, Ark City research (Research Notes ×10) |
+| EP Skill Redraw | Captain Lv. 15, Ark City research (Research Notes ×15), 70 researched ranks, research prerequisite: Unexpected Fortune |
+| Reroll Dice | Captain Lv. 20, Ark City research (Research Notes ×10), 55 researched ranks, research prerequisite: Clockwork of Time Research |
 | Undo Current Turn | Captain Lv. 30, Ark City research (Research Notes ×5) |
 
 ## Conflicting unlock requirements

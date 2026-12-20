@@ -3,7 +3,7 @@ title: "ルイシャン"
 description: "ルイシャンはサポートクラスがレンジャーの★5パートナー。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "レンジャー追加効果は、担当戦闘員がレンジャーのときだけ有効。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Ruixiang"
   - "瑞香"
@@ -15,6 +15,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：芮香（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E8%8A%AE%E9%A6%99
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -28,6 +30,17 @@ sources:
 | サポートクラス | レンジャー |
 | 所属 | 放浪者 |
 | ピックアップ | 2026-07-08 (ピックアップ後に恒常プール) |
+| 種族 | アンドロイド |
+| 異能力 | なし |
+| 声優（韓国語） | キム・セヘ |
+| 声優（日本語） | 日高里菜 |
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 攻撃力 | +27 |
+| HP | +1 |
 
 ## エゴスキル
 
@@ -52,6 +65,24 @@ sources:
 | 5 | 担当戦闘員の攻撃力が24%増加します。 / 担当戦闘員が山札に空虚属性攻撃カードを生成するたびに【ほのかな残香】1を獲得します。 |
 
 ### レンジャー追加効果
+
+| レベル | 効果 |
+| --- | --- |
+| 1 | 【ほのかな残香】が5になると担当戦闘員の会心ダメージが+20%になります。 / 【ほのかな残香】：担当戦闘員のダメージ量+5%(最大5重複) |
+| 2 | 【ほのかな残香】が5になると担当戦闘員の会心ダメージが+25%になります。 / 【ほのかな残香】：担当戦闘員のダメージ量+7%(最大5重複) |
+| 3 | 【ほのかな残香】が5になると担当戦闘員の会心ダメージが+30%になります。 / 【ほのかな残香】：担当戦闘員のダメージ量+8%(最大5重複) |
+| 4 | 【ほのかな残香】が5になると担当戦闘員の会心ダメージが+35%になります。 / 【ほのかな残香】：担当戦闘員のダメージ量+9%(最大5重複) |
+| 5 | 【ほのかな残香】が5になると担当戦闘員の会心ダメージが+40%になります。 / 【ほのかな残香】：担当戦闘員のダメージ量+10%(最大5重複) |
+
+## 探査パッシブ
+
+| 名前 | レベル | エゴ発現 | 効果 |
+| --- | --- | --- | --- |
+| ムードメーカー | 1 | 0 | 戦闘終了時、担当戦闘員のストレス2減少 |
+| 奇妙な知識 | 1 | 0 | モンスターカード獲得率6%増加 |
+| 奇妙な知識 | 2 | 2 | モンスターカード獲得率12%増加 |
+| 戦略的助言 | 1 | 0 | ダイスロール効果+1 |
+| 戦略的助言 | 2 | 4 | ダイスロール効果+2 |
 
 ## 各言語の名前
 

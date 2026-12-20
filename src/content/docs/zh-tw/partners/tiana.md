@@ -3,7 +3,7 @@ title: "蒂亞娜"
 description: "蒂亞娜是支援職業為控制師的5星夥伴。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "控制師額外效果只在負責戰鬥員是控制師時生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Tiana"
   - "蒂亚娜"
@@ -15,6 +15,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：蒂亚娜（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E8%92%82%E4%BA%9A%E5%A8%9C
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -28,6 +30,19 @@ sources:
 | 支援職業 | 控制師 |
 | 所屬 | 流浪者 |
 | 機率提升 | 2026-02-25 (機率提升招募後進入常駐卡池) |
+| 種族 | 人類 |
+| 生日 | 7 月 3 日 |
+| 異能 | 創造系 |
+| 配音員（韓語） | 姜海娜 |
+| 配音員（日語） | 鎌田歩乃佳 |
+| 配音員（中文） | Liu Wen |
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 防禦力 | +9 |
+| HP | +1 |
 
 ## 自我意識技能
 
@@ -64,6 +79,16 @@ sources:
 | 3 | 負責戰鬥員透過秩序卡牌同時觸發獲得護盾及治癒時，持續1回合，友軍暴擊率+9%（不可疊加）。 |
 | 4 | 負責戰鬥員透過秩序卡牌同時觸發獲得護盾及治癒時，持續1回合，友軍暴擊率+11%（不可疊加）。 |
 | 5 | 負責戰鬥員透過秩序卡牌同時觸發獲得護盾及治癒時，持續1回合，友軍暴擊率+12%（不可疊加）。 |
+
+## 探索被動
+
+| 名稱 | 等級 | 顯現自我意識 | 效果 |
+| --- | --- | --- | --- |
+| 戰術調整 | 1 | 0 | 進行卡厄思／出擊期間，負責戰鬥員的護盾及恢復量增加15% |
+| 籌措資金 | 1 | 0 | 進入卡厄思／出擊時，初始信用點數持有量+30 |
+| 籌措資金 | 2 | 2 | 進入卡厄思／出擊時，初始信用點數持有量+60 |
+| 領袖魅力 | 1 | 0 | 壓力增加量減少6% |
+| 領袖魅力 | 2 | 4 | 壓力增加量減少12% |
 
 ## 各語言名稱
 

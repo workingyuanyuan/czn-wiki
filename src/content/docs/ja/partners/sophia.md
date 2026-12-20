@@ -3,7 +3,7 @@ title: "ソフィア"
 description: "ソフィアはサポートクラスがハンターの★5パートナー。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "ハンター追加効果は、担当戦闘員がハンターのときだけ有効。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Sophia"
   - "蘇菲亞"
@@ -15,6 +15,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：索菲亚（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E7%B4%A2%E8%8F%B2%E4%BA%9A
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -28,6 +30,18 @@ sources:
 | サポートクラス | ハンター |
 | 所属 | 聖戦十字会 (修道会) |
 | ピックアップ | 2026-04-08 (ピックアップ後に恒常プール) |
+| 種族 | 人間 |
+| 誕生日 | 4月21日 |
+| 異能力 | ミルキーウェイコーラス |
+| 声優（韓国語） | オム・ジウン |
+| 声優（日本語） | 愛原ありさ |
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 攻撃力 | +27 |
+| HP | +1 |
 
 ## エゴスキル
 
@@ -62,6 +76,16 @@ sources:
 | 3 | 弾丸カード3枚破棄時、担当戦闘員がランダムな敵に追加攻撃300%を与えます。(各ターン2回) |
 | 4 | 弾丸カード3枚破棄時、担当戦闘員がランダムな敵に追加攻撃350%を与えます。(各ターン2回) |
 | 5 | 弾丸カード3枚破棄時、担当戦闘員がランダムな敵に追加攻撃400%を与えます。(各ターン2回) |
+
+## 探査パッシブ
+
+| 名前 | レベル | エゴ発現 | 効果 |
+| --- | --- | --- | --- |
+| 揺るぎない信頼 | 1 | 0 | 戦闘中、担当戦闘員のカードの神ヒラメキ率20%増加 |
+| 戦略的助言 | 1 | 0 | ダイスロール効果+1 |
+| 戦略的助言 | 2 | 2 | ダイスロール効果+2 |
+| 資金調達 | 1 | 0 | カオス/出撃進入時、最初のクレジット所持量+30 |
+| 資金調達 | 2 | 4 | カオス/出撃進入時、最初のクレジット所持量+60 |
 
 ## 各言語の名前
 

@@ -16,7 +16,7 @@ aliases:
   - "기원"
   - "account skills"
 sources:
-  - title: "Client data build 166: unlock, unlock_condition_state, story_map_node, account_title, account_skill, synchro, town_research_node_level, hyperspace_content_define"
+  - title: "Client data build 166: unlock, unlock_condition_state, story_map_node, account_title, account_skill, synchro, town_research, town_research_node_level, hyperspace_content_define"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -64,8 +64,8 @@ sources:
 | 이름 | 조건 |
 | --- | --- |
 | 마지막 행동 되돌리기 | 처음부터 사용 가능 |
-| EP 스킬 다시 뽑기 | 함장 레벨 15, 아크 시티 연구 (연구 노트 ×15) |
-| 주사위 다시 굴리기 | 함장 레벨 20, 아크 시티 연구 (연구 노트 ×10) |
+| EP 스킬 다시 뽑기 | 함장 레벨 15, 아크 시티 연구 (연구 노트 ×15), 연구 완료 랭크 70개, 선행 연구 우연한 행운 |
+| 주사위 다시 굴리기 | 함장 레벨 20, 아크 시티 연구 (연구 노트 ×10), 연구 완료 랭크 55개, 선행 연구 시간의 태엽 연구 |
 | 현재 턴 되돌리기 | 함장 레벨 30, 아크 시티 연구 (연구 노트 ×5) |
 
 ## 서로 다른 해금 조건

@@ -2,7 +2,7 @@
 title: "成就"
 description: "300 项成就分为四类，合计给「Crystals」3,945 个，部分另给个人资料道具。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
-caveat: "奖章分为铜到白金，每日与每周任务另有奖励。"
+caveat: "总额按完成 build 166 的全部成就计算，不含每日和每周任务奖励。"
 lastVerified: 2026-12-20
 aliases:
   - "Achievements"

@@ -16,7 +16,7 @@ aliases:
   - "기원"
   - "account skills"
 sources:
-  - title: "Client data build 166: unlock, unlock_condition_state, story_map_node, account_title, account_skill, synchro, town_research_node_level, hyperspace_content_define"
+  - title: "Client data build 166: unlock, unlock_condition_state, story_map_node, account_title, account_skill, synchro, town_research, town_research_node_level, hyperspace_content_define"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -64,8 +64,8 @@ sources:
 | 名称 | 条件 |
 | --- | --- |
 | Undo the Last Action | 一开始即可使用 |
-| EP Skill Redraw | 舰长等级 15、方舟都市研究（Research Notes ×15） |
-| Reroll Dice | 舰长等级 20、方舟都市研究（Research Notes ×10） |
+| EP Skill Redraw | 舰长等级 15、方舟都市研究（Research Notes ×15）、已完成 70 个研究等级、前置研究：Unexpected Fortune |
+| Reroll Dice | 舰长等级 20、方舟都市研究（Research Notes ×10）、已完成 55 个研究等级、前置研究：Clockwork of Time Research |
 | Undo Current Turn | 舰长等级 30、方舟都市研究（Research Notes ×5） |
 
 ## 解锁条件差异

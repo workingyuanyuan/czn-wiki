@@ -3,7 +3,7 @@ title: "ユニ"
 description: "ユニはサポートクラスがレンジャーの★5パートナー。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "レンジャー追加効果は、担当戦闘員がレンジャーのときだけ有効。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Eunie"
   - "尤妮"
@@ -15,6 +15,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：温妮（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E6%B8%A9%E5%A6%AE
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -28,6 +30,19 @@ sources:
 | サポートクラス | レンジャー |
 | 所属 | アイアンレイン (フォックス小隊) |
 | ピックアップ | 2026-07-29 (ピックアップ後に恒常プール) |
+| 種族 | 人間 |
+| 誕生日 | 4月1日 |
+| 異能力 | なし |
+| 声優（韓国語） | パク・シンヒ |
+| 声優（日本語） | 長縄まりあ |
+| 声優（中国語） | Wang Yaxin |
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 攻撃力 | +27 |
+| HP | +1 |
 
 ## エゴスキル
 
@@ -52,6 +67,24 @@ sources:
 | 5 | 担当戦闘員の攻撃力が24%増加します。 / 担当戦闘員が山札に本能属性攻撃カード生成時、そのカードの追加攻撃ダメージ量が発動時まで80%増加します。 |
 
 ### レンジャー追加効果
+
+| レベル | 効果 |
+| --- | --- |
+| 1 | そのカードが使用不可カードなら、【狙撃の構え】1を獲得します。 / 【狙撃の構え】：担当戦闘員の会心率+10%(重複不可) |
+| 2 | そのカードが使用不可カードなら、【狙撃の構え】1を獲得します。 / 【狙撃の構え】：担当戦闘員の会心率+13%(重複不可) |
+| 3 | そのカードが使用不可カードなら、【狙撃の構え】1を獲得します。 / 【狙撃の構え】：担当戦闘員の会心率+15%(重複不可) |
+| 4 | そのカードが使用不可カードなら、【狙撃の構え】1を獲得します。 / 【狙撃の構え】：担当戦闘員の会心率+18%(重複不可) |
+| 5 | そのカードが使用不可カードなら、【狙撃の構え】1を獲得します。 / 【狙撃の構え】：担当戦闘員の会心率+20%(重複不可) |
+
+## 探査パッシブ
+
+| 名前 | レベル | エゴ発現 | 効果 |
+| --- | --- | --- | --- |
+| ムードメーカー | 1 | 0 | 戦闘終了時、担当戦闘員のストレス2減少 |
+| 戦利品確保 | 1 | 0 | クレジット獲得量4%増加 |
+| 戦利品確保 | 2 | 2 | クレジット獲得量8%増加 |
+| 優れた偵察 | 1 | 0 | 希少グレード未確認エリアの登場確率6%増加 |
+| 優れた偵察 | 2 | 4 | 希少グレード未確認エリアの登場確率12%増加 |
 
 ## 各言語の名前
 

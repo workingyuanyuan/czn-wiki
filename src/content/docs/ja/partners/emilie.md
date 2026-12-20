@@ -3,7 +3,7 @@ title: "エミリー"
 description: "エミリーはサポートクラスがサイオニックの★5パートナー。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "サイオニック追加効果は、担当戦闘員がサイオニックのときだけ有効。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Emilie"
   - "艾蜜莉"
@@ -12,6 +12,8 @@ sources:
   - title: "09/09(Wed) Update Notice"
     url: https://page.onstove.com/chaoszeronightmare/en/view/14502236
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -25,6 +27,16 @@ sources:
 | サポートクラス | サイオニック |
 | 所属 | 放浪者 |
 | ピックアップ | 2026-09-09 (ピックアップ後に恒常プール) |
+| 異能力 | 修復 |
+| 声優（韓国語） | 權璇榮 |
+| 声優（日本語） | 関口理咲 |
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 攻撃力 | +27 |
+| HP | +1 |
 
 ## エゴスキル
 
@@ -57,6 +69,16 @@ sources:
 | 3 | 担当戦闘員のカードで亀裂付与時、会心率が+15%になり、味方の亀裂、灼熱のダメージ量が23%増加します。(重複不可) |
 | 4 | 担当戦闘員のカードで亀裂付与時、会心率が+18%になり、味方の亀裂、灼熱のダメージ量が27%増加します。(重複不可) |
 | 5 | 担当戦闘員のカードで亀裂付与時、会心率が+20%になり、味方の亀裂、灼熱のダメージ量が30%増加します。(重複不可) |
+
+## 探査パッシブ
+
+| 名前 | レベル | エゴ発現 | 効果 |
+| --- | --- | --- | --- |
+| メンタルケア | 1 | 0 | カオス/出撃進行中、担当戦闘員の崩壊回復時に必要なカード数1枚減少 |
+| カリスマ | 1 | 0 | ストレス増加量6%減少 |
+| カリスマ | 2 | 2 | ストレス増加量12%減少 |
+| 奇妙な知識 | 1 | 0 | モンスターカード獲得率6%増加 |
+| 奇妙な知識 | 2 | 4 | モンスターカード獲得率12%増加 |
 
 ## 各言語の名前
 

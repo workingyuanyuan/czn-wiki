@@ -50,9 +50,9 @@ sources:
 | Reason | 1 | 60 | 9 |
 | Loot Certification Card | 1 | 60 | 4 |
 
-## Purchase caps
+## Hold limits on purchases
 
-| Item | Purchase caps |
+| Item | Hold limit |
 | --- | --- |
 | Aether | 999 |
 | Special Security Code | 3 |

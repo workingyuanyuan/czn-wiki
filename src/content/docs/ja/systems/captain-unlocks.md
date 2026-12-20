@@ -16,7 +16,7 @@ aliases:
   - "기원"
   - "account skills"
 sources:
-  - title: "Client data build 166: unlock, unlock_condition_state, story_map_node, account_title, account_skill, synchro, town_research_node_level, hyperspace_content_define"
+  - title: "Client data build 166: unlock, unlock_condition_state, story_map_node, account_title, account_skill, synchro, town_research, town_research_node_level, hyperspace_content_define"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -64,8 +64,8 @@ sources:
 | 名称 | 条件 |
 | --- | --- |
 | 最後の行動を巻き戻す | 最初から使用可能 |
-| エゴスキルをもう一度引く | 艦長レベル 15、アークシティでの研究（研究ノート ×15） |
-| ダイスを振り直す | 艦長レベル 20、アークシティでの研究（研究ノート ×10） |
+| エゴスキルをもう一度引く | 艦長レベル 15、アークシティでの研究（研究ノート ×15）、研究済みランクが合計70、前提研究「偶然の幸運」 |
+| ダイスを振り直す | 艦長レベル 20、アークシティでの研究（研究ノート ×10）、研究済みランクが合計55、前提研究「時間の歯車研究」 |
 | ターンを巻き戻す | 艦長レベル 30、アークシティでの研究（研究ノート ×5） |
 
 ## 表記が異なる解禁条件

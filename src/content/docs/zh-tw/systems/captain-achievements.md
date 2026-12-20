@@ -2,7 +2,7 @@
 title: "成就"
 description: "300 項成就分為四類，合計給 3,945 水晶，部分另給個人資料道具。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
-caveat: "獎章分為銅到白金，每日與每週任務另有獎勵。"
+caveat: "總額以完成 build 166 的全部成就計算，不含每日與每週任務獎勵。"
 lastVerified: 2026-12-20
 aliases:
   - "Achievements"

@@ -349,12 +349,12 @@ def ach_page(lang):
             "ja": f"実績は 4 分類 {k} 件。合計 {n(crystals)} {cry}、一部はプロフィール用アイテムも。",
             "ko": f"업적은 4개 분류 {k}개이며 합계 {n(crystals)} {cry}, 일부는 프로필 아이템도 준다."}[lang]
     cav = {
-        "en": "Medals range from Bronze to Platinum. Daily and weekly tasks have separate rewards.",
-        "zh-TW": "獎章分為銅到白金，每日與每週任務另有獎勵。",
-        "zh-CN": "奖章分为铜到白金，每日与每周任务另有奖励。",
-        "ja": "メダルはブロンズからプラチナまでで、デイリー・ウィークリー任務の報酬は別。",
-        "ko": "메달은 브론즈부터 플래티넘까지이며 일일·주간 임무 보상은 별도다."
-}[lang]
+        "en": "The total assumes completion of every achievement in build 166 and excludes daily and weekly tasks.",
+        "zh-TW": "總額以完成 build 166 的全部成就計算，不含每日與每週任務獎勵。",
+        "zh-CN": "总额按完成 build 166 的全部成就计算，不含每日和每周任务奖励。",
+        "ja": "合計はビルド166の全実績達成時の値で、デイリー・ウィークリー任務の報酬を含まない。",
+        "ko": "합계는 빌드 166의 모든 업적을 달성한 경우이며 일일·주간 임무 보상은 제외한다.",
+    }[lang]
     return page(lab("t_ach", lang), desc, cav, srcs("achievement, item tables, story_map_node, chaos", lang), aliases("t_ach", ["achievement list"]), body, lang)
 
 
@@ -541,6 +541,7 @@ L.update({
 
 ASK = T.rows("account_skill@account_skill.db")
 RESEARCH = T.rows("town_research_node_level@town_research_node_level.db")
+RESEARCH_NODES = T.rows("town_research@town_research.db")
 GATE_DISAGREEMENTS = ("unlock_hyperspace_content_1", "unlock_hyperspace_content_2",
                       "unlock_gacha", "unlock_supporter_disassemble", "unlock_guide")
 SYN = T.rows("synchro@synchro.db")
@@ -664,6 +665,12 @@ def unlock_page(lang):
             assert research["opt_1_multiple_link"] == f"[{a['id']}]"
             requirements.append(lab("research_cost", lang).format(
                 rewards([(research["need_link_item_id"], research["need_item_count"])], lang)))
+            node = RESEARCH_NODES[research["link_town_research_id"]]
+            if count := int(node["unlock_node_level_count"]):
+                requirements.append(lab("research_ranks", lang).format(count))
+            for predecessor in filter(None, node["prev_link_town_research_id"].strip("[]").split(",")):
+                title = gw(RESEARCH[f"{predecessor.strip()}_1"]["title"], lang)
+                requirements.append(lab("research_predecessor", lang).format(title))
         prow.append([gw(a["name"], lang), SEP[lang].join(requirements) or lab("from_start", lang)])
     body = [f"## {lab('by_level', lang)}", ""] + table([lab("lv", lang), lab("unlocks", lang)], rows) + ["",
             f"## {lab('by_story', lang)}", ""] + table([lab("requirement", lang), lab("unlocks", lang)], other) + ["",
@@ -682,7 +689,7 @@ def unlock_page(lang):
            "ja": "3つの祈願は、艦長レベルに加えてアークシティでの研究を必要とする。",
            "ko": "기원 3종에는 함장 레벨 조건과 함께 아크 시티 연구가 필요하다."}[lang]
     al = aliases("t_unlock", ["unlock levels", "content unlock", "Prayer", "祈願", "기원", "account skills"])
-    return page(lab("t_unlock", lang), desc, cav, srcs("unlock, unlock_condition_state, story_map_node, account_title, account_skill, synchro, town_research_node_level, hyperspace_content_define", lang), al, body, lang)
+    return page(lab("t_unlock", lang), desc, cav, srcs("unlock, unlock_condition_state, story_map_node, account_title, account_skill, synchro, town_research, town_research_node_level, hyperspace_content_define", lang), al, body, lang)
 
 
 L.update({
@@ -690,6 +697,10 @@ L.update({
     "by_story": {"en": "By story and missions", "zh-TW": "依故事與任務", "zh-CN": "依故事与任务", "ja": "ストーリー・任務別", "ko": "스토리·임무별"},
     "promotions": {"en": "Captain promotion missions", "zh-TW": "艦長升階任務", "zh-CN": "舰长升阶任务", "ja": "艦長の昇格任務", "ko": "함장 진급 임무"},
     "research_cost": {"en": "Ark City research ({0})", "zh-TW": "方舟都市研究（{0}）", "zh-CN": "方舟都市研究（{0}）", "ja": "アークシティでの研究（{0}）", "ko": "아크 시티 연구 ({0})"},
+    "research_ranks": {"en": "{0} researched ranks", "zh-TW": "已完成 {0} 個研究階級", "zh-CN": "已完成 {0} 个研究等级",
+                       "ja": "研究済みランクが合計{0}", "ko": "연구 완료 랭크 {0}개"},
+    "research_predecessor": {"en": "research prerequisite: {0}", "zh-TW": "前置研究：{0}", "zh-CN": "前置研究：{0}",
+                             "ja": "前提研究「{0}」", "ko": "선행 연구 {0}"},
     "gate_conflicts": {"en": "Conflicting unlock requirements", "zh-TW": "解鎖條件差異", "zh-CN": "解锁条件差异", "ja": "表記が異なる解禁条件", "ko": "서로 다른 해금 조건"},
     "data_gate": {"en": "Unlock table", "zh-TW": "解鎖資料表", "zh-CN": "解锁数据表", "ja": "解禁条件データ", "ko": "해금 데이터"},
     "different_prompts": {"en": "{0} on lock label, {1} in notice", "zh-TW": "鎖定標籤為{0}，通知為{1}", "zh-CN": "锁定标签为{0}，通知为{1}", "ja": "ロック表示は{0}、通知は{1}", "ko": "잠금 표시는 {0}, 안내 문구는 {1}"},
@@ -787,7 +798,7 @@ def aether_page(lang):
     body = [f"## {lab('refill', lang)}", ""] + table([lab("spend", lang), lab("amount", lang), a, lab("limit_day", lang)], refill) + ["",
             f"### {lab('cry_steps', lang)}", ""] + table([lab("nth", lang), cry], [[i + 1, x] for i, x in enumerate(steps)]) + ["",
             f"## {lab('exchange', lang)}", ""] + table([lab("get", lang), lab("amount", lang), a, lab("hold", lang)], exch) + ["",
-            f"## {lab('holdlim', lang)}", ""] + table([lab("item_col", lang), lab("holdlim", lang)], [[item(k, lang), n(v["amount_limit_count"])] for k, v in LIM.items() if k not in exchange_caps]) + [""]
+            f"## {lab('holdlim', lang)}", ""] + table([lab("item_col", lang), lab("hold", lang)], [[item(k, lang), n(v["amount_limit_count"])] for k, v in LIM.items() if k not in exchange_caps]) + [""]
     body += [f"## {item('3930007', lang)}", "",
              {"en": "Aether Cells accumulate only while normal Aether is full, at one per 18 minutes, up to 2,400. They can be spent once normal Aether drops below its cap.",
               "zh-TW": "一般埃忒耳滿額期間，每 18 分鐘補充 1 個埃忒耳槽，最多存放 2,400 個。一般埃忒耳低於上限才可使用埃忒耳槽。",
@@ -829,7 +840,8 @@ L.update({
     "get": {"en": "Item", "zh-TW": "道具", "zh-CN": "道具", "ja": "アイテム", "ko": "아이템"},
     "item_col": {"en": "Item", "zh-TW": "道具", "zh-CN": "道具", "ja": "アイテム", "ko": "아이템"},
     "hold": {"en": "Hold limit", "zh-TW": "持有上限", "zh-CN": "持有上限", "ja": "所持上限", "ko": "보유 한도"},
-    "holdlim": {"en": "Purchase caps", "zh-TW": "購買上限", "zh-CN": "购买上限", "ja": "購入時の上限", "ko": "구매 한도"},
+    "holdlim": {"en": "Hold limits on purchases", "zh-TW": "購買時的持有上限", "zh-CN": "购买时的持有上限",
+                "ja": "購入時の所持上限", "ko": "구매 시 보유 한도"},
 })
 
 

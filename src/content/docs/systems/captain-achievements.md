@@ -2,7 +2,7 @@
 title: "Achievements"
 description: "300 achievements in four categories give 3,945 Crystals in total, some also a profile item."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
-caveat: "Medals range from Bronze to Platinum. Daily and weekly tasks have separate rewards."
+caveat: "The total assumes completion of every achievement in build 166 and excludes daily and weekly tasks."
 lastVerified: 2026-12-20
 aliases:
   - "成就"
