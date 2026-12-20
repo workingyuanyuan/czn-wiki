@@ -51,6 +51,7 @@ sources:
 - [圖鑑與點唱機](/zh-tw/systems/archive/)
 - [好感度](/zh-tw/systems/bonds/)
 - [艦長](/zh-tw/systems/captain/)
+- [探索與模式](/zh-tw/systems/explore/)
 - [裝備與戰鬥](/zh-tw/systems/gear/)
 - [戰鬥員培養](/zh-tw/systems/roster/)
 

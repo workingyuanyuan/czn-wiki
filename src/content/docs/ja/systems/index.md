@@ -20,6 +20,8 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: account_level, achievement"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: chaos, chaos_collection_encounter"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: chaos_collection_relic, assault_collection_relic"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: char_ascend, combatant_ascend, combatant_level, char_exp, potential_node, potential_node_require, combatant_limit_break, char_limit_break_material, dice_technique, collapse_passive, char_partner, partner_level, partner_ascend, partner_ego_passive, combatant_info, supporter_info"
@@ -35,5 +37,6 @@ sources:
 | [アーカイブとジュークボックス](/ja/systems/archive/) | 世界観48項目、ストーリーイラスト87枚 |
 | [好感度](/ja/systems/bonds/) | 40レベル、プレゼント20種 |
 | [艦長](/ja/systems/captain/) | 60レベル、実績300件 |
+| [探索とモード](/ja/systems/explore/) | カオス10種、イベント360件 |
 | [装備と戦闘](/ja/systems/gear/) | カオス装備192種、出撃装備242種 |
 | [戦闘員の育成](/ja/systems/roster/) | レベル 60、昇格 5 回 |

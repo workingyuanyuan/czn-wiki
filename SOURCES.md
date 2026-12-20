@@ -13,6 +13,14 @@ What each source allows a program to fetch and what may be reused, read before f
 
 ## What was checked
 
+### Exploration and permanent modes (2026-12-20)
+
+- Build 166 has 360 exploration encounters in ten Chaos areas. The five seasonal associations use their STOVE update notices. The event index uses the 1,518 success and failure branches that map to choices. A missing reward ID alone cannot rule out a battle. Event narrative and dialogue are excluded.
+- The 285 Battle Mission stages include 114 with three star missions each. The tower uses the permanent tower pointer. A clear of floor 101 locks the formation. The Sortie skill list excludes the seasonal tab. The 120 Save Data missions link only to released combatants. Simulation is separate.
+- None of the linked card IDs had a matching BWIKI card in the pinned input. The Simplified Chinese edition uses English names in that case. The localized Unidentified Coordinate Call name in `records/explore-terms.json` is a client skill title.
+- The encounter outcomes use localized filter names for card selection, copying and equipment, and the corresponding deity names for Divine Epiphanies. The equipment filter `dbid_equ_inv_u` has no client label, so its outcome stays generic.
+- The alternative tooltip for get_sel_neutral_r_l_1_99 specifies one Rare to Legendary Neutral Card from the full pool in all four client languages. The value 99 is not a literal card count. Battle Mission fragment names come from the item table's name key, with rarity from the item row. The final exploration level has no next-level cost.
+
 ### Equipment, battle and fragment crafting (2026-12-20)
 
 - Build 166 has 257 distinct Chaos and equipment pairs for 192 equipment IDs. Another 242 IDs are in the Sortie log. Six names occur in both logs. The card archive has 51 Neutral Cards linked to two classes and three linked to all six, plus 29 Monster Cards in six groups. All 83 global card effects resolve. The BWIKI cache has no matching card text for these IDs.
