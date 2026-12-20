@@ -16,6 +16,8 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: archive_universe, archive_universe_category, archive_illust, archive_illust_sub_category, music_box, music_box_album"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: friendship_level, item_gift_material"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
 
 | 系统 | 主要数值 |
@@ -25,3 +27,4 @@ sources:
 | [救援概率与保底](/zh-cn/systems/recruitment/) | ★5 基础 1%，第 70 抽必得 |
 | [存档点数](/zh-cn/systems/save-data/) | 上限至少 100 点 |
 | [图鉴与点唱机](/zh-cn/systems/archive/) | 48 个世界观条目、87 张故事插画 |
+| [好感度](/zh-cn/systems/bonds/) | 40 级、20 种礼物 |

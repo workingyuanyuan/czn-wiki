@@ -16,6 +16,8 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: archive_universe, archive_universe_category, archive_illust, archive_illust_sub_category, music_box, music_box_album"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: friendship_level, item_gift_material"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
 
 | 시스템 | 주요 수치 |
@@ -25,3 +27,4 @@ sources:
 | [구출 확률과 천장](/ko/systems/recruitment/) | ★5 기본 1%, 70번째 확정 |
 | [세이브 데이터 포인트](/ko/systems/save-data/) | 상한 최소 100 |
 | [아카이브와 주크박스](/ko/systems/archive/) | 세계관 48개 항목과 스토리 일러스트 87장 |
+| [호감도](/ko/systems/bonds/) | 40레벨, 선물 20종 |

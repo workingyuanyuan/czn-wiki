@@ -49,6 +49,7 @@ sources:
 - [구출 확률과 천장](/ko/systems/recruitment/)
 - [세이브 데이터 포인트](/ko/systems/save-data/)
 - [아카이브와 주크박스](/ko/systems/archive/)
+- [호감도](/ko/systems/bonds/)
 
 ## 업데이트 기록
 

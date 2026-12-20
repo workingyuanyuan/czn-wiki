@@ -49,6 +49,7 @@ sources:
 - [救出の確率と天井](/ja/systems/recruitment/)
 - [セーブデータのポイント](/ja/systems/save-data/)
 - [アーカイブとジュークボックス](/ja/systems/archive/)
+- [好感度](/ja/systems/bonds/)
 
 ## アップデート履歴
 

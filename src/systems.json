@@ -3,5 +3,12 @@
  "memory-fragment-sets",
  "recruitment",
  "save-data",
- "archive"
+ "archive",
+ "bonds",
+ "bonds-gifts",
+ "bonds-favorite-gifts",
+ "bonds-counseling",
+ "bonds-research",
+ "bonds-ark-city",
+ "bonds-facilities"
 ]

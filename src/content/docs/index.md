@@ -49,6 +49,7 @@ sources:
 - [Rescue rates and pity](/systems/recruitment/)
 - [Save Data points](/systems/save-data/)
 - [Archive and jukebox](/systems/archive/)
+- [Affinity](/systems/bonds/)
 
 ## Update history
 

@@ -49,6 +49,7 @@ sources:
 - [救援概率与保底](/zh-cn/systems/recruitment/)
 - [存档点数](/zh-cn/systems/save-data/)
 - [图鉴与点唱机](/zh-cn/systems/archive/)
+- [好感度](/zh-cn/systems/bonds/)
 
 ## 更新记录
 

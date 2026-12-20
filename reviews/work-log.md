@@ -2,6 +2,12 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-20: Affinity, Ark City and the Archive
+
+- Claude Opus drafted seven Affinity and Ark City page generators. Codex integrated them, wrote the Archive, matched 33 item names, added the set rewards, café amounts and story gates and fixed research and Excursion conditions.
+- GPT-6.2 Sol independently reviewed the Archive and the 35 Affinity and city pages against build 166. The city review checked the original 29 Chinese item names. The ID and icon match also ran for the four added shop names. The generator checks all 40 counseling sets and the four localized dish effects per dish.
+- GPT-6.2 Sol read 713 units for the Archive change and 917 on the second pass. Codex reviewed the follow-up edits. Two flags on the Rei community guide referred to the player's original chart. Local Firefox layout checks cover the two landing pages in all five languages.
+
 ## 2026-12-12: the daily watch for this site
 
 - Written by a cloud session (Claude Opus 5.5): `upstream/unattended.json`, so that the daily watch (`../WATCH.md`) runs the upstream stage here. `upstream/manifest.json` now maps each post id to its board (`update`, `rescue`), the form `site-watch-classify.mjs` reads: with the two string lists, its check for posts recorded during a run read every notice as one id and would have stopped each run. The rescue note is now `note: rescue: <id>`, so the classifier reads its id.
