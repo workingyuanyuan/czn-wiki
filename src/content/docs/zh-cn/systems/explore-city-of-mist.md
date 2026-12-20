@@ -22,50 +22,50 @@ sources:
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 1 | Gluttony | 60 | 1. 移除所选 1 张卡牌<br>2 (随机选项). 骰子目标 5: —; 失败时: 装备; 开始战斗<br>3 (随机选项). 骰子目标 5: —; 失败时: 装备; 开始战斗<br>4. 结束事件<br>攻击. 装备 |
-| 2 | Gluttony | 60 | 3. 装备<br>4. 所有战斗员压力 +5; 转换所选卡牌 |
-| 3 | Gluttony | 60 | 2. 移除所选 1 张卡牌<br>3. HP −30%; 转换所选卡牌<br>攻击. 装备 |
-| 4 | Flower of Dead Souls | 60 | 情报<br>2. 3 张卡牌选 1<br>3. 骰子目标 11: 装备：Flower of Dead Souls; 失败时: 装备：Flower of Dead Souls; 开始战斗<br>攻击. 装备：Flower of Dead Souls |
-| 5 | Flower of Dead Souls | 80 | 情报<br>2. 卡牌：Fruit of Dead Souls<br>3. 骰子目标 11: 装备：Flower of Dead Souls; 失败时: 装备：Flower of Dead Souls; 开始战斗<br>攻击. 装备：Flower of Dead Souls |
-| 6 | Predator | 60 | 1. 装备：Soul Orb<br>2. 强制获得卡牌：Schizophrenia; 所选战斗员灵光一闪<br>3. 信用点数 +40; 卡牌：Picky Palate<br>攻击. 信用点数 +100 |
-| 7 | Predator | 60 | 1 (有条件). 信用点数 −40; 所选战斗员灵光一闪<br>2. 骰子目标 10: —; 失败时: 开始战斗<br>3. 结束事件<br>攻击. — |
-| 8 | Predator | 80 | 1. 信用点数 +140<br>2. 骰子目标 6: 装备; 失败时: 装备<br>3. 骰子目标 10: —; 失败时: 开始战斗<br>攻击. — |
-| 9 | Ingest | 60 | 1. 随机装备<br>2 (有条件, 随机选项). 骰子目标 8: 所选战斗员灵光一闪; 失败时: HP −10%; 事件计数 +1; 重复事件<br>3 (有条件, 随机选项). 骰子目标 8: 所选战斗员灵光一闪; 失败时: 随机装备; 信用点数 +40; 开始战斗<br>4. HP −30%; 转换所选卡牌<br>攻击. 随机装备; 信用点数 +40 |
-| 10 | Gourmet | 60 | 1. 装备：The Famished One’s Belly<br>2 (有条件, 随机选项). 骰子目标 7: 事件计数 +1; 失败时: HP −10%<br>3 (有条件, 随机选项). 骰子目标 7: 事件计数 +1; 失败时: HP −20%<br>6 (有条件, 随机选项). 信用点数 +120<br>7 (有条件, 随机选项). 信用点数 +160<br>8 (有条件, 随机选项). 信用点数 +90<br>攻击. 随机装备 |
-| 11 | Residue | 60 | 1 (有条件, 随机选项). 所选 1 张卡牌灵光一闪<br>2. 移除所选 1 张卡牌<br>3. 随机装备<br>4 (有条件, 随机选项). 随机 1 张卡牌灵光一闪<br>攻击. 所选 1 张卡牌灵光一闪 |
-| 12 | Nihilum Research | 60 | 1. 3 张卡牌选 1<br>2. 所选 1 张卡牌灵光一闪<br>3 (有条件). 信用点数 +180<br>攻击. — |
+| 1 | Gluttony | 60 | 1. 移除所选 1 张卡牌<br> 2 (随机选项). 骰子目标 5: —; 失败时: Rare Equipment; 开始战斗<br> 3 (随机选项). 骰子目标 5: —; 失败时: Rare Equipment; 开始战斗<br> 4. 结束事件<br> 攻击. Rare Equipment |
+| 2 | Gluttony | 60 | 3. Rare Equipment<br> 4. 所有战斗员压力 +5; 转换所选卡牌 |
+| 3 | Gluttony | 60 | 2. 移除所选 1 张卡牌<br> 3. HP −30%; 转换所选卡牌<br> 攻击. Rare Equipment |
+| 4 | Flower of Dead Souls | 60 | 情报<br> 2. 从随机 3 张卡牌中选 1 张（Neutral Rare Card）<br> 3. 骰子目标 11: 装备：Flower of Dead Souls; 失败时: 装备：Flower of Dead Souls; 开始战斗<br> 攻击. 装备：Flower of Dead Souls |
+| 5 | Flower of Dead Souls | 80 | 情报<br> 2. 卡牌：Fruit of Dead Souls<br> 3. 骰子目标 11: 装备：Flower of Dead Souls; 失败时: 装备：Flower of Dead Souls; 开始战斗<br> 攻击. 装备：Flower of Dead Souls |
+| 6 | Predator | 60 | 1. 装备：Soul Orb<br> 2. 强制获得卡牌：Schizophrenia; 所选战斗员灵光一闪<br> 3. 信用点数 +40; 卡牌：Picky Palate<br> 攻击. 信用点数 +100 |
+| 7 | Predator | 60 | 1 (有条件). 信用点数 −40; 所选战斗员灵光一闪<br> 2. 骰子目标 10: —; 失败时: 开始战斗<br> 3. 结束事件<br> 攻击. — |
+| 8 | Predator | 80 | 1. 信用点数 +140<br> 2. 骰子目标 6: Legendary Equipment; 失败时: Rare Equipment<br> 3. 骰子目标 10: —; 失败时: 开始战斗<br> 攻击. — |
+| 9 | Ingest | 60 | 1. 随机装备（Rare-Legendary equipment）<br> 2 (有条件, 随机选项). 骰子目标 8: 所选战斗员灵光一闪; 失败时: HP −10%; 事件计数 +1; 重复事件<br> 3 (有条件, 随机选项). 骰子目标 8: 所选战斗员灵光一闪; 失败时: 随机装备（Rare-Legendary equipment）; 信用点数 +40; 开始战斗<br> 4. HP −30%; 转换所选卡牌<br> 攻击. 随机装备（Rare-Legendary equipment）; 信用点数 +40 |
+| 10 | Gourmet | 60 | 1. 装备：The Famished One’s Belly<br> 2 (有条件, 随机选项). 骰子目标 7: 事件计数 +1; 失败时: HP −10%<br> 3 (有条件, 随机选项). 骰子目标 7: 事件计数 +1; 失败时: HP −20%<br> 6 (有条件, 随机选项). 信用点数 +120<br> 7 (有条件, 随机选项). 信用点数 +160<br> 8 (有条件, 随机选项). 信用点数 +90<br> 攻击. 随机装备（Rare-Legendary equipment） |
+| 11 | Residue | 60 | 1 (有条件, 随机选项). 所选 1 张卡牌灵光一闪<br> 2. 移除所选 1 张卡牌<br> 3. 随机装备（Rare-Legendary equipment）<br> 4 (有条件, 随机选项). 随机 1 张卡牌灵光一闪<br> 攻击. 所选 1 张卡牌灵光一闪 |
+| 12 | Nihilum Research | 60 | 1. 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card）<br> 2. 所选 1 张卡牌灵光一闪<br> 3 (有条件). 信用点数 +180<br> 攻击. — |
 
 ### 区域事件 13–24
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 13 | Nihilum Research | 60 | 1. 3 张卡牌选 1<br>2 (随机选项). 信用点数 +160<br>3 (随机选项). 信用点数 +160<br>4. 骰子目标 7: 随机 1 张卡牌神之灵光一闪; 失败时: 随机 1 张卡牌灵光一闪; 强制获得卡牌：Schizophrenia<br>攻击. — |
-| 14 | Nihilum Research | 60 | 1 (有条件, 随机选项). 3 张卡牌选 1; 信用点数 +40<br>2. 骰子目标 7: 随机 1 张卡牌神之灵光一闪; 失败时: 随机 1 张卡牌灵光一闪; 强制获得卡牌：Schizophrenia<br>3 (有条件, 随机选项). 3 张卡牌选 1<br>4. 结束事件<br>攻击. — |
-| 15 | Nihilum Research | 60 | 1. 3 张卡牌选 1<br>2. 随机 1 张卡牌神之灵光一闪; 强制获得卡牌：Schizophrenia<br>3. 骰子目标 8: 战斗效果; 失败时: —<br>攻击. — |
-| 16 | Nihilum Research | 80 | 情报<br>2. —<br>3. 骰子目标 8: 战斗效果; 失败时: —<br>攻击. — |
-| 17 | Nihilum Investigation | 60 | 情报<br>2. 所有战斗员压力 +5; 随机战斗员灵光一闪 ×1<br>3. 骰子目标 6: 装备：M.S.S. Data Pad; 失败时: 结束事件<br>攻击. 装备 |
-| 18 | Nihilum Investigation | 60 | 2. 骰子目标 11: 10 张卡牌选 1; 失败时: 3 张卡牌选 1<br>3. 装备 |
-| 19 | Nihilum Investigation | 60 | 情报<br>2. 所有战斗员压力 +5; 随机战斗员灵光一闪 ×1<br>3. 骰子目标 6: 装备：M.S.S. Data Pad; 失败时: 结束事件<br>攻击. 装备 |
-| 20 | Nihilum Investigation | 60 | 2. 骰子目标 11: 3 张卡牌选 1; 失败时: 3 张卡牌选 1<br>3. 装备 |
-| 21 | Nihilum Investigation | 80 | 1. —<br>2 (有条件, 随机选项). 移除所选 1 张卡牌<br>攻击. — |
-| 22 | Nihilum Investigation | 60 | 2. 骰子目标 7: 3 张卡牌选 1; 失败时: 3 张卡牌选 1<br>3. 随机装备 |
-| 23 | Cave of Sudden Death | 60 | 1 (有条件). 骰子目标 5: 信用点数 +40; 重复事件; 失败时: 开始战斗<br>2 (有条件). 骰子目标 7: 随机装备; 重复事件; 失败时: 开始战斗<br>3 (有条件). 骰子目标 5: 信用点数 +40; 重复事件; 失败时: 开始战斗 |
-| 24 | Cave of Sudden Death | 80 | 1 (有条件). 骰子目标 5: 信用点数 +40; 重复事件; 失败时: HP −10%; 重复事件<br>2 (有条件). 骰子目标 10: 装备：M.S.S Scope; 重复事件; 失败时: 随机装备; 重复事件<br>3 (有条件). 骰子目标 5: 信用点数 +40; 重复事件; 失败时: HP −10%; 重复事件 |
+| 13 | Nihilum Research | 60 | 1. 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card）<br> 2 (随机选项). 信用点数 +160<br> 3 (随机选项). 信用点数 +160<br> 4. 骰子目标 7: 随机 1 张卡牌：Nihilum Epiphany; 失败时: 随机 1 张卡牌灵光一闪; 强制获得卡牌：Schizophrenia<br> 攻击. — |
+| 14 | Nihilum Research | 60 | 1 (有条件, 随机选项). 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card）; 信用点数 +40<br> 2. 骰子目标 7: 随机 1 张卡牌：Nihilum Epiphany; 失败时: 随机 1 张卡牌灵光一闪; 强制获得卡牌：Schizophrenia<br> 3 (有条件, 随机选项). 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card）<br> 4. 结束事件<br> 攻击. — |
+| 15 | Nihilum Research | 60 | 1. 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card）<br> 2. 随机 1 张卡牌：Nihilum Epiphany; 强制获得卡牌：Schizophrenia<br> 3. 骰子目标 8: 战斗效果; 失败时: —<br> 攻击. — |
+| 16 | Nihilum Research | 80 | 情报<br> 2. —<br> 3. 骰子目标 8: 战斗效果; 失败时: —<br> 攻击. — |
+| 17 | Nihilum Investigation | 60 | 情报<br> 2. 所有战斗员压力 +5; 随机战斗员灵光一闪 ×1<br> 3. 骰子目标 6: 装备：M.S.S. Data Pad; 失败时: 结束事件<br> 攻击. Rare Equipment |
+| 18 | Nihilum Investigation | 60 | 2. 骰子目标 11: 从随机 10 张卡牌中选 1 张（Neutral Normal Card）; 失败时: 从随机 3 张卡牌中选 1 张（Neutral Normal Card）<br> 3. Rare Equipment |
+| 19 | Nihilum Investigation | 60 | 情报<br> 2. 所有战斗员压力 +5; 随机战斗员灵光一闪 ×1<br> 3. 骰子目标 6: 装备：M.S.S. Data Pad; 失败时: 结束事件<br> 攻击. Rare Equipment |
+| 20 | Nihilum Investigation | 60 | 2. 骰子目标 11: 从随机 3 张卡牌中选 1 张（Neutral Rare Card）; 失败时: 从随机 3 张卡牌中选 1 张（Neutral Normal Card）<br> 3. Rare Equipment |
+| 21 | Nihilum Investigation | 80 | 1. —<br> 2 (有条件, 随机选项). 移除所选 1 张卡牌<br> 攻击. — |
+| 22 | Nihilum Investigation | 60 | 2. 骰子目标 7: 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card）; 失败时: 从随机 3 张卡牌中选 1 张（Neutral Normal – Rare Card）<br> 3. 随机装备（Rare-Legendary equipment） |
+| 23 | Cave of Sudden Death | 60 | 1 (有条件). 骰子目标 5: 信用点数 +40; 重复事件; 失败时: 开始战斗<br> 2 (有条件). 骰子目标 7: 随机装备（Rare-Legendary equipment）; 重复事件; 失败时: 开始战斗<br> 3 (有条件). 骰子目标 5: 信用点数 +40; 重复事件; 失败时: 开始战斗 |
+| 24 | Cave of Sudden Death | 80 | 1 (有条件). 骰子目标 5: 信用点数 +40; 重复事件; 失败时: HP −10%; 重复事件<br> 2 (有条件). 骰子目标 10: 装备：M.S.S Scope; 重复事件; 失败时: 随机装备（Rare-Legendary equipment）; 重复事件<br> 3 (有条件). 骰子目标 5: 信用点数 +40; 重复事件; 失败时: HP −10%; 重复事件 |
 
 ### 区域事件 25–34
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 25 | A Sliver of Memory | 60 | 2 (随机选项). 骰子目标 6: 10 张卡牌选 1; 失败时: 10 张卡牌选 1; 开始战斗<br>3. —<br>攻击. 所选 1 张卡牌灵光一闪 |
-| 26 | A Sliver of Memory | 80 | 2. 骰子目标 6: 10 张卡牌选 1; 失败时: 10 张卡牌选 1; 开始战斗<br>3. —<br>攻击. 随机 1 张卡牌神之灵光一闪; 最大 HP +5% |
-| 27 | Void Bottle | 60 | 1. 装备<br>2 (随机选项). 骰子目标 6: 随机战斗员灵光一闪 ×1; 失败时: 随机装备; 开始战斗<br>攻击. 装备 |
-| 28 | Void Bottle | 60 | 1. 移除所选 1 张卡牌<br>2. 骰子目标 7: —; 失败时: 装备：Contaminated Helmet; 开始战斗<br>3. 结束事件<br>攻击. 装备：Contaminated Helmet |
-| 29 | Shepherd of the Void | 60 | 情报<br>2. —<br>3. 随机装备<br>攻击. 随机 1 张卡牌灵光一闪 |
-| 30 | Shepherd of the Void | 80 | 情报<br>2. —<br>3. 装备<br>攻击. 随机 1 张卡牌灵光一闪 |
-| 31 | Veil of the Void | 60 | 2. —<br>3. 所有战斗员压力 −12 |
-| 32 | Veil of the Void | 80 | 1. —<br>2. 所有战斗员压力 −12 |
-| 33 | Confusion | 60 | 1 (有条件, 随机选项). 事件计数 +1<br>3 (随机选项). 骰子目标 2: 装备; 失败时: 所有战斗员压力 +5<br>4 (随机选项). 骰子目标 6: 装备; 信用点数 +40; 失败时: 所有战斗员压力 +5<br>5 (随机选项). 骰子目标 10: 装备; 信用点数 +80; 失败时: 所有战斗员压力 +5<br>6 (随机选项). 骰子目标 14: 装备; 信用点数 +80; 失败时: 所有战斗员压力 +5<br>7 (随机选项). 骰子目标 18: 装备; 信用点数 +140; 失败时: 所有战斗员压力 +5<br>8 (随机选项). 强制获得卡牌：Schizophrenia; 所选战斗员灵光一闪 |
-| 34 | Nameless Rift | 80 | 1. 所选 1 张卡牌神之灵光一闪<br>2. 最大 HP −20%; 移除所选 3 张卡牌<br>3. 强制获得卡牌：Schizophrenia; 复制所选 1 张卡牌 |
+| 25 | A Sliver of Memory | 60 | 2 (随机选项). 骰子目标 6: 从随机 10 张卡牌中选 1 张（Neutral Rare Card）; 失败时: 从随机 10 张卡牌中选 1 张（Neutral Normal – Rare Card）; 开始战斗<br> 3. —<br> 攻击. 所选 1 张卡牌灵光一闪 |
+| 26 | A Sliver of Memory | 80 | 2. 骰子目标 6: 从随机 10 张卡牌中选 1 张（Neutral Rare – Legendary Card）; 失败时: 从随机 10 张卡牌中选 1 张（Neutral Rare Card）; 开始战斗<br> 3. —<br> 攻击. 随机 1 张卡牌：Nihilum Epiphany; 最大 HP +5% |
+| 27 | Void Bottle | 60 | 1. Rare Equipment<br> 2 (随机选项). 骰子目标 6: 随机战斗员灵光一闪 ×1; 失败时: 随机装备（Rare Equipment）; 开始战斗<br> 攻击. Rare Equipment |
+| 28 | Void Bottle | 60 | 1. 移除所选 1 张卡牌<br> 2. 骰子目标 7: —; 失败时: 装备：Contaminated Helmet; 开始战斗<br> 3. 结束事件<br> 攻击. 装备：Contaminated Helmet |
+| 29 | Shepherd of the Void | 60 | 情报<br> 2. —<br> 3. 随机装备（Rare-Legendary equipment）<br> 攻击. 随机 1 张卡牌灵光一闪 |
+| 30 | Shepherd of the Void | 80 | 情报<br> 2. —<br> 3. Legendary Equipment<br> 攻击. 随机 1 张卡牌灵光一闪 |
+| 31 | Veil of the Void | 60 | 2. —<br> 3. 所有战斗员压力 −12 |
+| 32 | Veil of the Void | 80 | 1. —<br> 2. 所有战斗员压力 −12 |
+| 33 | Confusion | 60 | 1 (有条件, 随机选项). 事件计数 +1<br> 3 (随机选项). 骰子目标 2: Rare Equipment; 失败时: 所有战斗员压力 +5<br> 4 (随机选项). 骰子目标 6: Rare Equipment; 信用点数 +40; 失败时: 所有战斗员压力 +5<br> 5 (随机选项). 骰子目标 10: Rare Equipment; 信用点数 +80; 失败时: 所有战斗员压力 +5<br> 6 (随机选项). 骰子目标 14: Legendary Equipment; 信用点数 +80; 失败时: 所有战斗员压力 +5<br> 7 (随机选项). 骰子目标 18: Legendary Equipment; 信用点数 +140; 失败时: 所有战斗员压力 +5<br> 8 (随机选项). 强制获得卡牌：Schizophrenia; 所选战斗员灵光一闪 |
+| 34 | Nameless Rift | 80 | 1. 所选 1 张卡牌：Nihilum Epiphany<br> 2. 最大 HP −20%; 移除所选 3 张卡牌<br> 3. 强制获得卡牌：Schizophrenia; 复制所选 1 张卡牌 |
 
 
 ## 怪物

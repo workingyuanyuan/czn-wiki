@@ -22,50 +22,50 @@ sources:
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 1 | Gluttony | 60 | 1. remove 1 chosen card(s)<br>2 (random option). dice target 5: —; on failure: equipment; start battle<br>3 (random option). dice target 5: —; on failure: equipment; start battle<br>4. end event<br>Attack. equipment |
-| 2 | Gluttony | 60 | 3. equipment<br>4. Stress of all combatants +5; convert a chosen card |
-| 3 | Gluttony | 60 | 2. remove 1 chosen card(s)<br>3. Health −30%; convert a chosen card<br>Attack. equipment |
-| 4 | Flower of Dead Souls | 60 | Information<br>2. choose 1 of 3 cards<br>3. dice target 11: equipment: Flower of Dead Souls; on failure: equipment: Flower of Dead Souls; start battle<br>Attack. equipment: Flower of Dead Souls |
-| 5 | Flower of Dead Souls | 80 | Information<br>2. card: Fruit of Dead Souls<br>3. dice target 11: equipment: Flower of Dead Souls; on failure: equipment: Flower of Dead Souls; start battle<br>Attack. equipment: Flower of Dead Souls |
-| 6 | Predator | 60 | 1. equipment: Soul Orb<br>2. forced card: Schizophrenia; Epiphany for a chosen combatant<br>3. Credits +40; card: Picky Palate<br>Attack. Credits +100 |
-| 7 | Predator | 60 | 1 (conditional). Credits −40; Epiphany for a chosen combatant<br>2. dice target 10: —; on failure: start battle<br>3. end event<br>Attack. — |
-| 8 | Predator | 80 | 1. Credits +140<br>2. dice target 6: equipment; on failure: equipment<br>3. dice target 10: —; on failure: start battle<br>Attack. — |
-| 9 | Ingest | 60 | 1. random equipment<br>2 (conditional, random option). dice target 8: Epiphany for a chosen combatant; on failure: Health −10%; an event counter +1; repeat event<br>3 (conditional, random option). dice target 8: Epiphany for a chosen combatant; on failure: random equipment; Credits +40; start battle<br>4. Health −30%; convert a chosen card<br>Attack. random equipment; Credits +40 |
-| 10 | Gourmet | 60 | 1. equipment: The Famished One’s Belly<br>2 (conditional, random option). dice target 7: an event counter +1; on failure: Health −10%<br>3 (conditional, random option). dice target 7: an event counter +1; on failure: Health −20%<br>6 (conditional, random option). Credits +120<br>7 (conditional, random option). Credits +160<br>8 (conditional, random option). Credits +90<br>Attack. random equipment |
-| 11 | Residue | 60 | 1 (conditional, random option). Epiphany on 1 chosen card(s)<br>2. remove 1 chosen card(s)<br>3. random equipment<br>4 (conditional, random option). Epiphany on 1 random card(s)<br>Attack. Epiphany on 1 chosen card(s) |
-| 12 | Nihilum Research | 60 | 1. choose 1 of 3 cards<br>2. Epiphany on 1 chosen card(s)<br>3 (conditional). Credits +180<br>Attack. — |
+| 1 | Gluttony | 60 | 1. remove 1 chosen card(s)<br> 2 (random option). dice target 5: —; on failure: Rare Equipment; start battle<br> 3 (random option). dice target 5: —; on failure: Rare Equipment; start battle<br> 4. end event<br> Attack. Rare Equipment |
+| 2 | Gluttony | 60 | 3. Rare Equipment<br> 4. Stress of all combatants +5; convert a chosen card |
+| 3 | Gluttony | 60 | 2. remove 1 chosen card(s)<br> 3. Health −30%; convert a chosen card<br> Attack. Rare Equipment |
+| 4 | Flower of Dead Souls | 60 | Information<br> 2. choose 1 of 3 random cards (Neutral Rare Card)<br> 3. dice target 11: equipment: Flower of Dead Souls; on failure: equipment: Flower of Dead Souls; start battle<br> Attack. equipment: Flower of Dead Souls |
+| 5 | Flower of Dead Souls | 80 | Information<br> 2. card: Fruit of Dead Souls<br> 3. dice target 11: equipment: Flower of Dead Souls; on failure: equipment: Flower of Dead Souls; start battle<br> Attack. equipment: Flower of Dead Souls |
+| 6 | Predator | 60 | 1. equipment: Soul Orb<br> 2. forced card: Schizophrenia; Epiphany for a chosen combatant<br> 3. Credits +40; card: Picky Palate<br> Attack. Credits +100 |
+| 7 | Predator | 60 | 1 (conditional). Credits −40; Epiphany for a chosen combatant<br> 2. dice target 10: —; on failure: start battle<br> 3. end event<br> Attack. — |
+| 8 | Predator | 80 | 1. Credits +140<br> 2. dice target 6: Legendary Equipment; on failure: Rare Equipment<br> 3. dice target 10: —; on failure: start battle<br> Attack. — |
+| 9 | Ingest | 60 | 1. random equipment (Rare-Legendary equipment)<br> 2 (conditional, random option). dice target 8: Epiphany for a chosen combatant; on failure: Health −10%; an event counter +1; repeat event<br> 3 (conditional, random option). dice target 8: Epiphany for a chosen combatant; on failure: random equipment (Rare-Legendary equipment); Credits +40; start battle<br> 4. Health −30%; convert a chosen card<br> Attack. random equipment (Rare-Legendary equipment); Credits +40 |
+| 10 | Gourmet | 60 | 1. equipment: The Famished One’s Belly<br> 2 (conditional, random option). dice target 7: an event counter +1; on failure: Health −10%<br> 3 (conditional, random option). dice target 7: an event counter +1; on failure: Health −20%<br> 6 (conditional, random option). Credits +120<br> 7 (conditional, random option). Credits +160<br> 8 (conditional, random option). Credits +90<br> Attack. random equipment (Rare-Legendary equipment) |
+| 11 | Residue | 60 | 1 (conditional, random option). Epiphany on 1 chosen card(s)<br> 2. remove 1 chosen card(s)<br> 3. random equipment (Rare-Legendary equipment)<br> 4 (conditional, random option). Epiphany on 1 random card(s)<br> Attack. Epiphany on 1 chosen card(s) |
+| 12 | Nihilum Research | 60 | 1. choose 1 of 3 random cards (Neutral Rare – Legendary Card)<br> 2. Epiphany on 1 chosen card(s)<br> 3 (conditional). Credits +180<br> Attack. — |
 
 ### Unidentified Area events 13–24
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 13 | Nihilum Research | 60 | 1. choose 1 of 3 cards<br>2 (random option). Credits +160<br>3 (random option). Credits +160<br>4. dice target 7: Divine Epiphany on 1 random card; on failure: Epiphany on 1 random card(s); forced card: Schizophrenia<br>Attack. — |
-| 14 | Nihilum Research | 60 | 1 (conditional, random option). choose 1 of 3 cards; Credits +40<br>2. dice target 7: Divine Epiphany on 1 random card; on failure: Epiphany on 1 random card(s); forced card: Schizophrenia<br>3 (conditional, random option). choose 1 of 3 cards<br>4. end event<br>Attack. — |
-| 15 | Nihilum Research | 60 | 1. choose 1 of 3 cards<br>2. Divine Epiphany on 1 random card; forced card: Schizophrenia<br>3. dice target 8: a battle effect; on failure: —<br>Attack. — |
-| 16 | Nihilum Research | 80 | Information<br>2. —<br>3. dice target 8: a battle effect; on failure: —<br>Attack. — |
-| 17 | Nihilum Investigation | 60 | Information<br>2. Stress of all combatants +5; Epiphany for a random combatant ×1<br>3. dice target 6: equipment: M.S.S. Data Pad; on failure: end event<br>Attack. equipment |
-| 18 | Nihilum Investigation | 60 | 2. dice target 11: choose 1 of 10 cards; on failure: choose 1 of 3 cards<br>3. equipment |
-| 19 | Nihilum Investigation | 60 | Information<br>2. Stress of all combatants +5; Epiphany for a random combatant ×1<br>3. dice target 6: equipment: M.S.S. Data Pad; on failure: end event<br>Attack. equipment |
-| 20 | Nihilum Investigation | 60 | 2. dice target 11: choose 1 of 3 cards; on failure: choose 1 of 3 cards<br>3. equipment |
-| 21 | Nihilum Investigation | 80 | 1. —<br>2 (conditional, random option). remove 1 chosen card(s)<br>Attack. — |
-| 22 | Nihilum Investigation | 60 | 2. dice target 7: choose 1 of 3 cards; on failure: choose 1 of 3 cards<br>3. random equipment |
-| 23 | Cave of Sudden Death | 60 | 1 (conditional). dice target 5: Credits +40; repeat event; on failure: start battle<br>2 (conditional). dice target 7: random equipment; repeat event; on failure: start battle<br>3 (conditional). dice target 5: Credits +40; repeat event; on failure: start battle |
-| 24 | Cave of Sudden Death | 80 | 1 (conditional). dice target 5: Credits +40; repeat event; on failure: Health −10%; repeat event<br>2 (conditional). dice target 10: equipment: M.S.S Scope; repeat event; on failure: random equipment; repeat event<br>3 (conditional). dice target 5: Credits +40; repeat event; on failure: Health −10%; repeat event |
+| 13 | Nihilum Research | 60 | 1. choose 1 of 3 random cards (Neutral Rare – Legendary Card)<br> 2 (random option). Credits +160<br> 3 (random option). Credits +160<br> 4. dice target 7: Nihilum Epiphany on 1 random card; on failure: Epiphany on 1 random card(s); forced card: Schizophrenia<br> Attack. — |
+| 14 | Nihilum Research | 60 | 1 (conditional, random option). choose 1 of 3 random cards (Neutral Rare – Legendary Card); Credits +40<br> 2. dice target 7: Nihilum Epiphany on 1 random card; on failure: Epiphany on 1 random card(s); forced card: Schizophrenia<br> 3 (conditional, random option). choose 1 of 3 random cards (Neutral Rare – Legendary Card)<br> 4. end event<br> Attack. — |
+| 15 | Nihilum Research | 60 | 1. choose 1 of 3 random cards (Neutral Rare – Legendary Card)<br> 2. Nihilum Epiphany on 1 random card; forced card: Schizophrenia<br> 3. dice target 8: a battle effect; on failure: —<br> Attack. — |
+| 16 | Nihilum Research | 80 | Information<br> 2. —<br> 3. dice target 8: a battle effect; on failure: —<br> Attack. — |
+| 17 | Nihilum Investigation | 60 | Information<br> 2. Stress of all combatants +5; Epiphany for a random combatant ×1<br> 3. dice target 6: equipment: M.S.S. Data Pad; on failure: end event<br> Attack. Rare Equipment |
+| 18 | Nihilum Investigation | 60 | 2. dice target 11: choose 1 of 10 random cards (Neutral Normal Card); on failure: choose 1 of 3 random cards (Neutral Normal Card)<br> 3. Rare Equipment |
+| 19 | Nihilum Investigation | 60 | Information<br> 2. Stress of all combatants +5; Epiphany for a random combatant ×1<br> 3. dice target 6: equipment: M.S.S. Data Pad; on failure: end event<br> Attack. Rare Equipment |
+| 20 | Nihilum Investigation | 60 | 2. dice target 11: choose 1 of 3 random cards (Neutral Rare Card); on failure: choose 1 of 3 random cards (Neutral Normal Card)<br> 3. Rare Equipment |
+| 21 | Nihilum Investigation | 80 | 1. —<br> 2 (conditional, random option). remove 1 chosen card(s)<br> Attack. — |
+| 22 | Nihilum Investigation | 60 | 2. dice target 7: choose 1 of 3 random cards (Neutral Rare – Legendary Card); on failure: choose 1 of 3 random cards (Neutral Normal – Rare Card)<br> 3. random equipment (Rare-Legendary equipment) |
+| 23 | Cave of Sudden Death | 60 | 1 (conditional). dice target 5: Credits +40; repeat event; on failure: start battle<br> 2 (conditional). dice target 7: random equipment (Rare-Legendary equipment); repeat event; on failure: start battle<br> 3 (conditional). dice target 5: Credits +40; repeat event; on failure: start battle |
+| 24 | Cave of Sudden Death | 80 | 1 (conditional). dice target 5: Credits +40; repeat event; on failure: Health −10%; repeat event<br> 2 (conditional). dice target 10: equipment: M.S.S Scope; repeat event; on failure: random equipment (Rare-Legendary equipment); repeat event<br> 3 (conditional). dice target 5: Credits +40; repeat event; on failure: Health −10%; repeat event |
 
 ### Unidentified Area events 25–34
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 25 | A Sliver of Memory | 60 | 2 (random option). dice target 6: choose 1 of 10 cards; on failure: choose 1 of 10 cards; start battle<br>3. —<br>Attack. Epiphany on 1 chosen card(s) |
-| 26 | A Sliver of Memory | 80 | 2. dice target 6: choose 1 of 10 cards; on failure: choose 1 of 10 cards; start battle<br>3. —<br>Attack. Divine Epiphany on 1 random card; max Health +5% |
-| 27 | Void Bottle | 60 | 1. equipment<br>2 (random option). dice target 6: Epiphany for a random combatant ×1; on failure: random equipment; start battle<br>Attack. equipment |
-| 28 | Void Bottle | 60 | 1. remove 1 chosen card(s)<br>2. dice target 7: —; on failure: equipment: Contaminated Helmet; start battle<br>3. end event<br>Attack. equipment: Contaminated Helmet |
-| 29 | Shepherd of the Void | 60 | Information<br>2. —<br>3. random equipment<br>Attack. Epiphany on 1 random card(s) |
-| 30 | Shepherd of the Void | 80 | Information<br>2. —<br>3. equipment<br>Attack. Epiphany on 1 random card(s) |
-| 31 | Veil of the Void | 60 | 2. —<br>3. Stress of all combatants −12 |
-| 32 | Veil of the Void | 80 | 1. —<br>2. Stress of all combatants −12 |
-| 33 | Confusion | 60 | 1 (conditional, random option). an event counter +1<br>3 (random option). dice target 2: equipment; on failure: Stress of all combatants +5<br>4 (random option). dice target 6: equipment; Credits +40; on failure: Stress of all combatants +5<br>5 (random option). dice target 10: equipment; Credits +80; on failure: Stress of all combatants +5<br>6 (random option). dice target 14: equipment; Credits +80; on failure: Stress of all combatants +5<br>7 (random option). dice target 18: equipment; Credits +140; on failure: Stress of all combatants +5<br>8 (random option). forced card: Schizophrenia; Epiphany for a chosen combatant |
-| 34 | Nameless Rift | 80 | 1. Divine Epiphany on 1 chosen card<br>2. max Health −20%; remove 3 chosen card(s)<br>3. forced card: Schizophrenia; duplicate 1 chosen card(s) |
+| 25 | A Sliver of Memory | 60 | 2 (random option). dice target 6: choose 1 of 10 random cards (Neutral Rare Card); on failure: choose 1 of 10 random cards (Neutral Normal – Rare Card); start battle<br> 3. —<br> Attack. Epiphany on 1 chosen card(s) |
+| 26 | A Sliver of Memory | 80 | 2. dice target 6: choose 1 of 10 random cards (Neutral Rare – Legendary Card); on failure: choose 1 of 10 random cards (Neutral Rare Card); start battle<br> 3. —<br> Attack. Nihilum Epiphany on 1 random card; max Health +5% |
+| 27 | Void Bottle | 60 | 1. Rare Equipment<br> 2 (random option). dice target 6: Epiphany for a random combatant ×1; on failure: random equipment (Rare Equipment); start battle<br> Attack. Rare Equipment |
+| 28 | Void Bottle | 60 | 1. remove 1 chosen card(s)<br> 2. dice target 7: —; on failure: equipment: Contaminated Helmet; start battle<br> 3. end event<br> Attack. equipment: Contaminated Helmet |
+| 29 | Shepherd of the Void | 60 | Information<br> 2. —<br> 3. random equipment (Rare-Legendary equipment)<br> Attack. Epiphany on 1 random card(s) |
+| 30 | Shepherd of the Void | 80 | Information<br> 2. —<br> 3. Legendary Equipment<br> Attack. Epiphany on 1 random card(s) |
+| 31 | Veil of the Void | 60 | 2. —<br> 3. Stress of all combatants −12 |
+| 32 | Veil of the Void | 80 | 1. —<br> 2. Stress of all combatants −12 |
+| 33 | Confusion | 60 | 1 (conditional, random option). an event counter +1<br> 3 (random option). dice target 2: Rare Equipment; on failure: Stress of all combatants +5<br> 4 (random option). dice target 6: Rare Equipment; Credits +40; on failure: Stress of all combatants +5<br> 5 (random option). dice target 10: Rare Equipment; Credits +80; on failure: Stress of all combatants +5<br> 6 (random option). dice target 14: Legendary Equipment; Credits +80; on failure: Stress of all combatants +5<br> 7 (random option). dice target 18: Legendary Equipment; Credits +140; on failure: Stress of all combatants +5<br> 8 (random option). forced card: Schizophrenia; Epiphany for a chosen combatant |
+| 34 | Nameless Rift | 80 | 1. Nihilum Epiphany on 1 chosen card<br> 2. max Health −20%; remove 3 chosen card(s)<br> 3. forced card: Schizophrenia; duplicate 1 chosen card(s) |
 
 
 ## Monsters

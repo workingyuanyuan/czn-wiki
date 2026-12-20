@@ -3,7 +3,7 @@ title: "薇薇安"
 description: "薇薇安是支援職業為控制師的5星夥伴。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "控制師額外效果只在負責戰鬥員是控制師時生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Vivian"
   - "ヴィヴィアン"
@@ -12,6 +12,8 @@ sources:
   - title: "11/11(Wed) Update Notice"
     url: https://page.onstove.com/chaoszeronightmare/en/view/14625528
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -25,6 +27,19 @@ sources:
 | 支援職業 | 控制師 |
 | 所屬 | 希萊瑪 |
 | 機率提升 | 2026-11-11 (機率提升招募後進入常駐卡池) |
+| 種族 | 希萊瑪 |
+| 生日 | 6 月 16 日 |
+| 異能 | 迷霧 |
+| 配音員（韓語） | 李艾莉莎（音譯） |
+| 配音員（日語） | 田澤茉純 |
+| 配音員（中文） | Hou Xiaofei |
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 防禦力 | +9 |
+| HP | +1 |
 
 ## 自我意識技能
 
@@ -57,6 +72,16 @@ sources:
 | 3 | 負責戰鬥員的正義卡牌凝聚疊加時，持續1回合，正義屬性友軍的暴擊率+9%（不可疊加）。 |
 | 4 | 負責戰鬥員的正義卡牌凝聚疊加時，持續1回合，正義屬性友軍的暴擊率+11%（不可疊加）。 |
 | 5 | 負責戰鬥員的正義卡牌凝聚疊加時，持續1回合，正義屬性友軍的暴擊率+12%（不可疊加）。 |
+
+## 探索被動
+
+| 名稱 | 等級 | 顯現自我意識 | 效果 |
+| --- | --- | --- | --- |
+| 雲霧 | 1 | 0 |  |
+| 策略性建議 | 1 | 0 | 擲骰效果+1 |
+| 策略性建議 | 2 | 2 | 擲骰效果+2 |
+| 萬全準備 | 1 | 0 | 進入卡厄思／出擊時，獲得1個稀有裝備 |
+| 萬全準備 | 2 | 4 | 進入卡厄思／出擊時，獲得1個傳說裝備 |
 
 ## 各語言名稱
 

@@ -22,60 +22,60 @@ sources:
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 1 | Guardian of the Boundary | 60 | 1. dice target 7: random equipment; on failure: Health −20%<br>2. Credits +80<br>3. equipment |
-| 2 | Guardian of the Boundary | 60 | 1. dice target 6: a battle effect; on failure: random equipment<br>2. dice target 6: choose 1 of 10 cards; on failure: —<br>3. Credits +80<br>Attack. a battle effect |
-| 3 | Self-Encroachment | 60 | 1. Credits +80<br>2. dice target 11: choose 1 of 10 cards; on failure: choose 1 of 3 cards; start battle<br>3. remove 1 chosen card(s)<br>Attack. random equipment |
-| 4 | Self-Encroachment | 80 | 1. Credits +120<br>2. dice target 8: choose 1 of 3 cards; on failure: choose 1 of 3 cards; start battle<br>3. remove 1 chosen card(s)<br>Attack. random equipment |
-| 5 | Echoing Canyon | 80 | 1. Stress of all combatants +5; Epiphany for a chosen combatant<br>2. dice target 7: Epiphany for a chosen combatant; on failure: forced card: Schizophrenia; Epiphany for a random combatant ×1<br>3. Stress of all combatants −6 |
-| 6 | Cleaner of Peltion | 60 | Information<br>2. equipment: Administrator ID Badge<br>3. Epiphany for a random combatant ×1<br>Attack. equipment: Administrator ID Badge; Credits +40 |
-| 7 | Cleaner of Peltion | 60 | Information<br>2. equipment: Administrator ID Badge<br>3. Credits +100<br>Attack. equipment: Administrator ID Badge; Credits +40 |
-| 8 | Remnants of Failure | 60 | 1. dice target 10: Credits +140; on failure: Health −20%; Credits +60<br>2. dice target 8: choose 1 of 10 cards; on failure: choose 1 of 3 cards<br>3. Credits +80 |
-| 9 | Remnants of Failure | 60 | 1. dice target 11: convert a chosen card into Mutant Sample; on failure: Stress of all combatants +5; card: Mutant Sample<br>2. Epiphany for a random combatant ×1<br>3. random equipment |
-| 10 | Emergency Broadcast System | 60 | 1. dice target 8: a battle effect; on failure: a battle effect<br>2. Epiphany for a random combatant ×1<br>3. random equipment |
-| 11 | Manager’s Record | 60 | Information<br>2. random equipment<br>3. Credits +100 |
-| 12 | Manager’s Record | 60 | Information<br>2. choose 1 of 3 cards<br>3. random equipment |
+| 1 | Guardian of the Boundary | 60 | 1. dice target 7: random equipment (Rare-Legendary equipment); on failure: Health −20%<br> 2. Credits +80<br> 3. Rare Equipment |
+| 2 | Guardian of the Boundary | 60 | 1. dice target 6: a battle effect; on failure: random equipment (Rare Equipment)<br> 2. dice target 6: choose 1 of 10 random cards (Neutral Normal Card); on failure: —<br> 3. Credits +80<br> Attack. a battle effect |
+| 3 | Self-Encroachment | 60 | 1. Credits +80<br> 2. dice target 11: choose 1 of 10 random cards (Neutral Normal Card); on failure: choose 1 of 3 random cards (Neutral Normal Card); start battle<br> 3. remove 1 chosen card(s)<br> Attack. random equipment (Rare Equipment) |
+| 4 | Self-Encroachment | 80 | 1. Credits +120<br> 2. dice target 8: choose 1 of 3 random cards (Neutral Rare Card); on failure: choose 1 of 3 random cards (Neutral Normal Card); start battle<br> 3. remove 1 chosen card(s)<br> Attack. random equipment (Rare Equipment) |
+| 5 | Echoing Canyon | 80 | 1. Stress of all combatants +5; Epiphany for a chosen combatant<br> 2. dice target 7: Epiphany for a chosen combatant; on failure: forced card: Schizophrenia; Epiphany for a random combatant ×1<br> 3. Stress of all combatants −6 |
+| 6 | Cleaner of Peltion | 60 | Information<br> 2. equipment: Administrator ID Badge<br> 3. Epiphany for a random combatant ×1<br> Attack. equipment: Administrator ID Badge; Credits +40 |
+| 7 | Cleaner of Peltion | 60 | Information<br> 2. equipment: Administrator ID Badge<br> 3. Credits +100<br> Attack. equipment: Administrator ID Badge; Credits +40 |
+| 8 | Remnants of Failure | 60 | 1. dice target 10: Credits +140; on failure: Health −20%; Credits +60<br> 2. dice target 8: choose 1 of 10 random cards (Neutral Normal – Rare Card); on failure: choose 1 of 3 random cards (Neutral Normal – Rare Card)<br> 3. Credits +80 |
+| 9 | Remnants of Failure | 60 | 1. dice target 11: convert a chosen card into Mutant Sample; on failure: Stress of all combatants +5; card: Mutant Sample<br> 2. Epiphany for a random combatant ×1<br> 3. random equipment (Rare-Legendary equipment) |
+| 10 | Emergency Broadcast System | 60 | 1. dice target 8: a battle effect; on failure: a battle effect<br> 2. Epiphany for a random combatant ×1<br> 3. random equipment (Rare-Legendary equipment) |
+| 11 | Manager’s Record | 60 | Information<br> 2. random equipment (Rare-Legendary equipment)<br> 3. Credits +100 |
+| 12 | Manager’s Record | 60 | Information<br> 2. choose 1 of 3 random cards (Neutral Rare Card)<br> 3. random equipment (Rare-Legendary equipment) |
 
 ### Unidentified Area events 13–24
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 13 | Manager’s Record | 60 | Information<br>2. dice target 8: Epiphany for a chosen combatant; on failure: Stress of all combatants +5; Epiphany for a random combatant ×1<br>3. Stress of all combatants −3 |
-| 14 | A Mouthful | 80 | 1. Epiphany for a chosen combatant<br>2. dice target 8: choose 1 of 3 cards; on failure: forced card: Schizophrenia; choose 1 of 3 cards<br>3. remove 2 chosen card(s) |
-| 15 | Memorandum | 60 | 1. Stress of all combatants +5; choose 1 of 3 cards<br>2. dice target 10: equipment: Rocket-Adorned Cape; on failure: random equipment<br>3. Epiphany on 1 random card(s) |
-| 16 | Memorandum | 60 | 1. Stress of all combatants −6<br>2. Stress of all combatants +10; equipment: Wings of Freedom<br>3. max Health +15% |
-| 17 | Memorandum | 80 | 1. dice target 8: Divine Epiphany on 1 chosen card; on failure: Epiphany on 1 random card(s)<br>2. Divine Epiphany on 1 random card<br>3. Credits +180 |
-| 18 | Meal Time | 60 | 1. —<br>2 (conditional, random option). dice target 12: choose 1 of 10 cards; on failure: choose 1 of 10 cards; start battle<br>3 (conditional, random option). choose 1 of 10 cards<br>4. end event |
-| 19 | Memory Archive | 60 | 1 (random option). dice target 5: choose 1 of 3 cards; repeat event; on failure: Health −20%<br>2 (random option). dice target 7: choose 1 of 3 cards; repeat event; on failure: Health −20%<br>3 (random option). dice target 9: choose 1 of 10 cards; repeat event; on failure: Health −20% |
-| 20 | Explorer of the Void | 60 | Information<br>2. —<br>3. end event<br>Attack. — |
-| 21 | Explorer of the Void | 60 | Information<br>2. —<br>3. end event<br>Attack. — |
-| 22 | Explorer of the Void | 60 | Information<br>2. —<br>3. end event<br>Attack. — |
-| 23 | Display of Tragedy | 60 | Information<br>2. card: Hyper Regeneration<br>3. dice target 12: equipment: Replica Core; on failure: equipment: Replica Core |
-| 24 | Failed Replica | 60 | 1. equipment<br>2. dice target 7: Stress of all combatants −9; on failure: Stress of all combatants −3<br>3. choose 1 of 3 cards<br>Attack. random equipment |
+| 13 | Manager’s Record | 60 | Information<br> 2. dice target 8: Epiphany for a chosen combatant; on failure: Stress of all combatants +5; Epiphany for a random combatant ×1<br> 3. Stress of all combatants −3 |
+| 14 | A Mouthful | 80 | 1. Epiphany for a chosen combatant<br> 2. dice target 8: choose 1 of 3 random cards (Neutral Rare – Legendary Card); on failure: forced card: Schizophrenia; choose 1 of 3 random cards (Neutral Rare Card)<br> 3. remove 2 chosen card(s) |
+| 15 | Memorandum | 60 | 1. Stress of all combatants +5; choose 1 of 3 random cards (Neutral Rare – Legendary Card)<br> 2. dice target 10: equipment: Rocket-Adorned Cape; on failure: random equipment (Rare Equipment)<br> 3. Epiphany on 1 random card(s) |
+| 16 | Memorandum | 60 | 1. Stress of all combatants −6<br> 2. Stress of all combatants +10; equipment: Wings of Freedom<br> 3. max Health +15% |
+| 17 | Memorandum | 80 | 1. dice target 8: Nihilum Epiphany on 1 chosen card; on failure: Epiphany on 1 random card(s)<br> 2. Nihilum Epiphany on 1 random card<br> 3. Credits +180 |
+| 18 | Meal Time | 60 | 1. —<br> 2 (conditional, random option). dice target 12: choose 1 of 10 random cards (Neutral Rare – Legendary Card); on failure: choose 1 of 10 random cards (Neutral Normal Card); start battle<br> 3 (conditional, random option). choose 1 of 10 random cards (Neutral Rare – Legendary Card)<br> 4. end event |
+| 19 | Memory Archive | 60 | 1 (random option). dice target 5: choose 1 of 3 random cards (Neutral Rare Card); repeat event; on failure: Health −20%<br> 2 (random option). dice target 7: choose 1 of 3 random cards (Neutral Rare – Legendary Card); repeat event; on failure: Health −20%<br> 3 (random option). dice target 9: choose 1 of 10 random cards (Neutral Rare – Legendary Card); repeat event; on failure: Health −20% |
+| 20 | Explorer of the Void | 60 | Information<br> 2. —<br> 3. end event<br> Attack. — |
+| 21 | Explorer of the Void | 60 | Information<br> 2. —<br> 3. end event<br> Attack. — |
+| 22 | Explorer of the Void | 60 | Information<br> 2. —<br> 3. end event<br> Attack. — |
+| 23 | Display of Tragedy | 60 | Information<br> 2. card: Hyper Regeneration<br> 3. dice target 12: equipment: Replica Core; on failure: equipment: Replica Core |
+| 24 | Failed Replica | 60 | 1. Legendary Equipment<br> 2. dice target 7: Stress of all combatants −9; on failure: Stress of all combatants −3<br> 3. choose 1 of 3 random cards (Neutral Rare Card)<br> Attack. random equipment (Legendary Equipment) |
 
 ### Unidentified Area events 25–36
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 25 | Failed Replica | 80 | 1. —<br>2. dice target 8: choose 1 of 10 cards; on failure: choose 1 of 10 cards<br>3. equipment; start battle<br>Attack. random equipment |
-| 26 | Projection of Desire | 60 | 1. Stress of all combatants −6<br>2. choose 1 of 3 cards<br>3. Stress of all combatants +5; Divine Epiphany on 1 random card |
-| 27 | Logic Error | 60 | 1. equipment: Source of the Forbidden<br>2. a battle effect<br>3. Credits +160 |
-| 28 | Logic Error | 60 | 1. equipment: Source of the Forbidden<br>2. a battle effect<br>3. Credits +160 |
-| 29 | Heart of the Ore Vein | 60 | 1. dice target 12: equipment: Chimeranite; on failure: Stress of all combatants +15; equipment: Chimeranite<br>2. Stress of all combatants +5; Divine Epiphany on 1 random card<br>3 (conditional, random option). duplicate 1 of 3 random cards<br>4 (conditional, random option). choose a combatant, duplicate 1 of 3 of its cards |
-| 30 | Heart of the Ore Vein | 80 | 1. equipment: Chimeranite<br>2. Divine Epiphany on 1 chosen card<br>3. forced card: Schizophrenia; duplicate 1 chosen card(s), Forbidden Cards included |
-| 31 | Dimensional Tunnel | 100 | 1 (conditional, random option). enter a Dimensional Tunnel<br>2 (conditional, random option). enter a Dimensional Tunnel<br>3 (conditional, random option). enter a Dimensional Tunnel<br>4 (conditional, random option). enter a Dimensional Tunnel<br>5 (conditional, random option). enter a Dimensional Tunnel<br>6 (conditional, random option). enter a Dimensional Tunnel<br>7. end event |
-| 32 | A Child Locked in a Room | 60 | 1. Stress of all combatants −9; a battle effect<br>2. Stress of all combatants −6; a battle effect<br>3 (random option). Stress of all combatants −3<br>4 (conditional, random option). a battle effect; a battle effect |
-| 33 | Researcher's Agony | 60 | 1. Divine Epiphany on 1 random card; a battle effect<br>2. Epiphany for a random combatant ×1<br>3 (conditional). a battle effect; a battle effect |
-| 34 | Proof of Existence | 60 | 1. Divine Epiphany on 1 random card; a battle effect<br>2. Epiphany on 1 chosen card(s); a battle effect<br>3 (random option). Epiphany for a random combatant ×1<br>4 (conditional, random option). a battle effect; a battle effect |
-| 35 | Imprint of Agony | 60 | 1. Credits +200; a battle effect<br>2. Credits +100; a battle effect<br>3 (conditional). a battle effect; a battle effect |
-| 36 | Stagnant Time | 60 | 1. Epiphany for a chosen combatant; a battle effect<br>2. Epiphany for a random combatant ×1<br>3 (conditional). a battle effect; a battle effect |
+| 25 | Failed Replica | 80 | 1. —<br> 2. dice target 8: choose 1 of 10 random cards (Neutral Rare – Legendary Card); on failure: choose 1 of 10 random cards (Neutral Rare – Legendary Card)<br> 3. Legendary Equipment; start battle<br> Attack. random equipment (Legendary Equipment) |
+| 26 | Projection of Desire | 60 | 1. Stress of all combatants −6<br> 2. choose 1 of 3 random cards (Neutral Rare – Legendary Card)<br> 3. Stress of all combatants +5; Nihilum Epiphany on 1 random card |
+| 27 | Logic Error | 60 | 1. equipment: Source of the Forbidden<br> 2. a battle effect<br> 3. Credits +160 |
+| 28 | Logic Error | 60 | 1. equipment: Source of the Forbidden<br> 2. a battle effect<br> 3. Credits +160 |
+| 29 | Heart of the Ore Vein | 60 | 1. dice target 12: equipment: Chimeranite; on failure: Stress of all combatants +15; equipment: Chimeranite<br> 2. Stress of all combatants +5; Nihilum Epiphany on 1 random card<br> 3 (conditional, random option). duplicate 1 of 3 random cards (Rare or higher card)<br> 4 (conditional, random option). choose a combatant, duplicate 1 of 3 of its cards (Rare or higher card) |
+| 30 | Heart of the Ore Vein | 80 | 1. equipment: Chimeranite<br> 2. Nihilum Epiphany on 1 chosen card<br> 3. forced card: Schizophrenia; duplicate 1 chosen card(s), Forbidden Cards included |
+| 31 | Dimensional Tunnel | 100 | 1 (conditional, random option). enter a Dimensional Tunnel<br> 2 (conditional, random option). enter a Dimensional Tunnel<br> 3 (conditional, random option). enter a Dimensional Tunnel<br> 4 (conditional, random option). enter a Dimensional Tunnel<br> 5 (conditional, random option). enter a Dimensional Tunnel<br> 6 (conditional, random option). enter a Dimensional Tunnel<br> 7. end event |
+| 32 | A Child Locked in a Room | 60 | 1. Stress of all combatants −9; a battle effect<br> 2. Stress of all combatants −6; a battle effect<br> 3 (random option). Stress of all combatants −3<br> 4 (conditional, random option). a battle effect; a battle effect |
+| 33 | Researcher's Agony | 60 | 1. Nihilum Epiphany on 1 random card; a battle effect<br> 2. Epiphany for a random combatant ×1<br> 3 (conditional). a battle effect; a battle effect |
+| 34 | Proof of Existence | 60 | 1. Nihilum Epiphany on 1 random card; a battle effect<br> 2. Epiphany on 1 chosen card(s); a battle effect<br> 3 (random option). Epiphany for a random combatant ×1<br> 4 (conditional, random option). a battle effect; a battle effect |
+| 35 | Imprint of Agony | 60 | 1. Credits +200; a battle effect<br> 2. Credits +100; a battle effect<br> 3 (conditional). a battle effect; a battle effect |
+| 36 | Stagnant Time | 60 | 1. Epiphany for a chosen combatant; a battle effect<br> 2. Epiphany for a random combatant ×1<br> 3 (conditional). a battle effect; a battle effect |
 
 ### Unidentified Area events 37–39
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 37 | Call of the Void | 80 | 1. Divine Epiphany on 1 random card; a battle effect<br>2. Divine Epiphany on 1 chosen card; a battle effect<br>3 (conditional). a battle effect; a battle effect |
-| 38 | Records of a Toast | 80 | Information<br>2 (conditional, random option). leave a Dimensional Tunnel<br>3 (conditional, random option). leave a Dimensional Tunnel<br>4 (conditional, random option). leave a Dimensional Tunnel<br>5 (conditional, random option). leave a Dimensional Tunnel |
-| 39 | Demise Gate | 80 | 1. Divine Epiphany on 1 random card<br>2 (conditional, random option). Fate: Liberation<br>3 (conditional, random option). Fate: Closure<br>4 (conditional, random option). Fate: Liberation<br>5 (conditional, random option). Fate: Closure |
+| 37 | Call of the Void | 80 | 1. Nihilum Epiphany on 1 random card; a battle effect<br> 2. Nihilum Epiphany on 1 chosen card; a battle effect<br> 3 (conditional). a battle effect; a battle effect |
+| 38 | Records of a Toast | 80 | Information<br> 2 (conditional, random option). leave a Dimensional Tunnel<br> 3 (conditional, random option). leave a Dimensional Tunnel<br> 4 (conditional, random option). leave a Dimensional Tunnel<br> 5 (conditional, random option). leave a Dimensional Tunnel |
+| 39 | Demise Gate | 80 | 1. Nihilum Epiphany on 1 random card<br> 2 (conditional, random option). Fate: Liberation<br> 3 (conditional, random option). Fate: Closure<br> 4 (conditional, random option). Fate: Liberation<br> 5 (conditional, random option). Fate: Closure |
 
 
 ## Monsters

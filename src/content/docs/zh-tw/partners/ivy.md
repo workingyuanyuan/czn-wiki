@@ -3,7 +3,7 @@ title: "艾薇"
 description: "艾薇是支援職業為心靈術士的5星夥伴。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "心靈術士額外效果只在負責戰鬥員是心靈術士時生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Ivy"
   - "アイヴィー"
@@ -14,6 +14,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：艾薇（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E8%89%BE%E8%96%87
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -27,6 +29,18 @@ sources:
 | 支援職業 | 心靈術士 |
 | 所屬 | 流浪者 |
 | 機率提升 | 2026-03-18 (機率提升招募後進入常駐卡池) |
+| 種族 | 人類 |
+| 生日 | 11 月 11 日 |
+| 異能 | 創造系 |
+| 配音員（韓語） | 李韓率（音譯） |
+| 配音員（日語） | 春海ひなの |
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 攻擊力 | +27 |
+| HP | +1 |
 
 ## 自我意識技能
 
@@ -49,6 +63,24 @@ sources:
 | 5 | 負責戰鬥員的攻擊力增加24%。 / 負責戰鬥員費用為2以上的正義屬性攻擊卡牌觸發時，負責戰鬥員接下來觸發的攻擊卡牌傷害量增加50%。 |
 
 ### 心靈術士額外效果
+
+| 等級 | 效果 |
+| --- | --- |
+| 1 | 若負責戰鬥員費用為2／3／4的攻擊卡牌觸發，獲得【暗示】1（各最多1次） / 【暗示】：負責戰鬥員的傷害量增加5%（最多疊加3） |
+| 2 | 若負責戰鬥員費用為2／3／4的攻擊卡牌觸發，獲得【暗示】1（各最多1次） / 【暗示】：負責戰鬥員的傷害量增加7%（最多疊加3） |
+| 3 | 若負責戰鬥員費用為2／3／4的攻擊卡牌觸發，獲得【暗示】1（各最多1次） / 【暗示】：負責戰鬥員的傷害量增加8%（最多疊加3） |
+| 4 | 若負責戰鬥員費用為2／3／4的攻擊卡牌觸發，獲得【暗示】1（各最多1次） / 【暗示】：負責戰鬥員的傷害量增加9%（最多疊加3） |
+| 5 | 若負責戰鬥員費用為2／3／4的攻擊卡牌觸發，獲得【暗示】1（各最多1次） / 【暗示】：負責戰鬥員的傷害量增加10%（最多疊加3） |
+
+## 探索被動
+
+| 名稱 | 等級 | 顯現自我意識 | 效果 |
+| --- | --- | --- | --- |
+| 堅定信仰 | 1 | 0 | 戰鬥中，負責戰鬥員卡牌的神之靈光一閃機率增加20% |
+| 獲取戰利品 | 1 | 0 | 信用點數獲得量增加4% |
+| 獲取戰利品 | 2 | 2 | 信用點數獲得量增加8% |
+| 萬全準備 | 1 | 0 | 進入卡厄思／出擊時，獲得1個稀有裝備 |
+| 萬全準備 | 2 | 4 | 進入卡厄思／出擊時，獲得1個傳說裝備 |
 
 ## 各語言名稱
 

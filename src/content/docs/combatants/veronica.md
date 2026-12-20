@@ -3,7 +3,7 @@ title: "Veronica"
 description: "Veronica is a 5-star Passion Ranger combatant of the Stella Familia faction."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Card values are those of the base card; Epiphanies and potentials change them during a Chaos run."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "維若妮卡"
   - "维罗妮卡"
@@ -18,6 +18,8 @@ sources:
   - title: "[Notice] Chaos Zero Nightmare: Official Launch"
     url: https://page.onstove.com/chaoszeronightmare/en/view/11118158
   - title: "Client data build 166: char_base, char_combatant, card, card_r_spark, skill_eff, cs tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: combatant_info, stat_list, potential_node, potential_node_effect, potential_node_type_define, char_growth_material, combatant_limit_break, collapse_passive, dice_technique tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -36,6 +38,13 @@ sources:
 | Attribute | Passion |
 | Faction | Stella Familia (Black Spica) |
 | Global release | 2025-10-22 (at launch) |
+| Race | Stella Familia |
+| Birthdate | March 17 |
+| Gift | Bloom |
+| Voice actor (Korean) | Yerim Kim |
+| Voice actor (Japanese) | Miho Okasaki |
+| Voice actor (Chinese) | Song Yuanyuan |
+| Team Talent | Dexterous +3 |
 
 ## Basic Card
 
@@ -326,6 +335,60 @@ Attack · Normal · Cost 0
 > 40% Extra Attack to a random enemy
 >
 > At the end of the turn, proc
+
+## Base stats
+
+| Stat | Value |
+| --- | --- |
+| Attack | 180 |
+| Defense | 40 |
+| Health | 75 |
+| Critical Chance | 3% |
+| Critical Damage | 125% |
+| Weakness Damage | 125% |
+
+- [Stat gains by level and Promotion](/systems/roster-levels/)
+
+## Potential
+
+| Node | Value by level | Promotion | Effect at the highest purchased level |
+| --- | --- | --- | --- |
+| Epiphany Bonus |  | 1 | When entering Chaos, obtain 1 random Rare Card with an activated Epiphany. |
+| Basic Card Upgrade | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>Ego Manifestation stage 5: 22 / 24 / 26 | 1 (Lv. 1–5), 2 (Lv. 6–10) | Increase Damage, Shield Gain, and Heal Amounts of Basic Cards by 20% |
+| Common Card Upgrade | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>Ego Manifestation stage 5: 22 / 24 / 26 | 2 (Lv. 1–2), 3 (Lv. 3–6), 4 (Lv. 7–10) | Increase Damage, Shield Gain, and Heal Amounts of Common Cards by 20% |
+| Basic Card Proficiency |  | 2 | Add to Rapid Fire card effect: 20% chance to create 1 random Ballista card in hand. |
+| Signature Card Upgrade | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>Ego Manifestation stage 5: 22 / 24 / 26 | 3 (Lv. 1–5), 4 (Lv. 6–8), 5 (Lv. 9–10) | Increase Damage, Shield Gain, and Heal Amounts of Signature Cards by 20% |
+| Critical Damage Proficiency | 2.4 / 4.8 / 7.2 / 9.6 / 12 | 4 (Lv. 1–2), 5 (Lv. 3–5) | +12% Critical Damage |
+| Basic Card Proficiency |  | 4 | +5% Damage Amount to Veronica's Rapid Fire / If Veronica's Attack is 500 or higher, add an additional +5% to the modifier |
+| Divine Epiphany Adaptation |  | 4 | Increases the chance for a Divine Epiphany to appear by 25%. |
+| Critical Chance Proficiency | 2 / 4 / 6 / 8 / 10 | 5 | +10% Critical Chance |
+| Unique Stat Upgrade |  | 5 | If Veronica’s Attack is 700 or higher, +5% Damage Amount to all Ballista rounds / For every 40 Attack exceeding 700, add an additional +1% to the modifier / (additional +10% max) |
+
+| Materials | Item |
+| --- | --- |
+| Material 1 | Common Growth Stone of Passion |
+| Material 2 | Great Growth Stone of Passion |
+| Material 3 | Premium Growth Stone of Passion |
+| Material 4 | Eye of Wailing Prodigal |
+| Material 5 | Shards of Condemnation |
+| Material 6 | Undetermined Ego Crystal |
+
+- [Potential](/systems/roster-potential/)
+
+## Ego Manifestation
+
+| Stage | Name | Kind |
+| --- | --- | --- |
+| 1 | Sleeping Memory | Mythic Card Upgrade |
+| 2 | Awakening Memory | Battle Passive Upgrade |
+| 3 | Vivid Memory | Ego Skill Upgrade |
+| 4 | Inner Memory | Battle Passive Upgrade |
+| 5 | Complete Memory | Stat Upgrade |
+| 6 | Liberated Memory | Battle Passive Upgrade |
+
+## Mental Breakdown
+
+### Fear
 
 ## Names
 

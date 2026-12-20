@@ -3,7 +3,7 @@ title: "艾莉卡"
 description: "艾莉卡是支援職業為先鋒的5星夥伴。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "先鋒額外效果只在負責戰鬥員是先鋒時生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Erica"
   - "艾莉可"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%89%BE%E8%8E%89%E5%8F%AF
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | 稀有度 | 5 星 |
 | 支援職業 | 先鋒 |
 | 所屬 | 特拉西翁 |
+| 種族 | 人類 |
+| 生日 | 10 月 13 日 |
+| 異能 | 無 |
+| 配音員（韓語） | 朴莉娜（音譯） |
+| 配音員（日語） | 佐々木えみ |
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 防禦力 | +9 |
+| HP | +1 |
 
 ## 自我意識技能
 
@@ -61,6 +75,16 @@ sources:
 | 3 | 負責戰鬥員技能或強化卡牌觸發時，以75%的機率獲得反擊。 |
 | 4 | 負責戰鬥員技能或強化卡牌觸發時，以88%的機率獲得反擊。 |
 | 5 | 負責戰鬥員技能或強化卡牌觸發時，以100%的機率獲得反擊。 |
+
+## 探索被動
+
+| 名稱 | 等級 | 顯現自我意識 | 效果 |
+| --- | --- | --- | --- |
+| 堅定信仰 | 1 | 0 | 戰鬥中，負責戰鬥員卡牌的神之靈光一閃機率增加20% |
+| 獲取戰利品 | 1 | 0 | 信用點數獲得量增加4% |
+| 獲取戰利品 | 2 | 2 | 信用點數獲得量增加8% |
+| 卓越偵察 | 1 | 0 | 稀有級別未知區域出現機率增加6% |
+| 卓越偵察 | 2 | 4 | 稀有級別未知區域出現機率增加12% |
 
 ## 各語言名稱
 

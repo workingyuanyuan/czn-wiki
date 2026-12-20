@@ -22,63 +22,63 @@ sources:
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 1 | Relic Peddler | 60 | 情报<br>2. 装备<br>3 (有条件). 信用点数 −40; 随机装备<br>攻击. 装备：A Lonesome Wedding Ring |
-| 2 | Relic Peddler | 60 | 情报<br>2. 骰子目标 7: 信用点数 +120; 失败时: 结束事件<br>3. 装备<br>攻击. 装备：A Lonesome Wedding Ring |
-| 3 | Blissful Days | 60 | 1. HP −20%; 信用点数 +120<br>2. 3 张卡牌选 1<br>3. 随机装备 |
-| 4 | Blissful Days | 60 | 1. 所有战斗员压力 +5; 随机战斗员灵光一闪 ×1<br>2. 信用点数 +80<br>3. 骰子目标 8: 最大 HP +20%; 失败时: 最大 HP +10%<br>攻击. 信用点数 +80 |
-| 5 | Unstopping Noise | 60 | 1. 移除所选 1 张卡牌<br>2. 随机战斗员灵光一闪 ×1<br>3. 所有战斗员压力 +5; 3 张卡牌选 1 |
-| 6 | Unstopping Noise | 60 | 1. 3 张卡牌选 1<br>2. 随机战斗员灵光一闪 ×1<br>3. 移除所选 1 张卡牌 |
-| 7 | Unstopping Noise | 80 | 1. 所有战斗员压力 +5; 所选战斗员灵光一闪<br>2. 所选战斗员灵光一闪; 开始战斗<br>3. 移除所选 2 张卡牌<br>攻击. 所选战斗员灵光一闪 |
-| 8 | Ripped Sincerity | 60 | 1. 强制获得卡牌：Echoes of the Past; 转换所选卡牌<br>2. 装备：Someone’s Letter<br>3. 信用点数 +100<br>攻击. 装备：Someone’s Letter; 信用点数 +40 |
-| 9 | Ripped Sincerity | 60 | 1. 3 张卡牌选 1<br>2. 所有战斗员压力 −6<br>3. 随机装备<br>攻击. 装备：Someone’s Letter |
-| 10 | Ripped Sincerity | 60 | 1. 骰子目标 12: 转换所选卡牌; 失败时: 信用点数 +40<br>2. 骰子目标 8: 转换所选卡牌; 失败时: 开始战斗<br>3. 装备：Someone’s Letter<br>攻击. 装备：Someone’s Letter |
-| 11 | Ruthless Critic | 60 | 1 (随机选项). 重铸所选装备<br>1 (随机选项). 重铸所选装备<br>2. 信用点数 +100<br>3. 随机战斗员灵光一闪 ×1<br>攻击. 装备：Broken Golden Quill Pen; 信用点数 +100 |
-| 12 | Ruthless Critic | 60 | 1 (随机选项). 重铸所选装备<br>1 (随机选项). 重铸所选装备<br>2. 信用点数 +100<br>3. 随机战斗员灵光一闪 ×1<br>攻击. 装备：Broken Golden Quill Pen; 信用点数 +100 |
+| 1 | Relic Peddler | 60 | 情报<br> 2. Rare Equipment<br> 3 (有条件). 信用点数 −40; 随机装备（Rare-Legendary equipment）<br> 攻击. 装备：A Lonesome Wedding Ring |
+| 2 | Relic Peddler | 60 | 情报<br> 2. 骰子目标 7: 信用点数 +120; 失败时: 结束事件<br> 3. Rare Equipment<br> 攻击. 装备：A Lonesome Wedding Ring |
+| 3 | Blissful Days | 60 | 1. HP −20%; 信用点数 +120<br> 2. 从随机 3 张卡牌中选 1 张（Neutral Normal Card）<br> 3. 随机装备（Rare Equipment） |
+| 4 | Blissful Days | 60 | 1. 所有战斗员压力 +5; 随机战斗员灵光一闪 ×1<br> 2. 信用点数 +80<br> 3. 骰子目标 8: 最大 HP +20%; 失败时: 最大 HP +10%<br> 攻击. 信用点数 +80 |
+| 5 | Unstopping Noise | 60 | 1. 移除所选 1 张卡牌<br> 2. 随机战斗员灵光一闪 ×1<br> 3. 所有战斗员压力 +5; 从随机 3 张卡牌中选 1 张（Neutral Normal – Rare Card） |
+| 6 | Unstopping Noise | 60 | 1. 从随机 3 张卡牌中选 1 张（Neutral Normal Card）<br> 2. 随机战斗员灵光一闪 ×1<br> 3. 移除所选 1 张卡牌 |
+| 7 | Unstopping Noise | 80 | 1. 所有战斗员压力 +5; 所选战斗员灵光一闪<br> 2. 所选战斗员灵光一闪; 开始战斗<br> 3. 移除所选 2 张卡牌<br> 攻击. 所选战斗员灵光一闪 |
+| 8 | Ripped Sincerity | 60 | 1. 强制获得卡牌：Echoes of the Past; 转换所选卡牌<br> 2. 装备：Someone’s Letter<br> 3. 信用点数 +100<br> 攻击. 装备：Someone’s Letter; 信用点数 +40 |
+| 9 | Ripped Sincerity | 60 | 1. 从随机 3 张卡牌中选 1 张（Neutral Normal – Rare Card）<br> 2. 所有战斗员压力 −6<br> 3. 随机装备（Rare-Legendary equipment）<br> 攻击. 装备：Someone’s Letter |
+| 10 | Ripped Sincerity | 60 | 1. 骰子目标 12: 转换所选卡牌; 失败时: 信用点数 +40<br> 2. 骰子目标 8: 转换所选卡牌; 失败时: 开始战斗<br> 3. 装备：Someone’s Letter<br> 攻击. 装备：Someone’s Letter |
+| 11 | Ruthless Critic | 60 | 1 (随机选项). 重铸所选装备<br> 1 (随机选项). 重铸所选装备<br> 2. 信用点数 +100<br> 3. 随机战斗员灵光一闪 ×1<br> 攻击. 装备：Broken Golden Quill Pen; 信用点数 +100 |
+| 12 | Ruthless Critic | 60 | 1 (随机选项). 重铸所选装备<br> 1 (随机选项). 重铸所选装备<br> 2. 信用点数 +100<br> 3. 随机战斗员灵光一闪 ×1<br> 攻击. 装备：Broken Golden Quill Pen; 信用点数 +100 |
 
 ### 区域事件 13–24
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 13 | Ruthless Critic | 60 | 1 (随机选项). 重铸所选装备<br>1 (随机选项). 重铸所选装备<br>2. 信用点数 +100<br>3. 随机战斗员灵光一闪 ×1<br>攻击. 装备：Broken Golden Quill Pen; 信用点数 +100 |
-| 14 | Ruthless Critic | 80 | 1 (随机选项). 重铸所选装备<br>1 (随机选项). 重铸所选装备<br>2. 信用点数 +200<br>3. HP −20%; 随机 1 张卡牌神之灵光一闪<br>攻击. 装备：Broken Golden Quill Pen; 信用点数 +100 |
-| 15 | Praise Street | 60 | 1. 所选战斗员灵光一闪; 所有战斗员压力 +5<br>2 (有条件). 信用点数 −40; 所选战斗员灵光一闪<br>3. HP −20%; 所选战斗员灵光一闪<br>攻击. 随机装备 |
-| 16 | Praise Street | 60 | 1 (有条件). 信用点数 −40; 转换所选卡牌<br>2. HP −20%; 转换所选卡牌<br>3. 所有战斗员压力 +5; 转换所选卡牌<br>攻击. 随机装备 |
-| 17 | Praise Street | 60 | 1. 骰子目标 7: 信用点数 +140; 失败时: 信用点数 +40<br>2. HP −20%; 信用点数 +140<br>3. 所有战斗员压力 +5; 信用点数 +140<br>攻击. 随机装备 |
-| 18 | Vocal Cord Donation | 60 | 1. 骰子目标 7: 信用点数 +140; 失败时: 开始战斗<br>2. 移除所选 1 张卡牌<br>3. HP −15%; 最大 HP +15%<br>攻击. 信用点数 +80 |
-| 19 | Monument of Glory | 60 | 1. 骰子目标 8: 所选战斗员灵光一闪; 失败时: —<br>2. 移除所选 1 张卡牌<br>3. 所有战斗员压力 −6 |
-| 20 | Monument of Glory | 60 | 1. 骰子目标 8: 最大 HP +15%; 失败时: 开始战斗<br>2. HP −20%; 所选战斗员灵光一闪<br>3. 随机战斗员灵光一闪 ×1<br>攻击. 随机装备 |
-| 21 | Monument of Glory | 80 | 1. 强制获得卡牌：Echoes of the Past; 随机 1 张卡牌神之灵光一闪<br>2. HP −20%; 3 张卡牌选 1<br>3. 移除所选 2 张卡牌<br>攻击. 随机装备 |
-| 22 | Diorama of Rest | 80 | 1. HP +50%; 所有战斗员压力 −3<br>2. 强制获得卡牌：Echoes of the Past; 所选 1 张卡牌神之灵光一闪<br>3 (随机选项). 重铸过的装备<br>4 (随机选项). 重铸过的装备 |
-| 23 | Warped Affection | 60 | 1. 随机 1 张卡牌灵光一闪<br>2. 移除所选 1 张卡牌<br>3. 最大 HP +15%; 所有战斗员压力 +5 |
-| 24 | Warped Affection | 60 | 1. 随机 1 张卡牌灵光一闪<br>2 (有条件, 随机选项). 装备：Incomprehensible Holy Object; 所有战斗员压力 +5<br>3 (有条件, 随机选项). 装备：Incomprehensible Holy Object; 所有战斗员压力 +5<br>4. 随机移除卡牌<br>攻击. 装备：Incomprehensible Holy Object; 所有战斗员压力 +5 |
+| 13 | Ruthless Critic | 60 | 1 (随机选项). 重铸所选装备<br> 1 (随机选项). 重铸所选装备<br> 2. 信用点数 +100<br> 3. 随机战斗员灵光一闪 ×1<br> 攻击. 装备：Broken Golden Quill Pen; 信用点数 +100 |
+| 14 | Ruthless Critic | 80 | 1 (随机选项). 重铸所选装备<br> 1 (随机选项). 重铸所选装备<br> 2. 信用点数 +200<br> 3. HP −20%; 随机 1 张卡牌：Caligo Epiphany<br> 攻击. 装备：Broken Golden Quill Pen; 信用点数 +100 |
+| 15 | Praise Street | 60 | 1. 所选战斗员灵光一闪; 所有战斗员压力 +5<br> 2 (有条件). 信用点数 −40; 所选战斗员灵光一闪<br> 3. HP −20%; 所选战斗员灵光一闪<br> 攻击. 随机装备（Rare-Legendary equipment） |
+| 16 | Praise Street | 60 | 1 (有条件). 信用点数 −40; 转换所选卡牌<br> 2. HP −20%; 转换所选卡牌<br> 3. 所有战斗员压力 +5; 转换所选卡牌<br> 攻击. 随机装备（Rare-Legendary equipment） |
+| 17 | Praise Street | 60 | 1. 骰子目标 7: 信用点数 +140; 失败时: 信用点数 +40<br> 2. HP −20%; 信用点数 +140<br> 3. 所有战斗员压力 +5; 信用点数 +140<br> 攻击. 随机装备（Rare-Legendary equipment） |
+| 18 | Vocal Cord Donation | 60 | 1. 骰子目标 7: 信用点数 +140; 失败时: 开始战斗<br> 2. 移除所选 1 张卡牌<br> 3. HP −15%; 最大 HP +15%<br> 攻击. 信用点数 +80 |
+| 19 | Monument of Glory | 60 | 1. 骰子目标 8: 所选战斗员灵光一闪; 失败时: —<br> 2. 移除所选 1 张卡牌<br> 3. 所有战斗员压力 −6 |
+| 20 | Monument of Glory | 60 | 1. 骰子目标 8: 最大 HP +15%; 失败时: 开始战斗<br> 2. HP −20%; 所选战斗员灵光一闪<br> 3. 随机战斗员灵光一闪 ×1<br> 攻击. 随机装备（Rare-Legendary equipment） |
+| 21 | Monument of Glory | 80 | 1. 强制获得卡牌：Echoes of the Past; 随机 1 张卡牌：Caligo Epiphany<br> 2. HP −20%; 从随机 3 张卡牌中选 1 张（Neutral Legendary Card）<br> 3. 移除所选 2 张卡牌<br> 攻击. 随机装备（Rare-Legendary equipment） |
+| 22 | Diorama of Rest | 80 | 1. HP +50%; 所有战斗员压力 −3<br> 2. 强制获得卡牌：Echoes of the Past; 所选 1 张卡牌：Caligo Epiphany<br> 3 (随机选项). 重铸过的装备（Legendary Equipment）<br> 4 (随机选项). 重铸过的装备（Legendary Equipment） |
+| 23 | Warped Affection | 60 | 1. 随机 1 张卡牌灵光一闪<br> 2. 移除所选 1 张卡牌<br> 3. 最大 HP +15%; 所有战斗员压力 +5 |
+| 24 | Warped Affection | 60 | 1. 随机 1 张卡牌灵光一闪<br> 2 (有条件, 随机选项). 装备：Incomprehensible Holy Object; 所有战斗员压力 +5<br> 3 (有条件, 随机选项). 装备：Incomprehensible Holy Object; 所有战斗员压力 +5<br> 4. 随机移除卡牌<br> 攻击. 装备：Incomprehensible Holy Object; 所有战斗员压力 +5 |
 
 ### 区域事件 25–36
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 25 | Warped Affection | 60 | 1. 随机 1 张卡牌灵光一闪<br>2 (有条件, 随机选项). 骰子目标 14: 移除所选 1 张卡牌; 信用点数 +80; 失败时: 信用点数 +80; 开始战斗<br>3 (有条件, 随机选项). 骰子目标 14: 移除所选 1 张卡牌; 信用点数 +80; 失败时: 信用点数 +80<br>4. 10 张卡牌选 1<br>攻击. 随机装备 |
-| 26 | Broken Idol | 60 | 情报<br>2. —<br>4. 结束事件 |
-| 27 | Broken Idol | 60 | 情报<br>2. —<br>4. 结束事件 |
-| 28 | Broken Idol | 60 | 情报<br>2. —<br>4. 结束事件 |
-| 29 | Sound Control Room | 60 | 1 (随机选项). 战斗效果<br>2 (随机选项). 战斗效果<br>3 (随机选项). 战斗效果<br>4. 所有战斗员压力 +5; 重复事件<br>5. 装备 |
-| 30 | Tasting of Desire | 60 | 1. —<br>2. — |
-| 31 | Tasting of Desire | 80 | 1. —<br>2. —<br>3. — |
-| 32 | Aesthete | 60 | 1 (随机选项). 重铸所选装备<br>2 (随机选项). 重铸所选装备<br>3. 信用点数 +160<br>4. 随机 1 张卡牌灵光一闪<br>攻击. 装备：Broken Golden Quill Pen; 信用点数 +160 |
-| 33 | Aesthete | 60 | 1 (随机选项). 重铸所选装备<br>2 (随机选项). 重铸所选装备<br>3. 信用点数 +160<br>4. 随机 1 张卡牌灵光一闪<br>攻击. 装备：Broken Golden Quill Pen; 信用点数 +160 |
-| 34 | Aesthete | 60 | 1 (随机选项). 重铸所选装备<br>2 (随机选项). 重铸所选装备<br>3. 信用点数 +160<br>4. 随机 1 张卡牌灵光一闪<br>攻击. 装备：Broken Golden Quill Pen; 信用点数 +160 |
-| 35 | Gallery of Possibilities | 60 | 情报<br>2 (有条件, 随机选项). 随机 1 张卡牌神之灵光一闪; 重复事件<br>3. —<br>4. 所有战斗员压力 −6 |
-| 36 | Artificial Radiance | 60 | 1 (有条件, 随机选项). 所有战斗员压力 +5; 重复事件<br>2 (有条件, 随机选项). 所有战斗员压力 +5; 重复事件<br>3 (有条件, 随机选项). 随机 1 张卡牌神之灵光一闪<br>4. 所有战斗员压力 −6<br>5. 信用点数 +160 |
+| 25 | Warped Affection | 60 | 1. 随机 1 张卡牌灵光一闪<br> 2 (有条件, 随机选项). 骰子目标 14: 移除所选 1 张卡牌; 信用点数 +80; 失败时: 信用点数 +80; 开始战斗<br> 3 (有条件, 随机选项). 骰子目标 14: 移除所选 1 张卡牌; 信用点数 +80; 失败时: 信用点数 +80<br> 4. 从随机 10 张卡牌中选 1 张（Neutral Rare Card）<br> 攻击. 随机装备（Rare-Legendary equipment） |
+| 26 | Broken Idol | 60 | 情报<br> 2. —<br> 4. 结束事件 |
+| 27 | Broken Idol | 60 | 情报<br> 2. —<br> 4. 结束事件 |
+| 28 | Broken Idol | 60 | 情报<br> 2. —<br> 4. 结束事件 |
+| 29 | Sound Control Room | 60 | 1 (随机选项). 战斗效果<br> 2 (随机选项). 战斗效果<br> 3 (随机选项). 战斗效果<br> 4. 所有战斗员压力 +5; 重复事件<br> 5. Legendary Equipment |
+| 30 | Tasting of Desire | 60 | 1. —<br> 2. — |
+| 31 | Tasting of Desire | 80 | 1. —<br> 2. —<br> 3. — |
+| 32 | Aesthete | 60 | 1 (随机选项). 重铸所选装备<br> 2 (随机选项). 重铸所选装备<br> 3. 信用点数 +160<br> 4. 随机 1 张卡牌灵光一闪<br> 攻击. 装备：Broken Golden Quill Pen; 信用点数 +160 |
+| 33 | Aesthete | 60 | 1 (随机选项). 重铸所选装备<br> 2 (随机选项). 重铸所选装备<br> 3. 信用点数 +160<br> 4. 随机 1 张卡牌灵光一闪<br> 攻击. 装备：Broken Golden Quill Pen; 信用点数 +160 |
+| 34 | Aesthete | 60 | 1 (随机选项). 重铸所选装备<br> 2 (随机选项). 重铸所选装备<br> 3. 信用点数 +160<br> 4. 随机 1 张卡牌灵光一闪<br> 攻击. 装备：Broken Golden Quill Pen; 信用点数 +160 |
+| 35 | Gallery of Possibilities | 60 | 情报<br> 2 (有条件, 随机选项). 随机 1 张卡牌：Caligo Epiphany; 重复事件<br> 3. —<br> 4. 所有战斗员压力 −6 |
+| 36 | Artificial Radiance | 60 | 1 (有条件, 随机选项). 所有战斗员压力 +5; 重复事件<br> 2 (有条件, 随机选项). 所有战斗员压力 +5; 重复事件<br> 3 (有条件, 随机选项). 随机 1 张卡牌：Caligo Epiphany<br> 4. 所有战斗员压力 −6<br> 5. 信用点数 +160 |
 
 ### 区域事件 37–42
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 37 | Artificial Radiance | 60 | 1. 随机 1 张卡牌灵光一闪<br>2. 信用点数 +160<br>3. 转换所选卡牌 |
-| 38 | Artificial Radiance | 60 | 1. 信用点数 +160<br>2. 转换所选卡牌<br>3. 装备 |
-| 39 | Director's Script | 60 | 1. 所选 1 张卡牌灵光一闪<br>2. 强制获得卡牌：Echoes of the Past; 随机 1 张卡牌神之灵光一闪<br>3. 强制获得卡牌：Echoes of the Past; 所选 1 张卡牌神之灵光一闪 |
-| 40 | Director's Script | 80 | 1. 所选 1 张卡牌神之灵光一闪<br>2. 所选 1 张卡牌神之灵光一闪; 战斗效果; 强制获得卡牌：Echoes of the Past |
-| 41 | Fresco of the Angelus | 60 | 1. 装备：Crushed Angel Feather<br>2 (有条件, 随机选项). 随机 3 张卡牌选 1 复制<br>3 (有条件, 随机选项). 选择战斗员，从其 3 张卡牌选 1 复制<br>4. 所有战斗员压力 −6; HP +100% |
-| 42 | Fresco of the Angelus | 80 | 1. 装备：An Eye Plucked from a Mural<br>2. 复制所选 1 张卡牌<br>3. 移除所选 2 张卡牌 |
+| 37 | Artificial Radiance | 60 | 1. 随机 1 张卡牌灵光一闪<br> 2. 信用点数 +160<br> 3. 转换所选卡牌 |
+| 38 | Artificial Radiance | 60 | 1. 信用点数 +160<br> 2. 转换所选卡牌<br> 3. Legendary Equipment |
+| 39 | Director's Script | 60 | 1. 所选 1 张卡牌灵光一闪<br> 2. 强制获得卡牌：Echoes of the Past; 随机 1 张卡牌：Caligo Epiphany<br> 3. 强制获得卡牌：Echoes of the Past; 所选 1 张卡牌：Caligo Epiphany |
+| 40 | Director's Script | 80 | 1. 所选 1 张卡牌：Caligo Epiphany<br> 2. 所选 1 张卡牌：Caligo Epiphany; 战斗效果; 强制获得卡牌：Echoes of the Past |
+| 41 | Fresco of the Angelus | 60 | 1. 装备：Crushed Angel Feather<br> 2 (有条件, 随机选项). 随机 3 张卡牌选 1 复制（Rare or higher card）<br> 3 (有条件, 随机选项). 选择战斗员，从其 3 张卡牌选 1 复制（Rare or higher card）<br> 4. 所有战斗员压力 −6; HP +100% |
+| 42 | Fresco of the Angelus | 80 | 1. 装备：An Eye Plucked from a Mural<br> 2. 复制所选 1 张卡牌<br> 3. 移除所选 2 张卡牌 |
 
 
 ## 怪物

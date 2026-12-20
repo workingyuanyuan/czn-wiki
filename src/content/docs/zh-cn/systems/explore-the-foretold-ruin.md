@@ -22,48 +22,48 @@ sources:
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 1 | The Singing Holy Relic | 60 | 1. 骰子目标 8: 所选战斗员灵光一闪; 失败时: 开始战斗<br>2. 随机装备<br>攻击. 最大 HP +15% |
-| 2 | The Singing Holy Relic | 60 | 1. 骰子目标 8: 所选战斗员灵光一闪; 失败时: 结束事件<br>2. 随机装备 |
-| 3 | The Singing Holy Relic | 80 | 1. 所选战斗员灵光一闪<br>2. 装备：Guardian Core; 所有战斗员压力 +10 |
-| 4 | Heaven's Gate | 60 | 1 (随机选项). 所有战斗员压力 +5<br>2 (随机选项). 所有战斗员压力 +5<br>3 (随机选项). 所有战斗员压力 +5<br>4. 转换所选卡牌 |
-| 5 | Heaven's Gate | 80 | 1. 所有战斗员压力 +5<br>2. 转换所选卡牌 |
-| 6 | A Revenge Play | 60 | 1. 信用点数 +100<br>2. 3 张卡牌选 1<br>3 (有条件). —<br>攻击. 随机装备 |
-| 7 | A Revenge Play | 60 | 1. 信用点数 +100<br>2. 骰子目标 12: 装备：Rune Lance; 失败时: HP −20% |
-| 8 | A Revenge Play | 60 | 1 (有条件). 信用点数 −120; 装备：Rune Lance<br>2. 最大 HP −20%; 装备：Rune Lance<br>3. 信用点数 +100<br>攻击. 装备：Rune Lance |
-| 9 | Spring Water of Machinery | 60 | 1. 最大 HP +10%<br>2. 移除所选 1 张卡牌 |
-| 10 | Spring Water of Machinery | 60 | 1. 所有战斗员压力 +5; 最大 HP +15%<br>2. 装备<br>3. 移除所选 1 张卡牌 |
-| 11 | Spring Water of Machinery | 60 | 1. HP −20%; 最大 HP +15%<br>2. 移除所选 1 张卡牌 |
-| 12 | Obedience | 60 | 1. 骰子目标 10: 装备; 信用点数 +20; 失败时: 信用点数 +120; 开始战斗<br>2. 随机 1 张卡牌灵光一闪<br>攻击. 信用点数 +120; 装备; 信用点数 +40 |
+| 1 | The Singing Holy Relic | 60 | 1. 骰子目标 8: 所选战斗员灵光一闪; 失败时: 开始战斗<br> 2. 随机装备（Rare-Legendary equipment）<br> 攻击. 最大 HP +15% |
+| 2 | The Singing Holy Relic | 60 | 1. 骰子目标 8: 所选战斗员灵光一闪; 失败时: 结束事件<br> 2. 随机装备（Rare-Legendary equipment） |
+| 3 | The Singing Holy Relic | 80 | 1. 所选战斗员灵光一闪<br> 2. 装备：Guardian Core; 所有战斗员压力 +10 |
+| 4 | Heaven's Gate | 60 | 1 (随机选项). 所有战斗员压力 +5<br> 2 (随机选项). 所有战斗员压力 +5<br> 3 (随机选项). 所有战斗员压力 +5<br> 4. 转换所选卡牌 |
+| 5 | Heaven's Gate | 80 | 1. 所有战斗员压力 +5<br> 2. 转换所选卡牌 |
+| 6 | A Revenge Play | 60 | 1. 信用点数 +100<br> 2. 从随机 3 张卡牌中选 1 张（Neutral Normal – Rare Card）<br> 3 (有条件). —<br> 攻击. 随机装备（Rare-Legendary equipment） |
+| 7 | A Revenge Play | 60 | 1. 信用点数 +100<br> 2. 骰子目标 12: 装备：Rune Lance; 失败时: HP −20% |
+| 8 | A Revenge Play | 60 | 1 (有条件). 信用点数 −120; 装备：Rune Lance<br> 2. 最大 HP −20%; 装备：Rune Lance<br> 3. 信用点数 +100<br> 攻击. 装备：Rune Lance |
+| 9 | Spring Water of Machinery | 60 | 1. 最大 HP +10%<br> 2. 移除所选 1 张卡牌 |
+| 10 | Spring Water of Machinery | 60 | 1. 所有战斗员压力 +5; 最大 HP +15%<br> 2. Rare Equipment<br> 3. 移除所选 1 张卡牌 |
+| 11 | Spring Water of Machinery | 60 | 1. HP −20%; 最大 HP +15%<br> 2. 移除所选 1 张卡牌 |
+| 12 | Obedience | 60 | 1. 骰子目标 10: Legendary Equipment; 信用点数 +20; 失败时: 信用点数 +120; 开始战斗<br> 2. 随机 1 张卡牌灵光一闪<br> 攻击. 信用点数 +120; Legendary Equipment; 信用点数 +40 |
 
 ### 区域事件 13–24
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 13 | Obedience | 60 | 1 (有条件, 随机选项). 骰子目标 6: 信用点数 +60; 失败时: 信用点数 +40<br>2 (有条件, 随机选项). 骰子目标 10: 信用点数 +100; 失败时: 信用点数 +40<br>3 (有条件, 随机选项). 骰子目标 14: 信用点数 +150; 失败时: 信用点数 +40<br>4. 所选 1 张卡牌灵光一闪; 信用点数 +40<br>5. 结束事件<br>攻击. 所选 1 张卡牌灵光一闪 |
-| 14 | A Study on Corruption | 60 | 1. 骰子目标 6: 10 张卡牌选 1; 最大 HP +5%; 失败时: 所有战斗员压力 +5<br>2. 信用点数 +160<br>攻击. 10 张卡牌选 1 |
-| 15 | A Study on Corruption | 60 | 1. 10 张卡牌选 1<br>2. 所有战斗员压力 +5; 装备：Corroded Core |
-| 16 | A Study on Corruption | 80 | 1. —<br>2. 所有战斗员压力 +5; 装备：Corroded Core |
-| 17 | Rune Memorial | 60 | 1. 骰子目标 6: 3 张卡牌选 1; 失败时: 强制获得卡牌：Strict Discipline<br>2. 随机战斗员灵光一闪 ×1 |
-| 18 | Rune Memorial | 60 | 1. 将所选卡牌转换为Tactical Debilitation<br>2. 骰子目标 6: 随机装备; 信用点数 +40; 失败时: 结束事件<br>攻击. 信用点数 +140 |
-| 19 | Rune Memorial | 80 | 1. 骰子目标 6: 10 张卡牌选 1; 失败时: 强制获得卡牌：Strict Discipline<br>2. 所选战斗员灵光一闪 |
-| 20 | Defects | 60 | 1. 骰子目标 8: 随机战斗员灵光一闪 ×1; 所有战斗员压力 −3; 失败时: 结束事件<br>2. 随机装备<br>攻击. 最大 HP +15% |
-| 21 | Defects | 60 | 1. 随机战斗员灵光一闪 ×1<br>2. 随机装备<br>攻击. 信用点数 +100 |
-| 22 | The Initial Corruption | 60 | 1. 骰子目标 6: 随机 1 张卡牌神之灵光一闪; 失败时: 结束事件<br>2. 强制获得卡牌：Desire; 装备：Twisted Discipline |
-| 23 | The Initial Corruption | 80 | 1. —<br>2. 强制获得卡牌：Desire; 装备：Twisted Discipline |
-| 24 | The Initial Corruption | 60 | 1 (有条件). 骰子目标 16: 装备：Singing Sword; 失败时: HP −5%; 事件计数 +1; 重复事件<br>2 (有条件). 骰子目标 16: 装备：Singing Sword; 失败时: HP −6%; 事件计数 +1; 重复事件<br>3 (有条件). HP −9%; 装备：Singing Sword<br>4. 强制获得卡牌：Desire; 装备：Twisted Discipline |
+| 13 | Obedience | 60 | 1 (有条件, 随机选项). 骰子目标 6: 信用点数 +60; 失败时: 信用点数 +40<br> 2 (有条件, 随机选项). 骰子目标 10: 信用点数 +100; 失败时: 信用点数 +40<br> 3 (有条件, 随机选项). 骰子目标 14: 信用点数 +150; 失败时: 信用点数 +40<br> 4. 所选 1 张卡牌灵光一闪; 信用点数 +40<br> 5. 结束事件<br> 攻击. 所选 1 张卡牌灵光一闪 |
+| 14 | A Study on Corruption | 60 | 1. 骰子目标 6: 从随机 10 张卡牌中选 1 张（Neutral Rare – Legendary Card）; 最大 HP +5%; 失败时: 所有战斗员压力 +5<br> 2. 信用点数 +160<br> 攻击. 从随机 10 张卡牌中选 1 张（Neutral Rare – Legendary Card） |
+| 15 | A Study on Corruption | 60 | 1. 从随机 10 张卡牌中选 1 张（Neutral Rare – Legendary Card）<br> 2. 所有战斗员压力 +5; 装备：Corroded Core |
+| 16 | A Study on Corruption | 80 | 1. —<br> 2. 所有战斗员压力 +5; 装备：Corroded Core |
+| 17 | Rune Memorial | 60 | 1. 骰子目标 6: 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card）; 失败时: 强制获得卡牌：Strict Discipline<br> 2. 随机战斗员灵光一闪 ×1 |
+| 18 | Rune Memorial | 60 | 1. 将所选卡牌转换为Tactical Debilitation<br> 2. 骰子目标 6: 随机装备（Rare-Legendary equipment）; 信用点数 +40; 失败时: 结束事件<br> 攻击. 信用点数 +140 |
+| 19 | Rune Memorial | 80 | 1. 骰子目标 6: 从随机 10 张卡牌中选 1 张（Neutral Rare Card）; 失败时: 强制获得卡牌：Strict Discipline<br> 2. 所选战斗员灵光一闪 |
+| 20 | Defects | 60 | 1. 骰子目标 8: 随机战斗员灵光一闪 ×1; 所有战斗员压力 −3; 失败时: 结束事件<br> 2. 随机装备（Rare-Legendary equipment）<br> 攻击. 最大 HP +15% |
+| 21 | Defects | 60 | 1. 随机战斗员灵光一闪 ×1<br> 2. 随机装备（Rare-Legendary equipment）<br> 攻击. 信用点数 +100 |
+| 22 | The Initial Corruption | 60 | 1. 骰子目标 6: 随机 1 张卡牌：Diallos Epiphany; 失败时: 结束事件<br> 2. 强制获得卡牌：Desire; 装备：Twisted Discipline |
+| 23 | The Initial Corruption | 80 | 1. —<br> 2. 强制获得卡牌：Desire; 装备：Twisted Discipline |
+| 24 | The Initial Corruption | 60 | 1 (有条件). 骰子目标 16: 装备：Singing Sword; 失败时: HP −5%; 事件计数 +1; 重复事件<br> 2 (有条件). 骰子目标 16: 装备：Singing Sword; 失败时: HP −6%; 事件计数 +1; 重复事件<br> 3 (有条件). HP −9%; 装备：Singing Sword<br> 4. 强制获得卡牌：Desire; 装备：Twisted Discipline |
 
 ### 区域事件 25–32
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 25 | Latest Machinery | 60 | 1 (有条件). 信用点数 +120; 强制获得卡牌：Desire<br>2 (有条件). 信用点数 +140; 强制获得卡牌：Desire<br>3 (有条件). 信用点数 +160; 强制获得卡牌：Desire<br>4 (有条件). 信用点数 +180; 强制获得卡牌：Desire<br>5 (有条件). 骰子目标 8: 信用点数 −20; 3 张卡牌选 1; 失败时: 信用点数 −20; 事件计数 +1; 重复事件<br>6. 结束事件 |
-| 26 | Latest Machinery | 60 | 1. 骰子目标 7: 3 张卡牌选 1; 失败时: 强制获得卡牌：Strict Discipline<br>2. 移除所选 1 张卡牌; 信用点数 +50 |
-| 27 | Revelation | 60 | 1 (有条件). 随机移除卡牌<br>2. 所有战斗员压力 −9<br>3 (随机选项). —<br>4 (随机选项). —<br>5 (随机选项). — |
-| 28 | Recreational Psychology Research | 60 | 情报<br>2. —<br>3. 信用点数 +80<br>攻击. 信用点数 +80 |
-| 29 | Silent Maneuver | 60 | 1 (随机选项). 装备<br>2 (随机选项). 3 张卡牌选 1<br>3 (随机选项). HP −20%; 10 张卡牌选 1<br>4. 骰子目标 6: HP −20%; 10 张卡牌选 1; 失败时: HP −20%<br>5. 随机装备<br>攻击. 10 张卡牌选 1 |
-| 30 | Confession | 60 | 1 (有条件). 事件计数 +1; HP −2%; 重复事件<br>2 (有条件). 事件计数 +1; HP −3%; 重复事件<br>3 (有条件). 随机 1 张卡牌神之灵光一闪<br>4 (有条件). 所选 1 张卡牌神之灵光一闪<br>5. 所有战斗员压力 −12 |
-| 31 | Confession | 80 | 1. 所选 1 张卡牌神之灵光一闪<br>2. 所有战斗员压力 −12 |
-| 32 | Golden Obelisk | 80 | 1. 所选 1 张卡牌神之灵光一闪<br>2. 所有战斗员压力 +10; 复制所选 1 张卡牌<br>3. 信用点数 +200 |
+| 25 | Latest Machinery | 60 | 1 (有条件). 信用点数 +120; 强制获得卡牌：Desire<br> 2 (有条件). 信用点数 +140; 强制获得卡牌：Desire<br> 3 (有条件). 信用点数 +160; 强制获得卡牌：Desire<br> 4 (有条件). 信用点数 +180; 强制获得卡牌：Desire<br> 5 (有条件). 骰子目标 8: 信用点数 −20; 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card）; 失败时: 信用点数 −20; 事件计数 +1; 重复事件<br> 6. 结束事件 |
+| 26 | Latest Machinery | 60 | 1. 骰子目标 7: 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card）; 失败时: 强制获得卡牌：Strict Discipline<br> 2. 移除所选 1 张卡牌; 信用点数 +50 |
+| 27 | Revelation | 60 | 1 (有条件). 随机移除卡牌<br> 2. 所有战斗员压力 −9<br> 3 (随机选项). —<br> 4 (随机选项). —<br> 5 (随机选项). — |
+| 28 | Recreational Psychology Research | 60 | 情报<br> 2. —<br> 3. 信用点数 +80<br> 攻击. 信用点数 +80 |
+| 29 | Silent Maneuver | 60 | 1 (随机选项). Legendary Equipment<br> 2 (随机选项). 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card）<br> 3 (随机选项). HP −20%; 从随机 10 张卡牌中选 1 张（Neutral Rare – Legendary Card）<br> 4. 骰子目标 6: HP −20%; 从随机 10 张卡牌中选 1 张（Neutral Rare – Legendary Card）; 失败时: HP −20%<br> 5. 随机装备（Rare-Legendary equipment）<br> 攻击. 从随机 10 张卡牌中选 1 张（Neutral Rare Card） |
+| 30 | Confession | 60 | 1 (有条件). 事件计数 +1; HP −2%; 重复事件<br> 2 (有条件). 事件计数 +1; HP −3%; 重复事件<br> 3 (有条件). 随机 1 张卡牌：Diallos Epiphany<br> 4 (有条件). 所选 1 张卡牌：Diallos Epiphany<br> 5. 所有战斗员压力 −12 |
+| 31 | Confession | 80 | 1. 所选 1 张卡牌：Diallos Epiphany<br> 2. 所有战斗员压力 −12 |
+| 32 | Golden Obelisk | 80 | 1. 所选 1 张卡牌：Diallos Epiphany<br> 2. 所有战斗员压力 +10; 复制所选 1 张卡牌<br> 3. 信用点数 +200 |
 
 
 ## 怪物

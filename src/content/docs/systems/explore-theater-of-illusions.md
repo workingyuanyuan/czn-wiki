@@ -22,63 +22,63 @@ sources:
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 1 | Relic Peddler | 60 | Information<br>2. equipment<br>3 (conditional). Credits −40; random equipment<br>Attack. equipment: A Lonesome Wedding Ring |
-| 2 | Relic Peddler | 60 | Information<br>2. dice target 7: Credits +120; on failure: end event<br>3. equipment<br>Attack. equipment: A Lonesome Wedding Ring |
-| 3 | Blissful Days | 60 | 1. Health −20%; Credits +120<br>2. choose 1 of 3 cards<br>3. random equipment |
-| 4 | Blissful Days | 60 | 1. Stress of all combatants +5; Epiphany for a random combatant ×1<br>2. Credits +80<br>3. dice target 8: max Health +20%; on failure: max Health +10%<br>Attack. Credits +80 |
-| 5 | Unstopping Noise | 60 | 1. remove 1 chosen card(s)<br>2. Epiphany for a random combatant ×1<br>3. Stress of all combatants +5; choose 1 of 3 cards |
-| 6 | Unstopping Noise | 60 | 1. choose 1 of 3 cards<br>2. Epiphany for a random combatant ×1<br>3. remove 1 chosen card(s) |
-| 7 | Unstopping Noise | 80 | 1. Stress of all combatants +5; Epiphany for a chosen combatant<br>2. Epiphany for a chosen combatant; start battle<br>3. remove 2 chosen card(s)<br>Attack. Epiphany for a chosen combatant |
-| 8 | Ripped Sincerity | 60 | 1. forced card: Echoes of the Past; convert a chosen card<br>2. equipment: Someone’s Letter<br>3. Credits +100<br>Attack. equipment: Someone’s Letter; Credits +40 |
-| 9 | Ripped Sincerity | 60 | 1. choose 1 of 3 cards<br>2. Stress of all combatants −6<br>3. random equipment<br>Attack. equipment: Someone’s Letter |
-| 10 | Ripped Sincerity | 60 | 1. dice target 12: convert a chosen card; on failure: Credits +40<br>2. dice target 8: convert a chosen card; on failure: start battle<br>3. equipment: Someone’s Letter<br>Attack. equipment: Someone’s Letter |
-| 11 | Ruthless Critic | 60 | 1 (random option). refine a chosen equipment<br>1 (random option). refine a chosen equipment<br>2. Credits +100<br>3. Epiphany for a random combatant ×1<br>Attack. equipment: Broken Golden Quill Pen; Credits +100 |
-| 12 | Ruthless Critic | 60 | 1 (random option). refine a chosen equipment<br>1 (random option). refine a chosen equipment<br>2. Credits +100<br>3. Epiphany for a random combatant ×1<br>Attack. equipment: Broken Golden Quill Pen; Credits +100 |
+| 1 | Relic Peddler | 60 | Information<br> 2. Rare Equipment<br> 3 (conditional). Credits −40; random equipment (Rare-Legendary equipment)<br> Attack. equipment: A Lonesome Wedding Ring |
+| 2 | Relic Peddler | 60 | Information<br> 2. dice target 7: Credits +120; on failure: end event<br> 3. Rare Equipment<br> Attack. equipment: A Lonesome Wedding Ring |
+| 3 | Blissful Days | 60 | 1. Health −20%; Credits +120<br> 2. choose 1 of 3 random cards (Neutral Normal Card)<br> 3. random equipment (Rare Equipment) |
+| 4 | Blissful Days | 60 | 1. Stress of all combatants +5; Epiphany for a random combatant ×1<br> 2. Credits +80<br> 3. dice target 8: max Health +20%; on failure: max Health +10%<br> Attack. Credits +80 |
+| 5 | Unstopping Noise | 60 | 1. remove 1 chosen card(s)<br> 2. Epiphany for a random combatant ×1<br> 3. Stress of all combatants +5; choose 1 of 3 random cards (Neutral Normal – Rare Card) |
+| 6 | Unstopping Noise | 60 | 1. choose 1 of 3 random cards (Neutral Normal Card)<br> 2. Epiphany for a random combatant ×1<br> 3. remove 1 chosen card(s) |
+| 7 | Unstopping Noise | 80 | 1. Stress of all combatants +5; Epiphany for a chosen combatant<br> 2. Epiphany for a chosen combatant; start battle<br> 3. remove 2 chosen card(s)<br> Attack. Epiphany for a chosen combatant |
+| 8 | Ripped Sincerity | 60 | 1. forced card: Echoes of the Past; convert a chosen card<br> 2. equipment: Someone’s Letter<br> 3. Credits +100<br> Attack. equipment: Someone’s Letter; Credits +40 |
+| 9 | Ripped Sincerity | 60 | 1. choose 1 of 3 random cards (Neutral Normal – Rare Card)<br> 2. Stress of all combatants −6<br> 3. random equipment (Rare-Legendary equipment)<br> Attack. equipment: Someone’s Letter |
+| 10 | Ripped Sincerity | 60 | 1. dice target 12: convert a chosen card; on failure: Credits +40<br> 2. dice target 8: convert a chosen card; on failure: start battle<br> 3. equipment: Someone’s Letter<br> Attack. equipment: Someone’s Letter |
+| 11 | Ruthless Critic | 60 | 1 (random option). refine a chosen equipment<br> 1 (random option). refine a chosen equipment<br> 2. Credits +100<br> 3. Epiphany for a random combatant ×1<br> Attack. equipment: Broken Golden Quill Pen; Credits +100 |
+| 12 | Ruthless Critic | 60 | 1 (random option). refine a chosen equipment<br> 1 (random option). refine a chosen equipment<br> 2. Credits +100<br> 3. Epiphany for a random combatant ×1<br> Attack. equipment: Broken Golden Quill Pen; Credits +100 |
 
 ### Unidentified Area events 13–24
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 13 | Ruthless Critic | 60 | 1 (random option). refine a chosen equipment<br>1 (random option). refine a chosen equipment<br>2. Credits +100<br>3. Epiphany for a random combatant ×1<br>Attack. equipment: Broken Golden Quill Pen; Credits +100 |
-| 14 | Ruthless Critic | 80 | 1 (random option). refine a chosen equipment<br>1 (random option). refine a chosen equipment<br>2. Credits +200<br>3. Health −20%; Divine Epiphany on 1 random card<br>Attack. equipment: Broken Golden Quill Pen; Credits +100 |
-| 15 | Praise Street | 60 | 1. Epiphany for a chosen combatant; Stress of all combatants +5<br>2 (conditional). Credits −40; Epiphany for a chosen combatant<br>3. Health −20%; Epiphany for a chosen combatant<br>Attack. random equipment |
-| 16 | Praise Street | 60 | 1 (conditional). Credits −40; convert a chosen card<br>2. Health −20%; convert a chosen card<br>3. Stress of all combatants +5; convert a chosen card<br>Attack. random equipment |
-| 17 | Praise Street | 60 | 1. dice target 7: Credits +140; on failure: Credits +40<br>2. Health −20%; Credits +140<br>3. Stress of all combatants +5; Credits +140<br>Attack. random equipment |
-| 18 | Vocal Cord Donation | 60 | 1. dice target 7: Credits +140; on failure: start battle<br>2. remove 1 chosen card(s)<br>3. Health −15%; max Health +15%<br>Attack. Credits +80 |
-| 19 | Monument of Glory | 60 | 1. dice target 8: Epiphany for a chosen combatant; on failure: —<br>2. remove 1 chosen card(s)<br>3. Stress of all combatants −6 |
-| 20 | Monument of Glory | 60 | 1. dice target 8: max Health +15%; on failure: start battle<br>2. Health −20%; Epiphany for a chosen combatant<br>3. Epiphany for a random combatant ×1<br>Attack. random equipment |
-| 21 | Monument of Glory | 80 | 1. forced card: Echoes of the Past; Divine Epiphany on 1 random card<br>2. Health −20%; choose 1 of 3 cards<br>3. remove 2 chosen card(s)<br>Attack. random equipment |
-| 22 | Diorama of Rest | 80 | 1. Health +50%; Stress of all combatants −3<br>2. forced card: Echoes of the Past; Divine Epiphany on 1 chosen card<br>3 (random option). refined equipment<br>4 (random option). refined equipment |
-| 23 | Warped Affection | 60 | 1. Epiphany on 1 random card(s)<br>2. remove 1 chosen card(s)<br>3. max Health +15%; Stress of all combatants +5 |
-| 24 | Warped Affection | 60 | 1. Epiphany on 1 random card(s)<br>2 (conditional, random option). equipment: Incomprehensible Holy Object; Stress of all combatants +5<br>3 (conditional, random option). equipment: Incomprehensible Holy Object; Stress of all combatants +5<br>4. remove random cards<br>Attack. equipment: Incomprehensible Holy Object; Stress of all combatants +5 |
+| 13 | Ruthless Critic | 60 | 1 (random option). refine a chosen equipment<br> 1 (random option). refine a chosen equipment<br> 2. Credits +100<br> 3. Epiphany for a random combatant ×1<br> Attack. equipment: Broken Golden Quill Pen; Credits +100 |
+| 14 | Ruthless Critic | 80 | 1 (random option). refine a chosen equipment<br> 1 (random option). refine a chosen equipment<br> 2. Credits +200<br> 3. Health −20%; Caligo Epiphany on 1 random card<br> Attack. equipment: Broken Golden Quill Pen; Credits +100 |
+| 15 | Praise Street | 60 | 1. Epiphany for a chosen combatant; Stress of all combatants +5<br> 2 (conditional). Credits −40; Epiphany for a chosen combatant<br> 3. Health −20%; Epiphany for a chosen combatant<br> Attack. random equipment (Rare-Legendary equipment) |
+| 16 | Praise Street | 60 | 1 (conditional). Credits −40; convert a chosen card<br> 2. Health −20%; convert a chosen card<br> 3. Stress of all combatants +5; convert a chosen card<br> Attack. random equipment (Rare-Legendary equipment) |
+| 17 | Praise Street | 60 | 1. dice target 7: Credits +140; on failure: Credits +40<br> 2. Health −20%; Credits +140<br> 3. Stress of all combatants +5; Credits +140<br> Attack. random equipment (Rare-Legendary equipment) |
+| 18 | Vocal Cord Donation | 60 | 1. dice target 7: Credits +140; on failure: start battle<br> 2. remove 1 chosen card(s)<br> 3. Health −15%; max Health +15%<br> Attack. Credits +80 |
+| 19 | Monument of Glory | 60 | 1. dice target 8: Epiphany for a chosen combatant; on failure: —<br> 2. remove 1 chosen card(s)<br> 3. Stress of all combatants −6 |
+| 20 | Monument of Glory | 60 | 1. dice target 8: max Health +15%; on failure: start battle<br> 2. Health −20%; Epiphany for a chosen combatant<br> 3. Epiphany for a random combatant ×1<br> Attack. random equipment (Rare-Legendary equipment) |
+| 21 | Monument of Glory | 80 | 1. forced card: Echoes of the Past; Caligo Epiphany on 1 random card<br> 2. Health −20%; choose 1 of 3 random cards (Neutral Legendary Card)<br> 3. remove 2 chosen card(s)<br> Attack. random equipment (Rare-Legendary equipment) |
+| 22 | Diorama of Rest | 80 | 1. Health +50%; Stress of all combatants −3<br> 2. forced card: Echoes of the Past; Caligo Epiphany on 1 chosen card<br> 3 (random option). refined equipment (Legendary Equipment)<br> 4 (random option). refined equipment (Legendary Equipment) |
+| 23 | Warped Affection | 60 | 1. Epiphany on 1 random card(s)<br> 2. remove 1 chosen card(s)<br> 3. max Health +15%; Stress of all combatants +5 |
+| 24 | Warped Affection | 60 | 1. Epiphany on 1 random card(s)<br> 2 (conditional, random option). equipment: Incomprehensible Holy Object; Stress of all combatants +5<br> 3 (conditional, random option). equipment: Incomprehensible Holy Object; Stress of all combatants +5<br> 4. remove random cards<br> Attack. equipment: Incomprehensible Holy Object; Stress of all combatants +5 |
 
 ### Unidentified Area events 25–36
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 25 | Warped Affection | 60 | 1. Epiphany on 1 random card(s)<br>2 (conditional, random option). dice target 14: remove 1 chosen card(s); Credits +80; on failure: Credits +80; start battle<br>3 (conditional, random option). dice target 14: remove 1 chosen card(s); Credits +80; on failure: Credits +80<br>4. choose 1 of 10 cards<br>Attack. random equipment |
-| 26 | Broken Idol | 60 | Information<br>2. —<br>4. end event |
-| 27 | Broken Idol | 60 | Information<br>2. —<br>4. end event |
-| 28 | Broken Idol | 60 | Information<br>2. —<br>4. end event |
-| 29 | Sound Control Room | 60 | 1 (random option). a battle effect<br>2 (random option). a battle effect<br>3 (random option). a battle effect<br>4. Stress of all combatants +5; repeat event<br>5. equipment |
-| 30 | Tasting of Desire | 60 | 1. —<br>2. — |
-| 31 | Tasting of Desire | 80 | 1. —<br>2. —<br>3. — |
-| 32 | Aesthete | 60 | 1 (random option). refine a chosen equipment<br>2 (random option). refine a chosen equipment<br>3. Credits +160<br>4. Epiphany on 1 random card(s)<br>Attack. equipment: Broken Golden Quill Pen; Credits +160 |
-| 33 | Aesthete | 60 | 1 (random option). refine a chosen equipment<br>2 (random option). refine a chosen equipment<br>3. Credits +160<br>4. Epiphany on 1 random card(s)<br>Attack. equipment: Broken Golden Quill Pen; Credits +160 |
-| 34 | Aesthete | 60 | 1 (random option). refine a chosen equipment<br>2 (random option). refine a chosen equipment<br>3. Credits +160<br>4. Epiphany on 1 random card(s)<br>Attack. equipment: Broken Golden Quill Pen; Credits +160 |
-| 35 | Gallery of Possibilities | 60 | Information<br>2 (conditional, random option). Divine Epiphany on 1 random card; repeat event<br>3. —<br>4. Stress of all combatants −6 |
-| 36 | Artificial Radiance | 60 | 1 (conditional, random option). Stress of all combatants +5; repeat event<br>2 (conditional, random option). Stress of all combatants +5; repeat event<br>3 (conditional, random option). Divine Epiphany on 1 random card<br>4. Stress of all combatants −6<br>5. Credits +160 |
+| 25 | Warped Affection | 60 | 1. Epiphany on 1 random card(s)<br> 2 (conditional, random option). dice target 14: remove 1 chosen card(s); Credits +80; on failure: Credits +80; start battle<br> 3 (conditional, random option). dice target 14: remove 1 chosen card(s); Credits +80; on failure: Credits +80<br> 4. choose 1 of 10 random cards (Neutral Rare Card)<br> Attack. random equipment (Rare-Legendary equipment) |
+| 26 | Broken Idol | 60 | Information<br> 2. —<br> 4. end event |
+| 27 | Broken Idol | 60 | Information<br> 2. —<br> 4. end event |
+| 28 | Broken Idol | 60 | Information<br> 2. —<br> 4. end event |
+| 29 | Sound Control Room | 60 | 1 (random option). a battle effect<br> 2 (random option). a battle effect<br> 3 (random option). a battle effect<br> 4. Stress of all combatants +5; repeat event<br> 5. Legendary Equipment |
+| 30 | Tasting of Desire | 60 | 1. —<br> 2. — |
+| 31 | Tasting of Desire | 80 | 1. —<br> 2. —<br> 3. — |
+| 32 | Aesthete | 60 | 1 (random option). refine a chosen equipment<br> 2 (random option). refine a chosen equipment<br> 3. Credits +160<br> 4. Epiphany on 1 random card(s)<br> Attack. equipment: Broken Golden Quill Pen; Credits +160 |
+| 33 | Aesthete | 60 | 1 (random option). refine a chosen equipment<br> 2 (random option). refine a chosen equipment<br> 3. Credits +160<br> 4. Epiphany on 1 random card(s)<br> Attack. equipment: Broken Golden Quill Pen; Credits +160 |
+| 34 | Aesthete | 60 | 1 (random option). refine a chosen equipment<br> 2 (random option). refine a chosen equipment<br> 3. Credits +160<br> 4. Epiphany on 1 random card(s)<br> Attack. equipment: Broken Golden Quill Pen; Credits +160 |
+| 35 | Gallery of Possibilities | 60 | Information<br> 2 (conditional, random option). Caligo Epiphany on 1 random card; repeat event<br> 3. —<br> 4. Stress of all combatants −6 |
+| 36 | Artificial Radiance | 60 | 1 (conditional, random option). Stress of all combatants +5; repeat event<br> 2 (conditional, random option). Stress of all combatants +5; repeat event<br> 3 (conditional, random option). Caligo Epiphany on 1 random card<br> 4. Stress of all combatants −6<br> 5. Credits +160 |
 
 ### Unidentified Area events 37–42
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 37 | Artificial Radiance | 60 | 1. Epiphany on 1 random card(s)<br>2. Credits +160<br>3. convert a chosen card |
-| 38 | Artificial Radiance | 60 | 1. Credits +160<br>2. convert a chosen card<br>3. equipment |
-| 39 | Director's Script | 60 | 1. Epiphany on 1 chosen card(s)<br>2. forced card: Echoes of the Past; Divine Epiphany on 1 random card<br>3. forced card: Echoes of the Past; Divine Epiphany on 1 chosen card |
-| 40 | Director's Script | 80 | 1. Divine Epiphany on 1 chosen card<br>2. Divine Epiphany on 1 chosen card; a battle effect; forced card: Echoes of the Past |
-| 41 | Fresco of the Angelus | 60 | 1. equipment: Crushed Angel Feather<br>2 (conditional, random option). duplicate 1 of 3 random cards<br>3 (conditional, random option). choose a combatant, duplicate 1 of 3 of its cards<br>4. Stress of all combatants −6; Health +100% |
-| 42 | Fresco of the Angelus | 80 | 1. equipment: An Eye Plucked from a Mural<br>2. duplicate 1 chosen card(s)<br>3. remove 2 chosen card(s) |
+| 37 | Artificial Radiance | 60 | 1. Epiphany on 1 random card(s)<br> 2. Credits +160<br> 3. convert a chosen card |
+| 38 | Artificial Radiance | 60 | 1. Credits +160<br> 2. convert a chosen card<br> 3. Legendary Equipment |
+| 39 | Director's Script | 60 | 1. Epiphany on 1 chosen card(s)<br> 2. forced card: Echoes of the Past; Caligo Epiphany on 1 random card<br> 3. forced card: Echoes of the Past; Caligo Epiphany on 1 chosen card |
+| 40 | Director's Script | 80 | 1. Caligo Epiphany on 1 chosen card<br> 2. Caligo Epiphany on 1 chosen card; a battle effect; forced card: Echoes of the Past |
+| 41 | Fresco of the Angelus | 60 | 1. equipment: Crushed Angel Feather<br> 2 (conditional, random option). duplicate 1 of 3 random cards (Rare or higher card)<br> 3 (conditional, random option). choose a combatant, duplicate 1 of 3 of its cards (Rare or higher card)<br> 4. Stress of all combatants −6; Health +100% |
+| 42 | Fresco of the Angelus | 80 | 1. equipment: An Eye Plucked from a Mural<br> 2. duplicate 1 chosen card(s)<br> 3. remove 2 chosen card(s) |
 
 
 ## Monsters

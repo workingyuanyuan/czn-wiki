@@ -15,4 +15,4 @@
 
 ## After updating
 
-`python3 -I pipeline/build_pages.py`, `pnpm build`, `node scripts/prose-review.mjs run`, `pnpm verify`, then `pnpm upstream` exits 0.
+`python3 -I pipeline/build_systems.py`, `python3 -I pipeline/build_pages.py`, `pnpm build`, `node scripts/prose-review.mjs run`, `pnpm verify`, then `pnpm upstream` exits 0.

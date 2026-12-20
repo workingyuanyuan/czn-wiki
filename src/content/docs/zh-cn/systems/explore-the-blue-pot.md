@@ -22,44 +22,44 @@ sources:
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 1 | Thieves | 60 | 1 (有条件). 信用点数 −40; 装备：Steeler’s Dagger<br>2. 骰子目标 9: 信用点数 +120; 失败时: 信用点数 +120; 开始战斗<br>3. 装备<br>攻击. 信用点数 +120 |
-| 2 | Thieves | 60 | 1 (有条件). 信用点数 −40<br>2. HP −20%; 信用点数 +120<br>3. 装备<br>攻击. 信用点数 +120 |
-| 3 | Thieves | 60 | 1 (有条件, 随机选项). 信用点数 −40<br>2 (有条件, 随机选项). 信用点数 −40<br>3 (有条件, 随机选项). 信用点数 −40<br>4. HP −20%; 信用点数 +160<br>5. 随机装备<br>攻击. 信用点数 +120 |
-| 4 | Offering Disposal Grounds | 60 | 1. 骰子目标 6: 随机装备; 失败时: 结束事件<br>2. 信用点数 +80<br>3. 随机战斗员灵光一闪 ×1<br>攻击. 随机装备 |
-| 5 | The Condemners | 60 | 1. 移除所选 1 张卡牌<br>2. 装备：Resolute Gauntlets<br>3. 随机战斗员灵光一闪 ×1<br>攻击. 装备：Resolute Gauntlets |
-| 6 | The Condemners | 60 | 1. 移除所选 1 张卡牌<br>2. 最大 HP +10%<br>3. 3 张卡牌选 1 |
-| 7 | Cultists’ Shelter | 60 | 1. 骰子目标 7: 随机装备; 失败时: 随机装备; 开始战斗<br>2 (随机选项). —<br>3 (随机选项). — |
-| 8 | Cultists’ Shelter | 80 | 1. —<br>2. HP −10%; 随机装备<br>攻击. 随机装备 |
-| 9 | Butcher’s Shop | 60 | 1 (有条件, 随机选项). 所有战斗员压力 +5; 最大 HP +5%; 重复事件<br>情报<br>3 (有条件). 信用点数 −40; 最大 HP +15%<br>4 (有条件, 随机选项). 骰子目标 6: 最大 HP +5%; 卡牌：Hunk of Meat; 失败时: 将所选卡牌转换为Hunk of Meat; 开始战斗<br>5 (有条件, 随机选项). 随机装备<br>攻击. 将所选卡牌转换为Hunk of Meat |
-| 10 | Butcher’s Shop | 60 | 1. 随机装备<br>2. 所有战斗员压力 +5; 最大 HP +15%<br>3. 将所选卡牌转换为Black Stain Bundle<br>攻击. 装备; 信用点数 +40; 随机装备 |
-| 11 | The Tribute Altar | 60 | 1. 装备：Bloodstone of the Void<br>2. 所选战斗员灵光一闪; 强制获得卡牌：Mutate<br>3. 信用点数 +100; 开始战斗<br>攻击. 随机战斗员灵光一闪 ×1 |
-| 12 | The Tribute Altar | 80 | 1. 所选战斗员灵光一闪<br>2. 3 张卡牌选 1; 强制获得卡牌：Mutate<br>3. 骰子目标 9: 强制获得卡牌：Mutate; 装备：Crimson Bloodstone; 失败时: 开始战斗<br>攻击. 所选战斗员灵光一闪 |
+| 1 | Thieves | 60 | 1 (有条件). 信用点数 −40; 装备：Steeler’s Dagger<br> 2. 骰子目标 9: 信用点数 +120; 失败时: 信用点数 +120; 开始战斗<br> 3. Rare Equipment<br> 攻击. 信用点数 +120 |
+| 2 | Thieves | 60 | 1 (有条件). 信用点数 −40<br> 2. HP −20%; 信用点数 +120<br> 3. Rare Equipment<br> 攻击. 信用点数 +120 |
+| 3 | Thieves | 60 | 1 (有条件, 随机选项). 信用点数 −40<br> 2 (有条件, 随机选项). 信用点数 −40<br> 3 (有条件, 随机选项). 信用点数 −40<br> 4. HP −20%; 信用点数 +160<br> 5. 随机装备（Rare-Legendary equipment）<br> 攻击. 信用点数 +120 |
+| 4 | Offering Disposal Grounds | 60 | 1. 骰子目标 6: 随机装备（Rare-Legendary equipment）; 失败时: 结束事件<br> 2. 信用点数 +80<br> 3. 随机战斗员灵光一闪 ×1<br> 攻击. 随机装备（Rare-Legendary equipment） |
+| 5 | The Condemners | 60 | 1. 移除所选 1 张卡牌<br> 2. 装备：Resolute Gauntlets<br> 3. 随机战斗员灵光一闪 ×1<br> 攻击. 装备：Resolute Gauntlets |
+| 6 | The Condemners | 60 | 1. 移除所选 1 张卡牌<br> 2. 最大 HP +10%<br> 3. 从随机 3 张卡牌中选 1 张（Neutral Normal – Rare Card） |
+| 7 | Cultists’ Shelter | 60 | 1. 骰子目标 7: 随机装备（Rare-Legendary equipment）; 失败时: 随机装备（Rare-Legendary equipment）; 开始战斗<br> 2 (随机选项). —<br> 3 (随机选项). — |
+| 8 | Cultists’ Shelter | 80 | 1. —<br> 2. HP −10%; 随机装备（Rare-Legendary equipment）<br> 攻击. 随机装备（Rare-Legendary equipment） |
+| 9 | Butcher’s Shop | 60 | 1 (有条件, 随机选项). 所有战斗员压力 +5; 最大 HP +5%; 重复事件<br> 情报<br> 3 (有条件). 信用点数 −40; 最大 HP +15%<br> 4 (有条件, 随机选项). 骰子目标 6: 最大 HP +5%; 卡牌：Hunk of Meat; 失败时: 将所选卡牌转换为Hunk of Meat; 开始战斗<br> 5 (有条件, 随机选项). 随机装备（Rare-Legendary equipment）<br> 攻击. 将所选卡牌转换为Hunk of Meat |
+| 10 | Butcher’s Shop | 60 | 1. 随机装备（Rare-Legendary equipment）<br> 2. 所有战斗员压力 +5; 最大 HP +15%<br> 3. 将所选卡牌转换为Black Stain Bundle<br> 攻击. Rare Equipment; 信用点数 +40; 随机装备（Rare-Legendary equipment） |
+| 11 | The Tribute Altar | 60 | 1. 装备：Bloodstone of the Void<br> 2. 所选战斗员灵光一闪; 强制获得卡牌：Mutate<br> 3. 信用点数 +100; 开始战斗<br> 攻击. 随机战斗员灵光一闪 ×1 |
+| 12 | The Tribute Altar | 80 | 1. 所选战斗员灵光一闪<br> 2. 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card）; 强制获得卡牌：Mutate<br> 3. 骰子目标 9: 强制获得卡牌：Mutate; 装备：Crimson Bloodstone; 失败时: 开始战斗<br> 攻击. 所选战斗员灵光一闪 |
 
 ### 区域事件 13–24
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 13 | Bible Making | 60 | 1 (有条件). 信用点数 −40; 所选战斗员灵光一闪<br>2. 将所选卡牌转换为Order’s Bible Page<br>3. 信用点数 +100<br>攻击. 所选战斗员灵光一闪 |
-| 14 | The Mad Artist | 60 | 情报<br>2. 所有战斗员压力 +5; 所选 1 张卡牌灵光一闪<br>3 (有条件). 信用点数 −80; 装备：Madman’s Masterpiece<br>攻击. 随机装备 |
-| 15 | The Mad Artist | 60 | 情报<br>2. 所选 1 张卡牌灵光一闪; 强制获得卡牌：Mutate<br>3. 移除所选 1 张卡牌<br>攻击. 随机装备 |
-| 16 | The Mad Artist | 60 | 1. 骰子目标 7: 装备; 失败时: 随机装备<br>2. 所有战斗员压力 +10; 装备：Madman’s Masterpiece<br>3. 所有战斗员压力 +5; 所选 1 张卡牌灵光一闪<br>攻击. 随机装备 |
-| 17 | Crime and Punishment | 60 | 1. 装备：Executioner’s Edge; 信用点数 +40; 开始战斗<br>2. 装备：Executioner’s Edge; 所有战斗员压力 +10<br>3. 随机装备<br>攻击. 装备：Executioner’s Edge; 信用点数 +40 |
-| 18 | Chaos Adjudicator | 60 | 1 (有条件). 装备：The Chosen Vessel<br>2. 移除所选 1 张卡牌<br>3. HP −20%; 最大 HP +15%<br>攻击. 装备; 信用点数 +40 |
-| 19 | Altar of Discord | 60 | 1. 10 张卡牌选 1<br>2. 所有战斗员压力 +5; 装备：Ritual Dagger<br>3. 骰子目标 9: 信用点数 +180; 开始战斗; 失败时: 结束事件<br>攻击. 随机装备; 信用点数 +40 |
-| 20 | Altar of Discord | 80 | 1. 从稀有至传说的中立卡牌中选 1 张<br>2. 装备; 开始战斗<br>3. 所选 1 张卡牌神之灵光一闪<br>攻击. 随机 1 张卡牌神之灵光一闪; 最大 HP +5% |
-| 21 | Watcher of the Forbidden Tome | 60 | 1 (有条件, 随机选项). HP −10%<br>2 (有条件, 随机选项). HP −10%<br>3 (有条件, 随机选项). 装备：Chaos Scripture<br>4 (有条件, 随机选项). 结束事件<br>5 (有条件). 所选 1 张卡牌灵光一闪<br>攻击. 最大 HP +5%; 装备：Chaos Scripture |
-| 22 | Watcher of the Forbidden Tome | 80 | 1. —<br>2. 所选 1 张卡牌灵光一闪<br>3. 骰子目标 7: 装备：Chaos Scripture; 失败时: 最大 HP +5%; 装备：Chaos Scripture; 开始战斗<br>攻击. 最大 HP +5%; 装备：Chaos Scripture |
-| 23 | Twisted Grail | 60 | 1. 信用点数 +160<br>2. 所选 1 张卡牌灵光一闪; 开始战斗<br>3. 随机移除卡牌; 最大 HP +5%<br>攻击. 随机 1 张卡牌灵光一闪; 最大 HP +5% |
-| 24 | Twisted Grail | 80 | 1. 所选 1 张卡牌神之灵光一闪<br>2. 转换所选卡牌; 最大 HP +5%<br>3. 移除所选 2 张卡牌 |
+| 13 | Bible Making | 60 | 1 (有条件). 信用点数 −40; 所选战斗员灵光一闪<br> 2. 将所选卡牌转换为Order’s Bible Page<br> 3. 信用点数 +100<br> 攻击. 所选战斗员灵光一闪 |
+| 14 | The Mad Artist | 60 | 情报<br> 2. 所有战斗员压力 +5; 所选 1 张卡牌灵光一闪<br> 3 (有条件). 信用点数 −80; 装备：Madman’s Masterpiece<br> 攻击. 随机装备（Rare-Legendary equipment） |
+| 15 | The Mad Artist | 60 | 情报<br> 2. 所选 1 张卡牌灵光一闪; 强制获得卡牌：Mutate<br> 3. 移除所选 1 张卡牌<br> 攻击. 随机装备（Rare-Legendary equipment） |
+| 16 | The Mad Artist | 60 | 1. 骰子目标 7: Legendary Equipment; 失败时: 随机装备（Rare-Legendary equipment）<br> 2. 所有战斗员压力 +10; 装备：Madman’s Masterpiece<br> 3. 所有战斗员压力 +5; 所选 1 张卡牌灵光一闪<br> 攻击. 随机装备（Rare-Legendary equipment） |
+| 17 | Crime and Punishment | 60 | 1. 装备：Executioner’s Edge; 信用点数 +40; 开始战斗<br> 2. 装备：Executioner’s Edge; 所有战斗员压力 +10<br> 3. 随机装备（Rare-Legendary equipment）<br> 攻击. 装备：Executioner’s Edge; 信用点数 +40 |
+| 18 | Chaos Adjudicator | 60 | 1 (有条件). 装备：The Chosen Vessel<br> 2. 移除所选 1 张卡牌<br> 3. HP −20%; 最大 HP +15%<br> 攻击. Legendary Equipment; 信用点数 +40 |
+| 19 | Altar of Discord | 60 | 1. 从随机 10 张卡牌中选 1 张（Neutral Rare – Legendary Card）<br> 2. 所有战斗员压力 +5; 装备：Ritual Dagger<br> 3. 骰子目标 9: 信用点数 +180; 开始战斗; 失败时: 结束事件<br> 攻击. 随机装备（Legendary Equipment）; 信用点数 +40 |
+| 20 | Altar of Discord | 80 | 1. 从全部Neutral Rare – Legendary Card中选 1 张<br> 2. Mythic Equipment; 开始战斗<br> 3. 所选 1 张卡牌：Divine Epiphany<br> 攻击. 随机 1 张卡牌：Divine Epiphany; 最大 HP +5% |
+| 21 | Watcher of the Forbidden Tome | 60 | 1 (有条件, 随机选项). HP −10%<br> 2 (有条件, 随机选项). HP −10%<br> 3 (有条件, 随机选项). 装备：Chaos Scripture<br> 4 (有条件, 随机选项). 结束事件<br> 5 (有条件). 所选 1 张卡牌灵光一闪<br> 攻击. 最大 HP +5%; 装备：Chaos Scripture |
+| 22 | Watcher of the Forbidden Tome | 80 | 1. —<br> 2. 所选 1 张卡牌灵光一闪<br> 3. 骰子目标 7: 装备：Chaos Scripture; 失败时: 最大 HP +5%; 装备：Chaos Scripture; 开始战斗<br> 攻击. 最大 HP +5%; 装备：Chaos Scripture |
+| 23 | Twisted Grail | 60 | 1. 信用点数 +160<br> 2. 所选 1 张卡牌灵光一闪; 开始战斗<br> 3. 随机移除卡牌; 最大 HP +5%<br> 攻击. 随机 1 张卡牌灵光一闪; 最大 HP +5% |
+| 24 | Twisted Grail | 80 | 1. 所选 1 张卡牌：Divine Epiphany<br> 2. 转换所选卡牌; 最大 HP +5%<br> 3. 移除所选 2 张卡牌 |
 
 ### 区域事件 25–28
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 25 | The Ghoul Kennel | 60 | 情报<br>2 (有条件, 随机选项). 随机装备<br>3 (有条件, 随机选项). 事件计数 +1<br>4 (有条件, 随机选项). 事件计数 +1; 所有战斗员压力 −3 |
-| 26 | The Ghoul Kennel | 60 | 1 (随机选项). HP −20%<br>2 (随机选项). HP −20%<br>3 (随机选项). HP −20%<br>4. 结束事件 |
-| 27 | Madman’s Quiz Show | 60 | 1. —<br>2. 随机装备; 开始战斗<br>3 (有条件). 信用点数 −40; 转换所选卡牌<br>攻击. 随机装备 |
-| 28 | Rite of Unification | 80 | 1. 所有战斗员压力 +10; 复制所选 1 张卡牌<br>2. 装备：Mutated Order<br>3. 从稀有至传说的中立卡牌中选 1 张 |
+| 25 | The Ghoul Kennel | 60 | 情报<br> 2 (有条件, 随机选项). 随机装备（Rare-Legendary equipment）<br> 3 (有条件, 随机选项). 事件计数 +1<br> 4 (有条件, 随机选项). 事件计数 +1; 所有战斗员压力 −3 |
+| 26 | The Ghoul Kennel | 60 | 1 (随机选项). HP −20%<br> 2 (随机选项). HP −20%<br> 3 (随机选项). HP −20%<br> 4. 结束事件 |
+| 27 | Madman’s Quiz Show | 60 | 1. —<br> 2. 随机装备（Rare-Legendary equipment）; 开始战斗<br> 3 (有条件). 信用点数 −40; 转换所选卡牌<br> 攻击. 随机装备（Rare-Legendary equipment） |
+| 28 | Rite of Unification | 80 | 1. 所有战斗员压力 +10; 复制所选 1 张卡牌<br> 2. 装备：Mutated Order<br> 3. 从全部Neutral Rare – Legendary Card中选 1 张 |
 
 
 ## 怪物

@@ -22,58 +22,58 @@ sources:
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 1 | Differing Creeds | 60 | 1. choose 1 of 3 cards<br>2. Health −20%; equipment: Pendant of Balance<br>3 (random option). —<br>4 (random option). — |
-| 2 | Differing Creeds | 60 | 1. —<br>2. equipment<br>3. Epiphany for a random combatant ×1; Health −20% |
-| 3 | The One Who Reaches | 60 | 1. dice target 6: random equipment; on failure: end event<br>2. choose 1 of 3 cards<br>3. — |
-| 4 | The One Who Reaches | 80 | 1. Credits +120<br>2. —<br>3. random equipment |
-| 5 | On Good and Evil | 60 | Information<br>2. dice target 6: equipment; Credits +40; on failure: end event<br>3. remove 1 chosen card(s)<br>Attack. Credits +120 |
-| 6 | On Good and Evil | 60 | 1. Credits +80; start battle<br>2. equipment<br>3. Epiphany for a random combatant ×1<br>Attack. equipment |
-| 7 | Sacred Contamination | 60 | Information<br>2. remove 1 chosen card(s)<br>3. Epiphany for a chosen combatant; Health −20% |
-| 8 | Sacred Contamination | 60 | 1. remove 1 chosen card(s)<br>2. Health −20%; Epiphany for a chosen combatant<br>3. equipment |
-| 9 | Unwavering Faith | 60 | 1 (conditional). Epiphany for a random combatant ×1<br>2 (conditional). Credits +140<br>3. Health −20%; Credits +120<br>4. equipment |
-| 10 | Unwavering Faith | 60 | 1 (conditional). Epiphany for a random combatant ×1<br>2 (conditional). Epiphany for a chosen combatant<br>3. equipment<br>4. Health +10%; Credits +80 |
-| 11 | Unwavering Faith | 80 | 1. Epiphany for a chosen combatant; Stress of all combatants +5<br>2. Credits +120<br>3. choose 1 of 3 cards |
-| 12 | The Predetermined Verdict | 60 | 1. —<br>2. forced card: Strict Discipline; max Health +15%; Stress of all combatants −3<br>3. —<br>Attack. Credits +140 |
+| 1 | Differing Creeds | 60 | 1. choose 1 of 3 random cards (Neutral Normal – Rare Card)<br> 2. Health −20%; equipment: Pendant of Balance<br> 3 (random option). —<br> 4 (random option). — |
+| 2 | Differing Creeds | 60 | 1. —<br> 2. Rare Equipment<br> 3. Epiphany for a random combatant ×1; Health −20% |
+| 3 | The One Who Reaches | 60 | 1. dice target 6: random equipment (Rare-Legendary equipment); on failure: end event<br> 2. choose 1 of 3 random cards (Neutral Normal – Rare Card)<br> 3. — |
+| 4 | The One Who Reaches | 80 | 1. Credits +120<br> 2. —<br> 3. random equipment (Rare-Legendary equipment) |
+| 5 | On Good and Evil | 60 | Information<br> 2. dice target 6: Rare Equipment; Credits +40; on failure: end event<br> 3. remove 1 chosen card(s)<br> Attack. Credits +120 |
+| 6 | On Good and Evil | 60 | 1. Credits +80; start battle<br> 2. Rare Equipment<br> 3. Epiphany for a random combatant ×1<br> Attack. Rare Equipment |
+| 7 | Sacred Contamination | 60 | Information<br> 2. remove 1 chosen card(s)<br> 3. Epiphany for a chosen combatant; Health −20% |
+| 8 | Sacred Contamination | 60 | 1. remove 1 chosen card(s)<br> 2. Health −20%; Epiphany for a chosen combatant<br> 3. Rare Equipment |
+| 9 | Unwavering Faith | 60 | 1 (conditional). Epiphany for a random combatant ×1<br> 2 (conditional). Credits +140<br> 3. Health −20%; Credits +120<br> 4. Rare Equipment |
+| 10 | Unwavering Faith | 60 | 1 (conditional). Epiphany for a random combatant ×1<br> 2 (conditional). Epiphany for a chosen combatant<br> 3. Rare Equipment<br> 4. Health +10%; Credits +80 |
+| 11 | Unwavering Faith | 80 | 1. Epiphany for a chosen combatant; Stress of all combatants +5<br> 2. Credits +120<br> 3. choose 1 of 3 random cards (Neutral Normal – Rare Card) |
+| 12 | The Predetermined Verdict | 60 | 1. —<br> 2. forced card: Strict Discipline; max Health +15%; Stress of all combatants −3<br> 3. —<br> Attack. Credits +140 |
 
 ### Unidentified Area events 13–24
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 13 | The Predetermined Verdict | 60 | 1. remove 1 chosen card(s)<br>2. Epiphany for a chosen combatant; Health −20%<br>3. dice target 6: equipment: Triskelion of Judgment; on failure: end event<br>Attack. random equipment |
-| 14 | Where the Light Once Was | 60 | 1. random equipment<br>2. remove 1 chosen card(s)<br>3. Health +10%; Credits +80 |
-| 15 | Where the Light Once Was | 60 | Information<br>2. Epiphany for a random combatant ×1<br>3. random equipment<br>Attack. Credits +140 |
-| 16 | Where the Light Once Was | 80 | 1. Credits +140<br>2. Epiphany for a chosen combatant<br>3. choose 1 of 3 cards |
-| 17 | What Was Called a Blessing | 60 | 1. —<br>2. Stress of all combatants −3; Credits +80<br>3. random equipment |
-| 18 | What Was Called a Blessing | 60 | 1. Epiphany for a random combatant ×1<br>2. Stress of all combatants +10; choose 1 of 3 cards<br>3. random equipment |
-| 19 | Into the Deeper Depths | 80 | 1. Health +50%<br>2. forced card: Overflow; Divine Epiphany on 1 random card<br>3. Health −20%; equipment: Fragment of Condensed Radiance |
-| 20 | Wavering Faith | 60 | 1. Epiphany on 1 chosen card(s); Stress of all combatants +5<br>2. dice target 10: Credits +160; on failure: Credits +40<br>3. remove 1 chosen card(s) |
-| 21 | Wavering Faith | 60 | 1. dice target 6: Epiphany on 1 chosen card(s); on failure: Epiphany on 1 random card(s); Stress of all combatants +5<br>2. random equipment |
-| 22 | Wavering Faith | 80 | 1. max Health +20%; Credits +40<br>2. equipment; Credits +40<br>3. Epiphany on 1 chosen card(s); Credits +40 |
-| 23 | Reason Dyed Red | 60 | 1. convert a chosen card<br>2. dice target 10: Epiphany on 1 chosen card(s); on failure: Stress of all combatants −3; Health −20%<br>3. remove 1 chosen card(s); Stress of all combatants −3 |
-| 24 | Reason Dyed Red | 60 | 1. random equipment<br>2. dice target 10: remove 1 chosen card(s); Credits +80; on failure: Credits +80; start battle<br>3. Credits +140<br>Attack. Credits +140 |
+| 13 | The Predetermined Verdict | 60 | 1. remove 1 chosen card(s)<br> 2. Epiphany for a chosen combatant; Health −20%<br> 3. dice target 6: equipment: Triskelion of Judgment; on failure: end event<br> Attack. random equipment (Rare-Legendary equipment) |
+| 14 | Where the Light Once Was | 60 | 1. random equipment (Rare-Legendary equipment)<br> 2. remove 1 chosen card(s)<br> 3. Health +10%; Credits +80 |
+| 15 | Where the Light Once Was | 60 | Information<br> 2. Epiphany for a random combatant ×1<br> 3. random equipment (Rare-Legendary equipment)<br> Attack. Credits +140 |
+| 16 | Where the Light Once Was | 80 | 1. Credits +140<br> 2. Epiphany for a chosen combatant<br> 3. choose 1 of 3 random cards (Neutral Rare Card) |
+| 17 | What Was Called a Blessing | 60 | 1. —<br> 2. Stress of all combatants −3; Credits +80<br> 3. random equipment (Rare-Legendary equipment) |
+| 18 | What Was Called a Blessing | 60 | 1. Epiphany for a random combatant ×1<br> 2. Stress of all combatants +10; choose 1 of 3 random cards (Neutral Rare – Legendary Card)<br> 3. random equipment (Rare-Legendary equipment) |
+| 19 | Into the Deeper Depths | 80 | 1. Health +50%<br> 2. forced card: Overflow; Diallos Epiphany on 1 random card<br> 3. Health −20%; equipment: Fragment of Condensed Radiance |
+| 20 | Wavering Faith | 60 | 1. Epiphany on 1 chosen card(s); Stress of all combatants +5<br> 2. dice target 10: Credits +160; on failure: Credits +40<br> 3. remove 1 chosen card(s) |
+| 21 | Wavering Faith | 60 | 1. dice target 6: Epiphany on 1 chosen card(s); on failure: Epiphany on 1 random card(s); Stress of all combatants +5<br> 2. random equipment (Rare-Legendary equipment) |
+| 22 | Wavering Faith | 80 | 1. max Health +20%; Credits +40<br> 2. Legendary Equipment; Credits +40<br> 3. Epiphany on 1 chosen card(s); Credits +40 |
+| 23 | Reason Dyed Red | 60 | 1. convert a chosen card<br> 2. dice target 10: Epiphany on 1 chosen card(s); on failure: Stress of all combatants −3; Health −20%<br> 3. remove 1 chosen card(s); Stress of all combatants −3 |
+| 24 | Reason Dyed Red | 60 | 1. random equipment (Rare-Legendary equipment)<br> 2. dice target 10: remove 1 chosen card(s); Credits +80; on failure: Credits +80; start battle<br> 3. Credits +140<br> Attack. Credits +140 |
 
 ### Unidentified Area events 25–36
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 25 | Black Baptism | 60 | 1. dice target 8: equipment; on failure: equipment; forced card: Overflow<br>2. dice target 10: Divine Epiphany on 1 random card; on failure: Epiphany on 1 random card(s); Stress of all combatants +5<br>3. remove 1 chosen card(s) |
-| 26 | Black Baptism | 60 | 1. random equipment<br>2. Divine Epiphany on 1 random card<br>3. equipment; start battle<br>Attack. Credits +140 |
-| 27 | Black Baptism | 80 | 1. equipment: Needle of the Severed Overseer<br>2. Divine Epiphany on 1 chosen card |
-| 28 | Fruit Bound in Blood | 60 | 1. Epiphany on 1 chosen card(s)<br>2. Credits +160; start battle<br>3. — |
-| 29 | Fruit Bound in Blood | 60 | 1. Epiphany on 1 chosen card(s)<br>2. Credits +140 |
-| 30 | The Last Discipline | 60 | 1. —<br>2. dice target 10: equipment; on failure: random equipment; start battle<br>Attack. Credits +160 |
-| 31 | The Last Discipline | 60 | 1. —<br>2. Credits +160 |
-| 32 | The Last Discipline | 80 | 1. Divine Epiphany on 1 chosen card<br>2. equipment |
-| 33 | The Plan Before Creation | 60 | Information<br>2. dice target 10: Divine Epiphany on 1 chosen card; on failure: end event<br>3. equipment: Split Design Core |
-| 34 | The Plan Before Creation | 60 | 1. Credits +160; start battle<br>2. remove 1 chosen card(s)<br>3. equipment: Split Design Core |
-| 35 | The Plan Before Creation | 80 | 1. card: Defaced Relic; Stress of all combatants −6<br>2. Divine Epiphany on 1 chosen card<br>3. equipment: Split Design Core; Credits +40 |
-| 36 | The Irresistible Touch | 80 | 1 (conditional, random option). duplicate 1 of 3 random cards<br>1 (conditional, random option). choose a combatant, duplicate 1 of 3 of its cards<br>2. remove 1 chosen card(s)<br>3. equipment: Imitated Hand |
+| 25 | Black Baptism | 60 | 1. dice target 8: Legendary Equipment; on failure: Legendary Equipment; forced card: Overflow<br> 2. dice target 10: Divine Epiphany on 1 random card; on failure: Epiphany on 1 random card(s); Stress of all combatants +5<br> 3. remove 1 chosen card(s) |
+| 26 | Black Baptism | 60 | 1. random equipment (Rare-Legendary equipment)<br> 2. Divine Epiphany on 1 random card<br> 3. Legendary Equipment; start battle<br> Attack. Credits +140 |
+| 27 | Black Baptism | 80 | 1. equipment: Needle of the Severed Overseer<br> 2. Diallos Epiphany on 1 chosen card |
+| 28 | Fruit Bound in Blood | 60 | 1. Epiphany on 1 chosen card(s)<br> 2. Credits +160; start battle<br> 3. — |
+| 29 | Fruit Bound in Blood | 60 | 1. Epiphany on 1 chosen card(s)<br> 2. Credits +140 |
+| 30 | The Last Discipline | 60 | 1. —<br> 2. dice target 10: Legendary Equipment; on failure: random equipment (Rare-Legendary equipment); start battle<br> Attack. Credits +160 |
+| 31 | The Last Discipline | 60 | 1. —<br> 2. Credits +160 |
+| 32 | The Last Discipline | 80 | 1. Diallos Epiphany on 1 chosen card<br> 2. Mythic Equipment |
+| 33 | The Plan Before Creation | 60 | Information<br> 2. dice target 10: Diallos Epiphany on 1 chosen card; on failure: end event<br> 3. equipment: Split Design Core |
+| 34 | The Plan Before Creation | 60 | 1. Credits +160; start battle<br> 2. remove 1 chosen card(s)<br> 3. equipment: Split Design Core |
+| 35 | The Plan Before Creation | 80 | 1. card: Defaced Relic; Stress of all combatants −6<br> 2. Diallos Epiphany on 1 chosen card<br> 3. equipment: Split Design Core; Credits +40 |
+| 36 | The Irresistible Touch | 80 | 1 (conditional, random option). duplicate 1 of 3 random cards (Rare or higher card)<br> 1 (conditional, random option). choose a combatant, duplicate 1 of 3 of its cards (Rare or higher card)<br> 2. remove 1 chosen card(s)<br> 3. equipment: Imitated Hand |
 
 ### Unidentified Area events 37–37
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 37 | The Deepest Place | 80 | 1. duplicate 1 chosen card(s)<br>2. equipment: The Final Command<br>3. remove 2 chosen card(s) |
+| 37 | The Deepest Place | 80 | 1. duplicate 1 chosen card(s)<br> 2. equipment: The Final Command<br> 3. remove 2 chosen card(s) |
 
 
 ## Monsters

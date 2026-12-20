@@ -22,48 +22,48 @@ sources:
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 1 | The Singing Holy Relic | 60 | 1. dice target 8: Epiphany for a chosen combatant; on failure: start battle<br>2. random equipment<br>Attack. max Health +15% |
-| 2 | The Singing Holy Relic | 60 | 1. dice target 8: Epiphany for a chosen combatant; on failure: end event<br>2. random equipment |
-| 3 | The Singing Holy Relic | 80 | 1. Epiphany for a chosen combatant<br>2. equipment: Guardian Core; Stress of all combatants +10 |
-| 4 | Heaven's Gate | 60 | 1 (random option). Stress of all combatants +5<br>2 (random option). Stress of all combatants +5<br>3 (random option). Stress of all combatants +5<br>4. convert a chosen card |
-| 5 | Heaven's Gate | 80 | 1. Stress of all combatants +5<br>2. convert a chosen card |
-| 6 | A Revenge Play | 60 | 1. Credits +100<br>2. choose 1 of 3 cards<br>3 (conditional). —<br>Attack. random equipment |
-| 7 | A Revenge Play | 60 | 1. Credits +100<br>2. dice target 12: equipment: Rune Lance; on failure: Health −20% |
-| 8 | A Revenge Play | 60 | 1 (conditional). Credits −120; equipment: Rune Lance<br>2. max Health −20%; equipment: Rune Lance<br>3. Credits +100<br>Attack. equipment: Rune Lance |
-| 9 | Spring Water of Machinery | 60 | 1. max Health +10%<br>2. remove 1 chosen card(s) |
-| 10 | Spring Water of Machinery | 60 | 1. Stress of all combatants +5; max Health +15%<br>2. equipment<br>3. remove 1 chosen card(s) |
-| 11 | Spring Water of Machinery | 60 | 1. Health −20%; max Health +15%<br>2. remove 1 chosen card(s) |
-| 12 | Obedience | 60 | 1. dice target 10: equipment; Credits +20; on failure: Credits +120; start battle<br>2. Epiphany on 1 random card(s)<br>Attack. Credits +120; equipment; Credits +40 |
+| 1 | The Singing Holy Relic | 60 | 1. dice target 8: Epiphany for a chosen combatant; on failure: start battle<br> 2. random equipment (Rare-Legendary equipment)<br> Attack. max Health +15% |
+| 2 | The Singing Holy Relic | 60 | 1. dice target 8: Epiphany for a chosen combatant; on failure: end event<br> 2. random equipment (Rare-Legendary equipment) |
+| 3 | The Singing Holy Relic | 80 | 1. Epiphany for a chosen combatant<br> 2. equipment: Guardian Core; Stress of all combatants +10 |
+| 4 | Heaven's Gate | 60 | 1 (random option). Stress of all combatants +5<br> 2 (random option). Stress of all combatants +5<br> 3 (random option). Stress of all combatants +5<br> 4. convert a chosen card |
+| 5 | Heaven's Gate | 80 | 1. Stress of all combatants +5<br> 2. convert a chosen card |
+| 6 | A Revenge Play | 60 | 1. Credits +100<br> 2. choose 1 of 3 random cards (Neutral Normal – Rare Card)<br> 3 (conditional). —<br> Attack. random equipment (Rare-Legendary equipment) |
+| 7 | A Revenge Play | 60 | 1. Credits +100<br> 2. dice target 12: equipment: Rune Lance; on failure: Health −20% |
+| 8 | A Revenge Play | 60 | 1 (conditional). Credits −120; equipment: Rune Lance<br> 2. max Health −20%; equipment: Rune Lance<br> 3. Credits +100<br> Attack. equipment: Rune Lance |
+| 9 | Spring Water of Machinery | 60 | 1. max Health +10%<br> 2. remove 1 chosen card(s) |
+| 10 | Spring Water of Machinery | 60 | 1. Stress of all combatants +5; max Health +15%<br> 2. Rare Equipment<br> 3. remove 1 chosen card(s) |
+| 11 | Spring Water of Machinery | 60 | 1. Health −20%; max Health +15%<br> 2. remove 1 chosen card(s) |
+| 12 | Obedience | 60 | 1. dice target 10: Legendary Equipment; Credits +20; on failure: Credits +120; start battle<br> 2. Epiphany on 1 random card(s)<br> Attack. Credits +120; Legendary Equipment; Credits +40 |
 
 ### Unidentified Area events 13–24
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 13 | Obedience | 60 | 1 (conditional, random option). dice target 6: Credits +60; on failure: Credits +40<br>2 (conditional, random option). dice target 10: Credits +100; on failure: Credits +40<br>3 (conditional, random option). dice target 14: Credits +150; on failure: Credits +40<br>4. Epiphany on 1 chosen card(s); Credits +40<br>5. end event<br>Attack. Epiphany on 1 chosen card(s) |
-| 14 | A Study on Corruption | 60 | 1. dice target 6: choose 1 of 10 cards; max Health +5%; on failure: Stress of all combatants +5<br>2. Credits +160<br>Attack. choose 1 of 10 cards |
-| 15 | A Study on Corruption | 60 | 1. choose 1 of 10 cards<br>2. Stress of all combatants +5; equipment: Corroded Core |
-| 16 | A Study on Corruption | 80 | 1. —<br>2. Stress of all combatants +5; equipment: Corroded Core |
-| 17 | Rune Memorial | 60 | 1. dice target 6: choose 1 of 3 cards; on failure: forced card: Strict Discipline<br>2. Epiphany for a random combatant ×1 |
-| 18 | Rune Memorial | 60 | 1. convert a chosen card into Tactical Debilitation<br>2. dice target 6: random equipment; Credits +40; on failure: end event<br>Attack. Credits +140 |
-| 19 | Rune Memorial | 80 | 1. dice target 6: choose 1 of 10 cards; on failure: forced card: Strict Discipline<br>2. Epiphany for a chosen combatant |
-| 20 | Defects | 60 | 1. dice target 8: Epiphany for a random combatant ×1; Stress of all combatants −3; on failure: end event<br>2. random equipment<br>Attack. max Health +15% |
-| 21 | Defects | 60 | 1. Epiphany for a random combatant ×1<br>2. random equipment<br>Attack. Credits +100 |
-| 22 | The Initial Corruption | 60 | 1. dice target 6: Divine Epiphany on 1 random card; on failure: end event<br>2. forced card: Desire; equipment: Twisted Discipline |
-| 23 | The Initial Corruption | 80 | 1. —<br>2. forced card: Desire; equipment: Twisted Discipline |
-| 24 | The Initial Corruption | 60 | 1 (conditional). dice target 16: equipment: Singing Sword; on failure: Health −5%; an event counter +1; repeat event<br>2 (conditional). dice target 16: equipment: Singing Sword; on failure: Health −6%; an event counter +1; repeat event<br>3 (conditional). Health −9%; equipment: Singing Sword<br>4. forced card: Desire; equipment: Twisted Discipline |
+| 13 | Obedience | 60 | 1 (conditional, random option). dice target 6: Credits +60; on failure: Credits +40<br> 2 (conditional, random option). dice target 10: Credits +100; on failure: Credits +40<br> 3 (conditional, random option). dice target 14: Credits +150; on failure: Credits +40<br> 4. Epiphany on 1 chosen card(s); Credits +40<br> 5. end event<br> Attack. Epiphany on 1 chosen card(s) |
+| 14 | A Study on Corruption | 60 | 1. dice target 6: choose 1 of 10 random cards (Neutral Rare – Legendary Card); max Health +5%; on failure: Stress of all combatants +5<br> 2. Credits +160<br> Attack. choose 1 of 10 random cards (Neutral Rare – Legendary Card) |
+| 15 | A Study on Corruption | 60 | 1. choose 1 of 10 random cards (Neutral Rare – Legendary Card)<br> 2. Stress of all combatants +5; equipment: Corroded Core |
+| 16 | A Study on Corruption | 80 | 1. —<br> 2. Stress of all combatants +5; equipment: Corroded Core |
+| 17 | Rune Memorial | 60 | 1. dice target 6: choose 1 of 3 random cards (Neutral Rare – Legendary Card); on failure: forced card: Strict Discipline<br> 2. Epiphany for a random combatant ×1 |
+| 18 | Rune Memorial | 60 | 1. convert a chosen card into Tactical Debilitation<br> 2. dice target 6: random equipment (Rare-Legendary equipment); Credits +40; on failure: end event<br> Attack. Credits +140 |
+| 19 | Rune Memorial | 80 | 1. dice target 6: choose 1 of 10 random cards (Neutral Rare Card); on failure: forced card: Strict Discipline<br> 2. Epiphany for a chosen combatant |
+| 20 | Defects | 60 | 1. dice target 8: Epiphany for a random combatant ×1; Stress of all combatants −3; on failure: end event<br> 2. random equipment (Rare-Legendary equipment)<br> Attack. max Health +15% |
+| 21 | Defects | 60 | 1. Epiphany for a random combatant ×1<br> 2. random equipment (Rare-Legendary equipment)<br> Attack. Credits +100 |
+| 22 | The Initial Corruption | 60 | 1. dice target 6: Diallos Epiphany on 1 random card; on failure: end event<br> 2. forced card: Desire; equipment: Twisted Discipline |
+| 23 | The Initial Corruption | 80 | 1. —<br> 2. forced card: Desire; equipment: Twisted Discipline |
+| 24 | The Initial Corruption | 60 | 1 (conditional). dice target 16: equipment: Singing Sword; on failure: Health −5%; an event counter +1; repeat event<br> 2 (conditional). dice target 16: equipment: Singing Sword; on failure: Health −6%; an event counter +1; repeat event<br> 3 (conditional). Health −9%; equipment: Singing Sword<br> 4. forced card: Desire; equipment: Twisted Discipline |
 
 ### Unidentified Area events 25–32
 
 | No. | Event | Exploration Points | Options and recorded outcomes |
 | --- | --- | --- | --- |
-| 25 | Latest Machinery | 60 | 1 (conditional). Credits +120; forced card: Desire<br>2 (conditional). Credits +140; forced card: Desire<br>3 (conditional). Credits +160; forced card: Desire<br>4 (conditional). Credits +180; forced card: Desire<br>5 (conditional). dice target 8: Credits −20; choose 1 of 3 cards; on failure: Credits −20; an event counter +1; repeat event<br>6. end event |
-| 26 | Latest Machinery | 60 | 1. dice target 7: choose 1 of 3 cards; on failure: forced card: Strict Discipline<br>2. remove 1 chosen card(s); Credits +50 |
-| 27 | Revelation | 60 | 1 (conditional). remove random cards<br>2. Stress of all combatants −9<br>3 (random option). —<br>4 (random option). —<br>5 (random option). — |
-| 28 | Recreational Psychology Research | 60 | Information<br>2. —<br>3. Credits +80<br>Attack. Credits +80 |
-| 29 | Silent Maneuver | 60 | 1 (random option). equipment<br>2 (random option). choose 1 of 3 cards<br>3 (random option). Health −20%; choose 1 of 10 cards<br>4. dice target 6: Health −20%; choose 1 of 10 cards; on failure: Health −20%<br>5. random equipment<br>Attack. choose 1 of 10 cards |
-| 30 | Confession | 60 | 1 (conditional). an event counter +1; Health −2%; repeat event<br>2 (conditional). an event counter +1; Health −3%; repeat event<br>3 (conditional). Divine Epiphany on 1 random card<br>4 (conditional). Divine Epiphany on 1 chosen card<br>5. Stress of all combatants −12 |
-| 31 | Confession | 80 | 1. Divine Epiphany on 1 chosen card<br>2. Stress of all combatants −12 |
-| 32 | Golden Obelisk | 80 | 1. Divine Epiphany on 1 chosen card<br>2. Stress of all combatants +10; duplicate 1 chosen card(s)<br>3. Credits +200 |
+| 25 | Latest Machinery | 60 | 1 (conditional). Credits +120; forced card: Desire<br> 2 (conditional). Credits +140; forced card: Desire<br> 3 (conditional). Credits +160; forced card: Desire<br> 4 (conditional). Credits +180; forced card: Desire<br> 5 (conditional). dice target 8: Credits −20; choose 1 of 3 random cards (Neutral Rare – Legendary Card); on failure: Credits −20; an event counter +1; repeat event<br> 6. end event |
+| 26 | Latest Machinery | 60 | 1. dice target 7: choose 1 of 3 random cards (Neutral Rare – Legendary Card); on failure: forced card: Strict Discipline<br> 2. remove 1 chosen card(s); Credits +50 |
+| 27 | Revelation | 60 | 1 (conditional). remove random cards<br> 2. Stress of all combatants −9<br> 3 (random option). —<br> 4 (random option). —<br> 5 (random option). — |
+| 28 | Recreational Psychology Research | 60 | Information<br> 2. —<br> 3. Credits +80<br> Attack. Credits +80 |
+| 29 | Silent Maneuver | 60 | 1 (random option). Legendary Equipment<br> 2 (random option). choose 1 of 3 random cards (Neutral Rare – Legendary Card)<br> 3 (random option). Health −20%; choose 1 of 10 random cards (Neutral Rare – Legendary Card)<br> 4. dice target 6: Health −20%; choose 1 of 10 random cards (Neutral Rare – Legendary Card); on failure: Health −20%<br> 5. random equipment (Rare-Legendary equipment)<br> Attack. choose 1 of 10 random cards (Neutral Rare Card) |
+| 30 | Confession | 60 | 1 (conditional). an event counter +1; Health −2%; repeat event<br> 2 (conditional). an event counter +1; Health −3%; repeat event<br> 3 (conditional). Diallos Epiphany on 1 random card<br> 4 (conditional). Diallos Epiphany on 1 chosen card<br> 5. Stress of all combatants −12 |
+| 31 | Confession | 80 | 1. Diallos Epiphany on 1 chosen card<br> 2. Stress of all combatants −12 |
+| 32 | Golden Obelisk | 80 | 1. Diallos Epiphany on 1 chosen card<br> 2. Stress of all combatants +10; duplicate 1 chosen card(s)<br> 3. Credits +200 |
 
 
 ## Monsters

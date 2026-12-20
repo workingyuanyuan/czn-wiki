@@ -3,7 +3,7 @@ title: "艾莉莎"
 description: "艾莉莎是支援職業為控制師的4星夥伴。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "控制師額外效果只在負責戰鬥員是控制師時生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Alyssa"
   - "爱丽莎"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E7%88%B1%E4%B8%BD%E8%8E%8E
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | 稀有度 | 4 星 |
 | 支援職業 | 控制師 |
 | 所屬 | 鋼鐵之雨 |
+| 種族 | 人類 |
+| 生日 | 4 月 19 日 |
+| 異能 | 鍊金術 |
+| 配音員（韓語） | 金采河 |
+| 配音員（日語） | 小澤亞李 |
+| 配音員（中文） | Jiang Wen |
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 防禦力 | +6 |
 
 ## 自我意識技能
 
@@ -61,6 +75,15 @@ sources:
 | 3 | 戰鬥結束時，HP恢復4.5%。 |
 | 4 | 戰鬥結束時，HP恢復5.3%。 |
 | 5 | 戰鬥結束時，HP恢復6%。 |
+
+## 探索被動
+
+| 名稱 | 等級 | 顯現自我意識 | 效果 |
+| --- | --- | --- | --- |
+| 萬全準備 | 1 | 0 | 進入卡厄思／出擊時，獲得1個稀有裝備 |
+| 萬全準備 | 2 | 2 | 進入卡厄思／出擊時，獲得1個傳說裝備 |
+| 奇異知識 | 1 | 0 | 獲得怪物卡牌機率增加6% |
+| 奇異知識 | 2 | 4 | 獲得怪物卡牌機率增加12% |
 
 ## 各語言名稱
 

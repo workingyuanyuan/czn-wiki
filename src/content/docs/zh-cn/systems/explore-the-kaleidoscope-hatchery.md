@@ -22,62 +22,62 @@ sources:
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 1 | Greed Mining Site | 60 | 1. 信用点数 +80<br>2. 骰子目标 8: 信用点数 +100; 失败时: 信用点数 +80<br>3. 骰子目标 8: 卡牌：Jury-Rigged Powder Keg; 信用点数 +40; 失败时: 卡牌：Jury-Rigged Powder Keg; 信用点数 +40; 开始战斗<br>攻击. 卡牌：Jury-Rigged Powder Keg; 信用点数 +40 |
-| 2 | Greed Mining Site | 60 | 1 (有条件). 信用点数 +80<br>2 (有条件, 随机选项). 骰子目标 4: 事件计数 +1; 失败时: 所有战斗员压力 +5<br>3 (有条件, 随机选项). 骰子目标 6: 事件计数 +1; 失败时: 所有战斗员压力 +5<br>4 (有条件, 随机选项). 装备; 信用点数 +80<br>5 (有条件, 随机选项). 装备; 信用点数 +80<br>6 (有条件, 随机选项). 装备; 信用点数 +80<br>7 (有条件). 装备<br>攻击 (有条件). 装备; 信用点数 +40 |
-| 3 | Greed Mining Site | 60 | 1. 卡牌：Jury-Rigged Powder Keg; 信用点数 +40<br>2. 骰子目标 8: 装备; 信用点数 +40; 失败时: 装备; 信用点数 +40<br>3. 骰子目标 4: 信用点数 +80; 失败时: 信用点数 +40 |
-| 4 | Greed Mining Site | 60 | 1. 装备<br>2. 随机战斗员灵光一闪 ×1<br>3. 骰子目标 8: 所选战斗员灵光一闪; 失败时: 信用点数 +40 |
-| 5 | Land Flowing With Essence | 60 | 1. 信用点数 +80<br>2. 骰子目标 8: 信用点数 +120; 失败时: HP −20%; 信用点数 +40<br>3. 随机 1 张欲望卡牌 |
-| 6 | Land Flowing With Essence | 80 | 情报<br>2. 移除所选 1 张卡牌<br>3. 骰子目标 9: 随机 1 张欲望卡牌; 随机战斗员灵光一闪 ×1; 失败时: HP −20%; 随机战斗员灵光一闪 ×1 |
-| 7 | Land Flowing With Essence | 60 | 1. 卡牌：Jury-Rigged Powder Keg; 信用点数 +40<br>2. 骰子目标 8: 随机 1 张欲望卡牌; 信用点数 +80; 失败时: HP −20%; 随机 1 张欲望卡牌<br>3. 移除所选 1 张卡牌 |
-| 8 | Pheromone Labyrinth | 60 | 情报<br>2. 骰子目标 4: 所有战斗员压力 −3; 装备：Pagna Mushroom; 失败时: 所有战斗员压力 −3<br>3 (随机选项). —<br>4 (随机选项). —<br>5 (随机选项). —<br>6 (随机选项). — |
-| 9 | Pheromone Labyrinth | 80 | 1. 移除所选 2 张卡牌<br>2. 骰子目标 8: 所选战斗员灵光一闪; 信用点数 +60; 失败时: 信用点数 +60<br>3. 随机 1 张卡牌神之灵光一闪; 强制获得卡牌：Pheromone Poisoning<br>攻击. 信用点数 +120 |
-| 10 | Predator Banquet Hall | 60 | 1 (有条件). 装备<br>2 (有条件). 所有战斗员压力 −3<br>3 (有条件, 随机选项). 骰子目标 7: 所选战斗员灵光一闪; 失败时: 信用点数 +40; HP −20%<br>4 (有条件, 随机选项). 骰子目标 11: 所选战斗员灵光一闪; 失败时: 信用点数 +40; HP −20%<br>5 (有条件, 随机选项). 骰子目标 13: 所选战斗员灵光一闪; 失败时: 信用点数 +40; HP −20%<br>6 (有条件, 随机选项). 事件计数 +1; 信用点数 +40; 重复事件<br>7 (有条件, 随机选项). 事件计数 +1; 信用点数 +40; 重复事件 |
-| 11 | Predator Banquet Hall | 80 | 1. 所选战斗员灵光一闪<br>2. 骰子目标 10: 3 张卡牌选 1; 失败时: 3 张卡牌选 1; 强制获得卡牌：Stickiness<br>3. 随机装备 |
-| 12 | Predator Banquet Hall | 60 | 1. 信用点数 +100<br>2. 骰子目标 8: 装备; 信用点数 +40; 失败时: HP −20%; 信用点数 +40<br>3. 骰子目标 14: 装备; 信用点数 +40; 失败时: HP −20%; 信用点数 +40 |
+| 1 | Greed Mining Site | 60 | 1. 信用点数 +80<br> 2. 骰子目标 8: 信用点数 +100; 失败时: 信用点数 +80<br> 3. 骰子目标 8: 卡牌：Jury-Rigged Powder Keg; 信用点数 +40; 失败时: 卡牌：Jury-Rigged Powder Keg; 信用点数 +40; 开始战斗<br> 攻击. 卡牌：Jury-Rigged Powder Keg; 信用点数 +40 |
+| 2 | Greed Mining Site | 60 | 1 (有条件). 信用点数 +80<br> 2 (有条件, 随机选项). 骰子目标 4: 事件计数 +1; 失败时: 所有战斗员压力 +5<br> 3 (有条件, 随机选项). 骰子目标 6: 事件计数 +1; 失败时: 所有战斗员压力 +5<br> 4 (有条件, 随机选项). Rare Equipment; 信用点数 +80<br> 5 (有条件, 随机选项). Rare Equipment; 信用点数 +80<br> 6 (有条件, 随机选项). Rare Equipment; 信用点数 +80<br> 7 (有条件). Rare Equipment<br> 攻击 (有条件). Rare Equipment; 信用点数 +40 |
+| 3 | Greed Mining Site | 60 | 1. 卡牌：Jury-Rigged Powder Keg; 信用点数 +40<br> 2. 骰子目标 8: Rare Equipment; 信用点数 +40; 失败时: Rare Equipment; 信用点数 +40<br> 3. 骰子目标 4: 信用点数 +80; 失败时: 信用点数 +40 |
+| 4 | Greed Mining Site | 60 | 1. Rare Equipment<br> 2. 随机战斗员灵光一闪 ×1<br> 3. 骰子目标 8: 所选战斗员灵光一闪; 失败时: 信用点数 +40 |
+| 5 | Land Flowing With Essence | 60 | 1. 信用点数 +80<br> 2. 骰子目标 8: 信用点数 +120; 失败时: HP −20%; 信用点数 +40<br> 3. 随机 1 张欲望卡牌 |
+| 6 | Land Flowing With Essence | 80 | 情报<br> 2. 移除所选 1 张卡牌<br> 3. 骰子目标 9: 随机 1 张欲望卡牌; 随机战斗员灵光一闪 ×1; 失败时: HP −20%; 随机战斗员灵光一闪 ×1 |
+| 7 | Land Flowing With Essence | 60 | 1. 卡牌：Jury-Rigged Powder Keg; 信用点数 +40<br> 2. 骰子目标 8: 随机 1 张欲望卡牌; 信用点数 +80; 失败时: HP −20%; 随机 1 张欲望卡牌<br> 3. 移除所选 1 张卡牌 |
+| 8 | Pheromone Labyrinth | 60 | 情报<br> 2. 骰子目标 4: 所有战斗员压力 −3; 装备：Pagna Mushroom; 失败时: 所有战斗员压力 −3<br> 3 (随机选项). —<br> 4 (随机选项). —<br> 5 (随机选项). —<br> 6 (随机选项). — |
+| 9 | Pheromone Labyrinth | 80 | 1. 移除所选 2 张卡牌<br> 2. 骰子目标 8: 所选战斗员灵光一闪; 信用点数 +60; 失败时: 信用点数 +60<br> 3. 随机 1 张卡牌：Vytor Epiphany; 强制获得卡牌：Pheromone Poisoning<br> 攻击. 信用点数 +120 |
+| 10 | Predator Banquet Hall | 60 | 1 (有条件). Rare Equipment<br> 2 (有条件). 所有战斗员压力 −3<br> 3 (有条件, 随机选项). 骰子目标 7: 所选战斗员灵光一闪; 失败时: 信用点数 +40; HP −20%<br> 4 (有条件, 随机选项). 骰子目标 11: 所选战斗员灵光一闪; 失败时: 信用点数 +40; HP −20%<br> 5 (有条件, 随机选项). 骰子目标 13: 所选战斗员灵光一闪; 失败时: 信用点数 +40; HP −20%<br> 6 (有条件, 随机选项). 事件计数 +1; 信用点数 +40; 重复事件<br> 7 (有条件, 随机选项). 事件计数 +1; 信用点数 +40; 重复事件 |
+| 11 | Predator Banquet Hall | 80 | 1. 所选战斗员灵光一闪<br> 2. 骰子目标 10: 从随机 3 张卡牌中选 1 张（Neutral Legendary Card）; 失败时: 从随机 3 张卡牌中选 1 张（Neutral Legendary Card）; 强制获得卡牌：Stickiness<br> 3. 随机装备（Rare-Legendary equipment） |
+| 12 | Predator Banquet Hall | 60 | 1. 信用点数 +100<br> 2. 骰子目标 8: Rare Equipment; 信用点数 +40; 失败时: HP −20%; 信用点数 +40<br> 3. 骰子目标 14: Legendary Equipment; 信用点数 +40; 失败时: HP −20%; 信用点数 +40 |
 
 ### 区域事件 13–24
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 13 | Hidden Cavern | 60 | 1. 3 张卡牌选 1<br>2. 骰子目标 5: —; 失败时: —<br>3. — |
-| 14 | Hidden Cavern | 60 | 1 (有条件). 事件计数 +1; 重复事件<br>2 (有条件). 骰子目标 4: 装备; 信用点数 +30; 失败时: 结束事件<br>3 (有条件). 骰子目标 8: 装备; 信用点数 +60; 失败时: 结束事件<br>4 (有条件). 骰子目标 12: 装备; 信用点数 +90; 失败时: 结束事件<br>5 (有条件). 骰子目标 14: 装备; 失败时: 结束事件<br>6. 随机战斗员灵光一闪 ×1 |
-| 15 | Trembling Silence | 60 | 1. 信用点数 +60; 所有战斗员压力 −3<br>2. 移除所选 1 张卡牌<br>3. — |
-| 16 | Trembling Silence | 60 | 1. 移除所选 1 张卡牌<br>2. 骰子目标 8: 装备; 信用点数 +40; 失败时: 装备<br>3. HP −20%; 信用点数 +140<br>攻击. 信用点数 +100 |
-| 17 | Trembling Silence | 60 | 1. 装备<br>2. 移除所选 1 张卡牌<br>3. 骰子目标 9: 信用点数 +140; 失败时: HP −20%; 信用点数 +80<br>攻击. 信用点数 +100 |
-| 18 | Incubating Cradle | 60 | 情报<br>2 (随机选项). —<br>3 (随机选项). —<br>4. 装备<br>攻击. 信用点数 +100 |
-| 19 | Graveyard of Molting | 60 | 1. 随机战斗员灵光一闪 ×1<br>2. 随机 1 张欲望卡牌<br>3. 骰子目标 10: 信用点数 +120; 失败时: 信用点数 +40 |
-| 20 | Graveyard of Molting | 60 | 1. 所选战斗员灵光一闪; 所有战斗员压力 +5<br>2. 随机 1 张欲望卡牌<br>3. 骰子目标 8: 信用点数 +120; 失败时: 信用点数 +80; 开始战斗<br>攻击. 信用点数 +100 |
-| 21 | Instinctual Territory | 80 | 1. HP +50%; 所有战斗员压力 −3<br>2. 强制获得卡牌：Kaleidoscopic Afterimage; 随机 1 张卡牌神之灵光一闪<br>3. HP −10%; 装备：Eternal Wedge |
-| 22 | Hollow Quietus | 60 | 1. 骰子目标 12: 所选 1 张卡牌灵光一闪; 失败时: 信用点数 +80<br>2. 最大 HP +15%<br>3. 移除所选 1 张卡牌 |
-| 23 | Hollow Quietus | 60 | 1. 骰子目标 12: 所有战斗员压力 −6; HP +20%; 失败时: 开始战斗<br>2. 随机 1 名战斗员压力 +5; 所选 1 张卡牌灵光一闪<br>3. 信用点数 +120 |
-| 24 | Remnants of Reason | 60 | 情报<br>2 (有条件). 所有战斗员压力 +5; 信用点数 +40; 重复事件<br>3 (有条件). 所有战斗员压力 +5; 信用点数 +60; 重复事件<br>4 (有条件). 所有战斗员压力 +5; 信用点数 +80<br>5. 装备：Invader Observation Logs<br>6 (有条件). 移除所选 1 张卡牌<br>攻击. 装备：Invader Observation Logs |
+| 13 | Hidden Cavern | 60 | 1. 从随机 3 张卡牌中选 1 张（Neutral Rare Card）<br> 2. 骰子目标 5: —; 失败时: —<br> 3. — |
+| 14 | Hidden Cavern | 60 | 1 (有条件). 事件计数 +1; 重复事件<br> 2 (有条件). 骰子目标 4: Rare Equipment; 信用点数 +30; 失败时: 结束事件<br> 3 (有条件). 骰子目标 8: Rare Equipment; 信用点数 +60; 失败时: 结束事件<br> 4 (有条件). 骰子目标 12: Rare Equipment; 信用点数 +90; 失败时: 结束事件<br> 5 (有条件). 骰子目标 14: Legendary Equipment; 失败时: 结束事件<br> 6. 随机战斗员灵光一闪 ×1 |
+| 15 | Trembling Silence | 60 | 1. 信用点数 +60; 所有战斗员压力 −3<br> 2. 移除所选 1 张卡牌<br> 3. — |
+| 16 | Trembling Silence | 60 | 1. 移除所选 1 张卡牌<br> 2. 骰子目标 8: Rare Equipment; 信用点数 +40; 失败时: Rare Equipment<br> 3. HP −20%; 信用点数 +140<br> 攻击. 信用点数 +100 |
+| 17 | Trembling Silence | 60 | 1. Rare Equipment<br> 2. 移除所选 1 张卡牌<br> 3. 骰子目标 9: 信用点数 +140; 失败时: HP −20%; 信用点数 +80<br> 攻击. 信用点数 +100 |
+| 18 | Incubating Cradle | 60 | 情报<br> 2 (随机选项). —<br> 3 (随机选项). —<br> 4. Rare Equipment<br> 攻击. 信用点数 +100 |
+| 19 | Graveyard of Molting | 60 | 1. 随机战斗员灵光一闪 ×1<br> 2. 随机 1 张欲望卡牌<br> 3. 骰子目标 10: 信用点数 +120; 失败时: 信用点数 +40 |
+| 20 | Graveyard of Molting | 60 | 1. 所选战斗员灵光一闪; 所有战斗员压力 +5<br> 2. 随机 1 张欲望卡牌<br> 3. 骰子目标 8: 信用点数 +120; 失败时: 信用点数 +80; 开始战斗<br> 攻击. 信用点数 +100 |
+| 21 | Instinctual Territory | 80 | 1. HP +50%; 所有战斗员压力 −3<br> 2. 强制获得卡牌：Kaleidoscopic Afterimage; 随机 1 张卡牌：Vytor Epiphany<br> 3. HP −10%; 装备：Eternal Wedge |
+| 22 | Hollow Quietus | 60 | 1. 骰子目标 12: 所选 1 张卡牌灵光一闪; 失败时: 信用点数 +80<br> 2. 最大 HP +15%<br> 3. 移除所选 1 张卡牌 |
+| 23 | Hollow Quietus | 60 | 1. 骰子目标 12: 所有战斗员压力 −6; HP +20%; 失败时: 开始战斗<br> 2. 随机 1 名战斗员压力 +5; 所选 1 张卡牌灵光一闪<br> 3. 信用点数 +120 |
+| 24 | Remnants of Reason | 60 | 情报<br> 2 (有条件). 所有战斗员压力 +5; 信用点数 +40; 重复事件<br> 3 (有条件). 所有战斗员压力 +5; 信用点数 +60; 重复事件<br> 4 (有条件). 所有战斗员压力 +5; 信用点数 +80<br> 5. 装备：Invader Observation Logs<br> 6 (有条件). 移除所选 1 张卡牌<br> 攻击. 装备：Invader Observation Logs |
 
 ### 区域事件 25–36
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 25 | Remnants of Reason | 60 | 1. —<br>2. 骰子目标 15: 信用点数 +180; 失败时: 信用点数 +60<br>3. 装备 |
-| 26 | Remnants of Reason | 60 | 1 (有条件). 骰子目标 6: —; 失败时: —<br>2 (有条件). 骰子目标 10: —; 失败时: —<br>3 (有条件). 骰子目标 14: —; 失败时: 信用点数 +50<br>4 (有条件). 信用点数 +80<br>5 (有条件). 信用点数 +80<br>6 (有条件). 信用点数 +110<br>7 (有条件). 信用点数 +160<br>8 (有条件). 信用点数 +160<br>9 (有条件). 信用点数 +160<br>10 (有条件). 信用点数 +190<br>11 (有条件). 信用点数 +240 |
-| 27 | Maw of the Abyss | 60 | 1 (有条件). 骰子目标 19: 随机 1 张卡牌神之灵光一闪; 失败时: 所有战斗员压力 +5; 重复事件<br>2 (有条件). 骰子目标 15: 随机 1 张卡牌神之灵光一闪; 失败时: 所有战斗员压力 +5; 重复事件<br>3 (有条件). 骰子目标 10: 随机 1 张卡牌神之灵光一闪; 失败时: 随机 1 张卡牌灵光一闪<br>4. 移除所选 2 张卡牌; 开始战斗<br>5 (有条件). 装备<br>6 (有条件). 所有战斗员压力 −10 |
-| 28 | Ventriloquism of the Dead | 60 | 1. 移除所选 1 张卡牌<br>2. 卡牌：Simulacrum’s Echo<br>3. 信用点数 +200 |
-| 29 | Ventriloquism of the Dead | 60 | 情报<br>2. —<br>3. 卡牌：Simulacrum’s Echo |
-| 30 | Wrong Answer Log | 60 | 1. 转换所选卡牌<br>2. 骰子目标 9: 随机 1 张欲望卡牌; 所有战斗员压力 −3; 失败时: 3 张卡牌选 1<br>3. 所选 1 张卡牌灵光一闪<br>攻击. 信用点数 +100 |
-| 31 | Wrong Answer Log | 60 | 情报<br>2. 信用点数 +160<br>3. 随机 1 张欲望卡牌; 所有战斗员压力 −3<br>攻击. 信用点数 +100 |
-| 32 | Wrong Answer Log | 80 | 1. 随机 1 张欲望卡牌; HP +20%<br>2. 装备; 信用点数 +80<br>3. 所选 1 张卡牌神之灵光一闪<br>攻击. 信用点数 +100 |
-| 33 | Intelligent Digestive System | 60 | 1. 信用点数 +150<br>2. 骰子目标 8: 3 张卡牌选 1; 失败时: 信用点数 +40<br>3. 装备：Twisted Drill Bit; 开始战斗 |
-| 34 | Intelligent Digestive System | 60 | 1. 所选 1 张卡牌灵光一闪<br>2. 骰子目标 9: 装备：Closed-Circuit Terminal; 信用点数 +40; 失败时: HP −20%; 装备：Closed-Circuit Terminal<br>3. 3 张卡牌选 1 |
-| 35 | Intelligent Digestive System | 60 | 1. 装备：Contaminated Drone Lens<br>2. 移除所选 1 张卡牌<br>3. 骰子目标 9: —; 失败时: 信用点数 +40; HP −10% |
-| 36 | Where Greed Leads | 60 | 1. 骰子目标 5: 信用点数 +50; 重复事件; 失败时: 信用点数 +50; 开始战斗<br>2. 骰子目标 10: 信用点数 +100; 重复事件; 失败时: 信用点数 +50; 开始战斗<br>3. 骰子目标 15: 信用点数 +150; 重复事件; 失败时: 信用点数 +50; 开始战斗<br>攻击. 信用点数 +100 |
+| 25 | Remnants of Reason | 60 | 1. —<br> 2. 骰子目标 15: 信用点数 +180; 失败时: 信用点数 +60<br> 3. Legendary Equipment |
+| 26 | Remnants of Reason | 60 | 1 (有条件). 骰子目标 6: —; 失败时: —<br> 2 (有条件). 骰子目标 10: —; 失败时: —<br> 3 (有条件). 骰子目标 14: —; 失败时: 信用点数 +50<br> 4 (有条件). 信用点数 +80<br> 5 (有条件). 信用点数 +80<br> 6 (有条件). 信用点数 +110<br> 7 (有条件). 信用点数 +160<br> 8 (有条件). 信用点数 +160<br> 9 (有条件). 信用点数 +160<br> 10 (有条件). 信用点数 +190<br> 11 (有条件). 信用点数 +240 |
+| 27 | Maw of the Abyss | 60 | 1 (有条件). 骰子目标 19: 随机 1 张卡牌：Vytor Epiphany; 失败时: 所有战斗员压力 +5; 重复事件<br> 2 (有条件). 骰子目标 15: 随机 1 张卡牌：Vytor Epiphany; 失败时: 所有战斗员压力 +5; 重复事件<br> 3 (有条件). 骰子目标 10: 随机 1 张卡牌：Vytor Epiphany; 失败时: 随机 1 张卡牌灵光一闪<br> 4. 移除所选 2 张卡牌; 开始战斗<br> 5 (有条件). Legendary Equipment<br> 6 (有条件). 所有战斗员压力 −10 |
+| 28 | Ventriloquism of the Dead | 60 | 1. 移除所选 1 张卡牌<br> 2. 卡牌：Simulacrum’s Echo<br> 3. 信用点数 +200 |
+| 29 | Ventriloquism of the Dead | 60 | 情报<br> 2. —<br> 3. 卡牌：Simulacrum’s Echo |
+| 30 | Wrong Answer Log | 60 | 1. 转换所选卡牌<br> 2. 骰子目标 9: 随机 1 张欲望卡牌; 所有战斗员压力 −3; 失败时: 从随机 3 张卡牌中选 1 张（Neutral Rare Card）<br> 3. 所选 1 张卡牌灵光一闪<br> 攻击. 信用点数 +100 |
+| 31 | Wrong Answer Log | 60 | 情报<br> 2. 信用点数 +160<br> 3. 随机 1 张欲望卡牌; 所有战斗员压力 −3<br> 攻击. 信用点数 +100 |
+| 32 | Wrong Answer Log | 80 | 1. 随机 1 张欲望卡牌; HP +20%<br> 2. Legendary Equipment; 信用点数 +80<br> 3. 所选 1 张卡牌：Vytor Epiphany<br> 攻击. 信用点数 +100 |
+| 33 | Intelligent Digestive System | 60 | 1. 信用点数 +150<br> 2. 骰子目标 8: 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card）; 失败时: 信用点数 +40<br> 3. 装备：Twisted Drill Bit; 开始战斗 |
+| 34 | Intelligent Digestive System | 60 | 1. 所选 1 张卡牌灵光一闪<br> 2. 骰子目标 9: 装备：Closed-Circuit Terminal; 信用点数 +40; 失败时: HP −20%; 装备：Closed-Circuit Terminal<br> 3. 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card） |
+| 35 | Intelligent Digestive System | 60 | 1. 装备：Contaminated Drone Lens<br> 2. 移除所选 1 张卡牌<br> 3. 骰子目标 9: —; 失败时: 信用点数 +40; HP −10% |
+| 36 | Where Greed Leads | 60 | 1. 骰子目标 5: 信用点数 +50; 重复事件; 失败时: 信用点数 +50; 开始战斗<br> 2. 骰子目标 10: 信用点数 +100; 重复事件; 失败时: 信用点数 +50; 开始战斗<br> 3. 骰子目标 15: 信用点数 +150; 重复事件; 失败时: 信用点数 +50; 开始战斗<br> 攻击. 信用点数 +100 |
 
 ### 区域事件 37–41
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 37 | Where Greed Leads | 60 | 1 (有条件). 装备<br>3 (有条件). 信用点数 +100 |
-| 38 | Protos Epitaph | 80 | 1. 随机 1 张欲望卡牌<br>2. 信用点数 +200<br>3. 移除所选 2 张卡牌 |
-| 39 | Protos Epitaph | 60 | 1. 随机 1 张欲望卡牌<br>2. 骰子目标 10: —; 失败时: 所有战斗员压力 +5<br>3. 所有战斗员压力 −9 |
-| 40 | Waterfall of Silver Remains | 60 | 1. 移除所选 1 张卡牌<br>2 (有条件). 随机 3 张卡牌选 1 复制<br>3. 装备：Cycle of Circulation<br>4 (有条件). 选择战斗员，从其 3 张卡牌选 1 复制 |
-| 41 | Echoes of the Empty Throne | 80 | 1. 复制所选 1 张卡牌<br>2. 装备：Remnants of Succession<br>3. 移除所选 2 张卡牌 |
+| 37 | Where Greed Leads | 60 | 1 (有条件). Rare Equipment<br> 3 (有条件). 信用点数 +100 |
+| 38 | Protos Epitaph | 80 | 1. 随机 1 张欲望卡牌<br> 2. 信用点数 +200<br> 3. 移除所选 2 张卡牌 |
+| 39 | Protos Epitaph | 60 | 1. 随机 1 张欲望卡牌<br> 2. 骰子目标 10: —; 失败时: 所有战斗员压力 +5<br> 3. 所有战斗员压力 −9 |
+| 40 | Waterfall of Silver Remains | 60 | 1. 移除所选 1 张卡牌<br> 2 (有条件). 随机 3 张卡牌选 1 复制（Rare or higher card）<br> 3. 装备：Cycle of Circulation<br> 4 (有条件). 选择战斗员，从其 3 张卡牌选 1 复制（Rare or higher card） |
+| 41 | Echoes of the Empty Throne | 80 | 1. 复制所选 1 张卡牌<br> 2. 装备：Remnants of Succession<br> 3. 移除所选 2 张卡牌 |
 
 
 ## 怪物

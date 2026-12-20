@@ -3,7 +3,7 @@ title: "Anteia"
 description: "Anteia is a 5-star partner whose support class is Psionic."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Psionic Additional Effect applies only while the assigned combatant is a Psionic."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "安忒亞"
   - "安忒亚"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E5%AE%89%E5%BF%92%E4%BA%9A
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | Rarity | 5-star |
 | Support class | Psionic |
 | Faction | Sileyma |
+| Race | Sileyma |
+| Birthdate | January 30 |
+| Gift | Clairvoyance |
+| Voice actor (Korean) | Yeongmi Ahn |
+| Voice actor (Japanese) | Hinano Shirahama |
+| Voice actor (Chinese) | Jing Chen |
+
+## Base stats
+
+| Stat | Value |
+| --- | --- |
+| Attack | +19 |
 
 ## Ego Skill
 
@@ -59,6 +73,16 @@ Attack · Normal · Cost 2
 | 3 | When a card is created for the first time by the assigned Combatant each turn, +12% Damage Amount to Attack Cards for 1 turn. |
 | 4 | When a card is created for the first time by the assigned Combatant each turn, +14% Damage Amount to Attack Cards for 1 turn. |
 | 5 | When a card is created for the first time by the assigned Combatant each turn, +16% Damage Amount to Attack Cards for 1 turn. |
+
+## Exploration Passive
+
+| Name | Level | Ego Manifestation | Effect |
+| --- | --- | --- | --- |
+| Mental Care | 1 | 0 | Decrease the number of Break Recovery Cards required by the assigned Combatant by 1 in Chaos/Sortie |
+| Charisma | 1 | 0 | Decrease Stress Gain Amount by 6% |
+| Charisma | 2 | 2 | Decrease Stress Gain Amount by 12% |
+| Strategic Advice | 1 | 0 | +1 Dice Roll Effect |
+| Strategic Advice | 2 | 4 | +2 Dice Roll Effect |
 
 ## Names
 

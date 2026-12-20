@@ -22,58 +22,58 @@ sources:
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 1 | Differing Creeds | 60 | 1. 3 张卡牌选 1<br>2. HP −20%; 装备：Pendant of Balance<br>3 (随机选项). —<br>4 (随机选项). — |
-| 2 | Differing Creeds | 60 | 1. —<br>2. 装备<br>3. 随机战斗员灵光一闪 ×1; HP −20% |
-| 3 | The One Who Reaches | 60 | 1. 骰子目标 6: 随机装备; 失败时: 结束事件<br>2. 3 张卡牌选 1<br>3. — |
-| 4 | The One Who Reaches | 80 | 1. 信用点数 +120<br>2. —<br>3. 随机装备 |
-| 5 | On Good and Evil | 60 | 情报<br>2. 骰子目标 6: 装备; 信用点数 +40; 失败时: 结束事件<br>3. 移除所选 1 张卡牌<br>攻击. 信用点数 +120 |
-| 6 | On Good and Evil | 60 | 1. 信用点数 +80; 开始战斗<br>2. 装备<br>3. 随机战斗员灵光一闪 ×1<br>攻击. 装备 |
-| 7 | Sacred Contamination | 60 | 情报<br>2. 移除所选 1 张卡牌<br>3. 所选战斗员灵光一闪; HP −20% |
-| 8 | Sacred Contamination | 60 | 1. 移除所选 1 张卡牌<br>2. HP −20%; 所选战斗员灵光一闪<br>3. 装备 |
-| 9 | Unwavering Faith | 60 | 1 (有条件). 随机战斗员灵光一闪 ×1<br>2 (有条件). 信用点数 +140<br>3. HP −20%; 信用点数 +120<br>4. 装备 |
-| 10 | Unwavering Faith | 60 | 1 (有条件). 随机战斗员灵光一闪 ×1<br>2 (有条件). 所选战斗员灵光一闪<br>3. 装备<br>4. HP +10%; 信用点数 +80 |
-| 11 | Unwavering Faith | 80 | 1. 所选战斗员灵光一闪; 所有战斗员压力 +5<br>2. 信用点数 +120<br>3. 3 张卡牌选 1 |
-| 12 | The Predetermined Verdict | 60 | 1. —<br>2. 强制获得卡牌：Strict Discipline; 最大 HP +15%; 所有战斗员压力 −3<br>3. —<br>攻击. 信用点数 +140 |
+| 1 | Differing Creeds | 60 | 1. 从随机 3 张卡牌中选 1 张（Neutral Normal – Rare Card）<br> 2. HP −20%; 装备：Pendant of Balance<br> 3 (随机选项). —<br> 4 (随机选项). — |
+| 2 | Differing Creeds | 60 | 1. —<br> 2. Rare Equipment<br> 3. 随机战斗员灵光一闪 ×1; HP −20% |
+| 3 | The One Who Reaches | 60 | 1. 骰子目标 6: 随机装备（Rare-Legendary equipment）; 失败时: 结束事件<br> 2. 从随机 3 张卡牌中选 1 张（Neutral Normal – Rare Card）<br> 3. — |
+| 4 | The One Who Reaches | 80 | 1. 信用点数 +120<br> 2. —<br> 3. 随机装备（Rare-Legendary equipment） |
+| 5 | On Good and Evil | 60 | 情报<br> 2. 骰子目标 6: Rare Equipment; 信用点数 +40; 失败时: 结束事件<br> 3. 移除所选 1 张卡牌<br> 攻击. 信用点数 +120 |
+| 6 | On Good and Evil | 60 | 1. 信用点数 +80; 开始战斗<br> 2. Rare Equipment<br> 3. 随机战斗员灵光一闪 ×1<br> 攻击. Rare Equipment |
+| 7 | Sacred Contamination | 60 | 情报<br> 2. 移除所选 1 张卡牌<br> 3. 所选战斗员灵光一闪; HP −20% |
+| 8 | Sacred Contamination | 60 | 1. 移除所选 1 张卡牌<br> 2. HP −20%; 所选战斗员灵光一闪<br> 3. Rare Equipment |
+| 9 | Unwavering Faith | 60 | 1 (有条件). 随机战斗员灵光一闪 ×1<br> 2 (有条件). 信用点数 +140<br> 3. HP −20%; 信用点数 +120<br> 4. Rare Equipment |
+| 10 | Unwavering Faith | 60 | 1 (有条件). 随机战斗员灵光一闪 ×1<br> 2 (有条件). 所选战斗员灵光一闪<br> 3. Rare Equipment<br> 4. HP +10%; 信用点数 +80 |
+| 11 | Unwavering Faith | 80 | 1. 所选战斗员灵光一闪; 所有战斗员压力 +5<br> 2. 信用点数 +120<br> 3. 从随机 3 张卡牌中选 1 张（Neutral Normal – Rare Card） |
+| 12 | The Predetermined Verdict | 60 | 1. —<br> 2. 强制获得卡牌：Strict Discipline; 最大 HP +15%; 所有战斗员压力 −3<br> 3. —<br> 攻击. 信用点数 +140 |
 
 ### 区域事件 13–24
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 13 | The Predetermined Verdict | 60 | 1. 移除所选 1 张卡牌<br>2. 所选战斗员灵光一闪; HP −20%<br>3. 骰子目标 6: 装备：Triskelion of Judgment; 失败时: 结束事件<br>攻击. 随机装备 |
-| 14 | Where the Light Once Was | 60 | 1. 随机装备<br>2. 移除所选 1 张卡牌<br>3. HP +10%; 信用点数 +80 |
-| 15 | Where the Light Once Was | 60 | 情报<br>2. 随机战斗员灵光一闪 ×1<br>3. 随机装备<br>攻击. 信用点数 +140 |
-| 16 | Where the Light Once Was | 80 | 1. 信用点数 +140<br>2. 所选战斗员灵光一闪<br>3. 3 张卡牌选 1 |
-| 17 | What Was Called a Blessing | 60 | 1. —<br>2. 所有战斗员压力 −3; 信用点数 +80<br>3. 随机装备 |
-| 18 | What Was Called a Blessing | 60 | 1. 随机战斗员灵光一闪 ×1<br>2. 所有战斗员压力 +10; 3 张卡牌选 1<br>3. 随机装备 |
-| 19 | Into the Deeper Depths | 80 | 1. HP +50%<br>2. 强制获得卡牌：Overflow; 随机 1 张卡牌神之灵光一闪<br>3. HP −20%; 装备：Fragment of Condensed Radiance |
-| 20 | Wavering Faith | 60 | 1. 所选 1 张卡牌灵光一闪; 所有战斗员压力 +5<br>2. 骰子目标 10: 信用点数 +160; 失败时: 信用点数 +40<br>3. 移除所选 1 张卡牌 |
-| 21 | Wavering Faith | 60 | 1. 骰子目标 6: 所选 1 张卡牌灵光一闪; 失败时: 随机 1 张卡牌灵光一闪; 所有战斗员压力 +5<br>2. 随机装备 |
-| 22 | Wavering Faith | 80 | 1. 最大 HP +20%; 信用点数 +40<br>2. 装备; 信用点数 +40<br>3. 所选 1 张卡牌灵光一闪; 信用点数 +40 |
-| 23 | Reason Dyed Red | 60 | 1. 转换所选卡牌<br>2. 骰子目标 10: 所选 1 张卡牌灵光一闪; 失败时: 所有战斗员压力 −3; HP −20%<br>3. 移除所选 1 张卡牌; 所有战斗员压力 −3 |
-| 24 | Reason Dyed Red | 60 | 1. 随机装备<br>2. 骰子目标 10: 移除所选 1 张卡牌; 信用点数 +80; 失败时: 信用点数 +80; 开始战斗<br>3. 信用点数 +140<br>攻击. 信用点数 +140 |
+| 13 | The Predetermined Verdict | 60 | 1. 移除所选 1 张卡牌<br> 2. 所选战斗员灵光一闪; HP −20%<br> 3. 骰子目标 6: 装备：Triskelion of Judgment; 失败时: 结束事件<br> 攻击. 随机装备（Rare-Legendary equipment） |
+| 14 | Where the Light Once Was | 60 | 1. 随机装备（Rare-Legendary equipment）<br> 2. 移除所选 1 张卡牌<br> 3. HP +10%; 信用点数 +80 |
+| 15 | Where the Light Once Was | 60 | 情报<br> 2. 随机战斗员灵光一闪 ×1<br> 3. 随机装备（Rare-Legendary equipment）<br> 攻击. 信用点数 +140 |
+| 16 | Where the Light Once Was | 80 | 1. 信用点数 +140<br> 2. 所选战斗员灵光一闪<br> 3. 从随机 3 张卡牌中选 1 张（Neutral Rare Card） |
+| 17 | What Was Called a Blessing | 60 | 1. —<br> 2. 所有战斗员压力 −3; 信用点数 +80<br> 3. 随机装备（Rare-Legendary equipment） |
+| 18 | What Was Called a Blessing | 60 | 1. 随机战斗员灵光一闪 ×1<br> 2. 所有战斗员压力 +10; 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card）<br> 3. 随机装备（Rare-Legendary equipment） |
+| 19 | Into the Deeper Depths | 80 | 1. HP +50%<br> 2. 强制获得卡牌：Overflow; 随机 1 张卡牌：Diallos Epiphany<br> 3. HP −20%; 装备：Fragment of Condensed Radiance |
+| 20 | Wavering Faith | 60 | 1. 所选 1 张卡牌灵光一闪; 所有战斗员压力 +5<br> 2. 骰子目标 10: 信用点数 +160; 失败时: 信用点数 +40<br> 3. 移除所选 1 张卡牌 |
+| 21 | Wavering Faith | 60 | 1. 骰子目标 6: 所选 1 张卡牌灵光一闪; 失败时: 随机 1 张卡牌灵光一闪; 所有战斗员压力 +5<br> 2. 随机装备（Rare-Legendary equipment） |
+| 22 | Wavering Faith | 80 | 1. 最大 HP +20%; 信用点数 +40<br> 2. Legendary Equipment; 信用点数 +40<br> 3. 所选 1 张卡牌灵光一闪; 信用点数 +40 |
+| 23 | Reason Dyed Red | 60 | 1. 转换所选卡牌<br> 2. 骰子目标 10: 所选 1 张卡牌灵光一闪; 失败时: 所有战斗员压力 −3; HP −20%<br> 3. 移除所选 1 张卡牌; 所有战斗员压力 −3 |
+| 24 | Reason Dyed Red | 60 | 1. 随机装备（Rare-Legendary equipment）<br> 2. 骰子目标 10: 移除所选 1 张卡牌; 信用点数 +80; 失败时: 信用点数 +80; 开始战斗<br> 3. 信用点数 +140<br> 攻击. 信用点数 +140 |
 
 ### 区域事件 25–36
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 25 | Black Baptism | 60 | 1. 骰子目标 8: 装备; 失败时: 装备; 强制获得卡牌：Overflow<br>2. 骰子目标 10: 随机 1 张卡牌神之灵光一闪; 失败时: 随机 1 张卡牌灵光一闪; 所有战斗员压力 +5<br>3. 移除所选 1 张卡牌 |
-| 26 | Black Baptism | 60 | 1. 随机装备<br>2. 随机 1 张卡牌神之灵光一闪<br>3. 装备; 开始战斗<br>攻击. 信用点数 +140 |
-| 27 | Black Baptism | 80 | 1. 装备：Needle of the Severed Overseer<br>2. 所选 1 张卡牌神之灵光一闪 |
-| 28 | Fruit Bound in Blood | 60 | 1. 所选 1 张卡牌灵光一闪<br>2. 信用点数 +160; 开始战斗<br>3. — |
-| 29 | Fruit Bound in Blood | 60 | 1. 所选 1 张卡牌灵光一闪<br>2. 信用点数 +140 |
-| 30 | The Last Discipline | 60 | 1. —<br>2. 骰子目标 10: 装备; 失败时: 随机装备; 开始战斗<br>攻击. 信用点数 +160 |
-| 31 | The Last Discipline | 60 | 1. —<br>2. 信用点数 +160 |
-| 32 | The Last Discipline | 80 | 1. 所选 1 张卡牌神之灵光一闪<br>2. 装备 |
-| 33 | The Plan Before Creation | 60 | 情报<br>2. 骰子目标 10: 所选 1 张卡牌神之灵光一闪; 失败时: 结束事件<br>3. 装备：Split Design Core |
-| 34 | The Plan Before Creation | 60 | 1. 信用点数 +160; 开始战斗<br>2. 移除所选 1 张卡牌<br>3. 装备：Split Design Core |
-| 35 | The Plan Before Creation | 80 | 1. 卡牌：Defaced Relic; 所有战斗员压力 −6<br>2. 所选 1 张卡牌神之灵光一闪<br>3. 装备：Split Design Core; 信用点数 +40 |
-| 36 | The Irresistible Touch | 80 | 1 (有条件, 随机选项). 随机 3 张卡牌选 1 复制<br>1 (有条件, 随机选项). 选择战斗员，从其 3 张卡牌选 1 复制<br>2. 移除所选 1 张卡牌<br>3. 装备：Imitated Hand |
+| 25 | Black Baptism | 60 | 1. 骰子目标 8: Legendary Equipment; 失败时: Legendary Equipment; 强制获得卡牌：Overflow<br> 2. 骰子目标 10: 随机 1 张卡牌：Divine Epiphany; 失败时: 随机 1 张卡牌灵光一闪; 所有战斗员压力 +5<br> 3. 移除所选 1 张卡牌 |
+| 26 | Black Baptism | 60 | 1. 随机装备（Rare-Legendary equipment）<br> 2. 随机 1 张卡牌：Divine Epiphany<br> 3. Legendary Equipment; 开始战斗<br> 攻击. 信用点数 +140 |
+| 27 | Black Baptism | 80 | 1. 装备：Needle of the Severed Overseer<br> 2. 所选 1 张卡牌：Diallos Epiphany |
+| 28 | Fruit Bound in Blood | 60 | 1. 所选 1 张卡牌灵光一闪<br> 2. 信用点数 +160; 开始战斗<br> 3. — |
+| 29 | Fruit Bound in Blood | 60 | 1. 所选 1 张卡牌灵光一闪<br> 2. 信用点数 +140 |
+| 30 | The Last Discipline | 60 | 1. —<br> 2. 骰子目标 10: Legendary Equipment; 失败时: 随机装备（Rare-Legendary equipment）; 开始战斗<br> 攻击. 信用点数 +160 |
+| 31 | The Last Discipline | 60 | 1. —<br> 2. 信用点数 +160 |
+| 32 | The Last Discipline | 80 | 1. 所选 1 张卡牌：Diallos Epiphany<br> 2. Mythic Equipment |
+| 33 | The Plan Before Creation | 60 | 情报<br> 2. 骰子目标 10: 所选 1 张卡牌：Diallos Epiphany; 失败时: 结束事件<br> 3. 装备：Split Design Core |
+| 34 | The Plan Before Creation | 60 | 1. 信用点数 +160; 开始战斗<br> 2. 移除所选 1 张卡牌<br> 3. 装备：Split Design Core |
+| 35 | The Plan Before Creation | 80 | 1. 卡牌：Defaced Relic; 所有战斗员压力 −6<br> 2. 所选 1 张卡牌：Diallos Epiphany<br> 3. 装备：Split Design Core; 信用点数 +40 |
+| 36 | The Irresistible Touch | 80 | 1 (有条件, 随机选项). 随机 3 张卡牌选 1 复制（Rare or higher card）<br> 1 (有条件, 随机选项). 选择战斗员，从其 3 张卡牌选 1 复制（Rare or higher card）<br> 2. 移除所选 1 张卡牌<br> 3. 装备：Imitated Hand |
 
 ### 区域事件 37–37
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 37 | The Deepest Place | 80 | 1. 复制所选 1 张卡牌<br>2. 装备：The Final Command<br>3. 移除所选 2 张卡牌 |
+| 37 | The Deepest Place | 80 | 1. 复制所选 1 张卡牌<br> 2. 装备：The Final Command<br> 3. 移除所选 2 张卡牌 |
 
 
 ## 怪物

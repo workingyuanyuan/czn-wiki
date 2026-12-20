@@ -22,60 +22,60 @@ sources:
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 1 | Guardian of the Boundary | 60 | 1. 骰子目标 7: 随机装备; 失败时: HP −20%<br>2. 信用点数 +80<br>3. 装备 |
-| 2 | Guardian of the Boundary | 60 | 1. 骰子目标 6: 战斗效果; 失败时: 随机装备<br>2. 骰子目标 6: 10 张卡牌选 1; 失败时: —<br>3. 信用点数 +80<br>攻击. 战斗效果 |
-| 3 | Self-Encroachment | 60 | 1. 信用点数 +80<br>2. 骰子目标 11: 10 张卡牌选 1; 失败时: 3 张卡牌选 1; 开始战斗<br>3. 移除所选 1 张卡牌<br>攻击. 随机装备 |
-| 4 | Self-Encroachment | 80 | 1. 信用点数 +120<br>2. 骰子目标 8: 3 张卡牌选 1; 失败时: 3 张卡牌选 1; 开始战斗<br>3. 移除所选 1 张卡牌<br>攻击. 随机装备 |
-| 5 | Echoing Canyon | 80 | 1. 所有战斗员压力 +5; 所选战斗员灵光一闪<br>2. 骰子目标 7: 所选战斗员灵光一闪; 失败时: 强制获得卡牌：Schizophrenia; 随机战斗员灵光一闪 ×1<br>3. 所有战斗员压力 −6 |
-| 6 | Cleaner of Peltion | 60 | 情报<br>2. 装备：Administrator ID Badge<br>3. 随机战斗员灵光一闪 ×1<br>攻击. 装备：Administrator ID Badge; 信用点数 +40 |
-| 7 | Cleaner of Peltion | 60 | 情报<br>2. 装备：Administrator ID Badge<br>3. 信用点数 +100<br>攻击. 装备：Administrator ID Badge; 信用点数 +40 |
-| 8 | Remnants of Failure | 60 | 1. 骰子目标 10: 信用点数 +140; 失败时: HP −20%; 信用点数 +60<br>2. 骰子目标 8: 10 张卡牌选 1; 失败时: 3 张卡牌选 1<br>3. 信用点数 +80 |
-| 9 | Remnants of Failure | 60 | 1. 骰子目标 11: 将所选卡牌转换为Mutant Sample; 失败时: 所有战斗员压力 +5; 卡牌：Mutant Sample<br>2. 随机战斗员灵光一闪 ×1<br>3. 随机装备 |
-| 10 | Emergency Broadcast System | 60 | 1. 骰子目标 8: 战斗效果; 失败时: 战斗效果<br>2. 随机战斗员灵光一闪 ×1<br>3. 随机装备 |
-| 11 | Manager’s Record | 60 | 情报<br>2. 随机装备<br>3. 信用点数 +100 |
-| 12 | Manager’s Record | 60 | 情报<br>2. 3 张卡牌选 1<br>3. 随机装备 |
+| 1 | Guardian of the Boundary | 60 | 1. 骰子目标 7: 随机装备（Rare-Legendary equipment）; 失败时: HP −20%<br> 2. 信用点数 +80<br> 3. Rare Equipment |
+| 2 | Guardian of the Boundary | 60 | 1. 骰子目标 6: 战斗效果; 失败时: 随机装备（Rare Equipment）<br> 2. 骰子目标 6: 从随机 10 张卡牌中选 1 张（Neutral Normal Card）; 失败时: —<br> 3. 信用点数 +80<br> 攻击. 战斗效果 |
+| 3 | Self-Encroachment | 60 | 1. 信用点数 +80<br> 2. 骰子目标 11: 从随机 10 张卡牌中选 1 张（Neutral Normal Card）; 失败时: 从随机 3 张卡牌中选 1 张（Neutral Normal Card）; 开始战斗<br> 3. 移除所选 1 张卡牌<br> 攻击. 随机装备（Rare Equipment） |
+| 4 | Self-Encroachment | 80 | 1. 信用点数 +120<br> 2. 骰子目标 8: 从随机 3 张卡牌中选 1 张（Neutral Rare Card）; 失败时: 从随机 3 张卡牌中选 1 张（Neutral Normal Card）; 开始战斗<br> 3. 移除所选 1 张卡牌<br> 攻击. 随机装备（Rare Equipment） |
+| 5 | Echoing Canyon | 80 | 1. 所有战斗员压力 +5; 所选战斗员灵光一闪<br> 2. 骰子目标 7: 所选战斗员灵光一闪; 失败时: 强制获得卡牌：Schizophrenia; 随机战斗员灵光一闪 ×1<br> 3. 所有战斗员压力 −6 |
+| 6 | Cleaner of Peltion | 60 | 情报<br> 2. 装备：Administrator ID Badge<br> 3. 随机战斗员灵光一闪 ×1<br> 攻击. 装备：Administrator ID Badge; 信用点数 +40 |
+| 7 | Cleaner of Peltion | 60 | 情报<br> 2. 装备：Administrator ID Badge<br> 3. 信用点数 +100<br> 攻击. 装备：Administrator ID Badge; 信用点数 +40 |
+| 8 | Remnants of Failure | 60 | 1. 骰子目标 10: 信用点数 +140; 失败时: HP −20%; 信用点数 +60<br> 2. 骰子目标 8: 从随机 10 张卡牌中选 1 张（Neutral Normal – Rare Card）; 失败时: 从随机 3 张卡牌中选 1 张（Neutral Normal – Rare Card）<br> 3. 信用点数 +80 |
+| 9 | Remnants of Failure | 60 | 1. 骰子目标 11: 将所选卡牌转换为Mutant Sample; 失败时: 所有战斗员压力 +5; 卡牌：Mutant Sample<br> 2. 随机战斗员灵光一闪 ×1<br> 3. 随机装备（Rare-Legendary equipment） |
+| 10 | Emergency Broadcast System | 60 | 1. 骰子目标 8: 战斗效果; 失败时: 战斗效果<br> 2. 随机战斗员灵光一闪 ×1<br> 3. 随机装备（Rare-Legendary equipment） |
+| 11 | Manager’s Record | 60 | 情报<br> 2. 随机装备（Rare-Legendary equipment）<br> 3. 信用点数 +100 |
+| 12 | Manager’s Record | 60 | 情报<br> 2. 从随机 3 张卡牌中选 1 张（Neutral Rare Card）<br> 3. 随机装备（Rare-Legendary equipment） |
 
 ### 区域事件 13–24
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 13 | Manager’s Record | 60 | 情报<br>2. 骰子目标 8: 所选战斗员灵光一闪; 失败时: 所有战斗员压力 +5; 随机战斗员灵光一闪 ×1<br>3. 所有战斗员压力 −3 |
-| 14 | A Mouthful | 80 | 1. 所选战斗员灵光一闪<br>2. 骰子目标 8: 3 张卡牌选 1; 失败时: 强制获得卡牌：Schizophrenia; 3 张卡牌选 1<br>3. 移除所选 2 张卡牌 |
-| 15 | Memorandum | 60 | 1. 所有战斗员压力 +5; 3 张卡牌选 1<br>2. 骰子目标 10: 装备：Rocket-Adorned Cape; 失败时: 随机装备<br>3. 随机 1 张卡牌灵光一闪 |
-| 16 | Memorandum | 60 | 1. 所有战斗员压力 −6<br>2. 所有战斗员压力 +10; 装备：Wings of Freedom<br>3. 最大 HP +15% |
-| 17 | Memorandum | 80 | 1. 骰子目标 8: 所选 1 张卡牌神之灵光一闪; 失败时: 随机 1 张卡牌灵光一闪<br>2. 随机 1 张卡牌神之灵光一闪<br>3. 信用点数 +180 |
-| 18 | Meal Time | 60 | 1. —<br>2 (有条件, 随机选项). 骰子目标 12: 10 张卡牌选 1; 失败时: 10 张卡牌选 1; 开始战斗<br>3 (有条件, 随机选项). 10 张卡牌选 1<br>4. 结束事件 |
-| 19 | Memory Archive | 60 | 1 (随机选项). 骰子目标 5: 3 张卡牌选 1; 重复事件; 失败时: HP −20%<br>2 (随机选项). 骰子目标 7: 3 张卡牌选 1; 重复事件; 失败时: HP −20%<br>3 (随机选项). 骰子目标 9: 10 张卡牌选 1; 重复事件; 失败时: HP −20% |
-| 20 | Explorer of the Void | 60 | 情报<br>2. —<br>3. 结束事件<br>攻击. — |
-| 21 | Explorer of the Void | 60 | 情报<br>2. —<br>3. 结束事件<br>攻击. — |
-| 22 | Explorer of the Void | 60 | 情报<br>2. —<br>3. 结束事件<br>攻击. — |
-| 23 | Display of Tragedy | 60 | 情报<br>2. 卡牌：Hyper Regeneration<br>3. 骰子目标 12: 装备：Replica Core; 失败时: 装备：Replica Core |
-| 24 | Failed Replica | 60 | 1. 装备<br>2. 骰子目标 7: 所有战斗员压力 −9; 失败时: 所有战斗员压力 −3<br>3. 3 张卡牌选 1<br>攻击. 随机装备 |
+| 13 | Manager’s Record | 60 | 情报<br> 2. 骰子目标 8: 所选战斗员灵光一闪; 失败时: 所有战斗员压力 +5; 随机战斗员灵光一闪 ×1<br> 3. 所有战斗员压力 −3 |
+| 14 | A Mouthful | 80 | 1. 所选战斗员灵光一闪<br> 2. 骰子目标 8: 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card）; 失败时: 强制获得卡牌：Schizophrenia; 从随机 3 张卡牌中选 1 张（Neutral Rare Card）<br> 3. 移除所选 2 张卡牌 |
+| 15 | Memorandum | 60 | 1. 所有战斗员压力 +5; 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card）<br> 2. 骰子目标 10: 装备：Rocket-Adorned Cape; 失败时: 随机装备（Rare Equipment）<br> 3. 随机 1 张卡牌灵光一闪 |
+| 16 | Memorandum | 60 | 1. 所有战斗员压力 −6<br> 2. 所有战斗员压力 +10; 装备：Wings of Freedom<br> 3. 最大 HP +15% |
+| 17 | Memorandum | 80 | 1. 骰子目标 8: 所选 1 张卡牌：Nihilum Epiphany; 失败时: 随机 1 张卡牌灵光一闪<br> 2. 随机 1 张卡牌：Nihilum Epiphany<br> 3. 信用点数 +180 |
+| 18 | Meal Time | 60 | 1. —<br> 2 (有条件, 随机选项). 骰子目标 12: 从随机 10 张卡牌中选 1 张（Neutral Rare – Legendary Card）; 失败时: 从随机 10 张卡牌中选 1 张（Neutral Normal Card）; 开始战斗<br> 3 (有条件, 随机选项). 从随机 10 张卡牌中选 1 张（Neutral Rare – Legendary Card）<br> 4. 结束事件 |
+| 19 | Memory Archive | 60 | 1 (随机选项). 骰子目标 5: 从随机 3 张卡牌中选 1 张（Neutral Rare Card）; 重复事件; 失败时: HP −20%<br> 2 (随机选项). 骰子目标 7: 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card）; 重复事件; 失败时: HP −20%<br> 3 (随机选项). 骰子目标 9: 从随机 10 张卡牌中选 1 张（Neutral Rare – Legendary Card）; 重复事件; 失败时: HP −20% |
+| 20 | Explorer of the Void | 60 | 情报<br> 2. —<br> 3. 结束事件<br> 攻击. — |
+| 21 | Explorer of the Void | 60 | 情报<br> 2. —<br> 3. 结束事件<br> 攻击. — |
+| 22 | Explorer of the Void | 60 | 情报<br> 2. —<br> 3. 结束事件<br> 攻击. — |
+| 23 | Display of Tragedy | 60 | 情报<br> 2. 卡牌：Hyper Regeneration<br> 3. 骰子目标 12: 装备：Replica Core; 失败时: 装备：Replica Core |
+| 24 | Failed Replica | 60 | 1. Legendary Equipment<br> 2. 骰子目标 7: 所有战斗员压力 −9; 失败时: 所有战斗员压力 −3<br> 3. 从随机 3 张卡牌中选 1 张（Neutral Rare Card）<br> 攻击. 随机装备（Legendary Equipment） |
 
 ### 区域事件 25–36
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 25 | Failed Replica | 80 | 1. —<br>2. 骰子目标 8: 10 张卡牌选 1; 失败时: 10 张卡牌选 1<br>3. 装备; 开始战斗<br>攻击. 随机装备 |
-| 26 | Projection of Desire | 60 | 1. 所有战斗员压力 −6<br>2. 3 张卡牌选 1<br>3. 所有战斗员压力 +5; 随机 1 张卡牌神之灵光一闪 |
-| 27 | Logic Error | 60 | 1. 装备：Source of the Forbidden<br>2. 战斗效果<br>3. 信用点数 +160 |
-| 28 | Logic Error | 60 | 1. 装备：Source of the Forbidden<br>2. 战斗效果<br>3. 信用点数 +160 |
-| 29 | Heart of the Ore Vein | 60 | 1. 骰子目标 12: 装备：Chimeranite; 失败时: 所有战斗员压力 +15; 装备：Chimeranite<br>2. 所有战斗员压力 +5; 随机 1 张卡牌神之灵光一闪<br>3 (有条件, 随机选项). 随机 3 张卡牌选 1 复制<br>4 (有条件, 随机选项). 选择战斗员，从其 3 张卡牌选 1 复制 |
-| 30 | Heart of the Ore Vein | 80 | 1. 装备：Chimeranite<br>2. 所选 1 张卡牌神之灵光一闪<br>3. 强制获得卡牌：Schizophrenia; 复制所选 1 张卡牌（含禁忌卡牌） |
-| 31 | Dimensional Tunnel | 100 | 1 (有条件, 随机选项). 进入次元隧道<br>2 (有条件, 随机选项). 进入次元隧道<br>3 (有条件, 随机选项). 进入次元隧道<br>4 (有条件, 随机选项). 进入次元隧道<br>5 (有条件, 随机选项). 进入次元隧道<br>6 (有条件, 随机选项). 进入次元隧道<br>7. 结束事件 |
-| 32 | A Child Locked in a Room | 60 | 1. 所有战斗员压力 −9; 战斗效果<br>2. 所有战斗员压力 −6; 战斗效果<br>3 (随机选项). 所有战斗员压力 −3<br>4 (有条件, 随机选项). 战斗效果; 战斗效果 |
-| 33 | Researcher's Agony | 60 | 1. 随机 1 张卡牌神之灵光一闪; 战斗效果<br>2. 随机战斗员灵光一闪 ×1<br>3 (有条件). 战斗效果; 战斗效果 |
-| 34 | Proof of Existence | 60 | 1. 随机 1 张卡牌神之灵光一闪; 战斗效果<br>2. 所选 1 张卡牌灵光一闪; 战斗效果<br>3 (随机选项). 随机战斗员灵光一闪 ×1<br>4 (有条件, 随机选项). 战斗效果; 战斗效果 |
-| 35 | Imprint of Agony | 60 | 1. 信用点数 +200; 战斗效果<br>2. 信用点数 +100; 战斗效果<br>3 (有条件). 战斗效果; 战斗效果 |
-| 36 | Stagnant Time | 60 | 1. 所选战斗员灵光一闪; 战斗效果<br>2. 随机战斗员灵光一闪 ×1<br>3 (有条件). 战斗效果; 战斗效果 |
+| 25 | Failed Replica | 80 | 1. —<br> 2. 骰子目标 8: 从随机 10 张卡牌中选 1 张（Neutral Rare – Legendary Card）; 失败时: 从随机 10 张卡牌中选 1 张（Neutral Rare – Legendary Card）<br> 3. Legendary Equipment; 开始战斗<br> 攻击. 随机装备（Legendary Equipment） |
+| 26 | Projection of Desire | 60 | 1. 所有战斗员压力 −6<br> 2. 从随机 3 张卡牌中选 1 张（Neutral Rare – Legendary Card）<br> 3. 所有战斗员压力 +5; 随机 1 张卡牌：Nihilum Epiphany |
+| 27 | Logic Error | 60 | 1. 装备：Source of the Forbidden<br> 2. 战斗效果<br> 3. 信用点数 +160 |
+| 28 | Logic Error | 60 | 1. 装备：Source of the Forbidden<br> 2. 战斗效果<br> 3. 信用点数 +160 |
+| 29 | Heart of the Ore Vein | 60 | 1. 骰子目标 12: 装备：Chimeranite; 失败时: 所有战斗员压力 +15; 装备：Chimeranite<br> 2. 所有战斗员压力 +5; 随机 1 张卡牌：Nihilum Epiphany<br> 3 (有条件, 随机选项). 随机 3 张卡牌选 1 复制（Rare or higher card）<br> 4 (有条件, 随机选项). 选择战斗员，从其 3 张卡牌选 1 复制（Rare or higher card） |
+| 30 | Heart of the Ore Vein | 80 | 1. 装备：Chimeranite<br> 2. 所选 1 张卡牌：Nihilum Epiphany<br> 3. 强制获得卡牌：Schizophrenia; 复制所选 1 张卡牌（含禁忌卡牌） |
+| 31 | Dimensional Tunnel | 100 | 1 (有条件, 随机选项). 进入次元隧道<br> 2 (有条件, 随机选项). 进入次元隧道<br> 3 (有条件, 随机选项). 进入次元隧道<br> 4 (有条件, 随机选项). 进入次元隧道<br> 5 (有条件, 随机选项). 进入次元隧道<br> 6 (有条件, 随机选项). 进入次元隧道<br> 7. 结束事件 |
+| 32 | A Child Locked in a Room | 60 | 1. 所有战斗员压力 −9; 战斗效果<br> 2. 所有战斗员压力 −6; 战斗效果<br> 3 (随机选项). 所有战斗员压力 −3<br> 4 (有条件, 随机选项). 战斗效果; 战斗效果 |
+| 33 | Researcher's Agony | 60 | 1. 随机 1 张卡牌：Nihilum Epiphany; 战斗效果<br> 2. 随机战斗员灵光一闪 ×1<br> 3 (有条件). 战斗效果; 战斗效果 |
+| 34 | Proof of Existence | 60 | 1. 随机 1 张卡牌：Nihilum Epiphany; 战斗效果<br> 2. 所选 1 张卡牌灵光一闪; 战斗效果<br> 3 (随机选项). 随机战斗员灵光一闪 ×1<br> 4 (有条件, 随机选项). 战斗效果; 战斗效果 |
+| 35 | Imprint of Agony | 60 | 1. 信用点数 +200; 战斗效果<br> 2. 信用点数 +100; 战斗效果<br> 3 (有条件). 战斗效果; 战斗效果 |
+| 36 | Stagnant Time | 60 | 1. 所选战斗员灵光一闪; 战斗效果<br> 2. 随机战斗员灵光一闪 ×1<br> 3 (有条件). 战斗效果; 战斗效果 |
 
 ### 区域事件 37–39
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 37 | Call of the Void | 80 | 1. 随机 1 张卡牌神之灵光一闪; 战斗效果<br>2. 所选 1 张卡牌神之灵光一闪; 战斗效果<br>3 (有条件). 战斗效果; 战斗效果 |
-| 38 | Records of a Toast | 80 | 情报<br>2 (有条件, 随机选项). 离开次元隧道<br>3 (有条件, 随机选项). 离开次元隧道<br>4 (有条件, 随机选项). 离开次元隧道<br>5 (有条件, 随机选项). 离开次元隧道 |
-| 39 | Demise Gate | 80 | 1. 随机 1 张卡牌神之灵光一闪<br>2 (有条件, 随机选项). 命运：Liberation<br>3 (有条件, 随机选项). 命运：Closure<br>4 (有条件, 随机选项). 命运：Liberation<br>5 (有条件, 随机选项). 命运：Closure |
+| 37 | Call of the Void | 80 | 1. 随机 1 张卡牌：Nihilum Epiphany; 战斗效果<br> 2. 所选 1 张卡牌：Nihilum Epiphany; 战斗效果<br> 3 (有条件). 战斗效果; 战斗效果 |
+| 38 | Records of a Toast | 80 | 情报<br> 2 (有条件, 随机选项). 离开次元隧道<br> 3 (有条件, 随机选项). 离开次元隧道<br> 4 (有条件, 随机选项). 离开次元隧道<br> 5 (有条件, 随机选项). 离开次元隧道 |
+| 39 | Demise Gate | 80 | 1. 随机 1 张卡牌：Nihilum Epiphany<br> 2 (有条件, 随机选项). 命运：Liberation<br> 3 (有条件, 随机选项). 命运：Closure<br> 4 (有条件, 随机选项). 命运：Liberation<br> 5 (有条件, 随机选项). 命运：Closure |
 
 
 ## 怪物

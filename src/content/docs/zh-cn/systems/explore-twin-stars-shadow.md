@@ -22,51 +22,51 @@ sources:
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 1 | The Hatchery | 60 | 1. HP −30%; 转换所选卡牌<br>2. 骰子目标 6: 移除所选 1 张卡牌; 信用点数 +40; 失败时: 结束事件<br>3. 结束事件<br>攻击. 装备; 卡牌：Fluider; 信用点数 +40 |
-| 2 | The Hatchery | 60 | 1. 所有战斗员压力 +5; 装备：Crustacean Fluider<br>2. 骰子目标 6: 将所选卡牌转换为Fluider; 失败时: 结束事件<br>攻击. 装备 |
-| 3 | The Hatchery | 80 | 1. 骰子目标 5: 将所选卡牌转换为Purple Duty; 最大 HP +5%; 失败时: 将所选卡牌转换为Purple Duty<br>2. 移除所选 2 张卡牌<br>攻击. 所选战斗员灵光一闪 |
-| 4 | The Hatchery | 60 | 1 (有条件, 随机选项). 装备<br>2. 所有战斗员压力 +5; 转换所选卡牌 |
-| 5 | The Hatchery | 60 | 1. 装备<br>3. 移除所选 1 张卡牌<br>攻击. 装备 |
-| 6 | Gigantic Mushroom | 60 | 1. 最大 HP +10%<br>3. 随机战斗员灵光一闪 ×1; 强制获得卡牌：Parasitic Spores<br>攻击. 卡牌：Fragrant Bait |
-| 7 | Gigantic Mushroom | 80 | 1. 最大 HP +10%<br>3. 将所选卡牌转换为Fragrant Bait<br>4. 所选战斗员灵光一闪; 强制获得卡牌：Parasitic Spores<br>攻击. 所选战斗员灵光一闪 |
-| 8 | Gigantic Mushroom | 60 | 1. 骰子目标 8: 将所选卡牌转换为Fragrant Bait; 失败时: 卡牌：Fragrant Bait; 开始战斗<br>2. 强制获得卡牌：Parasitic Spores; 随机战斗员灵光一闪 ×1<br>3. 最大 HP +10%<br>攻击. 卡牌：Fragrant Bait |
-| 9 | The Invader's Backbone | 60 | 1. 信用点数 +100<br>2. 所选战斗员灵光一闪; 强制获得卡牌：Parasitic Spores<br>攻击. 信用点数 +80 |
-| 10 | The Invader's Backbone | 60 | 1 (有条件). 骰子目标 8: 所选战斗员灵光一闪; 失败时: 结束事件<br>2 (有条件, 随机选项). 信用点数 +70<br>3 (有条件, 随机选项). 骰子目标 7: 信用点数 +80; 失败时: 强制获得卡牌：Parasitic Spores<br>4 (有条件). 结束事件<br>攻击. 所选战斗员灵光一闪; 信用点数 +40 |
-| 11 | The Invader's Backbone | 80 | 1. 信用点数 +100<br>2. 所选战斗员灵光一闪<br>3. 强制获得卡牌：Purple Phantom; 装备：Lepidola's Wing<br>攻击. 所选战斗员灵光一闪 |
-| 12 | The Invader's Backbone | 60 | 1. 骰子目标 6: 所选战斗员灵光一闪; 失败时: 所有战斗员压力 +5; 所选战斗员灵光一闪<br>2. 信用点数 +100<br>3. 随机装备 |
+| 1 | The Hatchery | 60 | 1. HP −30%; 转换所选卡牌<br> 2. 骰子目标 6: 移除所选 1 张卡牌; 信用点数 +40; 失败时: 结束事件<br> 3. 结束事件<br> 攻击. Rare Equipment; 卡牌：Fluider; 信用点数 +40 |
+| 2 | The Hatchery | 60 | 1. 所有战斗员压力 +5; 装备：Crustacean Fluider<br> 2. 骰子目标 6: 将所选卡牌转换为Fluider; 失败时: 结束事件<br> 攻击. Rare Equipment |
+| 3 | The Hatchery | 80 | 1. 骰子目标 5: 将所选卡牌转换为Purple Duty; 最大 HP +5%; 失败时: 将所选卡牌转换为Purple Duty<br> 2. 移除所选 2 张卡牌<br> 攻击. 所选战斗员灵光一闪 |
+| 4 | The Hatchery | 60 | 1 (有条件, 随机选项). Rare Equipment<br> 2. 所有战斗员压力 +5; 转换所选卡牌 |
+| 5 | The Hatchery | 60 | 1. Rare Equipment<br> 3. 移除所选 1 张卡牌<br> 攻击. Rare Equipment |
+| 6 | Gigantic Mushroom | 60 | 1. 最大 HP +10%<br> 3. 随机战斗员灵光一闪 ×1; 强制获得卡牌：Parasitic Spores<br> 攻击. 卡牌：Fragrant Bait |
+| 7 | Gigantic Mushroom | 80 | 1. 最大 HP +10%<br> 3. 将所选卡牌转换为Fragrant Bait<br> 4. 所选战斗员灵光一闪; 强制获得卡牌：Parasitic Spores<br> 攻击. 所选战斗员灵光一闪 |
+| 8 | Gigantic Mushroom | 60 | 1. 骰子目标 8: 将所选卡牌转换为Fragrant Bait; 失败时: 卡牌：Fragrant Bait; 开始战斗<br> 2. 强制获得卡牌：Parasitic Spores; 随机战斗员灵光一闪 ×1<br> 3. 最大 HP +10%<br> 攻击. 卡牌：Fragrant Bait |
+| 9 | The Invader's Backbone | 60 | 1. 信用点数 +100<br> 2. 所选战斗员灵光一闪; 强制获得卡牌：Parasitic Spores<br> 攻击. 信用点数 +80 |
+| 10 | The Invader's Backbone | 60 | 1 (有条件). 骰子目标 8: 所选战斗员灵光一闪; 失败时: 结束事件<br> 2 (有条件, 随机选项). 信用点数 +70<br> 3 (有条件, 随机选项). 骰子目标 7: 信用点数 +80; 失败时: 强制获得卡牌：Parasitic Spores<br> 4 (有条件). 结束事件<br> 攻击. 所选战斗员灵光一闪; 信用点数 +40 |
+| 11 | The Invader's Backbone | 80 | 1. 信用点数 +100<br> 2. 所选战斗员灵光一闪<br> 3. 强制获得卡牌：Purple Phantom; 装备：Lepidola's Wing<br> 攻击. 所选战斗员灵光一闪 |
+| 12 | The Invader's Backbone | 60 | 1. 骰子目标 6: 所选战斗员灵光一闪; 失败时: 所有战斗员压力 +5; 所选战斗员灵光一闪<br> 2. 信用点数 +100<br> 3. 随机装备（Rare-Legendary equipment） |
 
 ### 区域事件 13–24
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 13 | Terrible Farming | 60 | 1. 随机装备<br>2 (有条件). 骰子目标 10: 装备：Kirak’s Core; 失败时: HP −30%; 随机装备<br>3 (有条件). 骰子目标 6: 装备：Kirak’s Core; 失败时: HP −30%; 随机装备<br>攻击 (有条件). — |
-| 14 | Terrible Farming | 60 | 1. 骰子目标 7: 随机装备; 信用点数 +40; 失败时: 随机装备; 信用点数 +40; 开始战斗<br>2. —<br>攻击. 随机装备; 信用点数 +40 |
-| 15 | The Food Warehouse | 60 | 1. 骰子目标 6: HP +10%; 卡牌：Fresh Raw Meat; 失败时: 开始战斗<br>3. 骰子目标 6: 最大 HP +15%; 失败时: 开始战斗<br>4. 装备<br>攻击. — |
-| 16 | The Food Warehouse | 60 | 1. 强制获得卡牌：Purple Phantom; 所选战斗员灵光一闪<br>2. 装备 |
-| 17 | The Food Warehouse | 60 | 1. 最大 HP +10%<br>2. — |
-| 18 | The Invader's Honey | 60 | 1. 骰子目标 8: 所选战斗员灵光一闪; 失败时: 所选战斗员灵光一闪; 开始战斗<br>2. 随机装备 |
-| 19 | The Invader's Honey | 60 | 1. 信用点数 +100<br>2. 骰子目标 8: 所选战斗员灵光一闪; 失败时: 结束事件<br>攻击. 所选战斗员灵光一闪 |
-| 20 | The Invader's Honey | 60 | 1. 随机装备<br>2. 随机战斗员灵光一闪 ×1<br>3 (有条件). 骰子目标 5: 重复事件; 失败时: 结束事件<br>4 (有条件). 骰子目标 7: 信用点数 +170; 失败时: 结束事件 |
-| 21 | The Invader's Honey | 60 | 1. 随机装备<br>3. HP −20%; 所选战斗员灵光一闪<br>攻击. 所选战斗员灵光一闪 |
-| 22 | Breathing Nest | 60 | 1. HP +40%; 所有战斗员压力 −6<br>2 (随机选项). —<br>3 (随机选项). —<br>4 (随机选项). —<br>5 (随机选项). — |
-| 23 | Breathing Nest | 80 | 1. HP +50%; 所有战斗员压力 −9<br>2. — |
-| 24 | Royal Cradle | 60 | 1. 装备<br>2. — |
+| 13 | Terrible Farming | 60 | 1. 随机装备（Rare-Legendary equipment）<br> 2 (有条件). 骰子目标 10: 装备：Kirak’s Core; 失败时: HP −30%; 随机装备（Rare-Legendary equipment）<br> 3 (有条件). 骰子目标 6: 装备：Kirak’s Core; 失败时: HP −30%; 随机装备（Rare-Legendary equipment）<br> 攻击 (有条件). — |
+| 14 | Terrible Farming | 60 | 1. 骰子目标 7: 随机装备（Rare-Legendary equipment）; 信用点数 +40; 失败时: 随机装备（Rare-Legendary equipment）; 信用点数 +40; 开始战斗<br> 2. —<br> 攻击. 随机装备（Rare-Legendary equipment）; 信用点数 +40 |
+| 15 | The Food Warehouse | 60 | 1. 骰子目标 6: HP +10%; 卡牌：Fresh Raw Meat; 失败时: 开始战斗<br> 3. 骰子目标 6: 最大 HP +15%; 失败时: 开始战斗<br> 4. Rare Equipment<br> 攻击. — |
+| 16 | The Food Warehouse | 60 | 1. 强制获得卡牌：Purple Phantom; 所选战斗员灵光一闪<br> 2. Rare Equipment |
+| 17 | The Food Warehouse | 60 | 1. 最大 HP +10%<br> 2. — |
+| 18 | The Invader's Honey | 60 | 1. 骰子目标 8: 所选战斗员灵光一闪; 失败时: 所选战斗员灵光一闪; 开始战斗<br> 2. 随机装备（Rare-Legendary equipment） |
+| 19 | The Invader's Honey | 60 | 1. 信用点数 +100<br> 2. 骰子目标 8: 所选战斗员灵光一闪; 失败时: 结束事件<br> 攻击. 所选战斗员灵光一闪 |
+| 20 | The Invader's Honey | 60 | 1. 随机装备（Rare-Legendary equipment）<br> 2. 随机战斗员灵光一闪 ×1<br> 3 (有条件). 骰子目标 5: 重复事件; 失败时: 结束事件<br> 4 (有条件). 骰子目标 7: 信用点数 +170; 失败时: 结束事件 |
+| 21 | The Invader's Honey | 60 | 1. 随机装备（Rare-Legendary equipment）<br> 3. HP −20%; 所选战斗员灵光一闪<br> 攻击. 所选战斗员灵光一闪 |
+| 22 | Breathing Nest | 60 | 1. HP +40%; 所有战斗员压力 −6<br> 2 (随机选项). —<br> 3 (随机选项). —<br> 4 (随机选项). —<br> 5 (随机选项). — |
+| 23 | Breathing Nest | 80 | 1. HP +50%; 所有战斗员压力 −9<br> 2. — |
+| 24 | Royal Cradle | 60 | 1. Legendary Equipment<br> 2. — |
 
 ### 区域事件 25–35
 
 | 编号 | 事件 | 探索点数 | 选项与记录结果 |
 | --- | --- | --- | --- |
-| 25 | Royal Cradle | 80 | 1. 装备<br>2. — |
-| 26 | An Envoy of the Kingdom | 60 | 1. 骰子目标 7: 所选战斗员灵光一闪; 失败时: 信用点数 +10<br>2. 骰子目标 7: 随机装备; 信用点数 +40; 失败时: 结束事件<br>3. 骰子目标 7: 转换所选卡牌; 失败时: 结束事件<br>攻击. 装备 |
-| 27 | An Envoy of the Kingdom | 60 | 1. 骰子目标 7: 所选战斗员灵光一闪; 失败时: 信用点数 +10<br>2. 骰子目标 7: 随机装备; 信用点数 +40; 失败时: 结束事件<br>3. 骰子目标 7: 转换所选卡牌; 失败时: 结束事件<br>攻击. 装备 |
-| 28 | The Straggler | 60 | 1. 骰子目标 6: 10 张卡牌选 1; 失败时: HP −20%<br>2. 所选 1 张卡牌神之灵光一闪<br>3. 结束事件 |
-| 29 | The Straggler | 80 | 1. 最大 HP −10%; 10 张卡牌选 1<br>2 (有条件). 装备：Lepidola's Whip; 所有战斗员压力 −3<br>3 (有条件). 骰子目标 6: 装备：Lepidola's Whip; 所有战斗员压力 −3; 失败时: 装备：Violet Butterfly's Whip; 信用点数 +40; 开始战斗<br>攻击. 装备：Violet Butterfly's Whip; 信用点数 +40 |
-| 30 | Law of the Jungle | 60 | 1 (随机选项). 骰子目标 7: 装备; 失败时: 装备; 开始战斗<br>2 (随机选项). 骰子目标 7: 装备; 失败时: 装备; 开始战斗<br>3 (随机选项). 骰子目标 7: 装备; 失败时: 装备; 开始战斗<br>4. 信用点数 +140<br>攻击. 装备 |
-| 31 | The Invader’s Dump Site | 60 | 1. 骰子目标 6: 装备：First Aid Kit; 信用点数 +40; 失败时: 结束事件<br>2. 随机装备<br>攻击. 信用点数 +100 |
-| 32 | The Invader’s Dump Site | 60 | 1. 装备：First Aid Kit<br>2. 随机战斗员灵光一闪 ×1 |
-| 33 | Purpose of the Swarm | 80 | 1 (有条件, 随机选项). 骰子目标 14: 所选 1 张卡牌神之灵光一闪; 最大 HP +5%; 失败时: 事件计数 +1; 重复事件<br>2 (有条件, 随机选项). 骰子目标 14: 所选 1 张卡牌神之灵光一闪; 最大 HP +5%; 失败时: 事件计数 +1; 重复事件<br>3 (有条件, 随机选项). 骰子目标 14: 所选 1 张卡牌神之灵光一闪; 最大 HP +5%; 失败时: 信用点数 +110<br>4. 最大 HP −10%; 装备：Formica’s Perfect Spear<br>攻击. 装备：Formica’s Broken Spear; 信用点数 +40 |
-| 34 | Purpose of the Swarm | 60 | 1 (有条件, 随机选项). 骰子目标 14: 随机 1 张卡牌神之灵光一闪; 失败时: 事件计数 +1; 重复事件<br>2 (有条件, 随机选项). 骰子目标 14: 随机 1 张卡牌神之灵光一闪; 失败时: 事件计数 +1; 重复事件<br>3 (有条件, 随机选项). 骰子目标 14: 随机 1 张卡牌神之灵光一闪; 失败时: 信用点数 +70<br>4. 最大 HP −10%; 装备：Formica’s Broken Spear<br>攻击. 随机装备; 信用点数 +40 |
-| 35 | Fusion Mode | 80 | 1. 强制获得卡牌：Stickiness; 复制所选 1 张卡牌<br>2. 装备<br>3. 从稀有至传说的中立卡牌中选 1 张 |
+| 25 | Royal Cradle | 80 | 1. Legendary Equipment<br> 2. — |
+| 26 | An Envoy of the Kingdom | 60 | 1. 骰子目标 7: 所选战斗员灵光一闪; 失败时: 信用点数 +10<br> 2. 骰子目标 7: 随机装备（Rare-Legendary equipment）; 信用点数 +40; 失败时: 结束事件<br> 3. 骰子目标 7: 转换所选卡牌; 失败时: 结束事件<br> 攻击. Rare Equipment |
+| 27 | An Envoy of the Kingdom | 60 | 1. 骰子目标 7: 所选战斗员灵光一闪; 失败时: 信用点数 +10<br> 2. 骰子目标 7: 随机装备（Rare-Legendary equipment）; 信用点数 +40; 失败时: 结束事件<br> 3. 骰子目标 7: 转换所选卡牌; 失败时: 结束事件<br> 攻击. Rare Equipment |
+| 28 | The Straggler | 60 | 1. 骰子目标 6: 从随机 10 张卡牌中选 1 张（Neutral Rare Card）; 失败时: HP −20%<br> 2. 所选 1 张卡牌：Divine Epiphany<br> 3. 结束事件 |
+| 29 | The Straggler | 80 | 1. 最大 HP −10%; 从随机 10 张卡牌中选 1 张（Neutral Rare – Legendary Card）<br> 2 (有条件). 装备：Lepidola's Whip; 所有战斗员压力 −3<br> 3 (有条件). 骰子目标 6: 装备：Lepidola's Whip; 所有战斗员压力 −3; 失败时: 装备：Violet Butterfly's Whip; 信用点数 +40; 开始战斗<br> 攻击. 装备：Violet Butterfly's Whip; 信用点数 +40 |
+| 30 | Law of the Jungle | 60 | 1 (随机选项). 骰子目标 7: Legendary Equipment; 失败时: Legendary Equipment; 开始战斗<br> 2 (随机选项). 骰子目标 7: Legendary Equipment; 失败时: Legendary Equipment; 开始战斗<br> 3 (随机选项). 骰子目标 7: Legendary Equipment; 失败时: Legendary Equipment; 开始战斗<br> 4. 信用点数 +140<br> 攻击. Legendary Equipment |
+| 31 | The Invader’s Dump Site | 60 | 1. 骰子目标 6: 装备：First Aid Kit; 信用点数 +40; 失败时: 结束事件<br> 2. 随机装备（Rare-Legendary equipment）<br> 攻击. 信用点数 +100 |
+| 32 | The Invader’s Dump Site | 60 | 1. 装备：First Aid Kit<br> 2. 随机战斗员灵光一闪 ×1 |
+| 33 | Purpose of the Swarm | 80 | 1 (有条件, 随机选项). 骰子目标 14: 所选 1 张卡牌：Divine Epiphany; 最大 HP +5%; 失败时: 事件计数 +1; 重复事件<br> 2 (有条件, 随机选项). 骰子目标 14: 所选 1 张卡牌：Divine Epiphany; 最大 HP +5%; 失败时: 事件计数 +1; 重复事件<br> 3 (有条件, 随机选项). 骰子目标 14: 所选 1 张卡牌：Divine Epiphany; 最大 HP +5%; 失败时: 信用点数 +110<br> 4. 最大 HP −10%; 装备：Formica’s Perfect Spear<br> 攻击. 装备：Formica’s Broken Spear; 信用点数 +40 |
+| 34 | Purpose of the Swarm | 60 | 1 (有条件, 随机选项). 骰子目标 14: 随机 1 张卡牌：Divine Epiphany; 失败时: 事件计数 +1; 重复事件<br> 2 (有条件, 随机选项). 骰子目标 14: 随机 1 张卡牌：Divine Epiphany; 失败时: 事件计数 +1; 重复事件<br> 3 (有条件, 随机选项). 骰子目标 14: 随机 1 张卡牌：Divine Epiphany; 失败时: 信用点数 +70<br> 4. 最大 HP −10%; 装备：Formica’s Broken Spear<br> 攻击. 随机装备（Rare-Legendary equipment）; 信用点数 +40 |
+| 35 | Fusion Mode | 80 | 1. 强制获得卡牌：Stickiness; 复制所选 1 张卡牌<br> 2. 装备<br> 3. 从全部Neutral Rare – Legendary Card中选 1 张 |
 
 
 ## 怪物

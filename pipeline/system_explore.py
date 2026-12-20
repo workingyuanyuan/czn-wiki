@@ -308,10 +308,10 @@ RES = {
     "COMBATANT_SPARK_RANDOM": {"en": "Epiphany for a random combatant ×{n}", "zh-TW": "隨機戰鬥員靈光一閃 ×{n}", "zh-CN": "随机战斗员灵光一闪 ×{n}", "ja": "ランダムな戦闘員にヒラメキ ×{n}", "ko": "무작위 전투원 번뜩임 ×{n}"},
     "R_SPARK_RANDOM": {"en": "Epiphany on {n} random card(s)", "zh-TW": "隨機 {n} 張卡牌靈光一閃", "zh-CN": "随机 {n} 张卡牌灵光一闪", "ja": "ランダムなカード {n} 枚にヒラメキ", "ko": "무작위 카드 {n}장 번뜩임"},
     "R_SPARK_SELECT": {"en": "Epiphany on {n} chosen card(s)", "zh-TW": "所選 {n} 張卡牌靈光一閃", "zh-CN": "所选 {n} 张卡牌灵光一闪", "ja": "選んだカード {n} 枚にヒラメキ", "ko": "선택한 카드 {n}장 번뜩임"},
-    "ADD_R_SPARK_GOD_RANDOM": {"en": "Divine Epiphany on 1 random card", "zh-TW": "隨機 1 張卡牌神之靈光一閃", "zh-CN": "随机 1 张卡牌神之灵光一闪", "ja": "ランダムなカード 1 枚に神のヒラメキ", "ko": "무작위 카드 1장 신의 번뜩임"},
-    "ADD_R_SPARK_GOD_SELECT": {"en": "Divine Epiphany on 1 chosen card", "zh-TW": "所選 1 張卡牌神之靈光一閃", "zh-CN": "所选 1 张卡牌神之灵光一闪", "ja": "選んだカード 1 枚に神のヒラメキ", "ko": "선택한 카드 1장 신의 번뜩임"},
-    "CARD_SELECT_1_3": {"en": "choose 1 of 3 cards", "zh-TW": "3 張卡牌選 1", "zh-CN": "3 张卡牌选 1", "ja": "カード 3 枚から 1 枚", "ko": "카드 3장 중 1장"},
-    "CARD_SELECT_1_N": {"en": "choose 1 of {n} cards", "zh-TW": "{n} 張卡牌選 1", "zh-CN": "{n} 张卡牌选 1", "ja": "カード {n} 枚から 1 枚", "ko": "카드 {n}장 중 1장"},
+    "ADD_R_SPARK_GOD_RANDOM": {"en": "{x} on 1 random card", "zh-TW": "隨機 1 張卡牌：{x}", "zh-CN": "随机 1 张卡牌：{x}",
+                               "ja": "ランダムなカード 1 枚に{x}", "ko": "무작위 카드 1장에 {x}"},
+    "ADD_R_SPARK_GOD_SELECT": {"en": "{x} on 1 chosen card", "zh-TW": "所選 1 張卡牌：{x}", "zh-CN": "所选 1 张卡牌：{x}",
+                               "ja": "選んだカード 1 枚に{x}", "ko": "선택한 카드 1장에 {x}"},
     "CARD_ID": {"en": "card: {x}", "zh-TW": "卡牌：{x}", "zh-CN": "卡牌：{x}", "ja": "カード：{x}", "ko": "카드: {x}"},
     "CARD_ID_CURSE": {"en": "forced card: {x}", "zh-TW": "強制獲得卡牌：{x}", "zh-CN": "强制获得卡牌：{x}", "ja": "強制獲得カード：{x}", "ko": "강제 획득 카드: {x}"},
     "CARD_RANDOM_DESIRE": {"en": "1 random Desire Card", "zh-TW": "隨機 1 張欲望卡牌", "zh-CN": "随机 1 张欲望卡牌", "ja": "ランダムな欲望カード 1 枚", "ko": "무작위 욕망 카드 1장"},
@@ -331,6 +331,37 @@ RES = {
     "EXTRA_AREA_ENTER": {"en": "enter a Dimensional Tunnel", "zh-TW": "進入次元隧道", "zh-CN": "进入次元隧道", "ja": "次元トンネルに入る", "ko": "차원 터널 진입"},
     "EXTRA_AREA_EXIT": {"en": "leave a Dimensional Tunnel", "zh-TW": "離開次元隧道", "zh-CN": "离开次元隧道", "ja": "次元トンネルを出る", "ko": "차원 터널 탈출"},
 }
+CARD_CHOICE = {
+    "en": "choose 1 of {n} random cards ({x})", "zh-TW": "從隨機 {n} 張卡牌中選 1 張（{x}）",
+    "zh-CN": "从随机 {n} 张卡牌中选 1 张（{x}）", "ja": "ランダムなカード {n} 枚から 1 枚選択（{x}）",
+    "ko": "무작위 카드 {n}장 중 1장 선택({x})",
+}
+FULL_POOL_CHOICE = {
+    "en": "choose 1 from the full pool ({x})", "zh-TW": "從全部{x}中選 1 張", "zh-CN": "从全部{x}中选 1 张",
+    "ja": "全{x}から 1 枚選択", "ko": "전체 {x} 중 1장 선택",
+}
+
+
+def reward_pool(rw, kind, lang):
+    ident = rw["reward_multiple_link"]
+    tx = T.text(tl(lang) or "en")
+    name = strip(tx.get(f"{kind}_filter@name@{ident}"))
+    # This pinned equipment pool has no label. The generic outcome still states what it grants.
+    if not name and (kind, ident) != ("relic", "dbid_equ_inv_u"):
+        raise ValueError(f"Missing {kind} pool label for {rw['id']} ({lang})")
+    return name
+
+
+def epiphany_name(rw, lang):
+    tx = T.text(tl(lang) or "en")
+    # Only the colored Epiphany name is a term. The rest of the tooltip is a sentence.
+    names = re.findall(r"<#FFB027>([^<>]+)</>", tx.get(rw["alter_tooltip"], ""))
+    name = names[0].strip() if len(names) == 1 else None
+    if not name:
+        raise ValueError(f"Missing Epiphany name for {rw['id']} ({lang})")
+    return name
+
+
 SIGNED = {"CREDIT_VALUE", "HP_PCT", "MAX_HP_PCT", "STRESS_VALUE", "STRESS_VALUE_RAND_1", "STAGE_PARAMETER_ADD"}
 
 
@@ -360,17 +391,24 @@ def result(eff_id, lang, unknown):
             unknown["missing reward row"] += 1
             continue
         t = rw["reward_type"]
+        n = rw["amount_min"] if rw["amount_min"] == rw["amount_max"] else f"{rw['amount_min']}–{rw['amount_max']}"
+        if t in ("CARD_SELECT_1_3", "CARD_SELECT_1_N"):
+            pool = reward_pool(rw, "card", lang)
+            wording = CARD_CHOICE
+            if n == "99":
+                # This tooltip describes the full pool, not a literal 99 cards.
+                if rw["id"] != "get_sel_neutral_r_l_1_99" or "all Neutral Rare" not in (G(rw["alter_tooltip"], "en") or ""):
+                    raise ValueError(f"Unverified full card pool for {rw['id']}")
+                wording = FULL_POOL_CHOICE
+            out.append(wording[lang].format(n=n, x=pool))
+            continue
+        if t in ("ADD_R_SPARK_GOD_RANDOM", "ADD_R_SPARK_GOD_SELECT"):
+            if n != "1":
+                raise ValueError(f"Unexpected Epiphany card count for {rw['id']}: {n}")
+            out.append(RES[t][lang].format(x=epiphany_name(rw, lang)))
+            continue
         if t not in RES:
             unknown[t] += 1
-            continue
-        n = rw["amount_min"] if rw["amount_min"] == rw["amount_max"] else f"{rw['amount_min']}–{rw['amount_max']}"
-        if t == "CARD_SELECT_1_N" and n == "99":
-            # The alternative tooltip describes the pool, not a literal 99 cards.
-            assert rw["id"] == "get_sel_neutral_r_l_1_99"
-            assert "all Neutral Rare" in G(rw["alter_tooltip"], "en")
-            out.append({"en": "choose 1 Rare–Legendary Neutral Card", "zh-TW": "從稀有至傳說的中立卡牌中選 1 張",
-                        "zh-CN": "从稀有至传说的中立卡牌中选 1 张", "ja": "希少～伝説の共用カードから 1 枚選択",
-                        "ko": "희귀~전설 중립 카드 중 1장 선택"}[lang])
             continue
         if t in SIGNED and rw["amount_min"] == rw["amount_max"]:
             v = int(rw["amount_min"])
@@ -382,7 +420,20 @@ def result(eff_id, lang, unknown):
         if "{x}" in RES[t][lang] and not x:
             unknown[t + " (unnamed)"] += 1
             continue
-        out.append(RES[t][lang].format(n=n, x=x))
+        wording = RES[t][lang].format(n=n, x=x)
+        if t in ("CARD_COPY_SELECT_3_1", "CARD_COPY_CHAR_SELECT_3_1"):
+            pool = reward_pool(rw, "card", lang)
+        elif t in ("EQUIPMENT_PRE_RANDOM", "EQUIPMENT_RANDOM", "REINFORCE_EQUIPMENT_PRE_RANDOM"):
+            pool = reward_pool(rw, "relic", lang)
+        else:
+            pool = None
+        if pool:
+            if t == "EQUIPMENT_PRE_RANDOM":
+                wording = pool
+            else:
+                wrapper = "（{}）" if lang in ("zh-TW", "zh-CN", "ja") else " ({})"
+                wording += wrapper.format(pool)
+        out.append(wording)
     for field in ("overview_eff_desc", "add_eff_desc"):
         event = ef[field].removeprefix("encounter_option_eff_")
         if event in ("battle_start", "event_end", "event_repeat"):
@@ -416,7 +467,8 @@ def options_cell(enc_id, lang, unknown):
             notes.append(W("random_option", lang))
         qualifier = f" ({', '.join(notes)})" if notes else ""
         lines.append(f"{head}{qualifier}. {res}")
-    return "<br>".join(cell(x) for x in lines)
+    # Keep range markers out of GFM strikethrough and separate choices in plain text.
+    return "<br> ".join(cell(x).replace("~", "～") for x in lines)
 
 
 # ---------- common page parts ----------
@@ -937,7 +989,7 @@ def battle_page(lang):
         for ch in chs:
             nodes = chapter_nodes(ch)
             stars = sorted((r for r in BSTAR.values() if r["id"].startswith(ch["link_story_map_collect_star_reward_key"] + "_")), key=lambda r: int(r["total_star_count"]))
-            star_cells = "<br>".join(f"{r['total_star_count']}: {items_cell([(r[f'reward_{i}_link_item_id'], r[f'reward_{i}_count']) for i in range(1, 4)], lang)}" for r in stars)
+            star_cells = "<br> ".join(f"{r['total_star_count']}: {items_cell([(r[f'reward_{i}_link_item_id'], r[f'reward_{i}_count']) for i in range(1, 4)], lang)}" for r in stars)
             trs.append([ch["number"], cell(chapter_name(ch, lang)), unlock(ch["open_link_unlock_condition_state_id"], lang), len(nodes), sum(3 for n in nodes if has_missions(n)), star_cells])
         body += table([W("chapter", lang), W("name", lang), W("unlock", lang), W("stages", lang), W("stars", lang), W("star_rw", lang)], trs) + [""]
         for ch in chs:

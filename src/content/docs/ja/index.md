@@ -48,7 +48,12 @@ sources:
 - [記憶の欠片のセット](/ja/systems/memory-fragment-sets/)
 - [救出の確率と天井](/ja/systems/recruitment/)
 - [セーブデータのポイント](/ja/systems/save-data/)
+- [アーカイブとジュークボックス](/ja/systems/archive/)
+- [好感度](/ja/systems/bonds/)
+- [艦長](/ja/systems/captain/)
 - [探索とモード](/ja/systems/explore/)
+- [装備と戦闘](/ja/systems/gear/)
+- [戦闘員の育成](/ja/systems/roster/)
 
 ## アップデート履歴
 

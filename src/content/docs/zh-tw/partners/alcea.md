@@ -3,7 +3,7 @@ title: "艾希雅"
 description: "艾希雅是支援職業為先鋒的5星夥伴。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "先鋒額外效果只在負責戰鬥員是先鋒時生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Alcea"
   - "アルセア"
@@ -14,6 +14,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：艾希雅（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E8%89%BE%E5%B8%8C%E9%9B%85
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -27,6 +29,19 @@ sources:
 | 支援職業 | 先鋒 |
 | 所屬 | 流浪者 |
 | 機率提升 | 2026-02-04 (機率提升招募後進入常駐卡池) |
+| 種族 | 人類 |
+| 生日 | 6 月 12 日 |
+| 異能 | 無 |
+| 配音員（韓語） | 金珍雅 |
+| 配音員（日語） | 菱川花菜 |
+| 配音員（中文） | Qin Ziyi |
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 防禦力 | +9 |
+| HP | +1 |
 
 ## 自我意識技能
 
@@ -59,6 +74,16 @@ sources:
 | 3 | 當負責戰鬥員費用2以上的卡牌消滅時，獲得150%的固定護盾（每回合1次）。 |
 | 4 | 當負責戰鬥員費用2以上的卡牌消滅時，獲得175%的固定護盾（每回合1次）。 |
 | 5 | 當負責戰鬥員費用2以上的卡牌消滅時，獲得200%的固定護盾（每回合1次）。 |
+
+## 探索被動
+
+| 名稱 | 等級 | 顯現自我意識 | 效果 |
+| --- | --- | --- | --- |
+| 心靈呵護 | 1 | 0 | 進行卡厄思／出擊期間，負責戰鬥員的崩潰恢復時，所需卡牌數減少1張 |
+| 彈性協商 | 1 | 0 | 在卡厄思／出擊中德朗商店折扣4% |
+| 彈性協商 | 2 | 2 | 在卡厄思／出擊中德朗商店折扣8% |
+| 卓越偵察 | 1 | 0 | 稀有級別未知區域出現機率增加6% |
+| 卓越偵察 | 2 | 4 | 稀有級別未知區域出現機率增加12% |
 
 ## 各語言名稱
 
