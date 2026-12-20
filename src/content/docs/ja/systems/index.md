@@ -18,6 +18,8 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: friendship_level, item_gift_material"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: account_level, achievement"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: char_ascend, combatant_ascend, combatant_level, char_exp, potential_node, potential_node_require, combatant_limit_break, char_limit_break_material, dice_technique, collapse_passive, char_partner, partner_level, partner_ascend, partner_ego_passive, combatant_info, supporter_info"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -30,4 +32,5 @@ sources:
 | [セーブデータのポイント](/ja/systems/save-data/) | 上限は最低 100 |
 | [アーカイブとジュークボックス](/ja/systems/archive/) | 世界観48項目、ストーリーイラスト87枚 |
 | [好感度](/ja/systems/bonds/) | 40レベル、プレゼント20種 |
+| [艦長](/ja/systems/captain/) | 60レベル、実績300件 |
 | [戦闘員の育成](/ja/systems/roster/) | レベル 60、昇格 5 回 |

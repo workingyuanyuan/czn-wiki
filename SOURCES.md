@@ -13,6 +13,13 @@ What each source allows a program to fetch and what may be reused, read before f
 
 ## What was checked
 
+### Captain levels, missions and rewards (2026-12-20)
+
+- The 60 Captain levels require 2,800,000 EXP in total. The 300 achievement records in build 166 total 3,945 Crystals. Client inclusion alone does not establish that every achievement is attainable. Two mainland sign-in tasks are excluded. The standard pool uses its own client membership, not an inferred rate-up end date.
+- The 33 Simulation stages have 250 difficulty combinations across six categories. The Challenge limit is three free entries each week. The 20 corresponding rows have a base entry cost of zero and an additional entry cost of 30 Aether. For Basin of Hyperspace and Dimensional Twilight, the structured gates and the prompts disagree. All four client languages agree on the prompts. Three Prayer skills also require research ranks.
+- The Aether Cell item text in four languages states the full-Aether condition, the 18-minute interval and the limit of 2,400. The recharge table gives the 1:1 conversion. No other numeric table confirmed the interval or capacity.
+- The four client versions of ui_warning_synchro_desc agree on 72 hours after removal before reassignment. The level values agree with synchro, unlock_condition_state and combatant_preset. Simplified Chinese roster names use the existing BWIKI records. Client achievement titles and Prayer names flagged as possible editorial hedges are preserved in `records/captain-terms.json`.
+
 ### Affinity, Ark City and the Archive (2026-12-20)
 
 - Build 166 supplies 40 Affinity levels, 20 gifts, 160 favorites and 120 Counseling Records. Each of the 40 sets links exactly the three records for that combatant. All 40 share the same Stability thresholds and rewards. The 33 Simplified Chinese item names in `records/bonds-zh-cn.json` match both item ID and icon in [BWIKI Item/data revision 24262](https://wiki.biligame.com/czn/Special:PermanentLink/24262) (CC BY-NC-SA 3.0). Other names follow the existing combatant records or the English client.
@@ -20,12 +27,15 @@ What each source allows a program to fetch and what may be reused, read before f
 - The 51 research nodes have 169 ranks. The two Communication Pass increases add to the base limit. Each shop item name matches both the highlighted words in the node text and the item table. The number matches the shop products for that node. Café amounts come from constant_metagame and the recharge table. All eight dishes have the same percentages in four client languages. Prices and uses come from restaurant. The units of the favorite gift bonus and production rates remain unresolved.
 - The Archive joins 48 lore records to six categories, related terms and unlocks. The original story unlock IDs can lead to revised Act 1 nodes. Chapter names come from the map group, except for the standalone prologue. The 87 Story illustrations and six Event Records illustrations require permanent story clears. The 25 Trauma Code illustrations use the same clear IDs as the six campaigns. Three summer items and the pictures they unlock are excluded. No illustrations, audio or narrative text are reproduced.
 - The 83 jukebox tracks map to 12 fixed albums. The three custom albums have no fixed track list. Two tracks require ownership of the corresponding music item. This does not establish how to acquire those items. The localized track title `name@music_box_bgm_14` in `records/archive-names.json` contains a word that would otherwise be mistaken for an editorial hedge.
+
 ### Combatant and partner growth (2026-12-20)
 
 - The 40 released combatants use their linked potential tree, not the legacy trees. For each node, the first set of values ends at max_level. Only explicitly linked Ego Manifestation stages raise that cap. The 42 partners use the passive ranks linked from their individual records. Record text not resolved to display words is omitted.
 - Level gains are sums of the stat fields from level 2 through the cap. Promotion gains use the nonzero Promotion rows for that group. They are separate from base stats. The stage table states quantities without identifying the material. The potential costs retain the generic basic currency label.
 - The four client editions disagree for Tenebria's unique stat potential. For each 20 Attack in excess of 600, English says +1%, while Traditional Chinese, Japanese and Korean say +2%. All four give the same 10% additional cap.
 - The client's non-battle card descriptions supply the assigned combatant phrase where three or more matches agree. BWIKI names and texts use the existing matching rules. Six localized scouting effects containing the name of the Unidentified Area are in `records/roster-terms.json` for the prose check.
+
+### Original data checks
 
 - Card text against Prydwen (English) for Renoa: base values of every starting, signature, Ego and generated card agree (2026-12-10).
 - Card text of every combatant against Prydwen's card list (English, the saved page of 2026-12-10), by number: of 1,065 cards matched by combatant and name, 984 agree. Of the 81 that differ, about 30 are Prydwen's own wording (hit counts, caps it adds); 50 differ in values, grouped by combatant (Chizuru, Haru, Magna, Sereniel, Yuki), cause unknown. Pages show the client's values at the pinned build (2026-12-10).

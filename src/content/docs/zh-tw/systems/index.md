@@ -18,6 +18,8 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: friendship_level, item_gift_material"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: account_level, achievement"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: char_ascend, combatant_ascend, combatant_level, char_exp, potential_node, potential_node_require, combatant_limit_break, char_limit_break_material, dice_technique, collapse_passive, char_partner, partner_level, partner_ascend, partner_ego_passive, combatant_info, supporter_info"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -30,4 +32,5 @@ sources:
 | [存檔資料點數](/zh-tw/systems/save-data/) | 上限至少 100 點 |
 | [圖鑑與點唱機](/zh-tw/systems/archive/) | 48 個世界觀項目、87 張故事插畫 |
 | [好感度](/zh-tw/systems/bonds/) | 40 級、20 種禮物 |
+| [艦長](/zh-tw/systems/captain/) | 60 級、300 項成就 |
 | [戰鬥員培養](/zh-tw/systems/roster/) | 等級上限 60，升階 5 次 |

@@ -2,6 +2,10 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-20: Captain levels, missions and rewards
+
+- Claude Opus drafted the Captain generators. GPT-6.2 Sol checked build 166 and revised Simulation costs, Prayer research, contradictory gates, Aether Cells and recruitment timing. Codex integrated the five editions and checked the generated indexes. Neither unlock conflict was tested in a live game.
+- GPT-6.2 Sol reviewed 1,581 units across three readers. Codex reviewed eight edited units, checked the 72-hour reassignment warning in all four client languages and split long level tables after extraction tests. Local Firefox checks cover the five landing pages at 390, 1440, 1920 and 2560 pixels.
 ## 2026-12-20: Affinity, Ark City and the Archive
 
 - Claude Opus drafted seven Affinity and Ark City page generators. Codex integrated them, wrote the Archive, matched 33 item names, added the set rewards, café amounts and story gates and fixed research and Excursion conditions.
