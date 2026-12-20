@@ -9,6 +9,7 @@ that holds them, and the build stops when they differ (AGENTS.md: help texts are
 A field whose unit or meaning the tables do not state is not used (SOURCES.md lists them).
 """
 
+from importlib import import_module
 import json
 import re
 import sys
@@ -433,7 +434,16 @@ def sd_page(lang):
 SUBPAGES = ["memory-fragments", "memory-fragment-sets", "recruitment", "save-data"]
 
 
-def index_page(lang):
+def sections():
+    """One module per topic. A topic owns a landing page and all its detail pages."""
+    for path in sorted(Path(__file__).parent.glob("system_*.py")):
+        module = import_module(path.stem)
+        root = path.stem.removeprefix("system_")
+        assert root in module.PAGES and all(s == root or s.startswith(root + "-") for s in module.PAGES)
+        yield root, module
+
+
+def index_page(lang, topics):
     p = prefix(lang)
     h, s = help_numbers(), sd_numbers()
     facts = {
@@ -443,22 +453,32 @@ def index_page(lang):
         "save-data": (L["sd_title"][lang], {"en": "limit at least {m} points", "zh-TW": "上限至少 {m} 點", "zh-CN": "上限至少 {m} 点", "ja": "上限は最低 {m}", "ko": "상한 최소 {m}"}[lang].format(m=s["min"])),
     }
     body = [f"| {L['page'][lang]} | {L['fact'][lang]} |", "| --- | --- |"]
-    body += [f"| [{facts[k][0]}]({p}/systems/{k}/) | {facts[k][1]} |" for k in SUBPAGES]
+    assert list(facts) == SUBPAGES
+    for slug, module in topics:
+        facts[slug] = (module.INDEX_TITLE[lang], module.INDEX_FACT[lang])
+    body += [f"| [{facts[k][0]}]({p}/systems/{k}/) | {facts[k][1]} |" for k in facts]
     srcs = [src("piece_option, piece_reinforce, piece_set_option, gacha_pity, gacha_list, gacha_type, savedata_point_define"), text_src(lang)]
+    for _, module in topics:
+        srcs += [src(module.INDEX_TABLES)]
     return page(L["idx_title"][lang], L["idx_desc"][lang].format(n=len(PUBLIC)), L["idx_caveat"][lang].format(b=PINS["build_number"]), srcs,
                 [L["idx_title"][l2] for l2 in LANGS], body, lang)
 
 
 def main():
     builders = {"memory-fragments": mf_page, "memory-fragment-sets": sets_page, "recruitment": rescue_page, "save-data": sd_page}
+    assert list(builders) == SUBPAGES
+    topics = list(sections())
+    for _, module in topics:
+        assert not builders.keys() & module.PAGES.keys()
+        builders.update(module.PAGES)
     for lang, (folder, _) in LANGS.items():
         d = (DOCS / folder if folder else DOCS) / "systems"
         d.mkdir(parents=True, exist_ok=True)
-        (d / "index.md").write_text(index_page(lang))
+        (d / "index.md").write_text(index_page(lang, topics))
         for k, f in builders.items():
             (d / f"{k}.md").write_text(f(lang))
-    (ROOT / "src" / "systems.json").write_text(json.dumps(SUBPAGES, indent=1) + "\n")
-    print("wrote", len(SUBPAGES) + 1, "system pages x", len(LANGS))
+    (ROOT / "src" / "systems.json").write_text(json.dumps(list(builders), indent=1) + "\n")
+    print("wrote", len(builders) + 1, "system pages x", len(LANGS))
 
 
 if __name__ == "__main__":

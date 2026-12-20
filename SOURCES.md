@@ -13,6 +13,13 @@ What each source allows a program to fetch and what may be reused, read before f
 
 ## What was checked
 
+### Exploration and permanent modes (2026-12-20)
+
+- Build 166 has 360 exploration encounters in ten Chaos areas. The five seasonal associations use their STOVE update notices. The event index uses the 1,518 success and failure branches that map to choices. A missing reward ID alone cannot rule out a battle. Event narrative and dialogue are excluded.
+- The 285 Battle Mission stages include 114 with three star missions each. The tower uses the permanent tower pointer. A clear of floor 101 locks the formation. The Sortie skill list excludes the seasonal tab. The 120 Save Data missions link only to released combatants. Simulation is separate.
+- None of the linked card IDs had a matching BWIKI card in the pinned input. The Simplified Chinese edition uses English names in that case. The localized Unidentified Coordinate Call name in `records/explore-terms.json` is a client skill title.
+- The alternative tooltip for get_sel_neutral_r_l_1_99 specifies one Rare to Legendary Neutral Card from the full pool in all four client languages. The value 99 is not a literal card count. Battle Mission fragment names come from the item table's name key, with rarity from the item row. The final exploration level has no next-level cost.
+
 - Card text against Prydwen (English) for Renoa: base values of every starting, signature, Ego and generated card agree (2026-12-10).
 - Card text of every combatant against Prydwen's card list (English, the saved page of 2026-12-10), by number: of 1,065 cards matched by combatant and name, 984 agree. Of the 81 that differ, about 30 are Prydwen's own wording (hit counts, caps it adds); 50 differ in values, grouped by combatant (Chizuru, Haru, Magna, Sereniel, Yuki), cause unknown. Pages show the client's values at the pinned build (2026-12-10).
 - Release dates: every update notice of the English Update Notice board (21 posts, 2025-11-12 to 2026-12-02) and the launch-day posts were read; each combatant and partner date is the notice that adds it (2026-12-10).

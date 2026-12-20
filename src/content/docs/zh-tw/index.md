@@ -48,6 +48,7 @@ sources:
 - [記憶碎片套裝](/zh-tw/systems/memory-fragment-sets/)
 - [救援機率與保底](/zh-tw/systems/recruitment/)
 - [存檔資料點數](/zh-tw/systems/save-data/)
+- [探索與模式](/zh-tw/systems/explore/)
 
 ## 更新紀錄
 

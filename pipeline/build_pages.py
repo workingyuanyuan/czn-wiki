@@ -417,6 +417,10 @@ def home(lang):
             continue
         body += [f"## {page_title(idx)}", "", f"- [{page_title(idx)}]({prefix}/{sec}/)"]
         subs = json.loads((ROOT / "src" / order).read_text())
+        # System topic indexes link their detail pages. Keep the full list in the sidebar.
+        if sec == "systems":
+            topics = {p.stem.removeprefix("system_") for p in Path(__file__).parent.glob("system_*.py")}
+            subs = [s for s in subs if not any(s.startswith(topic + "-") for topic in topics)]
         if sec == "updates":
             subs = subs[::-1]
         body += [f"- [{page_title(base / sec / (s_ + '.md'))}]({prefix}/{sec}/{s_}/)" for s_ in subs if (base / sec / (s_ + ".md")).exists()]

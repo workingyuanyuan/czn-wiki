@@ -2,6 +2,11 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-20: Exploration and permanent modes
+
+- Claude Opus drafted the exploration generators. GPT-6.2 Sol checked all 360 event names and point values and 1,518 result branches against raw tables, including 77 explicit battle starts, 320 fixed credit outcomes and 93 fixed HP outcomes, then checked selected gates for Battle Missions, Manifestation, Codex merges, Tower and Save Data. Codex integrated the generators and checked index reachability.
+- Three GPT-6.2 Sol readers read 2,561 units. The three flags describe the Heidemarie player's reason for recommending the builds in the original video and were accepted after checking the full sentences. The five localized landing pages passed local Firefox layout checks from 390 to 2560 pixels.
+
 ## 2026-12-12: the daily watch for this site
 
 - Written by a cloud session (Claude Opus 5.5): `upstream/unattended.json`, so that the daily watch (`../WATCH.md`) runs the upstream stage here. `upstream/manifest.json` now maps each post id to its board (`update`, `rescue`), the form `site-watch-classify.mjs` reads: with the two string lists, its check for posts recorded during a run read every notice as one id and would have stopped each run. The rescue note is now `note: rescue: <id>`, so the classifier reads its id.
