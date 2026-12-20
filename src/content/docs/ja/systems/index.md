@@ -1,6 +1,6 @@
 ---
 title: "システム"
-description: "『カオスゼロナイトメア』のシステム：記憶の欠片と共用セット 22 種、救出の確率、セーブデータのポイント。"
+description: "『カオスゼロナイトメア』のシステムには戦闘員の育成、好感度、図鑑、記憶の欠片の共用セット 22 種がある。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "数値はグローバル版クライアントデータ build 166 のもの。一部はアップデートで変わってきた。"
 lastVerified: 2026-12-20
@@ -14,6 +14,10 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: archive_universe, archive_universe_category, archive_illust, archive_illust_sub_category, music_box, music_box_album"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: friendship_level, item_gift_material"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: char_ascend, combatant_ascend, combatant_level, char_exp, potential_node, potential_node_require, combatant_limit_break, char_limit_break_material, dice_technique, collapse_passive, char_partner, partner_level, partner_ascend, partner_ego_passive, combatant_info, supporter_info"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -24,4 +28,6 @@ sources:
 | [記憶の欠片のセット](/ja/systems/memory-fragment-sets/) | 共用セット 22 種 |
 | [救出の確率と天井](/ja/systems/recruitment/) | ★5 基本 1%、70 回目で確定 |
 | [セーブデータのポイント](/ja/systems/save-data/) | 上限は最低 100 |
+| [アーカイブとジュークボックス](/ja/systems/archive/) | 世界観48項目、ストーリーイラスト87枚 |
+| [好感度](/ja/systems/bonds/) | 40レベル、プレゼント20種 |
 | [戦闘員の育成](/ja/systems/roster/) | レベル 60、昇格 5 回 |

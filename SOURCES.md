@@ -13,6 +13,13 @@ What each source allows a program to fetch and what may be reused, read before f
 
 ## What was checked
 
+### Affinity, Ark City and the Archive (2026-12-20)
+
+- Build 166 supplies 40 Affinity levels, 20 gifts, 160 favorites and 120 Counseling Records. Each of the 40 sets links exactly the three records for that combatant. All 40 share the same Stability thresholds and rewards. The 33 Simplified Chinese item names in `records/bonds-zh-cn.json` match both item ID and icon in [BWIKI Item/data revision 24262](https://wiki.biligame.com/czn/Special:PermanentLink/24262) (CC BY-NC-SA 3.0). Other names follow the existing combatant records or the English client.
+- The town and gift gates both resolve through `unlock_story_node_01_02_8` to the revised Ark City node, although a separate gift notice still says Impending Danger. The max-level gift restriction names Excursions. The ordinary gift prompt asks for confirmation at maximum Affinity.
+- The 51 research nodes have 169 ranks. The two Communication Pass increases add to the base limit. Each shop item name matches both the highlighted words in the node text and the item table. The number matches the shop products for that node. Café amounts come from constant_metagame and the recharge table. All eight dishes have the same percentages in four client languages. Prices and uses come from restaurant. The units of the favorite gift bonus and production rates remain unresolved.
+- The Archive joins 48 lore records to six categories, related terms and unlocks. The original story unlock IDs can lead to revised Act 1 nodes. Chapter names come from the map group, except for the standalone prologue. The 87 Story illustrations and six Event Records illustrations require permanent story clears. The 25 Trauma Code illustrations use the same clear IDs as the six campaigns. Three summer items and the pictures they unlock are excluded. No illustrations, audio or narrative text are reproduced.
+- The 83 jukebox tracks map to 12 fixed albums. The three custom albums have no fixed track list. Two tracks require ownership of the corresponding music item. This does not establish how to acquire those items. The localized track title `name@music_box_bgm_14` in `records/archive-names.json` contains a word that would otherwise be mistaken for an editorial hedge.
 ### Combatant and partner growth (2026-12-20)
 
 - The 40 released combatants use their linked potential tree, not the legacy trees. For each node, the first set of values ends at max_level. Only explicitly linked Ego Manifestation stages raise that cap. The 42 partners use the passive ranks linked from their individual records. Record text not resolved to display words is omitted.
