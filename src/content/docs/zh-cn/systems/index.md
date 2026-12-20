@@ -20,6 +20,8 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: account_level, achievement"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: chaos_collection_relic, assault_collection_relic"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: char_ascend, combatant_ascend, combatant_level, char_exp, potential_node, potential_node_require, combatant_limit_break, char_limit_break_material, dice_technique, collapse_passive, char_partner, partner_level, partner_ascend, partner_ego_passive, combatant_info, supporter_info"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -33,4 +35,5 @@ sources:
 | [图鉴与点唱机](/zh-cn/systems/archive/) | 48 个世界观条目、87 张故事插画 |
 | [好感度](/zh-cn/systems/bonds/) | 40 级、20 种礼物 |
 | [舰长](/zh-cn/systems/captain/) | 60 级、300 项成就 |
+| [装备与战斗](/zh-cn/systems/gear/) | 卡厄思装备 192 件、出击装备 242 件 |
 | [战斗员培养](/zh-cn/systems/roster/) | 等级上限 60，升阶 5 次 |

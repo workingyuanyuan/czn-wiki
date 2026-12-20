@@ -51,6 +51,7 @@ sources:
 - [Archive and jukebox](/systems/archive/)
 - [Affinity](/systems/bonds/)
 - [Captain](/systems/captain/)
+- [Equipment and battle](/systems/gear/)
 - [Combatant growth](/systems/roster/)
 
 ## Update history

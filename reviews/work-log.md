@@ -2,6 +2,10 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-20: Equipment, battle and fragment crafting
+
+- Claude Opus drafted eight generators. GPT-6.2 Sol checked the two equipment logs, all 83 cards, Divine Epiphany eligibility, battle values and 40 preset groups and revised the joins and qualifiers. Codex integrated the generators and verified the output against the system index. Local Firefox layout checks cover the five landing pages at widths from 390 to 2560 pixels.
+- Three GPT-6.2 Sol readers read 2,026 units. Two flags on the Rei community guide describe the original creator’s recommendation and were accepted after checking the surrounding table.
 ## 2026-12-20: Captain levels, missions and rewards
 
 - Claude Opus drafted the Captain generators. GPT-6.2 Sol checked build 166 and revised Simulation costs, Prayer research, contradictory gates, Aether Cells and recruitment timing. Codex integrated the five editions and checked the generated indexes. Neither unlock conflict was tested in a live game.

@@ -13,6 +13,13 @@ What each source allows a program to fetch and what may be reused, read before f
 
 ## What was checked
 
+### Equipment, battle and fragment crafting (2026-12-20)
+
+- Build 166 has 257 distinct Chaos and equipment pairs for 192 equipment IDs. Another 242 IDs are in the Sortie log. Six names occur in both logs. The card archive has 51 Neutral Cards linked to two classes and three linked to all six, plus 29 Monster Cards in six groups. All 83 global card effects resolve. The BWIKI cache has no matching card text for these IDs.
+- Chaos Fates use the default pool with positive weight, excluding events. This is not a claim about every way to obtain a Fate. The Sortie log has 94 entries. The localized name for f_assault_00017 is in `records/gear-terms.json`.
+- Of 165 Divine Epiphany records, 75 carry the ca01 tag. One of those 75 has zero weight. The 164 positive-weight records yield 113 common effect rows in all four global languages after dropping placeholders and raw triggers. Category and cost are separate constraints. An empty category is not proof of unrestricted use.
+- Status values match the tooltips and effect fields. Material counts come from the 22 crafting rows. Each recipe also costs 10,000 basic currency. Its type is unspecified. Preset links resolve to 960 items. Rossweisse has different configured and preset sets.
+
 ### Captain levels, missions and rewards (2026-12-20)
 
 - The 60 Captain levels require 2,800,000 EXP in total. The 300 achievement records in build 166 total 3,945 Crystals. Client inclusion alone does not establish that every achievement is attainable. Two mainland sign-in tasks are excluded. The standard pool uses its own client membership, not an inferred rate-up end date.

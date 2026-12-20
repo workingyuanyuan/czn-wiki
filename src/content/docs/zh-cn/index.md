@@ -51,6 +51,7 @@ sources:
 - [图鉴与点唱机](/zh-cn/systems/archive/)
 - [好感度](/zh-cn/systems/bonds/)
 - [舰长](/zh-cn/systems/captain/)
+- [装备与战斗](/zh-cn/systems/gear/)
 - [战斗员培养](/zh-cn/systems/roster/)
 
 ## 更新记录

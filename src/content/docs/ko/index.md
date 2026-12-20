@@ -51,6 +51,7 @@ sources:
 - [아카이브와 주크박스](/ko/systems/archive/)
 - [호감도](/ko/systems/bonds/)
 - [함장](/ko/systems/captain/)
+- [장비와 전투](/ko/systems/gear/)
 - [전투원 육성](/ko/systems/roster/)
 
 ## 업데이트 기록
