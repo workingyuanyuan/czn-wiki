@@ -3,7 +3,7 @@ title: "奇雅"
 description: "奇雅是支援职业为猎人的5星伙伴。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "猎人追加效果只在负责战斗员是猎人时生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Kiara"
   - "吉雅拉"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E5%A5%87%E9%9B%85
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,17 @@ sources:
 | 稀有度 | 5 星 |
 | 支援职业 | 猎人 |
 | 所属 | 希安联邦 (行星骨骼) |
+| 生日 | 2 月 20 日 |
+| 配音演员（韩语） | Onyu Sin |
+| 配音演员（日语） | Saki Takahashi |
+| 配音演员（中文） | Jin Miaoer |
+
+## 基础数值
+
+| 能力值 | 内容 |
+| --- | --- |
+| Attack | +27 |
+| Health | +1 |
 
 ## 自我意识技能
 
@@ -59,6 +72,16 @@ sources:
 | 3 | 搭档主战员每回合首次丢弃卡牌时，1回合内攻击卡牌伤害量+38%。 |
 | 4 | 搭档主战员每回合首次丢弃卡牌时，1回合内攻击卡牌伤害量+44%。 |
 | 5 | 搭档主战员每回合首次丢弃卡牌时，1回合内攻击卡牌伤害量+50%。 |
+
+## 探索被动
+
+| 名称 | 等级 | 显现自我意识 |
+| --- | --- | --- |
+| Mental Care | 1 | 0 |
+| Fundraising | 1 | 0 |
+| Fundraising | 2 | 2 |
+| Superior Scouting | 1 | 0 |
+| Superior Scouting | 2 | 4 |
 
 ## 各语言名称
 

@@ -3,7 +3,7 @@ title: "緋紅"
 description: "緋紅是支援職業為決鬥家的5星夥伴。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "決鬥家額外效果只在負責戰鬥員是決鬥家時生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Scarlet"
   - "斯嘉丽"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%96%AF%E5%98%89%E4%B8%BD
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,19 @@ sources:
 | 稀有度 | 5 星 |
 | 支援職業 | 決鬥家 |
 | 所屬 | 佩爾提翁 (110有限公司) |
+| 種族 | 人類 |
+| 生日 | 3 月 31 日 |
+| 異能 | 扭曲迷惑 |
+| 配音員（韓語） | 張美 |
+| 配音員（日語） | 牧野天音 |
+| 配音員（中文） | Pei Zhiying |
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 攻擊力 | +27 |
+| HP | +1 |
 
 ## 自我意識技能
 
@@ -51,6 +66,24 @@ sources:
 | 5 | 負責戰鬥員的攻擊力增加24%。 / 若上一張觸發的是負責戰鬥員的卡牌，攻擊卡牌的傷害量將+30%。最多疊加2次，若觸發其他戰鬥員的卡牌則移除。 |
 
 ### 決鬥家額外效果
+
+| 等級 | 效果 |
+| --- | --- |
+| 1 | 每觸發2張負責戰鬥員的卡牌時，獲得【專注】。 / 【專注】：負責戰鬥員的攻擊卡牌傷害量增加20% / 觸發效果時，專注減少1，其他戰鬥員的卡牌觸發時，會移除專注。 |
+| 2 | 每觸發2張負責戰鬥員的卡牌時，獲得【專注】。 / 【專注】：負責戰鬥員的攻擊卡牌傷害量增加25% / 觸發效果時，專注減少1，其他戰鬥員的卡牌觸發時，會移除專注。 |
+| 3 | 每次2張以上負責戰鬥員的卡牌觸發時，獲得【專注】。 / 【專注】：負責戰鬥員的攻擊卡牌傷害量增加30%。 / 觸發效果時，專注減少1，其他戰鬥員的卡牌觸發時，會移除專注。 |
+| 4 | 每觸發2張負責戰鬥員的卡牌時，獲得【專注】。 / 【專注】：負責戰鬥員的攻擊卡牌傷害量增加35% / 觸發效果時，專注減少1，其他戰鬥員的卡牌觸發時，會移除專注。 |
+| 5 | 每觸發2張負責戰鬥員的卡牌時，獲得【專注】。 / 【專注】：負責戰鬥員的攻擊卡牌傷害量增加40% / 觸發效果時，專注減少1，其他戰鬥員的卡牌觸發時，會移除專注。 |
+
+## 探索被動
+
+| 名稱 | 等級 | 顯現自我意識 | 效果 |
+| --- | --- | --- | --- |
+| 氣氛製造者 | 1 | 0 | 戰鬥結束時，負責戰鬥員的壓力減少2 |
+| 奇異知識 | 1 | 0 | 獲得怪物卡牌機率增加6% |
+| 奇異知識 | 2 | 2 | 獲得怪物卡牌機率增加12% |
+| 彈性協商 | 1 | 0 | 在卡厄思／出擊中德朗商店折扣4% |
+| 彈性協商 | 2 | 4 | 在卡厄思／出擊中德朗商店折扣8% |
 
 ## 各語言名稱
 

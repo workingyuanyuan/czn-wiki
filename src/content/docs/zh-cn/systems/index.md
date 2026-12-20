@@ -3,7 +3,7 @@ title: "系统"
 description: "《卡厄思梦境》的游戏系统：记忆碎片与 22 种共用套装、救援概率、存档点数。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "数值取自国际服客户端数据 build 166；部分数值曾在更新中调整。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Systems"
   - "系統"
@@ -14,6 +14,8 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: char_ascend, combatant_ascend, combatant_level, char_exp, potential_node, potential_node_require, combatant_limit_break, char_limit_break_material, dice_technique, collapse_passive, char_partner, partner_level, partner_ascend, partner_ego_passive, combatant_info, supporter_info"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
 
 | 系统 | 主要数值 |
@@ -22,3 +24,4 @@ sources:
 | [记忆碎片套装](/zh-cn/systems/memory-fragment-sets/) | 22 种共用套装 |
 | [救援概率与保底](/zh-cn/systems/recruitment/) | ★5 基础 1%，第 70 抽必得 |
 | [存档点数](/zh-cn/systems/save-data/) | 上限至少 100 点 |
+| [战斗员培养](/zh-cn/systems/roster/) | 等级上限 60，升阶 5 次 |

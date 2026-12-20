@@ -3,7 +3,7 @@ title: "Bria"
 description: "Bria is a 5-star partner whose support class is Psionic."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Psionic Additional Effect applies only while the assigned combatant is a Psionic."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "布莉亞"
   - "布莱亚"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E5%B8%83%E8%8E%B1%E4%BA%9A
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,19 @@ sources:
 | Rarity | 5-star |
 | Support class | Psionic |
 | Faction | Wanderer |
+| Race | Cyborg |
+| Birthdate | March 1 |
+| Gift | Dark Currents |
+| Voice actor (Korean) | Mina |
+| Voice actor (Japanese) | Eri Yukimura |
+| Voice actor (Chinese) | Chen Tingting |
+
+## Base stats
+
+| Stat | Value |
+| --- | --- |
+| Attack | +27 |
+| Health | +1 |
 
 ## Ego Skill
 
@@ -42,6 +57,14 @@ Skill · Normal · Cost 3
 
 ### Check the instructions
 
+| Level | Effect |
+| --- | --- |
+| 1 | Increase the assigned Combatant’s Attack by 16%. / When the assigned Combatant creates a card, gain Risk Factor Report / Risk Factor Report: Increase Damage Amount of the assigned Combatant’s Attack Cards by 10% for 1 turn (max 3 stacks) |
+| 2 | Increase the assigned Combatant’s Attack by 18%. / When the assigned Combatant creates a card, gain Risk Factor Report / Risk Factor Report: Increase Damage Amount of the assigned Combatant’s Attack Cards by 13% for 1 turn (max 3 stacks) |
+| 3 | Increase the assigned Combatant’s Attack by 20%. / When the assigned Combatant creates a card, gain Risk Factor Report / Risk Factor Report: Increase Damage Amount of the assigned Combatant’s Attack Cards by 15% for 1 turn (max 3 stacks) |
+| 4 | Increase the assigned Combatant’s Attack by 22%. / When the assigned Combatant creates a card, gain Risk Factor Report / Risk Factor Report: Increase Damage Amount of the assigned Combatant’s Attack Cards by 18% for 1 turn (max 3 stacks) |
+| 5 | Increase the assigned Combatant’s Attack by 24%. / When the assigned Combatant creates a card, gain Risk Factor Report / Risk Factor Report: Increase Damage Amount of the assigned Combatant’s Attack Cards by 20% for 1 turn (max 3 stacks) |
+
 ### Psionic Additional Effect
 
 | Level | Effect |
@@ -51,6 +74,16 @@ Skill · Normal · Cost 3
 | 3 | When the assigned Combatant creates a Status Ailment card for the first time (includes cards that have been changed from Status Ailment cards), +38% Damage Amount to Attack Cards for 1 turn. |
 | 4 | When the assigned Combatant creates a Status Ailment card for the first time (includes cards that have been changed from Status Ailment cards), +44% Damage Amount to Attack Cards for 1 turn. |
 | 5 | When the assigned Combatant creates a Status Ailment card for the first time (includes cards that have been changed from Status Ailment cards), +50% Damage Amount to Attack Cards for 1 turn. |
+
+## Exploration Passive
+
+| Name | Level | Ego Manifestation | Effect |
+| --- | --- | --- | --- |
+| Exalted Conviction | 1 | 0 | Increase Divine Epiphany rate of the assigned Combatant's cards by 20% during battle |
+| Superior Scouting | 1 | 0 | Increase chance for a Rare Unidentified Area to appear by 6% |
+| Superior Scouting | 2 | 2 | Increase chance for a Rare Unidentified Area to appear by 12% |
+| Fundraising | 1 | 0 | +30 Starting Credits when entering Chaos/Sortie |
+| Fundraising | 2 | 4 | +60 Starting Credits when entering Chaos/Sortie |
 
 ## Names
 

@@ -3,7 +3,7 @@ title: "ティアナ"
 description: "ティアナはサポートクラスがコントローラーの★5パートナー。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "コントローラー追加効果は、担当戦闘員がコントローラーのときだけ有効。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Tiana"
   - "蒂亞娜"
@@ -15,6 +15,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：蒂亚娜（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E8%92%82%E4%BA%9A%E5%A8%9C
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -28,6 +30,19 @@ sources:
 | サポートクラス | コントローラー |
 | 所属 | 放浪者 |
 | ピックアップ | 2026-02-25 (ピックアップ後に恒常プール) |
+| 種族 | 人間 |
+| 誕生日 | 7月3日 |
+| 異能力 | 創造系 |
+| 声優（韓国語） | カン・ヘナ |
+| 声優（日本語） | 鎌田歩乃佳 |
+| 声優（中国語） | Liu Wen |
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 防御力 | +9 |
+| HP | +1 |
 
 ## エゴスキル
 
@@ -64,6 +79,16 @@ sources:
 | 3 | 担当戦闘員が秩序カードでシールド獲得および治癒をすべて発動時、1ターンの間、味方の会心率が+9%になります。(重複不可) |
 | 4 | 担当戦闘員が秩序カードでシールド獲得および治癒をすべて発動時、1ターンの間、味方の会心率が+11%になります。(重複不可) |
 | 5 | 担当戦闘員が秩序カードでシールド獲得および治癒をすべて発動時、1ターンの間、味方の会心率が+12%になります。(重複不可) |
+
+## 探査パッシブ
+
+| 名前 | レベル | エゴ発現 | 効果 |
+| --- | --- | --- | --- |
+| 戦術調整 | 1 | 0 | カオス/出撃進行中、担当戦闘員のシールドおよび回復量15%増加 |
+| 資金調達 | 1 | 0 | カオス/出撃進入時、最初のクレジット所持量+30 |
+| 資金調達 | 2 | 2 | カオス/出撃進入時、最初のクレジット所持量+60 |
+| カリスマ | 1 | 0 | ストレス増加量6%減少 |
+| カリスマ | 2 | 4 | ストレス増加量12%減少 |
 
 ## 各言語の名前
 

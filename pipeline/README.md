@@ -17,6 +17,16 @@ Steps, in order:
 - `records/sets.json`: the general Memory Fragment sets on the global service, each with its evidence (an update notice, Prydwen, BWIKI); `build_systems.py` lists no other set.
 - `records/names-zh-cn.json`: mainland Simplified Chinese names that BWIKI's pages lack, each with its source.
 
+## Combatant and partner growth
+
+
+
+Run `python3 -I pipeline/build_systems.py` before `build_pages.py`. Each `system_*.py` module supplies its landing page, detail pages and index facts. The sidebar includes all pages. The home page links topic indexes, which link their own detail pages.
+
+Table inputs for combatant and partner growth at build 166, fetched by `cdn.py get` as in step 2 above (quote names containing parentheses in the shell).
+
+`db/base_class_define@base_class_define.db`, `db/card(*)@card.db`, `db/card(*)@card_r_spark.db`, `db/card(*)@skill_eff.db`, `db/char_base@char_base.db`, `db/char_base@char_combatant.db`, `db/char_base@combatant_ascend.db`, `db/char_base@combatant_level.db`, `db/char_growth@char_ascend.db`, `db/char_growth@char_exp.db`, `db/char_growth@char_growth_material.db`, `db/char_limit_break_material@char_limit_break_material.db`, `db/collapse_passive@collapse_passive.db`, `db/combatant_info@combatant_info.db`, `db/combatant_limit_break@combatant_limit_break.db`, `db/cs(*)@cs.db`, `db/cs(*)@skill_eff.db`, `db/cs(*)@tooltip.db`, `db/dice_technique@dice_technique.db`, `db/ego_type@ego_type.db`, `db/faction@faction.db`, `db/partner_base@char_base.db`, `db/partner_base@char_partner.db`, `db/partner_base@partner_ascend.db`, `db/partner_base@partner_level.db`, `db/partner_ego_passive@partner_ego_passive.db`, `db/partner_ego_passive@partner_ego_passive_eff.db`, `db/partner_passive*@partner_passive.db`, `db/potential_node@potential_node.db`, `db/potential_node@potential_node_effect.db`, `db/potential_node_require@potential_node_require.db`, `db/potential_node_type_define@potential_node_type_define.db`, `db/stat_list@stat_list.db`, `db/supporter_info@supporter_info.db`
+
 ## Simplified Chinese text
 
 BWIKI keys its pages by the client's ids, so a mainland card text belongs to the global card of the same id. `pipeline/wikitext.py` turns its markup into lines and refuses markup it does not know. `build_pages.py` shows a mainland card or passive text only where its percentages (and a card's cost) equal the global text's; the mainland service runs other values for some cards.

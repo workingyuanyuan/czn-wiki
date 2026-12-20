@@ -3,7 +3,7 @@ title: "Kiara"
 description: "Kiara is a 5-star partner whose support class is Hunter."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Hunter Additional Effect applies only while the assigned combatant is a Hunter."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "吉雅拉"
   - "奇雅"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E5%A5%87%E9%9B%85
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,19 @@ sources:
 | Rarity | 5-star |
 | Support class | Hunter |
 | Faction | Terrascion (SS Edenity) |
+| Race | Human |
+| Birthdate | February 20 |
+| Gift | None |
+| Voice actor (Korean) | Onyu Sin |
+| Voice actor (Japanese) | Saki Takahashi |
+| Voice actor (Chinese) | Jin Miaoer |
+
+## Base stats
+
+| Stat | Value |
+| --- | --- |
+| Attack | +27 |
+| Health | +1 |
 
 ## Ego Skill
 
@@ -59,6 +74,16 @@ Attack · Normal · Cost 3
 | 3 | When a card is Discarded for the first time by the assigned Combatant each turn, +38% Damage Amount to Attack Cards for 1 turn. |
 | 4 | When a card is Discarded for the first time by the assigned Combatant each turn, +44% Damage Amount to Attack Cards for 1 turn. |
 | 5 | When a card is Discarded for the first time by the assigned Combatant each turn, +50% Damage Amount to Attack Cards for 1 turn. |
+
+## Exploration Passive
+
+| Name | Level | Ego Manifestation | Effect |
+| --- | --- | --- | --- |
+| Mental Care | 1 | 0 | Decrease the number of Break Recovery Cards required by the assigned Combatant by 1 in Chaos/Sortie |
+| Fundraising | 1 | 0 | +30 Starting Credits when entering Chaos/Sortie |
+| Fundraising | 2 | 2 | +60 Starting Credits when entering Chaos/Sortie |
+| Superior Scouting | 1 | 0 | Increase chance for a Rare Unidentified Area to appear by 6% |
+| Superior Scouting | 2 | 4 | Increase chance for a Rare Unidentified Area to appear by 12% |
 
 ## Names
 

@@ -3,7 +3,7 @@ title: "소피아"
 description: "소피아는 지원 클래스가 헌터인 5성 파트너다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "헌터 추가 효과는 담당 전투원이 헌터일 때만 적용된다."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Sophia"
   - "蘇菲亞"
@@ -15,6 +15,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：索菲亚（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E7%B4%A2%E8%8F%B2%E4%BA%9A
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -28,6 +30,19 @@ sources:
 | 지원 클래스 | 헌터 |
 | 소속 | 성전십자회 (수도회) |
 | 픽업 | 2026-04-08 (픽업 후 상시 풀) |
+| 종족 | 인간 |
+| 생일 | 4월 21일 |
+| 이능력 | 밀키웨이 코러스 |
+| 성우 (한국어) | 엄지은 |
+| 성우 (일본어) | 아이하라 아리사 |
+| 성우 (중국어) | 贾玉琴 |
+
+## 기본 능력치
+
+| 능력치 | 내용 |
+| --- | --- |
+| 공격력 | +27 |
+| 체력 | +1 |
 
 ## 에고 스킬
 
@@ -62,6 +77,16 @@ sources:
 | 3 | 탄환 카드 3장 버릴 시 담당 전투원이 무작위 적에게 추가 공격 300%를 줍니다. (턴당 2회) |
 | 4 | 탄환 카드 3장 버릴 시 담당 전투원이 무작위 적에게 추가 공격 350%를 줍니다. (턴당 2회) |
 | 5 | 탄환 카드 3장 버릴 시 담당 전투원이 무작위 적에게 추가 공격 400%를 줍니다. (턴당 2회) |
+
+## 탐사 패시브
+
+| 이름 | 레벨 | 에고 발현 | 효과 |
+| --- | --- | --- | --- |
+| 확고한 믿음 | 1 | 0 | 전투 중 담당 전투원 카드의 신 번뜩임 확률 20% 증가 |
+| 전략적 조언 | 1 | 0 | 주사위 굴림 효과 +1 |
+| 전략적 조언 | 2 | 2 | 주사위 굴림 효과 +2 |
+| 자금 조달 | 1 | 0 | 카오스/출격 진입 시 최초 크레딧 보유량 +30 |
+| 자금 조달 | 2 | 4 | 카오스/출격 진입 시 최초 크레딧 보유량 +60 |
 
 ## 언어별 이름
 

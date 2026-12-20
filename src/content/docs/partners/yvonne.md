@@ -3,7 +3,7 @@ title: "Yvonne"
 description: "Yvonne is a 3-star partner whose support class is Controller."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Controller Additional Effect applies only while the assigned combatant is a Controller."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "伊馮娜"
   - "伊万娜"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E4%BC%8A%E4%B8%87%E5%A8%9C
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | Rarity | 3-star |
 | Support class | Controller |
 | Faction | The Holy Crusaders |
+| Race | Human |
+| Birthdate | April 6 |
+| Gift | Bless |
+| Voice actor (Korean) | Yujeong Jeong |
+| Voice actor (Japanese) | Yuri Usui |
+| Voice actor (Chinese) | Wang Yaxin |
+
+## Base stats
+
+| Stat | Value |
+| --- | --- |
+| Defense | +5 |
 
 ## Ego Skill
 

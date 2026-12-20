@@ -3,7 +3,7 @@ title: "リトチカ"
 description: "リトチカはサポートクラスがストライカーの★4パートナー。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "ストライカー追加効果は、担当戦闘員がストライカーのときだけ有効。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Ritochka"
   - "里托奇卡"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E5%88%A9%E6%89%98%E5%A5%87%E5%8D%A1
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | レアリティ | ★4 |
 | サポートクラス | ストライカー |
 | 所属 | ペルティオン |
+| 種族 | 人間 |
+| 誕生日 | 8月2日 |
+| 異能力 | 卓越したロボット操作技術 |
+| 声優（韓国語） | ジュ・アリン |
+| 声優（日本語） | 麻倉ありあ |
+| 声優（中国語） | Xiao N |
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 攻撃力 | +16 |
 
 ## エゴスキル
 
@@ -57,6 +71,15 @@ sources:
 | 3 | ターン開始時、攻撃カードのコストの合計分だけ担当戦闘員の攻撃カード1枚のダメージ量が+8%になります。 |
 | 4 | ターン開始時、攻撃カードのコストの合計分だけ担当戦闘員の攻撃カード1枚のダメージ量が+9%になります。 |
 | 5 | ターン開始時、攻撃カードのコストの合計分だけ担当戦闘員の攻撃カード1枚のダメージ量が+10%になります。 |
+
+## 探査パッシブ
+
+| 名前 | レベル | エゴ発現 | 効果 |
+| --- | --- | --- | --- |
+| 徹底した準備 | 1 | 0 | カオス/出撃進入時、希少装備1個獲得 |
+| 徹底した準備 | 2 | 2 | カオス/出撃進入時、伝説装備1個獲得 |
+| 戦利品確保 | 1 | 0 | クレジット獲得量4%増加 |
+| 戦利品確保 | 2 | 4 | クレジット獲得量8%増加 |
 
 ## 各言語の名前
 
