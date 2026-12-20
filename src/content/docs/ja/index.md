@@ -48,6 +48,7 @@ sources:
 - [記憶の欠片のセット](/ja/systems/memory-fragment-sets/)
 - [救出の確率と天井](/ja/systems/recruitment/)
 - [セーブデータのポイント](/ja/systems/save-data/)
+- [アーカイブとジュークボックス](/ja/systems/archive/)
 
 ## アップデート履歴
 
