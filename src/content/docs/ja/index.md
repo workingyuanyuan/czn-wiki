@@ -3,7 +3,7 @@ title: "カオスゼロナイトメア"
 description: "『カオスゼロナイトメア』は Super Creative 開発のローグライク・デッキ構築 RPG。2025-10-22 世界同時リリース。"
 appliesTo: "『カオスゼロナイトメア』グローバル版"
 caveat: "2026-05-28 から Tencent が運営する中国本土のサービスでは、多くの戦闘員の名前がグローバル版と異なる。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 aliases:
   - "Chaos Zero Nightmare"
   - "卡厄思夢境"
@@ -59,6 +59,7 @@ sources:
 ## システム
 
 - [システム](/ja/systems/)
+- [レベルアップ経験値と昇格素材](/ja/systems/growth/)
 - [記憶の欠片](/ja/systems/memory-fragments/)
 - [記憶の欠片のセット](/ja/systems/memory-fragment-sets/)
 - [救出の確率と天井](/ja/systems/recruitment/)

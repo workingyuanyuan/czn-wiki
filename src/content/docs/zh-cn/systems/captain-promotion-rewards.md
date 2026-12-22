@@ -25,3 +25,5 @@ sources:
 | 3 | 40 | Unit ×20,000、Rescue Anchor ×1 |
 | 4 | 50 | Unit ×25,000 |
 | 5 | 60 | Unit ×30,000、Rescue Anchor ×1 |
+
+- [升级经验值与升阶材料](/zh-cn/systems/growth/)

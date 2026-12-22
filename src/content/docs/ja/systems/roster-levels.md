@@ -3,7 +3,7 @@ title: "レベルと昇格"
 description: "戦闘員は昇格 5 回でレベル 60 に達し、昇格ごとにレベル上限が 10 上がり攻撃力・防御力・HP が増える。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "ステータスの上昇は戦闘員の基礎ステータスに加わり、潜在力・記憶の欠片・パートナーがさらに加える。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Levels and Promotions"
   - "等級與升階"
@@ -62,3 +62,5 @@ sources:
 | [トレサ](/ja/combatants/tressa/) | +196 | +82 | +234 | +80 | +30 | +20 |
 | [ベロニカ](/ja/combatants/veronica/) | +255 | +71 | +222 | +80 | +30 | +20 |
 | [ユキ](/ja/combatants/yuki/) | +227 | +80 | +266 | +80 | +30 | +20 |
+
+- [レベルアップ経験値と昇格素材](/ja/systems/growth/)

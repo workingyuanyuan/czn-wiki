@@ -3,7 +3,7 @@ title: "等級與升階"
 description: "戰鬥員經 5 次升階達到等級 60，每次升階等級上限提高 10，並提升攻擊力、防禦力與 HP。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "能力值成長加在戰鬥員的基礎數值上；潛力、記憶碎片與夥伴另有加成。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Levels and Promotions"
   - "等级与升阶"
@@ -62,3 +62,5 @@ sources:
 | [德蕾莎](/zh-tw/combatants/tressa/) | +196 | +82 | +234 | +80 | +30 | +20 |
 | [維若妮卡](/zh-tw/combatants/veronica/) | +255 | +71 | +222 | +80 | +30 | +20 |
 | [友紀](/zh-tw/combatants/yuki/) | +227 | +80 | +266 | +80 | +30 | +20 |
+
+- [升級經驗值與升階材料](/zh-tw/systems/growth/)

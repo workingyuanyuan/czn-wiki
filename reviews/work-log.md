@@ -2,6 +2,13 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-22: Level EXP and Promotion costs, second review
+
+- Claude Opus 5.6, which wrote none of the section, recomputed every table of the page in five languages from build 166 with a script of its own: EXP bands, awakening levels, items, five promotion gates with their mission entry conditions, and the prices and materials of all 40 combatants and 42 partners. The Simplified Chinese item names match BWIKI Item/data revision 24262 by ID and icon, fetched again.
+- Changed after the merge: `roster-levels` (stats per level) and `captain-promotion-rewards` cover other parts of the same subject, so the page has a title of its own and the three link each other. The former titles stay as aliases. The answer line gives the totals.
+- A second Claude Opus 5.6, which wrote none of the changes, recomputed the totals of the answer line and compared the page with the Captain and growth pages; no fact differs.
+- Not checked: an awakening rank in the game, and the Units that leveling itself takes.
+
 ## 2026-12-22: Trauma Code, second review
 
 - Claude Opus 5.6, which wrote none of the section, recomputed the six chapters in five languages from build 166 with a script of its own: 500 episode, ending and battle rows with their entry conditions, 87 battle objectives and 330 reward cells. No difference. The hints that contradict the choices (Luke #03, Narja #05 and #06) were confirmed in the tables, and the unlock terms in the notices of January 14, April 29 and October 21.
@@ -23,6 +30,10 @@ Who wrote and checked what. Newest first.
 - Changed after the merge with the exploration, equipment and Captain pages: `pipeline/enemy_names.py` gives the enemy, system and update pages the same Simplified Chinese name for an area, an enemy and a Monster Card (the community pages still show area names in English, except in a creator's own words); the monster and boss tables of the ten Star Memory pages link the enemy pages and the area pages link back. The sidebar lists the ten areas and, on an enemy's page, that enemy, because the whole roster with the longer Systems group pushed the answer past 5,000 characters.
 - A second Claude Opus 5.6, which wrote none of the changes, reviewed them: 2,065 links by table ID and 692 names by ID had no error. It found the area name in the Captain pages, a wrong comment and an undated source, now corrected.
 - Not checked: the game itself, and names BWIKI has no page for, which stay in English.
+
+## 2026-12-20: leveling and promotions
+
+Codex wrote the systems generator extension and five localized growth pages, checked the April 29 STOVE notice, and reviewed 189 prose units across the initial build and revisions. Independent GPT-6.2 Sol readers checked all 40 combatants and 42 partners, the EXP rows by rarity, every promotion cost, all 25 localized mission entries, and the 43 BWIKI item names against the rendered catalog. Prydwen provided a second check on one combatant promotion and the partner cap. The final tables separate mission entry from promotion requirements and distinguish leveling EXP from Sortie score. The local Firefox check covered all five pages at 390, 1440, 1920 and 2560 pixels. No live deployment.
 
 ## 2026-12-20: Trauma Code
 

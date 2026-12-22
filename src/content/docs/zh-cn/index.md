@@ -3,7 +3,7 @@ title: "卡厄思梦境"
 description: "《卡厄思梦境》是 Super Creative 开发的 Roguelike 牌组构筑 RPG，2025-10-22 全球上线。"
 appliesTo: "《卡厄思梦境》国际服"
 caveat: "腾讯自 2026-05-28 运营的国服，许多战斗员的名称与国际服不同。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 aliases:
   - "Chaos Zero Nightmare"
   - "卡厄思夢境"
@@ -59,6 +59,7 @@ sources:
 ## 系统
 
 - [系统](/zh-cn/systems/)
+- [升级经验值与升阶材料](/zh-cn/systems/growth/)
 - [记忆碎片](/zh-cn/systems/memory-fragments/)
 - [记忆碎片套装](/zh-cn/systems/memory-fragment-sets/)
 - [救援概率与保底](/zh-cn/systems/recruitment/)

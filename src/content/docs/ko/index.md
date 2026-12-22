@@ -3,7 +3,7 @@ title: "카오스 제로 나이트메어"
 description: "《카오스 제로 나이트메어》는 Super Creative가 개발하고 Smilegate가 서비스하는 로그라이크 덱빌딩 RPG로, 2025-10-22 글로벌 출시됐다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스"
 caveat: "2026-05-28부터 Tencent가 운영하는 중국 본토 서비스에서는 많은 전투원의 이름이 글로벌 서비스와 다르다."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 aliases:
   - "Chaos Zero Nightmare"
   - "卡厄思夢境"
@@ -59,6 +59,7 @@ sources:
 ## 시스템
 
 - [시스템](/ko/systems/)
+- [레벨 업 경험치와 진급 재료](/ko/systems/growth/)
 - [기억의 조각](/ko/systems/memory-fragments/)
 - [기억의 조각 세트](/ko/systems/memory-fragment-sets/)
 - [구출 확률과 천장](/ko/systems/recruitment/)

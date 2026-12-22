@@ -3,17 +3,19 @@ title: "시스템"
 description: "《카오스 제로 나이트메어》의 시스템에는 전투원 육성, 호감도, 도감과 기억의 조각 공용 세트 22종이 있다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "수치는 글로벌 클라이언트 데이터 build 166의 값이며, 일부는 업데이트에서 바뀌었다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Systems"
   - "系統"
   - "系统"
   - "システム"
 sources:
-  - title: "Client data build 166: piece_option, piece_reinforce, piece_set_option, gacha_pity, gacha_list, gacha_type, savedata_point_define"
+  - title: "Client data build 166: piece_option, piece_reinforce, piece_set_option, gacha_pity, gacha_list, gacha_type, savedata_point_define, char_ascend, char_exp, proficiency"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "04/29 (Wed) Update Notice"
+    url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "Client data build 166: archive_universe, archive_universe_category, archive_illust, archive_illust_sub_category, music_box, music_box_album"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: friendship_level, item_gift_material"
@@ -30,6 +32,7 @@ sources:
 
 | 시스템 | 주요 수치 |
 | --- | --- |
+| [레벨 업 경험치와 진급 재료](/ko/systems/growth/) | 전투원 최대 62레벨, 파트너 최대 60레벨 |
 | [기억의 조각](/ko/systems/memory-fragments/) | 슬롯 6개, 등급 5단계 |
 | [기억의 조각 세트](/ko/systems/memory-fragment-sets/) | 공용 세트 22종 |
 | [구출 확률과 천장](/ko/systems/recruitment/) | ★5 기본 1%, 70번째 확정 |

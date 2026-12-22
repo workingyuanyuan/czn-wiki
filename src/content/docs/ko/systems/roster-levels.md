@@ -3,7 +3,7 @@ title: "레벨과 진급"
 description: "전투원은 진급 5회로 레벨 60에 도달하며, 진급마다 레벨 상한이 10 오르고 공격력·방어력·체력이 오른다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "능력치 상승은 전투원의 기본 능력치에 더해지며, 잠재력·기억의 조각·파트너가 추가로 더한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Levels and Promotions"
   - "等級與升階"
@@ -62,3 +62,5 @@ sources:
 | [트리사](/ko/combatants/tressa/) | +196 | +82 | +234 | +80 | +30 | +20 |
 | [베로니카](/ko/combatants/veronica/) | +255 | +71 | +222 | +80 | +30 | +20 |
 | [유키](/ko/combatants/yuki/) | +227 | +80 | +266 | +80 | +30 | +20 |
+
+- [레벨 업 경험치와 진급 재료](/ko/systems/growth/)

@@ -5,7 +5,7 @@ Steps, in order:
 1. `python3 -I pipeline/cdn.py <build> manifest` reads the build's manifest into `cache/cdn/<build>/files.txt`.
 2. `python3 -I pipeline/cdn.py <build> get <file> ...` writes each named table as JSON rows into the same folder. The tables the pages use: `db/char_base@char_base.db`, `db/char_base@char_combatant.db`, `db/ego_type@ego_type.db`, `db/base_class_define@base_class_define.db`, `db/partner_base@char_base.db`, `db/partner_base@char_partner.db`, every `db/partner_passive(*)@partner_passive.db`, every `db/card(*)@card.db`, `@card_r_spark.db` and `@skill_eff.db`, every `db/cs(*)@cs.db`, `@tooltip.db` and `@skill_eff.db`, and `text/{en,zht,ja,ko}/text.db`.
 3. `python3 -I pipeline/bwiki.py` reads BWIKI's mainland Simplified Chinese names, card and passive text and its Memory Fragment sets (`模块:Piece/data`) into `cache/bwiki/pages.json` (about 35 requests, 12 s apart; `--refresh` reads everything again).
-4. `python3 -I pipeline/build_systems.py` writes `systems/` (Memory Fragments, sets, rescue rates, Save Data points) from `db/piece_option@piece_option.db`, `db/piece_reinforce@piece_reinforce.db`, `db/piece_set_option@piece_set_option.db`, `db/gacha_pity@gacha_pity.db`, `db/gacha_list@gacha_list.db`, `db/gacha_type@gacha_type.db` and `db/savedata_point_define@savedata_point_define.db`; it checks the help texts' numbers against these tables and stops on a difference. `python3 -I pipeline/build_updates.py` writes `updates/` from `records/updates.json`. Both write the sidebar order (`src/systems.json`, `src/updates.json`); run them before `build_pages.py`, whose home page links them.
+4. `python3 -I pipeline/build_systems.py` writes `systems/` (leveling and promotions as detailed below, Memory Fragments, sets, rescue rates, Save Data points) from `db/piece_option@piece_option.db`, `db/piece_reinforce@piece_reinforce.db`, `db/piece_set_option@piece_set_option.db`, `db/gacha_pity@gacha_pity.db`, `db/gacha_list@gacha_list.db`, `db/gacha_type@gacha_type.db` and `db/savedata_point_define@savedata_point_define.db`; it checks the help texts' numbers against these tables and stops on a difference. `python3 -I pipeline/build_updates.py` writes `updates/` from `records/updates.json`. Both write the sidebar order (`src/systems.json`, `src/updates.json`); run them before `build_pages.py`, whose home page links them.
 5. `python3 -I pipeline/build_pages.py` writes the combatant and partner pages, their indexes, the home page in every language, `src/sidebar.json` (newest first) and `cache/candidates.json` (every named combatant of the client, for the unreleased-name check).
 
 ## Story chapters
@@ -81,6 +81,21 @@ Run `python3 -I pipeline/system_bonds.py` first to refresh `records/bonds-names.
 ## Simplified Chinese text
 
 BWIKI keys its pages by the client's ids, so a mainland card text belongs to the global card of the same id. `pipeline/wikitext.py` turns its markup into lines and refuses markup it does not know. `build_pages.py` shows a mainland card or passive text only where its percentages (and a card's cost) equal the global text's; the mainland service runs other values for some cards.
+
+## Leveling and promotions
+
+For `pipeline/growth.py`, add these names to the step 2 download before running `build_systems.py` (Bash brace expansion).
+
+```sh
+python3 -I pipeline/cdn.py "$(node -p 'require("./records/pins.json").build')" get \
+  db/char_growth@{char_ascend,char_exp,char_growth_material}.db \
+  db/char_base@combatant_ascend.db db/partner_base@partner_ascend.db \
+  db/{account_title@account_title,unlock_condition_state@unlock_condition_state,proficiency@proficiency}.db \
+  'db/story_map(battle)@story_map_node.db' 'db/story_map(story)@'{story_map_node,unlock_condition_state}.db \
+  db/constant_metagame@constant_meta.db db/currency_define@currency_define.db db/item_{currency,material}@item.db
+```
+
+The generator checks the promotion groups and class materials of every released combatant and partner. It checks EXP at each level across rarities and the cap changes against the four global editions. Recheck the stage count and the April 29 notice before extending the level range. For Simplified Chinese, match item IDs and icons against BWIKI's `模块:Item/data` and the rendered 物品图鉴, then update the names and permanent revision link in `records/growth-zh-cn.json`.
 
 ## Card text
 

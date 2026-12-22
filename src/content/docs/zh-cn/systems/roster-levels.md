@@ -3,7 +3,7 @@ title: "等级与升阶"
 description: "战斗员经 5 次升阶达到等级 60，每次升阶等级上限提高 10，并提升攻击力、防御力与生命值。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "能力值成长加在战斗员的基础数值上；潜力、记忆碎片与伙伴另有加成。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Levels and Promotions"
   - "等級與升階"
@@ -62,3 +62,5 @@ sources:
 | [特莱莎](/zh-cn/combatants/tressa/) | +196 | +82 | +234 | +80 | +30 | +20 |
 | [维罗妮卡](/zh-cn/combatants/veronica/) | +255 | +71 | +222 | +80 | +30 | +20 |
 | [友纪](/zh-cn/combatants/yuki/) | +227 | +80 | +266 | +80 | +30 | +20 |
+
+- [升级经验值与升阶材料](/zh-cn/systems/growth/)
