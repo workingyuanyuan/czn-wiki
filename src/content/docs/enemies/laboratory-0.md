@@ -3,7 +3,7 @@ title: "Laboratory 0"
 description: "Laboratory 0 has 42 distinct enemy names in its Exploration Archive, including 3 bosses."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "The same enemy can appear in several Chaos areas and counts once in each area."
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "第0研究所"
   - "第零研究所"
@@ -85,3 +85,5 @@ sources:
 | [Uncomfortable Guest](/enemies/uncomfortable-guest/) | 3 |
 | [Uncontrollable Gluttony](/enemies/uncontrollable-gluttony/) | 3 |
 | [White Hunting Dog](/enemies/white-hunting-dog/) | 0 |
+
+- [Laboratory 0 Star Memory](/systems/explore-laboratory-0/)

@@ -27,6 +27,7 @@ from pathlib import Path
 
 import build_pages as B
 import build_systems as S
+import enemy_names as EN
 import tables as T
 
 ROOT, LANGS, PINS = B.ROOT, B.LANGS, B.PINS
@@ -271,7 +272,7 @@ def type_counts(ids):
 
 
 def zone_name(z, lang):
-    return g(CHAOS[z]["title"], lang)
+    return zw(EN.word(CHAOS[z]["title"], lang))
 
 
 def equipment_page(lang):
@@ -288,6 +289,7 @@ def equipment_page(lang):
     multi = sum(1 for zs in zone_of.values() if len(set(zs)) > 1)
     desc = L["eq_desc"][lang].format(n=len(CHAOS_EQ), z=len(per), **type_counts(CHAOS_EQ))
     srcs = [S.src("chaos, chaos_collection_relic, relic"), S.text_src(lang)]
+    srcs += EN.sources([CHAOS[z]["title"] for z in ZONES if per[z]])
     return S.page(title, desc, L["eq_caveat"][lang].format(m=multi, r=len(CR)), srcs, aliases_of("eq_title"), body, lang).rstrip() + "\n"
 
 
@@ -316,7 +318,7 @@ assert all(r["link_card_id"] in B.cards for r in list(AP.values()) + list(AM.val
 def card_cells(cid, lang):
     tl = LANGS[lang][1]
     c = B.cards[cid]
-    name = zw(B.card_name(cid, tl or "en"))
+    name = zw(EN.word(f"card@name@{cid}", lang) if lang == "zh-CN" and f"card@name@{cid}" in EN.CN["names"] else B.card_name(cid, tl or "en"))
     assert name, (cid, lang)
     t = tx(lang)
     cat = t.get(B.CATEGORY.get(c["card_category"], "")) or T.text("en").get(B.CATEGORY.get(c["card_category"], ""))
@@ -352,6 +354,8 @@ def cards_page(lang):
     every = sum(1 for r in AP.values() if class_group(r, "en") == L["all_classes"]["en"])
     desc = L["cd_desc"][lang].format(p=len(AP), m=len(AM), k=len({s for r in AM.values() for s in lst(r["link_archive_card_sub_category_id"])}))
     srcs = [S.src("archive_card(public), archive_card(monster), base_class_define, card, card skill_eff"), S.text_src(lang)]
+    # One index for the 28 card pages; records/enemy-names-zh-cn.json holds each page's revision.
+    srcs.append({"title": "BWIKI Card:card mon (CC BY-NC-SA 3.0)", "url": "https://wiki.biligame.com/czn/Special:PrefixIndex/Card:card_mon"})
     al = aliases_of("cd_title") + [g("archive_card@title@public", l2) for l2 in LANGS] + [g("archive_card@title@monster", l2) for l2 in LANGS]
     return S.page(title, desc, L["cd_caveat"][lang].format(a=every, b=len(AP) - every), srcs, al, body, lang).rstrip() + "\n"
 

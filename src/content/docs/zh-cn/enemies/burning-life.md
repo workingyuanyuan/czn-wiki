@@ -3,7 +3,7 @@ title: "无间烬土"
 description: "「无间烬土」的探索度记录有 45 个不同的敌人名称，其中 3 个是 BOSS。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "同一名敌人可出现在多个卡厄思，每个区域各计一次。"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "Burning Life"
   - "燃燒的生命"
@@ -87,3 +87,5 @@ sources:
 | [图斯特拉](/zh-cn/enemies/tustra/) | 3 |
 | [藤蔓恶灵蛇妖](/zh-cn/enemies/verdant-wraith-serpent/) | 3 |
 | [火山弹](/zh-cn/enemies/volcanic-bomb/) | 0 |
+
+- [无间烬土星辰记忆](/zh-cn/systems/explore-burning-life/)

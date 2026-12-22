@@ -3,10 +3,10 @@ title: "The Kaleidoscope Hatchery Star Memory"
 description: "The Kaleidoscope Hatchery's Star Memory records 41 events, 47 monsters, 4 bosses and 18 equipment."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Some options appear only under conditions; a dice option succeeds when the roll meets or exceeds its target."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "萬花筒孵化場星辰記憶"
-  - "The Kaleidoscope Hatchery星辰记忆"
+  - "万花筒孵化场星辰记忆"
   - "万華鏡の孵化場の星の記憶"
   - "만화경의 부화장 별의 기억"
 sources:
@@ -14,6 +14,16 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/尼希勒姆.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37682
+  - title: "BWIKI Data:Monster/模式怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37683
+  - title: "BWIKI Data:Monster/入侵者.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37684
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 ## Unidentified Area events
@@ -84,62 +94,62 @@ sources:
 
 | Name | Exploration Points |
 | --- | --- |
-| Avaritia | 40 |
-| Rabagagh | 40 |
-| Arbitum | 60 |
-| Rock Shell Bug | 60 |
-| Flying Shell Bug | 60 |
-| Shell Bug | 60 |
-| Soldier Prime | 60 |
-| Abyssal Bug | 60 |
-| Single-edged Reptatus | 40 |
-| Double-edged Reptatus | 40 |
-| Bare Tougherbug | 40 |
-| Porde | 40 |
-| Heavy Shell Bug | 40 |
-| Honey Pot Porde | 40 |
-| Thorned Hemoptera | 40 |
-| Armored Kurete | 40 |
-| Kurete | 40 |
-| Soldier Blade | 40 |
-| Cast Iron Heavy Shell Bug | 40 |
-| Soldier Shadow | 40 |
-| Flying Vamp | 40 |
-| Hemoptera | 40 |
-| Rupture Bug | 40 |
-| Soldier Giant | 40 |
-| Sorrowful Godfather | 60 |
-| Gloomy Godmother | 60 |
-| Shy Gardener | 60 |
-| Hunger of the Void | 60 |
-| White Hunting Dog | 40 |
-| Hearty Appetite | 40 |
-| Pale Messenger | 40 |
-| Growing Gluttony | 40 |
-| Pale Guard Dog | 40 |
-| Uncontrollable Gluttony | 40 |
-| Uncomfortable Guest | 40 |
-| Picky Palate | 40 |
-| The Devoured One | 40 |
-| Fickle Taste | 40 |
-| Empty Mouths | 40 |
-| Empty Gatekeeper | 40 |
-| Biologist Pio | 40 |
-| Ironrain Soldier | 40 |
-| Spreader | 40 |
-| Fluider | 40 |
-| Darkstar Shieldman | 40 |
-| Darkstar Assault Trooper | 40 |
-| Dark Star Research Center | 40 |
+| [Avaritia](/enemies/avaritia/) | 40 |
+| [Rabagagh](/enemies/rabagagh/) | 40 |
+| [Arbitum](/enemies/arbitum/) | 60 |
+| [Rock Shell Bug](/enemies/rock-shell-bug/) | 60 |
+| [Flying Shell Bug](/enemies/flying-shell-bug/) | 60 |
+| [Shell Bug](/enemies/shell-bug/) | 60 |
+| [Soldier Prime](/enemies/soldier-prime/) | 60 |
+| [Abyssal Bug](/enemies/abyssal-bug/) | 60 |
+| [Single-edged Reptatus](/enemies/single-edged-reptatus/) | 40 |
+| [Double-edged Reptatus](/enemies/double-edged-reptatus/) | 40 |
+| [Bare Tougherbug](/enemies/bare-tougherbug/) | 40 |
+| [Porde](/enemies/porde/) | 40 |
+| [Heavy Shell Bug](/enemies/heavy-shell-bug/) | 40 |
+| [Honey Pot Porde](/enemies/honey-pot-porde/) | 40 |
+| [Thorned Hemoptera](/enemies/thorned-hemoptera/) | 40 |
+| [Armored Kurete](/enemies/armored-kurete/) | 40 |
+| [Kurete](/enemies/kurete/) | 40 |
+| [Soldier Blade](/enemies/soldier-blade/) | 40 |
+| [Cast Iron Heavy Shell Bug](/enemies/cast-iron-heavy-shell-bug/) | 40 |
+| [Soldier Shadow](/enemies/soldier-shadow/) | 40 |
+| [Flying Vamp](/enemies/flying-vamp/) | 40 |
+| [Hemoptera](/enemies/hemoptera/) | 40 |
+| [Rupture Bug](/enemies/rupture-bug/) | 40 |
+| [Soldier Giant](/enemies/soldier-giant/) | 40 |
+| [Sorrowful Godfather](/enemies/sorrowful-godfather/) | 60 |
+| [Gloomy Godmother](/enemies/gloomy-godmother/) | 60 |
+| [Shy Gardener](/enemies/shy-gardener/) | 60 |
+| [Hunger of the Void](/enemies/hunger-of-the-void/) | 60 |
+| [White Hunting Dog](/enemies/white-hunting-dog/) | 40 |
+| [Hearty Appetite](/enemies/hearty-appetite/) | 40 |
+| [Pale Messenger](/enemies/pale-messenger/) | 40 |
+| [Growing Gluttony](/enemies/growing-gluttony/) | 40 |
+| [Pale Guard Dog](/enemies/pale-guard-dog/) | 40 |
+| [Uncontrollable Gluttony](/enemies/uncontrollable-gluttony/) | 40 |
+| [Uncomfortable Guest](/enemies/uncomfortable-guest/) | 40 |
+| [Picky Palate](/enemies/picky-palate/) | 40 |
+| [The Devoured One](/enemies/the-devoured-one/) | 40 |
+| [Fickle Taste](/enemies/fickle-taste/) | 40 |
+| [Empty Mouths](/enemies/empty-mouths/) | 40 |
+| [Empty Gatekeeper](/enemies/empty-gatekeeper/) | 40 |
+| [Biologist Pio](/enemies/biologist-pio/) | 40 |
+| [Ironrain Soldier](/enemies/ironrain-soldier/) | 40 |
+| [Spreader](/enemies/spreader/) | 40 |
+| [Fluider](/enemies/fluider/) | 40 |
+| [Darkstar Shieldman](/enemies/darkstar-shieldman/) | 40 |
+| [Darkstar Assault Trooper](/enemies/darkstar-assault-trooper/) | 40 |
+| [Dark Star Research Center](/enemies/dark-star-research-center/) | 40 |
 
 ## Bosses
 
 | Name | Exploration Points |
 | --- | --- |
-| Bercula | 350 |
-| Formica | 350 |
-| Aavarck | 350 |
-| Anis | 350 |
+| [Bercula](/enemies/bercula/) | 350 |
+| [Formica](/enemies/formica/) | 350 |
+| [Aavarck](/enemies/aavarck/) | 350 |
+| [Anis](/enemies/anis/) | 350 |
 
 ## Equipment
 

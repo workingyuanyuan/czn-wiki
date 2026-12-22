@@ -3,7 +3,7 @@ title: "卡厄思裝備"
 description: "卡厄思探索紀錄在 10 個卡厄思列出 192 件裝備：武器 63、防具 53、飾品 76。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "37 件裝備出現在多個卡厄思的紀錄中；257 筆紀錄按卡厄思分別計算。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Chaos equipment"
   - "卡厄思装备"
@@ -14,6 +14,24 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI 模块:Encounter/蓝罐 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51739
+  - title: "BWIKI 模块:Encounter/双星的暗影 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51740
+  - title: "BWIKI 模块:Encounter/雾之都市 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51741
+  - title: "BWIKI 模块:Encounter/裁决之沼 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51742
+  - title: "BWIKI 模块:Encounter/降临的混沌 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51743
+  - title: "BWIKI 模块:Encounter/第零研究所 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51744
+  - title: "BWIKI 模块:Encounter/无间烬土 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51745
+  - title: "BWIKI 模块:Encounter/幻象剧场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51746
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 ## 各卡厄思的裝備數

@@ -3,7 +3,7 @@ title: "Season 4: Shattered Light and Claw"
 description: "Galactic Disaster Season 4, Shattered Light and Claw, opened on 2026-07-29 and added 3 combatants."
 appliesTo: "Chaos Zero Nightmare, global service; update notices 2026-07-29 to 2026-09-09"
 caveat: "Dates are the global service's update dates; the mainland China service runs the seasons on its own dates."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 aliases:
   - "第 4 季：破碎之光與利爪"
   - "第 4 季：Shattered Light and Claw"
@@ -23,6 +23,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/14502236
   - title: "Client data build 166: disaster_season, story_map_chapter, piece_set_option; text/en"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 ## Season

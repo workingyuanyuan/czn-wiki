@@ -3,7 +3,7 @@ title: "Exploration and modes"
 description: "Chaos Zero Nightmare has 10 Chaos to explore, 360 Unidentified Area events and permanent modes."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Chaos 6 to 10 are the Chaos of Galactic Disaster seasons 1 to 5."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "探索與模式"
   - "探索与模式"
@@ -28,6 +28,24 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/14123773
   - title: "10/21(Wed) Update Notice"
     url: https://page.onstove.com/chaoszeronightmare/en/view/14593128
+  - title: "BWIKI 模块:Encounter/蓝罐 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51739
+  - title: "BWIKI 模块:Encounter/双星的暗影 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51740
+  - title: "BWIKI 模块:Encounter/雾之都市 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51741
+  - title: "BWIKI 模块:Encounter/裁决之沼 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51742
+  - title: "BWIKI 模块:Encounter/降临的混沌 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51743
+  - title: "BWIKI 模块:Encounter/第零研究所 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51744
+  - title: "BWIKI 模块:Encounter/无间烬土 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51745
+  - title: "BWIKI 模块:Encounter/幻象剧场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51746
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 ## Chaos

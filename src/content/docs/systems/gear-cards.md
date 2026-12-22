@@ -3,7 +3,7 @@ title: "Neutral and monster cards"
 description: "The card archive holds 54 Neutral Cards and 29 Monster Cards across 6 monster groups."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "The archive files 3 Neutral Cards under all six classes and the other 51 under two each."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "中立與怪物卡牌"
   - "中立与怪物卡牌"
@@ -22,6 +22,8 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Card:card mon (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/Special:PrefixIndex/Card:card_mon
 ---
 
 ## Neutral Card

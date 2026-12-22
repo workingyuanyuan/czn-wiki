@@ -3,10 +3,10 @@ title: "Burning Life Star Memory"
 description: "Burning Life's Star Memory records 40 events, 42 monsters, 3 bosses and 35 equipment."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Some options appear only under conditions; a dice option succeeds when the roll meets or exceeds its target."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "燃燒的生命星辰記憶"
-  - "Burning Life星辰记忆"
+  - "无间烬土星辰记忆"
   - "燃ゆる生命の星の記憶"
   - "타오르는 생명 별의 기억"
 sources:
@@ -14,6 +14,16 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/瑟克洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37681
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/剧情怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37691
+  - title: "BWIKI Data:Monster/变异体.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37709
+  - title: "BWIKI 模块:Encounter/无间烬土 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51745
 ---
 
 ## Unidentified Area events
@@ -83,56 +93,56 @@ sources:
 
 | Name | Exploration Points |
 | --- | --- |
-| Spirit Kefox | 60 |
-| Evil Spirit Dullahan | 60 |
-| Evil Spirit Salamander | 60 |
-| Elemental Phoenix | 60 |
-| Vine Lord | 60 |
-| Evil Spirit Alraune | 40 |
-| Fairy Spriggan | 40 |
-| Evil Spirit Serpent | 40 |
-| Fairy Changeling | 40 |
-| Fairy Knocker | 40 |
-| Fairy Gremlin | 40 |
-| Volcanic Bomb | 40 |
-| Elemental Vulkano | 40 |
-| Fairy Lava | 40 |
-| Elemental Bogart | 40 |
-| Evil Spirit Argos | 40 |
-| Changeling Seed | 40 |
-| Verdant Wraith Serpent | 40 |
-| Floral Fairy Gremlin | 40 |
-| Azureflame Mass | 40 |
-| Azureflame Elemental Vulkano | 40 |
-| Wolves Bane | 60 |
-| Dark Grip | 60 |
-| Winged Humanoid Beast | 60 |
-| Seraphim of Pain | 60 |
-| Cyborg Automaton | 60 |
-| Gloomy Prime | 40 |
-| Tustra | 40 |
-| Broodling | 40 |
-| Dust Mite | 40 |
-| Gloomy Beast | 40 |
-| Phropto | 40 |
-| Scout Identifier | 40 |
-| Blade Identifier | 40 |
-| Deer Shadow | 40 |
-| Lantern Toad | 40 |
-| Eturok | 40 |
-| Dark Humanoid Beast | 40 |
-| Human Shadow | 40 |
-| Darkstar Shieldman | 40 |
-| Darkstar Assault Trooper | 40 |
-| Looty | 40 |
+| [Spirit Kefox](/enemies/spirit-kefox/) | 60 |
+| [Evil Spirit Dullahan](/enemies/evil-spirit-dullahan/) | 60 |
+| [Evil Spirit Salamander](/enemies/evil-spirit-salamander/) | 60 |
+| [Elemental Phoenix](/enemies/elemental-phoenix/) | 60 |
+| [Vine Lord](/enemies/vine-lord/) | 60 |
+| [Evil Spirit Alraune](/enemies/evil-spirit-alraune/) | 40 |
+| [Fairy Spriggan](/enemies/fairy-spriggan/) | 40 |
+| [Evil Spirit Serpent](/enemies/evil-spirit-serpent/) | 40 |
+| [Fairy Changeling](/enemies/fairy-changeling/) | 40 |
+| [Fairy Knocker](/enemies/fairy-knocker/) | 40 |
+| [Fairy Gremlin](/enemies/fairy-gremlin/) | 40 |
+| [Volcanic Bomb](/enemies/volcanic-bomb/) | 40 |
+| [Elemental Vulkano](/enemies/elemental-vulkano/) | 40 |
+| [Fairy Lava](/enemies/fairy-lava/) | 40 |
+| [Elemental Bogart](/enemies/elemental-bogart/) | 40 |
+| [Evil Spirit Argos](/enemies/evil-spirit-argos/) | 40 |
+| [Changeling Seed](/enemies/changeling-seed/) | 40 |
+| [Verdant Wraith Serpent](/enemies/verdant-wraith-serpent/) | 40 |
+| [Floral Fairy Gremlin](/enemies/floral-fairy-gremlin/) | 40 |
+| [Azureflame Mass](/enemies/azureflame-mass/) | 40 |
+| [Azureflame Elemental Vulkano](/enemies/azureflame-elemental-vulkano/) | 40 |
+| [Wolves Bane](/enemies/wolves-bane/) | 60 |
+| [Dark Grip](/enemies/dark-grip/) | 60 |
+| [Winged Humanoid Beast](/enemies/winged-humanoid-beast/) | 60 |
+| [Seraphim of Pain](/enemies/seraphim-of-pain/) | 60 |
+| [Cyborg Automaton](/enemies/cyborg-automaton/) | 60 |
+| [Gloomy Prime](/enemies/gloomy-prime/) | 40 |
+| [Tustra](/enemies/tustra/) | 40 |
+| [Broodling](/enemies/broodling/) | 40 |
+| [Dust Mite](/enemies/dust-mite/) | 40 |
+| [Gloomy Beast](/enemies/gloomy-beast/) | 40 |
+| [Phropto](/enemies/phropto/) | 40 |
+| [Scout Identifier](/enemies/scout-identifier/) | 40 |
+| [Blade Identifier](/enemies/blade-identifier/) | 40 |
+| [Deer Shadow](/enemies/deer-shadow/) | 40 |
+| [Lantern Toad](/enemies/lantern-toad/) | 40 |
+| [Eturok](/enemies/eturok/) | 40 |
+| [Dark Humanoid Beast](/enemies/dark-humanoid-beast/) | 40 |
+| [Human Shadow](/enemies/human-shadow/) | 40 |
+| [Darkstar Shieldman](/enemies/darkstar-shieldman/) | 40 |
+| [Darkstar Assault Trooper](/enemies/darkstar-assault-trooper/) | 40 |
+| [Looty](/enemies/looty/) | 40 |
 
 ## Bosses
 
 | Name | Exploration Points |
 | --- | --- |
-| Elemental Spirit | 350 |
-| Plague Lord | 350 |
-| Golden Mane | 350 |
+| [Elemental Spirit](/enemies/elemental-spirit/) | 350 |
+| [Plague Lord](/enemies/plague-lord/) | 350 |
+| [Golden Mane](/enemies/golden-mane/) | 350 |
 
 ## Equipment
 

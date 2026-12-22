@@ -3,7 +3,7 @@ title: "Theater of Illusions"
 description: "Theater of Illusions has 38 distinct enemy names in its Exploration Archive, including 4 bosses."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "The same enemy can appear in several Chaos areas and counts once in each area."
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "虛像劇場"
   - "幻象剧场"
@@ -80,3 +80,5 @@ sources:
 | [Testudo](/enemies/testudo/) | 3 |
 | [Unanswered](/enemies/unanswered/) | 5 |
 | [Wrecker](/enemies/wrecker/) | 3 |
+
+- [Theater of Illusions Star Memory](/systems/explore-theater-of-illusions/)

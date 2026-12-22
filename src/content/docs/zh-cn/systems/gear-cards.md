@@ -3,7 +3,7 @@ title: "中立与怪物卡牌"
 description: "卡牌图鉴收录 54 张中立卡牌，以及 6 个怪物分类的 29 张怪物卡牌。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "图鉴把 3 张中立卡牌归入全部六个职业，其余 51 张各归入两个职业。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Neutral and monster cards"
   - "中立與怪物卡牌"
@@ -22,6 +22,8 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Card:card mon (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/Special:PrefixIndex/Card:card_mon
 ---
 
 ## Neutral Card
@@ -87,32 +89,32 @@ sources:
 
 | 卡牌 | 分类 | 种类 | 稀有度 | 费用 |
 | --- | --- | --- | --- | --- |
-| Hunger of the Void | Nihilum Faction | Skill | Rare | 0 |
-| Automata Cavalry | Diallos Faction | Attack | Rare | 1 |
-| Winged Humanoid Beast | Mutant | Attack | Normal | 1 |
-| Evil Spirit Salamander | Sekred Faction | Skill | Rare | 1 |
-| Abyssal Bug | Invader Faction | Skill | Normal | 0 |
-| Seven Arms | Chaos Order Faction | Attack | Legendary | 1 |
-| Shy Gardener | Nihilum Faction | Attack | Normal | 1 |
-| Dominion | Diallos Faction | Upgrade | Legendary | 2 |
-| Wolves Bane | Mutant | Attack | Normal | 1 |
+| 虚无吞噬者 | Nihilum Faction | Skill | Rare | 0 |
+| 卡瓦利机兵 | Diallos Faction | Attack | Rare | 1 |
+| 翅翼人面兽 | Mutant | Attack | Normal | 1 |
+| 恶灵火蜥蜴 | Sekred Faction | Skill | Rare | 1 |
+| 深渊虫 | Invader Faction | Skill | Normal | 0 |
+| 七臂怪 | Chaos Order Faction | Attack | Legendary | 1 |
+| 害羞的园丁 | Nihilum Faction | Attack | Normal | 1 |
+| 主宰者 | Diallos Faction | Upgrade | Legendary | 2 |
+| 狼群韦恩 | Mutant | Attack | Normal | 1 |
 | Elemental Phoenix | Sekred Faction | Skill | Rare | 1 |
-| Arbitum | Invader Faction | Upgrade | Rare | 0 |
-| Trapper | Chaos Order Faction | Skill | Normal | 1 |
-| Sorrowful Godfather | Nihilum Faction | Attack | Normal | 1 |
-| Slaughter | Diallos Faction | Skill | Normal | 2 |
-| Dark Grip | Mutant | Attack | Normal | 1 |
-| Spirit Kefox | Sekred Faction | Skill | Rare | 1 |
-| Shell Bug | Invader Faction | Upgrade | Rare | 1 |
-| Cultist Arbiter | Chaos Order Faction | Skill | Normal | 1 |
-| Gloomy Godmother | Nihilum Faction | Upgrade | Rare | 1 |
-| Beam Shooter | Diallos Faction | Attack | Normal | 3 |
-| Seraphim of Pain | Mutant | Attack | Normal | 2 |
-| Evil Spirit Dullahan | Sekred Faction | Upgrade | Legendary | 1 |
-| Soldier Prime | Invader Faction | Attack | Rare | 2 |
-| Rotten Ripper | Chaos Order Faction | Attack | Normal | 1 |
-| Chilling Godfather | Nihilum Faction | Skill | Normal | 0 |
-| Vine Lord | Sekred Faction | Skill | Rare | 0 |
+| 阿比图姆 | Invader Faction | Upgrade | Rare | 0 |
+| 捕兽者 | Chaos Order Faction | Skill | Normal | 1 |
+| 忧郁的契父 | Nihilum Faction | Attack | Normal | 1 |
+| 毁灭者 | Diallos Faction | Skill | Normal | 2 |
+| 暗影之爪 | Mutant | Attack | Normal | 1 |
+| 精灵凯福克斯 | Sekred Faction | Skill | Rare | 1 |
+| 甲虫 | Invader Faction | Upgrade | Rare | 1 |
+| 使徒仲裁者 | Chaos Order Faction | Skill | Normal | 1 |
+| 阴森的契母 | Nihilum Faction | Upgrade | Rare | 1 |
+| 光束射手 | Diallos Faction | Attack | Normal | 3 |
+| 受难使徒 | Mutant | Attack | Normal | 2 |
+| 恶灵杜拉汉 | Sekred Faction | Upgrade | Legendary | 1 |
+| 尖兵统领 | Invader Faction | Attack | Rare | 2 |
+| 腐烂收割者 | Chaos Order Faction | Attack | Normal | 1 |
+| 冷酷的契父 | Nihilum Faction | Skill | Normal | 0 |
+| 维因罗德 | Sekred Faction | Skill | Rare | 0 |
 | Triniel | Diallos Faction | Skill | Rare | 2 |
-| Hunger of Loss | Nihilum Faction | Skill | Rare | 1 |
-| Cyborg Automaton | Sekred Faction | Attack | Normal | 5 |
+| 失落吞噬者 | Nihilum Faction | Skill | Rare | 1 |
+| 机械人偶士兵 | Sekred Faction | Attack | Normal | 5 |

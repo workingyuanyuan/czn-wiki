@@ -1,12 +1,12 @@
 ---
 title: "燃燒的生命星辰記憶"
-description: "燃燒的生命的星辰記憶收錄 40 個區域事件、42 種怪物、3 名首領與 35 件裝備。"
+description: "燃燒的生命的星辰記憶有 40 個區域事件、42 種怪物、3 名首領與 35 件裝備。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "部分選項只在特定條件下出現；擲骰選項在點數達到或超過目標時成功。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Burning Life Star Memory"
-  - "Burning Life星辰记忆"
+  - "无间烬土星辰记忆"
   - "燃ゆる生命の星の記憶"
   - "타오르는 생명 별의 기억"
 sources:
@@ -14,6 +14,16 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/瑟克洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37681
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/剧情怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37691
+  - title: "BWIKI Data:Monster/变异体.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37709
+  - title: "BWIKI 模块:Encounter/无间烬土 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51745
 ---
 
 ## 區域事件
@@ -83,56 +93,56 @@ sources:
 
 | 名稱 | 探索點數 |
 | --- | --- |
-| 精靈凱福克斯 | 60 |
-| 惡靈杜拉漢 | 60 |
-| 惡靈火蜥蜴 | 60 |
-| 精靈鳳凰 | 60 |
-| 藤蔓領主 | 60 |
-| 惡靈阿勞涅 | 40 |
-| 妖精斯普里根 | 40 |
-| 惡靈蛇妖 | 40 |
-| 妖精換生靈 | 40 |
-| 妖精諾克 | 40 |
-| 妖精葛雷姆林 | 40 |
-| 火山彈 | 40 |
-| 精靈火山 | 40 |
-| 妖精岩漿 | 40 |
-| 精靈博格特 | 40 |
-| 惡靈阿爾戈斯 | 40 |
-| 換生靈種子 | 40 |
-| 草木惡靈蛇妖 | 40 |
-| 花之妖精葛雷姆林 | 40 |
-| 蒼炎彈 | 40 |
-| 蒼炎精靈火山 | 40 |
-| 狼之剋星 | 60 |
-| 暗影之爪 | 60 |
-| 翅翼人面獸 | 60 |
-| 痛苦熾天使 | 60 |
-| 生化人奧托馬頓 | 60 |
-| 格魯米．普萊姆 | 40 |
-| 圖斯特拉 | 40 |
-| 產卵蟲 | 40 |
-| 粉塵蟲 | 40 |
-| 陰鬱獸 | 40 |
-| 弗洛普托 | 40 |
-| 搜索識別者 | 40 |
-| 刀刃識別者 | 40 |
-| 鹿之暗影 | 40 |
-| 燈籠蟾蜍 | 40 |
-| 埃圖洛克 | 40 |
-| 黑色人面獸 | 40 |
-| 人類暗影 | 40 |
-| 暗星盾兵 | 40 |
-| 暗星突擊兵 | 40 |
-| 路堤 | 40 |
+| [精靈凱福克斯](/zh-tw/enemies/spirit-kefox/) | 60 |
+| [惡靈杜拉漢](/zh-tw/enemies/evil-spirit-dullahan/) | 60 |
+| [惡靈火蜥蜴](/zh-tw/enemies/evil-spirit-salamander/) | 60 |
+| [精靈鳳凰](/zh-tw/enemies/elemental-phoenix/) | 60 |
+| [藤蔓領主](/zh-tw/enemies/vine-lord/) | 60 |
+| [惡靈阿勞涅](/zh-tw/enemies/evil-spirit-alraune/) | 40 |
+| [妖精斯普里根](/zh-tw/enemies/fairy-spriggan/) | 40 |
+| [惡靈蛇妖](/zh-tw/enemies/evil-spirit-serpent/) | 40 |
+| [妖精換生靈](/zh-tw/enemies/fairy-changeling/) | 40 |
+| [妖精諾克](/zh-tw/enemies/fairy-knocker/) | 40 |
+| [妖精葛雷姆林](/zh-tw/enemies/fairy-gremlin/) | 40 |
+| [火山彈](/zh-tw/enemies/volcanic-bomb/) | 40 |
+| [精靈火山](/zh-tw/enemies/elemental-vulkano/) | 40 |
+| [妖精岩漿](/zh-tw/enemies/fairy-lava/) | 40 |
+| [精靈博格特](/zh-tw/enemies/elemental-bogart/) | 40 |
+| [惡靈阿爾戈斯](/zh-tw/enemies/evil-spirit-argos/) | 40 |
+| [換生靈種子](/zh-tw/enemies/changeling-seed/) | 40 |
+| [草木惡靈蛇妖](/zh-tw/enemies/verdant-wraith-serpent/) | 40 |
+| [花之妖精葛雷姆林](/zh-tw/enemies/floral-fairy-gremlin/) | 40 |
+| [蒼炎彈](/zh-tw/enemies/azureflame-mass/) | 40 |
+| [蒼炎精靈火山](/zh-tw/enemies/azureflame-elemental-vulkano/) | 40 |
+| [狼之剋星](/zh-tw/enemies/wolves-bane/) | 60 |
+| [暗影之爪](/zh-tw/enemies/dark-grip/) | 60 |
+| [翅翼人面獸](/zh-tw/enemies/winged-humanoid-beast/) | 60 |
+| [痛苦熾天使](/zh-tw/enemies/seraphim-of-pain/) | 60 |
+| [生化人奧托馬頓](/zh-tw/enemies/cyborg-automaton/) | 60 |
+| [格魯米．普萊姆](/zh-tw/enemies/gloomy-prime/) | 40 |
+| [圖斯特拉](/zh-tw/enemies/tustra/) | 40 |
+| [產卵蟲](/zh-tw/enemies/broodling/) | 40 |
+| [粉塵蟲](/zh-tw/enemies/dust-mite/) | 40 |
+| [陰鬱獸](/zh-tw/enemies/gloomy-beast/) | 40 |
+| [弗洛普托](/zh-tw/enemies/phropto/) | 40 |
+| [搜索識別者](/zh-tw/enemies/scout-identifier/) | 40 |
+| [刀刃識別者](/zh-tw/enemies/blade-identifier/) | 40 |
+| [鹿之暗影](/zh-tw/enemies/deer-shadow/) | 40 |
+| [燈籠蟾蜍](/zh-tw/enemies/lantern-toad/) | 40 |
+| [埃圖洛克](/zh-tw/enemies/eturok/) | 40 |
+| [黑色人面獸](/zh-tw/enemies/dark-humanoid-beast/) | 40 |
+| [人類暗影](/zh-tw/enemies/human-shadow/) | 40 |
+| [暗星盾兵](/zh-tw/enemies/darkstar-shieldman/) | 40 |
+| [暗星突擊兵](/zh-tw/enemies/darkstar-assault-trooper/) | 40 |
+| [路堤](/zh-tw/enemies/looty/) | 40 |
 
 ## 首領
 
 | 名稱 | 探索點數 |
 | --- | --- |
-| 山神 | 350 |
-| 瘟神 | 350 |
-| 金色鬃毛 | 350 |
+| [山神](/zh-tw/enemies/elemental-spirit/) | 350 |
+| [瘟神](/zh-tw/enemies/plague-lord/) | 350 |
+| [金色鬃毛](/zh-tw/enemies/golden-mane/) | 350 |
 
 ## 裝備
 

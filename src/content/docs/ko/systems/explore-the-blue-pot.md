@@ -3,17 +3,27 @@ title: "푸른 항아리 별의 기억"
 description: "푸른 항아리의 별의 기억에는 미확인 구역 이벤트 28개, 몬스터 41종, 보스 2명, 장비 26개가 있다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "일부 선택지는 조건을 만족할 때만 나타나며, 주사위 선택지는 눈이 목표 이상이면 성공한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "The Blue Pot Star Memory"
   - "藍壺星辰記憶"
-  - "The Blue Pot星辰记忆"
+  - "蓝罐星辰记忆"
   - "青い壺の星の記憶"
 sources:
   - title: "Client data build 166: chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/卡厄思使团.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37689
+  - title: "BWIKI Data:Monster/剧情怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37691
+  - title: "BWIKI Data:Monster/变异体.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37709
+  - title: "BWIKI 模块:Encounter/蓝罐 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51739
 ---
 
 ## 미확인 구역 이벤트
@@ -66,54 +76,54 @@ sources:
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 울브즈 베인 | 60 |
-| 어둠 손아귀 | 60 |
-| 날개 인면수 | 60 |
-| 고통의 치천사 | 60 |
-| 글루미 프라임 | 40 |
-| 아쿠아볼 | 40 |
-| 투스트라 | 40 |
-| 산란충 | 40 |
-| 분진충 | 40 |
-| 글루미 비스트 | 40 |
-| 프롭토 | 40 |
-| 탐색 식별자 | 40 |
-| 칼날 식별자 | 40 |
-| 디어 섀도 | 40 |
-| 초롱 두껍 | 40 |
-| 에투로크 | 40 |
-| 흑색 인면수 | 40 |
-| 휴먼 섀도 | 40 |
-| 구울 | 40 |
-| 슬래쉬 구울 | 40 |
-| 스냅 구울 | 40 |
-| 컬티스트 아비터 | 60 |
-| 로튼 리퍼 | 60 |
-| 트래퍼 | 60 |
-| 세븐 암즈 | 60 |
-| 구울 언더테이커 | 40 |
-| 마고트 | 40 |
-| 헌치백 | 40 |
-| 맨이터 | 40 |
-| 스니퍼 | 40 |
-| 구울 슬레이브 | 40 |
-| 헥서 | 40 |
-| 볼트 러너 | 40 |
-| 스틸러 | 40 |
-| 스토커 | 40 |
-| 하급 교도 | 40 |
-| 중급 교도 | 40 |
-| 상급 교도 | 40 |
-| 붙잡힌 포로 | 40 |
-| 이단 심문관 | 40 |
-| 이단 심문관 | 40 |
+| [울브즈 베인](/ko/enemies/wolves-bane/) | 60 |
+| [어둠 손아귀](/ko/enemies/dark-grip/) | 60 |
+| [날개 인면수](/ko/enemies/winged-humanoid-beast/) | 60 |
+| [고통의 치천사](/ko/enemies/seraphim-of-pain/) | 60 |
+| [글루미 프라임](/ko/enemies/gloomy-prime/) | 40 |
+| [아쿠아볼](/ko/enemies/aqua-ball/) | 40 |
+| [투스트라](/ko/enemies/tustra/) | 40 |
+| [산란충](/ko/enemies/broodling/) | 40 |
+| [분진충](/ko/enemies/dust-mite/) | 40 |
+| [글루미 비스트](/ko/enemies/gloomy-beast/) | 40 |
+| [프롭토](/ko/enemies/phropto/) | 40 |
+| [탐색 식별자](/ko/enemies/scout-identifier/) | 40 |
+| [칼날 식별자](/ko/enemies/blade-identifier/) | 40 |
+| [디어 섀도](/ko/enemies/deer-shadow/) | 40 |
+| [초롱 두껍](/ko/enemies/lantern-toad/) | 40 |
+| [에투로크](/ko/enemies/eturok/) | 40 |
+| [흑색 인면수](/ko/enemies/dark-humanoid-beast/) | 40 |
+| [휴먼 섀도](/ko/enemies/human-shadow/) | 40 |
+| [구울](/ko/enemies/ghoul/) | 40 |
+| [슬래쉬 구울](/ko/enemies/slash-ghoul/) | 40 |
+| [스냅 구울](/ko/enemies/snap-ghoul/) | 40 |
+| [컬티스트 아비터](/ko/enemies/cultist-arbiter/) | 60 |
+| [로튼 리퍼](/ko/enemies/rotten-ripper/) | 60 |
+| [트래퍼](/ko/enemies/trapper/) | 60 |
+| [세븐 암즈](/ko/enemies/seven-arms/) | 60 |
+| [구울 언더테이커](/ko/enemies/ghoul-undertaker/) | 40 |
+| [마고트](/ko/enemies/maggot/) | 40 |
+| [헌치백](/ko/enemies/hunchback/) | 40 |
+| [맨이터](/ko/enemies/man-eater/) | 40 |
+| [스니퍼](/ko/enemies/snipper/) | 40 |
+| [구울 슬레이브](/ko/enemies/ghoul-slave/) | 40 |
+| [헥서](/ko/enemies/hexer/) | 40 |
+| [볼트 러너](/ko/enemies/bolt-runner/) | 40 |
+| [스틸러](/ko/enemies/steeler/) | 40 |
+| [스토커](/ko/enemies/stalker/) | 40 |
+| [하급 교도](/ko/enemies/junior-heretic/) | 40 |
+| [중급 교도](/ko/enemies/senior-heretic/) | 40 |
+| [상급 교도](/ko/enemies/elite-heretic/) | 40 |
+| [붙잡힌 포로](/ko/enemies/captured-prisoner/) | 40 |
+| [이단 심문관](/ko/enemies/heretic-interrogator/) | 40 |
+| [이단 심문관](/ko/enemies/heretic-interrogator/) | 40 |
 
 ## 보스
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 켄트리스 | 350 |
-| 소울 콜렉터 | 350 |
+| [켄트리스](/ko/enemies/kentris/) | 350 |
+| [소울 콜렉터](/ko/enemies/soul-collector/) | 350 |
 
 ## 장비
 

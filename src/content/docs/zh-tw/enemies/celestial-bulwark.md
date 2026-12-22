@@ -3,7 +3,7 @@ title: "天上防護牆"
 description: "「天上防護牆」的探索度紀錄有 30 個不同的敵人名稱，其中 3 個是 BOSS。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "同一名敵人可出現在多個卡厄思，每個區域各計一次。"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "Celestial Bulwark"
   - "天上の防壁"
@@ -67,3 +67,5 @@ sources:
 | [維亞](/zh-tw/enemies/via/) | 0 |
 | [火山彈](/zh-tw/enemies/volcanic-bomb/) | 0 |
 | [鍍漆者](/zh-tw/enemies/wrecker/) | 3 |
+
+- [天上防護牆星辰記憶](/zh-tw/systems/explore-celestial-bulwark/)

@@ -3,7 +3,7 @@ title: "Celestial Bulwark Star Memory"
 description: "Celestial Bulwark's Star Memory records 37 events, 27 monsters, 3 bosses and 16 equipment."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Some options appear only under conditions; a dice option succeeds when the roll meets or exceeds its target."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "天上防護牆星辰記憶"
   - "Celestial Bulwark星辰记忆"
@@ -14,6 +14,12 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/瑟克洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37681
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/迪亚洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37688
 ---
 
 ## Unidentified Area events
@@ -80,41 +86,41 @@ sources:
 
 | Name | Exploration Points |
 | --- | --- |
-| Dominion | 100 |
-| Beam Shooter | 100 |
-| Slaughter | 100 |
-| Automata Cavalry | 100 |
-| Triniel | 100 |
-| Via | 70 |
-| Recharger | 70 |
-| Automata Halo | 70 |
-| Saint Hound | 70 |
-| Wrecker | 70 |
-| Templar | 70 |
-| Fanatic | 70 |
-| Brainwashed Xera Empire Footsoldier | 70 |
-| Spirit Kefox | 100 |
-| Evil Spirit Dullahan | 100 |
-| Evil Spirit Salamander | 100 |
-| Elemental Phoenix | 100 |
-| Evil Spirit Alraune | 70 |
-| Fairy Spriggan | 70 |
-| Evil Spirit Serpent | 70 |
-| Fairy Changeling | 70 |
-| Fairy Knocker | 70 |
-| Fairy Gremlin | 70 |
-| Volcanic Bomb | 70 |
-| Elemental Vulkano | 70 |
-| Darkstar Shieldman | 70 |
-| Darkstar Assault Trooper | 70 |
+| [Dominion](/enemies/dominion/) | 100 |
+| [Beam Shooter](/enemies/beam-shooter/) | 100 |
+| [Slaughter](/enemies/slaughter/) | 100 |
+| [Automata Cavalry](/enemies/automata-cavalry/) | 100 |
+| [Triniel](/enemies/triniel/) | 100 |
+| [Via](/enemies/via/) | 70 |
+| [Recharger](/enemies/recharger/) | 70 |
+| [Automata Halo](/enemies/automata-halo/) | 70 |
+| [Saint Hound](/enemies/saint-hound/) | 70 |
+| [Wrecker](/enemies/wrecker/) | 70 |
+| [Templar](/enemies/templar/) | 70 |
+| [Fanatic](/enemies/fanatic/) | 70 |
+| [Brainwashed Xera Empire Footsoldier](/enemies/brainwashed-xera-empire-footsoldier/) | 70 |
+| [Spirit Kefox](/enemies/spirit-kefox/) | 100 |
+| [Evil Spirit Dullahan](/enemies/evil-spirit-dullahan/) | 100 |
+| [Evil Spirit Salamander](/enemies/evil-spirit-salamander/) | 100 |
+| [Elemental Phoenix](/enemies/elemental-phoenix/) | 100 |
+| [Evil Spirit Alraune](/enemies/evil-spirit-alraune/) | 70 |
+| [Fairy Spriggan](/enemies/fairy-spriggan/) | 70 |
+| [Evil Spirit Serpent](/enemies/evil-spirit-serpent/) | 70 |
+| [Fairy Changeling](/enemies/fairy-changeling/) | 70 |
+| [Fairy Knocker](/enemies/fairy-knocker/) | 70 |
+| [Fairy Gremlin](/enemies/fairy-gremlin/) | 70 |
+| [Volcanic Bomb](/enemies/volcanic-bomb/) | 70 |
+| [Elemental Vulkano](/enemies/elemental-vulkano/) | 70 |
+| [Darkstar Shieldman](/enemies/darkstar-shieldman/) | 70 |
+| [Darkstar Assault Trooper](/enemies/darkstar-assault-trooper/) | 70 |
 
 ## Bosses
 
 | Name | Exploration Points |
 | --- | --- |
-| Viadeus | 350 |
-| Seraphion | 350 |
-| Herald of Judgment | 350 |
+| [Viadeus](/enemies/viadeus/) | 350 |
+| [Seraphion](/enemies/seraphion/) | 350 |
+| [Herald of Judgment](/enemies/herald-of-judgment/) | 350 |
 
 ## Equipment
 

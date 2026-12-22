@@ -3,7 +3,7 @@ title: "第 4 季：Shattered Light and Claw"
 description: "银河系灾害第 4 季「Shattered Light and Claw」2026-07-29 开始，新增 3 名战斗员。"
 appliesTo: "《卡厄思梦境》国际服；2026-07-29 至 2026-09-09 的更新公告"
 caveat: "日期是国际服的更新日；国服的赛季日期不同。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 aliases:
   - "Season 4: Shattered Light and Claw"
   - "第 4 季：破碎之光與利爪"
@@ -23,6 +23,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/14502236
   - title: "Client data build 166: disaster_season, story_map_chapter, piece_set_option; text/en"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 ## 赛季
@@ -31,7 +33,7 @@ sources:
 | --- | --- |
 | 开始 | 2026-07-29 |
 | 结束 | 2026-09-30 |
-| 赛季卡厄思 | The Kaleidoscope Hatchery |
+| 赛季卡厄思 | 万花筒孵化场 |
 
 ## 剧情章节
 

@@ -3,10 +3,10 @@ title: "Twin Star's Shadow Star Memory"
 description: "Twin Star's Shadow's Star Memory records 35 events, 45 monsters, 2 bosses and 24 equipment."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Some options appear only under conditions; a dice option succeeds when the roll meets or exceeds its target."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "雙星之影星辰記憶"
-  - "Twin Star's Shadow星辰记忆"
+  - "双星的暗影星辰记忆"
   - "連星の影の星の記憶"
   - "쌍성의 그림자 별의 기억"
 sources:
@@ -14,6 +14,16 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/模式怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37683
+  - title: "BWIKI Data:Monster/入侵者.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37684
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/卡厄思使团.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37689
+  - title: "BWIKI 模块:Encounter/双星的暗影 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51740
 ---
 
 ## Unidentified Area events
@@ -73,58 +83,58 @@ sources:
 
 | Name | Exploration Points |
 | --- | --- |
-| Arbitum | 60 |
-| Rock Shell Bug | 60 |
-| Flying Shell Bug | 60 |
-| Shell Bug | 60 |
-| Soldier Prime | 60 |
-| Abyssal Bug | 60 |
-| Single-edged Reptatus | 40 |
-| Double-edged Reptatus | 40 |
-| Bare Tougherbug | 40 |
-| Porde | 40 |
-| Heavy Shell Bug | 40 |
-| Honey Pot Porde | 40 |
-| Thorned Hemoptera | 40 |
-| Armored Kurete | 40 |
-| Kurete | 40 |
-| Soldier Blade | 40 |
-| Cast Iron Heavy Shell Bug | 40 |
-| Soldier Shadow | 40 |
-| Flying Vamp | 40 |
-| Hemoptera | 40 |
-| Rupture Bug | 40 |
-| Soldier Giant | 40 |
-| Cultist Arbiter | 60 |
-| Rotten Ripper | 60 |
-| Trapper | 60 |
-| Seven Arms | 60 |
-| Ghoul Undertaker | 40 |
-| Maggot | 40 |
-| Hunchback | 40 |
-| Man-Eater | 40 |
-| Snipper | 40 |
-| Ghoul Slave | 40 |
-| Hexer | 40 |
-| Bolt Runner | 40 |
-| Steeler | 40 |
-| Stalker | 40 |
-| Lepidola | 60 |
-| Fluider | 40 |
-| Brainsect | 40 |
-| Spreader | 40 |
-| Sergarc | 60 |
-| Darkstar Shieldman | 40 |
-| Darkstar Assault Trooper | 40 |
-| Invader Egg | 40 |
-| Giant Spore Mushroom | 40 |
+| [Arbitum](/enemies/arbitum/) | 60 |
+| [Rock Shell Bug](/enemies/rock-shell-bug/) | 60 |
+| [Flying Shell Bug](/enemies/flying-shell-bug/) | 60 |
+| [Shell Bug](/enemies/shell-bug/) | 60 |
+| [Soldier Prime](/enemies/soldier-prime/) | 60 |
+| [Abyssal Bug](/enemies/abyssal-bug/) | 60 |
+| [Single-edged Reptatus](/enemies/single-edged-reptatus/) | 40 |
+| [Double-edged Reptatus](/enemies/double-edged-reptatus/) | 40 |
+| [Bare Tougherbug](/enemies/bare-tougherbug/) | 40 |
+| [Porde](/enemies/porde/) | 40 |
+| [Heavy Shell Bug](/enemies/heavy-shell-bug/) | 40 |
+| [Honey Pot Porde](/enemies/honey-pot-porde/) | 40 |
+| [Thorned Hemoptera](/enemies/thorned-hemoptera/) | 40 |
+| [Armored Kurete](/enemies/armored-kurete/) | 40 |
+| [Kurete](/enemies/kurete/) | 40 |
+| [Soldier Blade](/enemies/soldier-blade/) | 40 |
+| [Cast Iron Heavy Shell Bug](/enemies/cast-iron-heavy-shell-bug/) | 40 |
+| [Soldier Shadow](/enemies/soldier-shadow/) | 40 |
+| [Flying Vamp](/enemies/flying-vamp/) | 40 |
+| [Hemoptera](/enemies/hemoptera/) | 40 |
+| [Rupture Bug](/enemies/rupture-bug/) | 40 |
+| [Soldier Giant](/enemies/soldier-giant/) | 40 |
+| [Cultist Arbiter](/enemies/cultist-arbiter/) | 60 |
+| [Rotten Ripper](/enemies/rotten-ripper/) | 60 |
+| [Trapper](/enemies/trapper/) | 60 |
+| [Seven Arms](/enemies/seven-arms/) | 60 |
+| [Ghoul Undertaker](/enemies/ghoul-undertaker/) | 40 |
+| [Maggot](/enemies/maggot/) | 40 |
+| [Hunchback](/enemies/hunchback/) | 40 |
+| [Man-Eater](/enemies/man-eater/) | 40 |
+| [Snipper](/enemies/snipper/) | 40 |
+| [Ghoul Slave](/enemies/ghoul-slave/) | 40 |
+| [Hexer](/enemies/hexer/) | 40 |
+| [Bolt Runner](/enemies/bolt-runner/) | 40 |
+| [Steeler](/enemies/steeler/) | 40 |
+| [Stalker](/enemies/stalker/) | 40 |
+| [Lepidola](/enemies/lepidola/) | 60 |
+| [Fluider](/enemies/fluider/) | 40 |
+| [Brainsect](/enemies/brainsect/) | 40 |
+| [Spreader](/enemies/spreader/) | 40 |
+| [Sergarc](/enemies/sergarc/) | 60 |
+| [Darkstar Shieldman](/enemies/darkstar-shieldman/) | 40 |
+| [Darkstar Assault Trooper](/enemies/darkstar-assault-trooper/) | 40 |
+| [Invader Egg](/enemies/invader-egg/) | 40 |
+| [Giant Spore Mushroom](/enemies/giant-spore-mushroom/) | 40 |
 
 ## Bosses
 
 | Name | Exploration Points |
 | --- | --- |
-| Bercula | 350 |
-| Formica | 350 |
+| [Bercula](/enemies/bercula/) | 350 |
+| [Formica](/enemies/formica/) | 350 |
 
 ## Equipment
 

@@ -3,17 +3,27 @@ title: "霧の都市の星の記憶"
 description: "霧の都市の星の記憶にはエリアのイベント 34、モンスター 40、ボス 2、装備 26 が載る。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "一部の選択肢は条件を満たしたときだけ現れる。ダイスの選択肢は出目が目標以上で成功する。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "City of Mist Star Memory"
   - "霧之城市星辰記憶"
-  - "City of Mist星辰记忆"
+  - "雾之都市星辰记忆"
   - "안개의 도시 별의 기억"
 sources:
   - title: "Client data build 166: chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/尼希勒姆.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37682
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/剧情怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37691
+  - title: "BWIKI Data:Monster/变异体.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37709
+  - title: "BWIKI 模块:Encounter/雾之都市 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51741
 ---
 
 ## エリアのイベント
@@ -72,53 +82,53 @@ sources:
 
 | 名前 | 探査ポイント |
 | --- | --- |
-| 鬱陶しい代父 | 60 |
-| 陰気な代母 | 60 |
-| 恥ずかしがり屋の庭師 | 60 |
-| 空虚な飢え | 60 |
-| 白い猟犬 | 40 |
-| 旺盛な食欲 | 40 |
-| 青白い給仕 | 40 |
-| 強まる食欲 | 40 |
-| 青白い番犬 | 40 |
-| 止まらない食欲 | 40 |
-| 気まずい食客 | 40 |
-| 激しい好き嫌い | 40 |
-| 存在を喰われた者 | 40 |
-| 気まぐれな好き嫌い | 40 |
-| 空虚な家族 | 40 |
-| 空虚な門番 | 40 |
-| ウルブズ・ヴェイン | 60 |
-| 闇の掌中 | 60 |
-| 羽の人面獣 | 60 |
-| 苦痛の熾天使 | 60 |
-| グルーミープライム | 40 |
-| トゥストラ | 40 |
-| 産卵虫 | 40 |
-| 粉塵虫 | 40 |
-| グルーミービースト | 40 |
-| プロプト | 40 |
-| 探索識別者 | 40 |
-| 刃の識別者 | 40 |
-| ディアシャドー | 40 |
-| 提灯ガマガエル | 40 |
-| エトゥローク | 40 |
-| 黒色の人面獣 | 40 |
-| ヒューマンシャドー | 40 |
-| ドクターモスース | 40 |
-| 汚染したダークスターの重装歩兵 | 40 |
-| 汚染したダークスターの突撃兵 | 40 |
-| 食べ過ぎた食客 | 40 |
-| モスーロボット | 40 |
-| 貪食貝殻 | 40 |
-| 巨大貪食貝殻 | 40 |
+| [鬱陶しい代父](/ja/enemies/sorrowful-godfather/) | 60 |
+| [陰気な代母](/ja/enemies/gloomy-godmother/) | 60 |
+| [恥ずかしがり屋の庭師](/ja/enemies/shy-gardener/) | 60 |
+| [空虚な飢え](/ja/enemies/hunger-of-the-void/) | 60 |
+| [白い猟犬](/ja/enemies/white-hunting-dog/) | 40 |
+| [旺盛な食欲](/ja/enemies/hearty-appetite/) | 40 |
+| [青白い給仕](/ja/enemies/pale-messenger/) | 40 |
+| [強まる食欲](/ja/enemies/growing-gluttony/) | 40 |
+| [青白い番犬](/ja/enemies/pale-guard-dog/) | 40 |
+| [止まらない食欲](/ja/enemies/uncontrollable-gluttony/) | 40 |
+| [気まずい食客](/ja/enemies/uncomfortable-guest/) | 40 |
+| [激しい好き嫌い](/ja/enemies/picky-palate/) | 40 |
+| [存在を喰われた者](/ja/enemies/the-devoured-one/) | 40 |
+| [気まぐれな好き嫌い](/ja/enemies/fickle-taste/) | 40 |
+| [空虚な家族](/ja/enemies/empty-mouths/) | 40 |
+| [空虚な門番](/ja/enemies/empty-gatekeeper/) | 40 |
+| [ウルブズ・ヴェイン](/ja/enemies/wolves-bane/) | 60 |
+| [闇の掌中](/ja/enemies/dark-grip/) | 60 |
+| [羽の人面獣](/ja/enemies/winged-humanoid-beast/) | 60 |
+| [苦痛の熾天使](/ja/enemies/seraphim-of-pain/) | 60 |
+| [グルーミープライム](/ja/enemies/gloomy-prime/) | 40 |
+| [トゥストラ](/ja/enemies/tustra/) | 40 |
+| [産卵虫](/ja/enemies/broodling/) | 40 |
+| [粉塵虫](/ja/enemies/dust-mite/) | 40 |
+| [グルーミービースト](/ja/enemies/gloomy-beast/) | 40 |
+| [プロプト](/ja/enemies/phropto/) | 40 |
+| [探索識別者](/ja/enemies/scout-identifier/) | 40 |
+| [刃の識別者](/ja/enemies/blade-identifier/) | 40 |
+| [ディアシャドー](/ja/enemies/deer-shadow/) | 40 |
+| [提灯ガマガエル](/ja/enemies/lantern-toad/) | 40 |
+| [エトゥローク](/ja/enemies/eturok/) | 40 |
+| [黒色の人面獣](/ja/enemies/dark-humanoid-beast/) | 40 |
+| [ヒューマンシャドー](/ja/enemies/human-shadow/) | 40 |
+| [ドクターモスース](/ja/enemies/doctor-mosus/) | 40 |
+| [汚染したダークスターの重装歩兵](/ja/enemies/corrupted-darkstar-shieldman/) | 40 |
+| [汚染したダークスターの突撃兵](/ja/enemies/corrupted-darkstar-assault-trooper/) | 40 |
+| [食べ過ぎた食客](/ja/enemies/overindulgent-eater/) | 40 |
+| [モスーロボット](/ja/enemies/moss-robot/) | 40 |
+| [貪食貝殻](/ja/enemies/gluttonous-mother-of-pearl/) | 40 |
+| [巨大貪食貝殻](/ja/enemies/giant-gluttonous-mother-of-pearl/) | 40 |
 
 ## ボス
 
 | 名前 | 探査ポイント |
 | --- | --- |
-| 当主 | 350 |
-| 甘い夢 | 350 |
+| [当主](/ja/enemies/family-head/) | 350 |
+| [甘い夢](/ja/enemies/sweet-dream/) | 350 |
 
 ## 装備
 

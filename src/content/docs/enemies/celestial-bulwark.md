@@ -3,7 +3,7 @@ title: "Celestial Bulwark"
 description: "Celestial Bulwark has 30 distinct enemy names in its Exploration Archive, including 3 bosses."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "The same enemy can appear in several Chaos areas and counts once in each area."
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "天上防護牆"
   - "天上の防壁"
@@ -67,3 +67,5 @@ sources:
 | [Via](/enemies/via/) | 0 |
 | [Volcanic Bomb](/enemies/volcanic-bomb/) | 0 |
 | [Wrecker](/enemies/wrecker/) | 3 |
+
+- [Celestial Bulwark Star Memory](/systems/explore-celestial-bulwark/)

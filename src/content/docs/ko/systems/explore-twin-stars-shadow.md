@@ -3,17 +3,27 @@ title: "쌍성의 그림자 별의 기억"
 description: "쌍성의 그림자의 별의 기억에는 미확인 구역 이벤트 35개, 몬스터 45종, 보스 2명, 장비 24개가 있다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "일부 선택지는 조건을 만족할 때만 나타나며, 주사위 선택지는 눈이 목표 이상이면 성공한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Twin Star's Shadow Star Memory"
   - "雙星之影星辰記憶"
-  - "Twin Star's Shadow星辰记忆"
+  - "双星的暗影星辰记忆"
   - "連星の影の星の記憶"
 sources:
   - title: "Client data build 166: chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/模式怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37683
+  - title: "BWIKI Data:Monster/入侵者.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37684
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/卡厄思使团.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37689
+  - title: "BWIKI 模块:Encounter/双星的暗影 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51740
 ---
 
 ## 미확인 구역 이벤트
@@ -73,58 +83,58 @@ sources:
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 알비툼 | 60 |
-| 바위 갑각충 | 60 |
-| 날개 갑각충 | 60 |
-| 갑각충 | 60 |
-| 솔저 프라임 | 60 |
-| 나락충 | 60 |
-| 외날 렙타투스 | 40 |
-| 쌍수 렙타투스 | 40 |
-| 민둥딱딱충이 | 40 |
-| 포르데 | 40 |
-| 중갑충 | 40 |
-| 꿀단지 포르데 | 40 |
-| 가시 혈우충 | 40 |
-| 아머드 쿠르테 | 40 |
-| 쿠르테 | 40 |
-| 솔저 블레이드 | 40 |
-| 무쇠 중갑충 | 40 |
-| 솔저 섀도우 | 40 |
-| 플라잉 뱀프 | 40 |
-| 혈우충 | 40 |
-| 파열충 | 40 |
-| 솔저 자이언트 | 40 |
-| 컬티스트 아비터 | 60 |
-| 로튼 리퍼 | 60 |
-| 트래퍼 | 60 |
-| 세븐 암즈 | 60 |
-| 구울 언더테이커 | 40 |
-| 마고트 | 40 |
-| 헌치백 | 40 |
-| 맨이터 | 40 |
-| 스니퍼 | 40 |
-| 구울 슬레이브 | 40 |
-| 헥서 | 40 |
-| 볼트 러너 | 40 |
-| 스틸러 | 40 |
-| 스토커 | 40 |
-| 레피돌라 | 60 |
-| 플루이더 | 40 |
-| 브레인섹트 | 40 |
-| 스프레더 | 40 |
-| 세르가크 | 60 |
-| 다크스타 방패병 | 40 |
-| 다크스타 돌격병 | 40 |
-| 인베이더 알 | 40 |
-| 대왕 포자 버섯 | 40 |
+| [알비툼](/ko/enemies/arbitum/) | 60 |
+| [바위 갑각충](/ko/enemies/rock-shell-bug/) | 60 |
+| [날개 갑각충](/ko/enemies/flying-shell-bug/) | 60 |
+| [갑각충](/ko/enemies/shell-bug/) | 60 |
+| [솔저 프라임](/ko/enemies/soldier-prime/) | 60 |
+| [나락충](/ko/enemies/abyssal-bug/) | 60 |
+| [외날 렙타투스](/ko/enemies/single-edged-reptatus/) | 40 |
+| [쌍수 렙타투스](/ko/enemies/double-edged-reptatus/) | 40 |
+| [민둥딱딱충이](/ko/enemies/bare-tougherbug/) | 40 |
+| [포르데](/ko/enemies/porde/) | 40 |
+| [중갑충](/ko/enemies/heavy-shell-bug/) | 40 |
+| [꿀단지 포르데](/ko/enemies/honey-pot-porde/) | 40 |
+| [가시 혈우충](/ko/enemies/thorned-hemoptera/) | 40 |
+| [아머드 쿠르테](/ko/enemies/armored-kurete/) | 40 |
+| [쿠르테](/ko/enemies/kurete/) | 40 |
+| [솔저 블레이드](/ko/enemies/soldier-blade/) | 40 |
+| [무쇠 중갑충](/ko/enemies/cast-iron-heavy-shell-bug/) | 40 |
+| [솔저 섀도우](/ko/enemies/soldier-shadow/) | 40 |
+| [플라잉 뱀프](/ko/enemies/flying-vamp/) | 40 |
+| [혈우충](/ko/enemies/hemoptera/) | 40 |
+| [파열충](/ko/enemies/rupture-bug/) | 40 |
+| [솔저 자이언트](/ko/enemies/soldier-giant/) | 40 |
+| [컬티스트 아비터](/ko/enemies/cultist-arbiter/) | 60 |
+| [로튼 리퍼](/ko/enemies/rotten-ripper/) | 60 |
+| [트래퍼](/ko/enemies/trapper/) | 60 |
+| [세븐 암즈](/ko/enemies/seven-arms/) | 60 |
+| [구울 언더테이커](/ko/enemies/ghoul-undertaker/) | 40 |
+| [마고트](/ko/enemies/maggot/) | 40 |
+| [헌치백](/ko/enemies/hunchback/) | 40 |
+| [맨이터](/ko/enemies/man-eater/) | 40 |
+| [스니퍼](/ko/enemies/snipper/) | 40 |
+| [구울 슬레이브](/ko/enemies/ghoul-slave/) | 40 |
+| [헥서](/ko/enemies/hexer/) | 40 |
+| [볼트 러너](/ko/enemies/bolt-runner/) | 40 |
+| [스틸러](/ko/enemies/steeler/) | 40 |
+| [스토커](/ko/enemies/stalker/) | 40 |
+| [레피돌라](/ko/enemies/lepidola/) | 60 |
+| [플루이더](/ko/enemies/fluider/) | 40 |
+| [브레인섹트](/ko/enemies/brainsect/) | 40 |
+| [스프레더](/ko/enemies/spreader/) | 40 |
+| [세르가크](/ko/enemies/sergarc/) | 60 |
+| [다크스타 방패병](/ko/enemies/darkstar-shieldman/) | 40 |
+| [다크스타 돌격병](/ko/enemies/darkstar-assault-trooper/) | 40 |
+| [인베이더 알](/ko/enemies/invader-egg/) | 40 |
+| [대왕 포자 버섯](/ko/enemies/giant-spore-mushroom/) | 40 |
 
 ## 보스
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 베르큘라 | 350 |
-| 포르미카 | 350 |
+| [베르큘라](/ko/enemies/bercula/) | 350 |
+| [포르미카](/ko/enemies/formica/) | 350 |
 
 ## 장비
 

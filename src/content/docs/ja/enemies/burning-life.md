@@ -3,7 +3,7 @@ title: "燃ゆる生命"
 description: "「燃ゆる生命」の探査度には、ボス3体を含めて45種類の敵の名前がある。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "同じ敵が複数のカオスに登場する場合、それぞれのカオスで1回ずつ数える。"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "Burning Life"
   - "燃燒的生命"
@@ -87,3 +87,5 @@ sources:
 | [トゥストラ](/ja/enemies/tustra/) | 3 |
 | [草木の悪霊サーペント](/ja/enemies/verdant-wraith-serpent/) | 3 |
 | [火山弾](/ja/enemies/volcanic-bomb/) | 0 |
+
+- [燃ゆる生命の星の記憶](/ja/systems/explore-burning-life/)

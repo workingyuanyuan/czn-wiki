@@ -3,7 +3,7 @@ title: "Chaos Manifestation"
 description: "卡厄思显现可重复挑战 5 个卡厄思，各有 6 个难度，敌人等级与奖励各不相同。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "各卡厄思的第一个难度需要通关剧情。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "卡厄思顯現"
   - "カオス具現化"
@@ -13,11 +13,21 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI 模块:Encounter/蓝罐 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51739
+  - title: "BWIKI 模块:Encounter/双星的暗影 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51740
+  - title: "BWIKI 模块:Encounter/雾之都市 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51741
+  - title: "BWIKI 模块:Encounter/裁决之沼 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51742
+  - title: "BWIKI 模块:Encounter/降临的混沌 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51743
 ---
 
-## The Blue Pot
+## 蓝罐
 
-- [The Blue Pot星辰记忆](/zh-cn/systems/explore-the-blue-pot/)
+- [蓝罐星辰记忆](/zh-cn/systems/explore-the-blue-pot/)
 
 | 难度 | 解锁条件 | 敌人等级 | 显示的掉落 |
 | --- | --- | --- | --- |
@@ -28,9 +38,9 @@ sources:
 | 5 | Expert Captain | 50 | Crystal of Discord, Traces of Memory (传说), Unit |
 | 6 | Elite Captain | 60 | Crystal of Discord, Traces of Memory (传说), Unit |
 
-## Twin Star's Shadow
+## 双星的暗影
 
-- [Twin Star's Shadow星辰记忆](/zh-cn/systems/explore-twin-stars-shadow/)
+- [双星的暗影星辰记忆](/zh-cn/systems/explore-twin-stars-shadow/)
 
 | 难度 | 解锁条件 | 敌人等级 | 显示的掉落 |
 | --- | --- | --- | --- |
@@ -41,9 +51,9 @@ sources:
 | 5 | Expert Captain | 50 | Crystal of Discord, Traces of Memory (传说), Unit |
 | 6 | Elite Captain | 60 | Crystal of Discord, Traces of Memory (传说), Unit |
 
-## City of Mist
+## 雾之都市
 
-- [City of Mist星辰记忆](/zh-cn/systems/explore-city-of-mist/)
+- [雾之都市星辰记忆](/zh-cn/systems/explore-city-of-mist/)
 
 | 难度 | 解锁条件 | 敌人等级 | 显示的掉落 |
 | --- | --- | --- | --- |
@@ -54,9 +64,9 @@ sources:
 | 5 | Expert Captain | 50 | Crystal of Discord, Traces of Memory (传说), Unit |
 | 6 | Elite Captain | 60 | Crystal of Discord, Traces of Memory (传说), Unit |
 
-## Swamp of Judgment
+## 裁决之沼
 
-- [Swamp of Judgment星辰记忆](/zh-cn/systems/explore-swamp-of-judgment/)
+- [裁决之沼星辰记忆](/zh-cn/systems/explore-swamp-of-judgment/)
 
 | 难度 | 解锁条件 | 敌人等级 | 显示的掉落 |
 | --- | --- | --- | --- |
@@ -67,9 +77,9 @@ sources:
 | 5 | Expert Captain | 50 | Crystal of Discord, Traces of Memory (传说), Unit |
 | 6 | Elite Captain | 60 | Crystal of Discord, Traces of Memory (传说), Unit |
 
-## The Foretold Ruin
+## 降临的混沌
 
-- [The Foretold Ruin星辰记忆](/zh-cn/systems/explore-the-foretold-ruin/)
+- [降临的混沌星辰记忆](/zh-cn/systems/explore-the-foretold-ruin/)
 
 | 难度 | 解锁条件 | 敌人等级 | 显示的掉落 |
 | --- | --- | --- | --- |

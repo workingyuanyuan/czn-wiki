@@ -3,7 +3,7 @@ title: "萬花筒孵化場"
 description: "「萬花筒孵化場」的探索度紀錄有 51 個不同的敵人名稱，其中 4 個是 BOSS。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "同一名敵人可出現在多個卡厄思，每個區域各計一次。"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "The Kaleidoscope Hatchery"
   - "万花筒孵化场"
@@ -93,3 +93,5 @@ sources:
 | [不便的食客](/zh-tw/enemies/uncomfortable-guest/) | 3 |
 | [無法克制的食欲](/zh-tw/enemies/uncontrollable-gluttony/) | 3 |
 | [白色獵犬](/zh-tw/enemies/white-hunting-dog/) | 0 |
+
+- [萬花筒孵化場星辰記憶](/zh-tw/systems/explore-the-kaleidoscope-hatchery/)

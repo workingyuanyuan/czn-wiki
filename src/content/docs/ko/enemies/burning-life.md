@@ -3,7 +3,7 @@ title: "타오르는 생명"
 description: "‘타오르는 생명’ 탐사도에 기록된 적의 이름은 보스 3종을 포함해 총 45종이다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "같은 적이 여러 카오스에 등장하면 각 카오스에서 한 번씩 집계한다."
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "Burning Life"
   - "燃燒的生命"
@@ -87,3 +87,5 @@ sources:
 | [투스트라](/ko/enemies/tustra/) | 3 |
 | [초목의 악령 서펀트](/ko/enemies/verdant-wraith-serpent/) | 3 |
 | [화산탄](/ko/enemies/volcanic-bomb/) | 0 |
+
+- [타오르는 생명 별의 기억](/ko/systems/explore-burning-life/)

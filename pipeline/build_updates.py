@@ -16,6 +16,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_pages as B
+import enemy_names as EN
 import tables as T
 
 ROOT = B.ROOT
@@ -174,8 +175,12 @@ def season_page(s, lang):
     applies = L["applies"][lang].format(a=ups[0]["date"], b=ups[-1]["date"])
     aliases = [L["title"][l2].format(n=n, name=season_name(s, l2) or season_name(s, "en")) for l2 in LANGS] + [L["alias"][l2].format(n=n) for l2 in LANGS]
     srcs = [u["notice"] for u in ups] + [client_src("disaster_season, story_map_chapter, piece_set_option; text/" + (LANGS[lang][1] or "en"))]
-    fm = frontmatter(title, desc, applies, L["caveat"][lang], srcs, aliases)
     chaos = key_name(s["chaos"], lang) or key_name(s["chaos"], "en")
+    area = EN.area_key(s["chaos"])
+    if lang == "zh-CN":
+        chaos = EN.word(area, lang)
+    srcs += EN.sources([area])
+    fm = frontmatter(title, desc, applies, L["caveat"][lang], srcs, aliases)
     body = [f"## {L['season'][lang]}", "", f"| {B.L['item'][lang]} | {B.L['value'][lang]} |", "| --- | --- |",
             f"| {L['opened'][lang]} | {s['opened']} |"]
     if s.get("ended"):

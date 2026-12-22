@@ -3,10 +3,10 @@ title: "Laboratory 0 Star Memory"
 description: "Laboratory 0's Star Memory records 39 events, 39 monsters, 3 bosses and 32 equipment."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Some options appear only under conditions; a dice option succeeds when the roll meets or exceeds its target."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "第0研究所星辰記憶"
-  - "Laboratory 0星辰记忆"
+  - "第零研究所星辰记忆"
   - "第0研究所の星の記憶"
   - "제 0 연구소 별의 기억"
 sources:
@@ -14,6 +14,18 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/尼希勒姆.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37682
+  - title: "BWIKI Data:Monster/模式怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37683
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/剧情怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37691
+  - title: "BWIKI Data:Monster/变异体.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37709
+  - title: "BWIKI 模块:Encounter/第零研究所 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51744
 ---
 
 ## Unidentified Area events
@@ -82,53 +94,53 @@ sources:
 
 | Name | Exploration Points |
 | --- | --- |
-| Sorrowful Godfather | 60 |
-| Gloomy Godmother | 60 |
-| Shy Gardener | 60 |
-| Hunger of the Void | 60 |
-| Hunger of Loss | 60 |
-| Chilling Godfather | 60 |
-| White Hunting Dog | 40 |
-| Hearty Appetite | 40 |
-| Pale Messenger | 40 |
-| Growing Gluttony | 40 |
-| Pale Guard Dog | 40 |
-| Uncontrollable Gluttony | 40 |
-| Uncomfortable Guest | 40 |
-| Picky Palate | 40 |
-| The Devoured One | 40 |
-| Fickle Taste | 40 |
-| Empty Mouths | 40 |
-| Empty Gatekeeper | 40 |
-| Wolves Bane | 60 |
-| Dark Grip | 60 |
-| Winged Humanoid Beast | 60 |
-| Seraphim of Pain | 60 |
-| Gloomy Prime | 40 |
-| Tustra | 40 |
-| Broodling | 40 |
-| Dust Mite | 40 |
-| Gloomy Beast | 40 |
-| Phropto | 40 |
-| Scout Identifier | 40 |
-| Blade Identifier | 40 |
-| Deer Shadow | 40 |
-| Lantern Toad | 40 |
-| Eturok | 40 |
-| Dark Humanoid Beast | 40 |
-| Human Shadow | 40 |
-| Special Asset Recovery Specialist | 40 |
-| Scratcher | 40 |
-| Dibellum | 40 |
-| Oppressed Servant | 60 |
+| [Sorrowful Godfather](/enemies/sorrowful-godfather/) | 60 |
+| [Gloomy Godmother](/enemies/gloomy-godmother/) | 60 |
+| [Shy Gardener](/enemies/shy-gardener/) | 60 |
+| [Hunger of the Void](/enemies/hunger-of-the-void/) | 60 |
+| [Hunger of Loss](/enemies/hunger-of-loss/) | 60 |
+| [Chilling Godfather](/enemies/chilling-godfather/) | 60 |
+| [White Hunting Dog](/enemies/white-hunting-dog/) | 40 |
+| [Hearty Appetite](/enemies/hearty-appetite/) | 40 |
+| [Pale Messenger](/enemies/pale-messenger/) | 40 |
+| [Growing Gluttony](/enemies/growing-gluttony/) | 40 |
+| [Pale Guard Dog](/enemies/pale-guard-dog/) | 40 |
+| [Uncontrollable Gluttony](/enemies/uncontrollable-gluttony/) | 40 |
+| [Uncomfortable Guest](/enemies/uncomfortable-guest/) | 40 |
+| [Picky Palate](/enemies/picky-palate/) | 40 |
+| [The Devoured One](/enemies/the-devoured-one/) | 40 |
+| [Fickle Taste](/enemies/fickle-taste/) | 40 |
+| [Empty Mouths](/enemies/empty-mouths/) | 40 |
+| [Empty Gatekeeper](/enemies/empty-gatekeeper/) | 40 |
+| [Wolves Bane](/enemies/wolves-bane/) | 60 |
+| [Dark Grip](/enemies/dark-grip/) | 60 |
+| [Winged Humanoid Beast](/enemies/winged-humanoid-beast/) | 60 |
+| [Seraphim of Pain](/enemies/seraphim-of-pain/) | 60 |
+| [Gloomy Prime](/enemies/gloomy-prime/) | 40 |
+| [Tustra](/enemies/tustra/) | 40 |
+| [Broodling](/enemies/broodling/) | 40 |
+| [Dust Mite](/enemies/dust-mite/) | 40 |
+| [Gloomy Beast](/enemies/gloomy-beast/) | 40 |
+| [Phropto](/enemies/phropto/) | 40 |
+| [Scout Identifier](/enemies/scout-identifier/) | 40 |
+| [Blade Identifier](/enemies/blade-identifier/) | 40 |
+| [Deer Shadow](/enemies/deer-shadow/) | 40 |
+| [Lantern Toad](/enemies/lantern-toad/) | 40 |
+| [Eturok](/enemies/eturok/) | 40 |
+| [Dark Humanoid Beast](/enemies/dark-humanoid-beast/) | 40 |
+| [Human Shadow](/enemies/human-shadow/) | 40 |
+| [Special Asset Recovery Specialist](/enemies/special-asset-recovery-specialist/) | 40 |
+| [Scratcher](/enemies/scratcher/) | 40 |
+| [Dibellum](/enemies/dibellum/) | 40 |
+| [Oppressed Servant](/enemies/oppressed-servant/) | 60 |
 
 ## Bosses
 
 | Name | Exploration Points |
 | --- | --- |
-| Family Head | 350 |
-| Sweet Dream | 350 |
-| Beginning of Desire | 350 |
+| [Family Head](/enemies/family-head/) | 350 |
+| [Sweet Dream](/enemies/sweet-dream/) | 350 |
+| [Beginning of Desire](/enemies/beginning-of-desire/) | 350 |
 
 ## Equipment
 

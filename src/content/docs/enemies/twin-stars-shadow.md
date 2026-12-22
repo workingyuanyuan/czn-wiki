@@ -3,7 +3,7 @@ title: "Twin Star's Shadow"
 description: "Twin Star's Shadow has 47 distinct enemy names in its Exploration Archive, including 2 bosses."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "The same enemy can appear in several Chaos areas and counts once in each area."
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "雙星之影"
   - "双星的暗影"
@@ -89,3 +89,5 @@ sources:
 | [Stalker](/enemies/stalker/) | 4 |
 | [Steeler](/enemies/steeler/) | 4 |
 | [Thorned Hemoptera](/enemies/thorned-hemoptera/) | 3 |
+
+- [Twin Star's Shadow Star Memory](/systems/explore-twin-stars-shadow/)

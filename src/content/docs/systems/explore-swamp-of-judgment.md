@@ -3,10 +3,10 @@ title: "Swamp of Judgment Star Memory"
 description: "Swamp of Judgment's Star Memory records 32 events, 37 monsters, 2 bosses and 27 equipment."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Some options appear only under conditions; a dice option succeeds when the roll meets or exceeds its target."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "審判之沼星辰記憶"
-  - "Swamp of Judgment星辰记忆"
+  - "裁决之沼星辰记忆"
   - "裁きの沼の星の記憶"
   - "심판의 늪 별의 기억"
 sources:
@@ -14,6 +14,14 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/瑟克洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37681
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/迪亚洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37688
+  - title: "BWIKI 模块:Encounter/裁决之沼 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51742
 ---
 
 ## Unidentified Area events
@@ -70,50 +78,50 @@ sources:
 
 | Name | Exploration Points |
 | --- | --- |
-| Spirit Kefox | 60 |
-| Evil Spirit Dullahan | 60 |
-| Evil Spirit Salamander | 60 |
-| Elemental Phoenix | 60 |
-| Evil Spirit Alraune | 40 |
-| Fairy Spriggan | 40 |
-| Evil Spirit Serpent | 40 |
-| Fairy Changeling | 40 |
-| Fairy Knocker | 40 |
-| Fairy Gremlin | 40 |
-| Volcanic Bomb | 40 |
-| Elemental Vulkano | 40 |
-| Fairy Lava | 40 |
-| Elemental Bogart | 40 |
-| Evil Spirit Argos | 40 |
-| Changeling Seed | 40 |
-| Dominion | 60 |
-| Beam Shooter | 60 |
-| Slaughter | 60 |
-| Automata Cavalry | 60 |
-| Recharger | 40 |
-| Automata Halo | 40 |
-| Saint Hound | 40 |
-| Wrecker | 40 |
-| Templar | 40 |
-| Fanatic | 40 |
-| Automata Golem | 40 |
-| Automata Reaper | 40 |
-| Scarlet Oracle | 40 |
-| Testudo | 40 |
-| Indigo Oracle | 40 |
-| Darkstar Shieldman | 40 |
-| Darkstar Assault Trooper | 40 |
-| Dark Star Research Center | 40 |
-| Looty | 40 |
-| Senior Vassal | 60 |
-| Forest Keeper | 60 |
+| [Spirit Kefox](/enemies/spirit-kefox/) | 60 |
+| [Evil Spirit Dullahan](/enemies/evil-spirit-dullahan/) | 60 |
+| [Evil Spirit Salamander](/enemies/evil-spirit-salamander/) | 60 |
+| [Elemental Phoenix](/enemies/elemental-phoenix/) | 60 |
+| [Evil Spirit Alraune](/enemies/evil-spirit-alraune/) | 40 |
+| [Fairy Spriggan](/enemies/fairy-spriggan/) | 40 |
+| [Evil Spirit Serpent](/enemies/evil-spirit-serpent/) | 40 |
+| [Fairy Changeling](/enemies/fairy-changeling/) | 40 |
+| [Fairy Knocker](/enemies/fairy-knocker/) | 40 |
+| [Fairy Gremlin](/enemies/fairy-gremlin/) | 40 |
+| [Volcanic Bomb](/enemies/volcanic-bomb/) | 40 |
+| [Elemental Vulkano](/enemies/elemental-vulkano/) | 40 |
+| [Fairy Lava](/enemies/fairy-lava/) | 40 |
+| [Elemental Bogart](/enemies/elemental-bogart/) | 40 |
+| [Evil Spirit Argos](/enemies/evil-spirit-argos/) | 40 |
+| [Changeling Seed](/enemies/changeling-seed/) | 40 |
+| [Dominion](/enemies/dominion/) | 60 |
+| [Beam Shooter](/enemies/beam-shooter/) | 60 |
+| [Slaughter](/enemies/slaughter/) | 60 |
+| [Automata Cavalry](/enemies/automata-cavalry/) | 60 |
+| [Recharger](/enemies/recharger/) | 40 |
+| [Automata Halo](/enemies/automata-halo/) | 40 |
+| [Saint Hound](/enemies/saint-hound/) | 40 |
+| [Wrecker](/enemies/wrecker/) | 40 |
+| [Templar](/enemies/templar/) | 40 |
+| [Fanatic](/enemies/fanatic/) | 40 |
+| [Automata Golem](/enemies/automata-golem/) | 40 |
+| [Automata Reaper](/enemies/automata-reaper/) | 40 |
+| [Scarlet Oracle](/enemies/scarlet-oracle/) | 40 |
+| [Testudo](/enemies/testudo/) | 40 |
+| [Indigo Oracle](/enemies/indigo-oracle/) | 40 |
+| [Darkstar Shieldman](/enemies/darkstar-shieldman/) | 40 |
+| [Darkstar Assault Trooper](/enemies/darkstar-assault-trooper/) | 40 |
+| [Dark Star Research Center](/enemies/dark-star-research-center/) | 40 |
+| [Looty](/enemies/looty/) | 40 |
+| [Senior Vassal](/enemies/senior-vassal/) | 60 |
+| [Forest Keeper](/enemies/forest-keeper/) | 60 |
 
 ## Bosses
 
 | Name | Exploration Points |
 | --- | --- |
-| Elemental Spirit | 350 |
-| Plague Lord | 350 |
+| [Elemental Spirit](/enemies/elemental-spirit/) | 350 |
+| [Plague Lord](/enemies/plague-lord/) | 350 |
 
 ## Equipment
 

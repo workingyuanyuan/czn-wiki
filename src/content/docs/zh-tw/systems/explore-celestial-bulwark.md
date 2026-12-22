@@ -1,9 +1,9 @@
 ---
 title: "天上防護牆星辰記憶"
-description: "天上防護牆的星辰記憶收錄 37 個區域事件、27 種怪物、3 名首領與 16 件裝備。"
+description: "天上防護牆的星辰記憶有 37 個區域事件、27 種怪物、3 名首領與 16 件裝備。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "部分選項只在特定條件下出現；擲骰選項在點數達到或超過目標時成功。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Celestial Bulwark Star Memory"
   - "Celestial Bulwark星辰记忆"
@@ -14,6 +14,12 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/瑟克洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37681
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/迪亚洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37688
 ---
 
 ## 區域事件
@@ -80,41 +86,41 @@ sources:
 
 | 名稱 | 探索點數 |
 | --- | --- |
-| 主宰者 | 100 |
-| 光束射手 | 100 |
-| 殺戮者 | 100 |
-| 卡瓦利自動機 | 100 |
-| 特里妮爾 | 100 |
-| 維亞 | 70 |
-| 充能者 | 70 |
-| 光環自動機 | 70 |
-| 聖犬 | 70 |
-| 鍍漆者 | 70 |
-| 聖殿騎士 | 70 |
-| 狂信者 | 70 |
-| 被洗腦的傑拉帝國一般士兵 | 70 |
-| 精靈凱福克斯 | 100 |
-| 惡靈杜拉漢 | 100 |
-| 惡靈火蜥蜴 | 100 |
-| 精靈鳳凰 | 100 |
-| 惡靈阿勞涅 | 70 |
-| 妖精斯普里根 | 70 |
-| 惡靈蛇妖 | 70 |
-| 妖精換生靈 | 70 |
-| 妖精諾克 | 70 |
-| 妖精葛雷姆林 | 70 |
-| 火山彈 | 70 |
-| 精靈火山 | 70 |
-| 暗星盾兵 | 70 |
-| 暗星突擊兵 | 70 |
+| [主宰者](/zh-tw/enemies/dominion/) | 100 |
+| [光束射手](/zh-tw/enemies/beam-shooter/) | 100 |
+| [殺戮者](/zh-tw/enemies/slaughter/) | 100 |
+| [卡瓦利自動機](/zh-tw/enemies/automata-cavalry/) | 100 |
+| [特里妮爾](/zh-tw/enemies/triniel/) | 100 |
+| [維亞](/zh-tw/enemies/via/) | 70 |
+| [充能者](/zh-tw/enemies/recharger/) | 70 |
+| [光環自動機](/zh-tw/enemies/automata-halo/) | 70 |
+| [聖犬](/zh-tw/enemies/saint-hound/) | 70 |
+| [鍍漆者](/zh-tw/enemies/wrecker/) | 70 |
+| [聖殿騎士](/zh-tw/enemies/templar/) | 70 |
+| [狂信者](/zh-tw/enemies/fanatic/) | 70 |
+| [被洗腦的傑拉帝國一般士兵](/zh-tw/enemies/brainwashed-xera-empire-footsoldier/) | 70 |
+| [精靈凱福克斯](/zh-tw/enemies/spirit-kefox/) | 100 |
+| [惡靈杜拉漢](/zh-tw/enemies/evil-spirit-dullahan/) | 100 |
+| [惡靈火蜥蜴](/zh-tw/enemies/evil-spirit-salamander/) | 100 |
+| [精靈鳳凰](/zh-tw/enemies/elemental-phoenix/) | 100 |
+| [惡靈阿勞涅](/zh-tw/enemies/evil-spirit-alraune/) | 70 |
+| [妖精斯普里根](/zh-tw/enemies/fairy-spriggan/) | 70 |
+| [惡靈蛇妖](/zh-tw/enemies/evil-spirit-serpent/) | 70 |
+| [妖精換生靈](/zh-tw/enemies/fairy-changeling/) | 70 |
+| [妖精諾克](/zh-tw/enemies/fairy-knocker/) | 70 |
+| [妖精葛雷姆林](/zh-tw/enemies/fairy-gremlin/) | 70 |
+| [火山彈](/zh-tw/enemies/volcanic-bomb/) | 70 |
+| [精靈火山](/zh-tw/enemies/elemental-vulkano/) | 70 |
+| [暗星盾兵](/zh-tw/enemies/darkstar-shieldman/) | 70 |
+| [暗星突擊兵](/zh-tw/enemies/darkstar-assault-trooper/) | 70 |
 
 ## 首領
 
 | 名稱 | 探索點數 |
 | --- | --- |
-| 維亞迪烏斯 | 350 |
-| 塞拉菲翁 | 350 |
-| 審判的使者 | 350 |
+| [維亞迪烏斯](/zh-tw/enemies/viadeus/) | 350 |
+| [塞拉菲翁](/zh-tw/enemies/seraphion/) | 350 |
+| [審判的使者](/zh-tw/enemies/herald-of-judgment/) | 350 |
 
 ## 裝備
 

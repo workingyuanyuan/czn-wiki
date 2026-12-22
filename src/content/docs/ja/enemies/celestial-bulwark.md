@@ -3,7 +3,7 @@ title: "天上の防壁"
 description: "「天上の防壁」の探査度には、ボス3体を含めて30種類の敵の名前がある。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "同じ敵が複数のカオスに登場する場合、それぞれのカオスで1回ずつ数える。"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "Celestial Bulwark"
   - "天上防護牆"
@@ -67,3 +67,5 @@ sources:
 | [ヴィア](/ja/enemies/via/) | 0 |
 | [火山弾](/ja/enemies/volcanic-bomb/) | 0 |
 | [ラッカー](/ja/enemies/wrecker/) | 3 |
+
+- [天上の防壁の星の記憶](/ja/systems/explore-celestial-bulwark/)

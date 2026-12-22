@@ -3,17 +3,27 @@ title: "허상의 극장 별의 기억"
 description: "허상의 극장의 별의 기억에는 미확인 구역 이벤트 42개, 몬스터 34종, 보스 4명, 장비 29개가 있다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "일부 선택지는 조건을 만족할 때만 나타나며, 주사위 선택지는 눈이 목표 이상이면 성공한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Theater of Illusions Star Memory"
   - "虛像劇場星辰記憶"
-  - "Theater of Illusions星辰记忆"
+  - "幻象剧场星辰记忆"
   - "虚像の劇場の星の記憶"
 sources:
   - title: "Client data build 166: chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/迪亚洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37688
+  - title: "BWIKI Data:Monster/卡厄思使团.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37689
+  - title: "BWIKI Data:Monster/剧情怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37691
+  - title: "BWIKI 模块:Encounter/幻象剧场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51746
 ---
 
 ## 미확인 구역 이벤트
@@ -85,49 +95,49 @@ sources:
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 노점상 | 40 |
-| 큐레이터 | 40 |
-| 컬티스트 아비터 | 60 |
-| 로튼 리퍼 | 60 |
-| 트래퍼 | 60 |
-| 세븐 암즈 | 60 |
-| 구울 언더테이커 | 40 |
-| 마고트 | 40 |
-| 헌치백 | 40 |
-| 맨이터 | 40 |
-| 스니퍼 | 40 |
-| 구울 슬레이브 | 40 |
-| 헥서 | 40 |
-| 볼트 러너 | 40 |
-| 스틸러 | 40 |
-| 허상의 찬가 헥서 | 40 |
-| 허상의 찬가 헌치백 | 40 |
-| 허상의 찬가 구울 슬레이브 | 40 |
-| 도미니온 | 60 |
-| 빔슈터 | 60 |
-| 슬로터 | 60 |
-| 오토마타 카발리 | 60 |
-| 리차져 | 40 |
-| 오토마타 헤일로 | 40 |
-| 세인트 하운드 | 40 |
-| 래커 | 40 |
-| 템플러 | 40 |
-| 광신자 | 40 |
-| 오토마타 골렘 | 40 |
-| 오토마타 리퍼 | 40 |
-| 스칼렛 오라클 | 40 |
-| 테스투도 | 40 |
-| 인디고 오라클 | 40 |
-| 언앤서드 | 40 |
+| [노점상](/ko/enemies/street-peddler/) | 40 |
+| [큐레이터](/ko/enemies/curator/) | 40 |
+| [컬티스트 아비터](/ko/enemies/cultist-arbiter/) | 60 |
+| [로튼 리퍼](/ko/enemies/rotten-ripper/) | 60 |
+| [트래퍼](/ko/enemies/trapper/) | 60 |
+| [세븐 암즈](/ko/enemies/seven-arms/) | 60 |
+| [구울 언더테이커](/ko/enemies/ghoul-undertaker/) | 40 |
+| [마고트](/ko/enemies/maggot/) | 40 |
+| [헌치백](/ko/enemies/hunchback/) | 40 |
+| [맨이터](/ko/enemies/man-eater/) | 40 |
+| [스니퍼](/ko/enemies/snipper/) | 40 |
+| [구울 슬레이브](/ko/enemies/ghoul-slave/) | 40 |
+| [헥서](/ko/enemies/hexer/) | 40 |
+| [볼트 러너](/ko/enemies/bolt-runner/) | 40 |
+| [스틸러](/ko/enemies/steeler/) | 40 |
+| [허상의 찬가 헥서](/ko/enemies/paean-of-delusions-hexer/) | 40 |
+| [허상의 찬가 헌치백](/ko/enemies/paean-of-delusions-hunchback/) | 40 |
+| [허상의 찬가 구울 슬레이브](/ko/enemies/paean-of-delusions-ghoul-slave/) | 40 |
+| [도미니온](/ko/enemies/dominion/) | 60 |
+| [빔슈터](/ko/enemies/beam-shooter/) | 60 |
+| [슬로터](/ko/enemies/slaughter/) | 60 |
+| [오토마타 카발리](/ko/enemies/automata-cavalry/) | 60 |
+| [리차져](/ko/enemies/recharger/) | 40 |
+| [오토마타 헤일로](/ko/enemies/automata-halo/) | 40 |
+| [세인트 하운드](/ko/enemies/saint-hound/) | 40 |
+| [래커](/ko/enemies/wrecker/) | 40 |
+| [템플러](/ko/enemies/templar/) | 40 |
+| [광신자](/ko/enemies/fanatic/) | 40 |
+| [오토마타 골렘](/ko/enemies/automata-golem/) | 40 |
+| [오토마타 리퍼](/ko/enemies/automata-reaper/) | 40 |
+| [스칼렛 오라클](/ko/enemies/scarlet-oracle/) | 40 |
+| [테스투도](/ko/enemies/testudo/) | 40 |
+| [인디고 오라클](/ko/enemies/indigo-oracle/) | 40 |
+| [언앤서드](/ko/enemies/unanswered/) | 40 |
 
 ## 보스
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 크루얼 본 | 350 |
-| 소울 콜렉터 | 350 |
-| 원망의 단죄자 | 350 |
-| 안개 속의 여인 | 350 |
+| [크루얼 본](/ko/enemies/cruelborn/) | 350 |
+| [소울 콜렉터](/ko/enemies/soul-collector/) | 350 |
+| [원망의 단죄자](/ko/enemies/punisher-of-resentment/) | 350 |
+| [안개 속의 여인](/ko/enemies/woman-within-the-fog/) | 350 |
 
 ## 장비
 

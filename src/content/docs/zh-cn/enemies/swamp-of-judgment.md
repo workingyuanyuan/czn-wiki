@@ -3,7 +3,7 @@ title: "裁决之沼"
 description: "「裁决之沼」的探索度记录有 39 个不同的敌人名称，其中 2 个是 BOSS。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "同一名敌人可出现在多个卡厄思，每个区域各计一次。"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "Swamp of Judgment"
   - "審判之沼"
@@ -79,3 +79,5 @@ sources:
 | [龟甲兵](/zh-cn/enemies/testudo/) | 3 |
 | [火山弹](/zh-cn/enemies/volcanic-bomb/) | 0 |
 | [镀漆者](/zh-cn/enemies/wrecker/) | 3 |
+
+- [裁决之沼星辰记忆](/zh-cn/systems/explore-swamp-of-judgment/)

@@ -3,7 +3,7 @@ title: "쌍성의 그림자"
 description: "‘쌍성의 그림자’ 탐사도에 기록된 적의 이름은 보스 2종을 포함해 총 47종이다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "같은 적이 여러 카오스에 등장하면 각 카오스에서 한 번씩 집계한다."
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "Twin Star's Shadow"
   - "雙星之影"
@@ -89,3 +89,5 @@ sources:
 | [스토커](/ko/enemies/stalker/) | 4 |
 | [스틸러](/ko/enemies/steeler/) | 4 |
 | [가시 혈우충](/ko/enemies/thorned-hemoptera/) | 3 |
+
+- [쌍성의 그림자 별의 기억](/ko/systems/explore-twin-stars-shadow/)

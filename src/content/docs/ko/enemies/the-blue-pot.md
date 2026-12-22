@@ -3,7 +3,7 @@ title: "푸른 항아리"
 description: "‘푸른 항아리’ 탐사도에 기록된 적의 이름은 보스 2종을 포함해 총 42종이다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "같은 적이 여러 카오스에 등장하면 각 카오스에서 한 번씩 집계한다."
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "The Blue Pot"
   - "藍壺"
@@ -84,3 +84,5 @@ sources:
 | [스토커](/ko/enemies/stalker/) | 4 |
 | [스틸러](/ko/enemies/steeler/) | 4 |
 | [투스트라](/ko/enemies/tustra/) | 3 |
+
+- [푸른 항아리 별의 기억](/ko/systems/explore-the-blue-pot/)

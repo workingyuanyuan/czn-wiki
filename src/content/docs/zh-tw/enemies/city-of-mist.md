@@ -3,7 +3,7 @@ title: "霧之城市"
 description: "「霧之城市」的探索度紀錄有 42 個不同的敵人名稱，其中 2 個是 BOSS。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "同一名敵人可出現在多個卡厄思，每個區域各計一次。"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "City of Mist"
   - "雾之都市"
@@ -84,3 +84,5 @@ sources:
 | [不便的食客](/zh-tw/enemies/uncomfortable-guest/) | 3 |
 | [無法克制的食欲](/zh-tw/enemies/uncontrollable-gluttony/) | 3 |
 | [白色獵犬](/zh-tw/enemies/white-hunting-dog/) | 0 |
+
+- [霧之城市星辰記憶](/zh-tw/systems/explore-city-of-mist/)

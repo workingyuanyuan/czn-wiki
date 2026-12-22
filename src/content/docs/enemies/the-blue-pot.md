@@ -3,7 +3,7 @@ title: "The Blue Pot"
 description: "The Blue Pot has 42 distinct enemy names in its Exploration Archive, including 2 bosses."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "The same enemy can appear in several Chaos areas and counts once in each area."
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "藍壺"
   - "蓝罐"
@@ -84,3 +84,5 @@ sources:
 | [Stalker](/enemies/stalker/) | 4 |
 | [Steeler](/enemies/steeler/) | 4 |
 | [Tustra](/enemies/tustra/) | 3 |
+
+- [The Blue Pot Star Memory](/systems/explore-the-blue-pot/)

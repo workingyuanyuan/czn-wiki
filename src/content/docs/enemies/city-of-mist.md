@@ -3,7 +3,7 @@ title: "City of Mist"
 description: "City of Mist has 42 distinct enemy names in its Exploration Archive, including 2 bosses."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "The same enemy can appear in several Chaos areas and counts once in each area."
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "霧之城市"
   - "雾之都市"
@@ -84,3 +84,5 @@ sources:
 | [Uncomfortable Guest](/enemies/uncomfortable-guest/) | 3 |
 | [Uncontrollable Gluttony](/enemies/uncontrollable-gluttony/) | 3 |
 | [White Hunting Dog](/enemies/white-hunting-dog/) | 0 |
+
+- [City of Mist Star Memory](/systems/explore-city-of-mist/)

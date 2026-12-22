@@ -3,7 +3,7 @@ title: "만화경의 부화장"
 description: "‘만화경의 부화장’ 탐사도에 기록된 적의 이름은 보스 4종을 포함해 총 51종이다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "같은 적이 여러 카오스에 등장하면 각 카오스에서 한 번씩 집계한다."
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "The Kaleidoscope Hatchery"
   - "萬花筒孵化場"
@@ -93,3 +93,5 @@ sources:
 | [불편한 식객](/ko/enemies/uncomfortable-guest/) | 3 |
 | [주체 못할 식탐](/ko/enemies/uncontrollable-gluttony/) | 3 |
 | [하얀 사냥개](/ko/enemies/white-hunting-dog/) | 0 |
+
+- [만화경의 부화장 별의 기억](/ko/systems/explore-the-kaleidoscope-hatchery/)

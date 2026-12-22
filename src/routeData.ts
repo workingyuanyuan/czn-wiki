@@ -6,8 +6,8 @@ import enemies from './enemies.json';
 /** Ids of every page that exists, in every language (`index`, `zh-tw`, `ja/agents/ellen`). */
 const existing = new Set((await getCollection('docs', (doc) => !doc.data.draft)).map((doc) => doc.id));
 
-// Outside Enemies, keep its area indexes but omit the long roster so the answer
-// stays within 5,000 characters even when a fetch includes the whole sidebar.
+// The sidebar lists the areas and, on an enemy's page, that enemy: the whole roster (it is on the
+// Enemies index) would push the answer past 5,000 characters in a fetch that includes the sidebar.
 const enemyDetails = new Set(enemies.enemies.map((slug) => `enemies/${slug}`));
 
 /** Page id behind a site path such as `/czn-wiki/ja/combatants/` (with or without BASE). */
@@ -23,15 +23,15 @@ type SidebarEntry = { type: 'link'; href: string } | { type: 'group'; entries: S
  * Drops links to pages a language does not have, and groups left empty. Starlight would
  * otherwise list its English fallback for a page that Japanese or Korean lack.
  */
-function pruneSidebar(entries: SidebarEntry[], showEnemies: boolean): SidebarEntry[] {
+function pruneSidebar(entries: SidebarEntry[], current: string): SidebarEntry[] {
 	return entries.flatMap((entry) => {
 		if (entry.type === 'group') {
-			const kept = pruneSidebar(entry.entries, showEnemies);
+			const kept = pruneSidebar(entry.entries, current);
 			return kept.length ? [{ ...entry, entries: kept }] : [];
 		}
 		if (/^[a-z]+:/i.test(entry.href)) return [entry];
 		const id = idFromPath(entry.href);
-		if (!showEnemies && enemyDetails.has(bareId(id))) return [];
+		if (enemyDetails.has(bareId(id)) && bareId(id) !== current) return [];
 		return existing.has(id) ? [entry] : [];
 	});
 }
@@ -42,8 +42,7 @@ function pruneSidebar(entries: SidebarEntry[], showEnemies: boolean): SidebarEnt
  */
 export const onRequest = defineRouteMiddleware((context) => {
 	const route = context.locals.starlightRoute;
-	const showEnemies = bareId(route.entry.id).split('/')[0] === 'enemies';
-	route.sidebar = pruneSidebar(route.sidebar as SidebarEntry[], showEnemies) as typeof route.sidebar;
+	route.sidebar = pruneSidebar(route.sidebar as SidebarEntry[], bareId(route.entry.id)) as typeof route.sidebar;
 
 	const { data } = route.entry;
 	const id = pageId(route.entry.id);

@@ -3,7 +3,7 @@ title: "Celestial Bulwark"
 description: "「Celestial Bulwark」的探索度记录有 30 个不同的敌人名称，其中 3 个是 BOSS。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "同一名敌人可出现在多个卡厄思，每个区域各计一次。"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "天上防護牆"
   - "天上の防壁"
@@ -67,3 +67,5 @@ sources:
 | [维亚](/zh-cn/enemies/via/) | 0 |
 | [火山弹](/zh-cn/enemies/volcanic-bomb/) | 0 |
 | [镀漆者](/zh-cn/enemies/wrecker/) | 3 |
+
+- [Celestial Bulwark星辰记忆](/zh-cn/systems/explore-celestial-bulwark/)

@@ -3,7 +3,7 @@ title: "裁きの沼"
 description: "「裁きの沼」の探査度には、ボス2体を含めて39種類の敵の名前がある。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "同じ敵が複数のカオスに登場する場合、それぞれのカオスで1回ずつ数える。"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "Swamp of Judgment"
   - "審判之沼"
@@ -79,3 +79,5 @@ sources:
 | [テストゥード](/ja/enemies/testudo/) | 3 |
 | [火山弾](/ja/enemies/volcanic-bomb/) | 0 |
 | [ラッカー](/ja/enemies/wrecker/) | 3 |
+
+- [裁きの沼の星の記憶](/ja/systems/explore-swamp-of-judgment/)

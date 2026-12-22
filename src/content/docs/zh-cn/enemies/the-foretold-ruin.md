@@ -3,7 +3,7 @@ title: "降临的混沌"
 description: "「降临的混沌」的探索度记录有 36 个不同的敌人名称，其中 2 个是 BOSS。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "同一名敌人可出现在多个卡厄思，每个区域各计一次。"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "The Foretold Ruin"
   - "降臨的混沌"
@@ -76,3 +76,5 @@ sources:
 | [龟甲兵](/zh-cn/enemies/testudo/) | 3 |
 | [维亚](/zh-cn/enemies/via/) | 0 |
 | [镀漆者](/zh-cn/enemies/wrecker/) | 3 |
+
+- [降临的混沌星辰记忆](/zh-cn/systems/explore-the-foretold-ruin/)

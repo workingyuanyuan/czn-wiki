@@ -3,7 +3,7 @@ title: "連星の影"
 description: "「連星の影」の探査度には、ボス2体を含めて47種類の敵の名前がある。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "同じ敵が複数のカオスに登場する場合、それぞれのカオスで1回ずつ数える。"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "Twin Star's Shadow"
   - "雙星之影"
@@ -89,3 +89,5 @@ sources:
 | [ストーカー](/ja/enemies/stalker/) | 4 |
 | [スチラー](/ja/enemies/steeler/) | 4 |
 | [トゲの血生虫](/ja/enemies/thorned-hemoptera/) | 3 |
+
+- [連星の影の星の記憶](/ja/systems/explore-twin-stars-shadow/)

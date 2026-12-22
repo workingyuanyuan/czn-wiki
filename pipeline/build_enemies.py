@@ -9,13 +9,14 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_pages as B
 import build_systems as S
+import system_explore as E
 import tables as T
+from enemy_names import slug, sources as cn_sources, word
 from pagetext import cell
 
 RECORDS = T.ROOT / "records"
 REC = json.loads((RECORDS / "enemies.json").read_text())
 AREAS = REC["areas"]
-CN = json.loads((RECORDS / "enemy-names-zh-cn.json").read_text())
 UPDATES = json.loads((RECORDS / "updates.json").read_text())["updates"]
 NOTICES = {u["notice"]["url"].split("/")[-1]: u["notice"] for u in UPDATES}
 GRADES = ("GRADE_BOSS", "GRADE_ELITE", "GRADE_NORMAL")
@@ -87,10 +88,6 @@ LOCALES = labels("English", "繁體中文", "简体中文", "日本語", "한국
 def table(headers, rows):
     return ["| " + " | ".join(headers) + " |", "|" + " --- |" * len(headers),
             *("| " + " | ".join(row) + " |" for row in rows)]
-
-
-def slug(name):
-    return re.sub("[^a-z0-9]+", "-", name.lower().replace("'", "")).strip("-")
 
 
 def group(rows):
@@ -166,20 +163,11 @@ def reward(monster):
     return card
 
 
-def word(key, lang):
-    if lang == "zh-CN" and key in CN["names"]:
-        return CN["names"][key]["name"]
-    return T.text(LANGS[lang][1] or "en")[key]
-
-
 def sources(aids, keys, detail=False, drop=False):
     tables = TABLES + (", " + PATTERNS if detail else "") + (", card(monster)" if drop else "")
     out = [S.src(tables), S.src("text/{en,zht,ja,ko}/text.db")]
     out.extend(NOTICES[i] for i in dict.fromkeys(AREAS[a][1] for a in aids))
-    for url in sorted({CN["names"][k]["source"] for k in keys if k in CN["names"]}):
-        title = CN["sources"][url]["title"]
-        out.append({"title": f"BWIKI {title} (CC BY-NC-SA 3.0)", "url": url})
-    return out
+    return out + cn_sources(keys)
 
 
 def link(lang, name, title):
@@ -227,6 +215,8 @@ def main():
                 body += table([NAME[lang], TENACITY[lang]],
                               [[link(lang, name, names[name]), next(iter(variants[name].values()))["ego_field_value"]]
                                for name in members])
+            chaos = T.rows("chaos@chaos.db")[aid]
+            body += ["", f"- [{cell(E.W('zone_title', lang, c=title))}]({E.link(E.zone_slug(chaos), lang)})"]
             desc = AREA_DESC[lang].format(name=title, n=sum(map(len, grades.values())), b=len(grades["GRADE_BOSS"]))
             keys = [area_keys[aid], *(monsters[mid]["name"] for mid in areas[aid])]
             pages[dest / (slug(area_en) + ".md")] = S.page(

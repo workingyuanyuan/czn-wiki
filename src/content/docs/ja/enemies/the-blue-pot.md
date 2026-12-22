@@ -3,7 +3,7 @@ title: "青い壺"
 description: "「青い壺」の探査度には、ボス2体を含めて42種類の敵の名前がある。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "同じ敵が複数のカオスに登場する場合、それぞれのカオスで1回ずつ数える。"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "The Blue Pot"
   - "藍壺"
@@ -84,3 +84,5 @@ sources:
 | [ストーカー](/ja/enemies/stalker/) | 4 |
 | [スチラー](/ja/enemies/steeler/) | 4 |
 | [トゥストラ](/ja/enemies/tustra/) | 3 |
+
+- [青い壺の星の記憶](/ja/systems/explore-the-blue-pot/)

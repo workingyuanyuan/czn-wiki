@@ -3,17 +3,27 @@ title: "連星の影の星の記憶"
 description: "連星の影の星の記憶にはエリアのイベント 35、モンスター 45、ボス 2、装備 24 が載る。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "一部の選択肢は条件を満たしたときだけ現れる。ダイスの選択肢は出目が目標以上で成功する。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Twin Star's Shadow Star Memory"
   - "雙星之影星辰記憶"
-  - "Twin Star's Shadow星辰记忆"
+  - "双星的暗影星辰记忆"
   - "쌍성의 그림자 별의 기억"
 sources:
   - title: "Client data build 166: chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/模式怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37683
+  - title: "BWIKI Data:Monster/入侵者.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37684
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/卡厄思使团.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37689
+  - title: "BWIKI 模块:Encounter/双星的暗影 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51740
 ---
 
 ## エリアのイベント
@@ -73,58 +83,58 @@ sources:
 
 | 名前 | 探査ポイント |
 | --- | --- |
-| アルビトゥム | 60 |
-| 岩の甲殻虫 | 60 |
-| 羽の甲殻虫 | 60 |
-| 甲殻虫 | 60 |
-| ソルジャープライム | 60 |
-| 奈落の虫 | 60 |
-| 片刃レプタトゥス | 40 |
-| 双刃レプタトゥス | 40 |
-| つるつる硬虫 | 40 |
-| フォルデ | 40 |
-| 重甲虫 | 40 |
-| ハチミツの壺のフォルデ | 40 |
-| トゲの血生虫 | 40 |
-| アーマードクルテ | 40 |
-| クルテ | 40 |
-| ソルジャーブレイド | 40 |
-| 銑鉄の重甲虫 | 40 |
-| ソルジャーシャドー | 40 |
-| フライングヴァンプ | 40 |
-| 血生虫 | 40 |
-| 破裂虫 | 40 |
-| ソルジャージャイアント | 40 |
-| カルティストアービター | 60 |
-| ロットンリッパー | 60 |
-| トラッパー | 60 |
-| セブンアームズ | 60 |
-| グールアンダーテイカー | 40 |
-| マゴット | 40 |
-| ハンチバック | 40 |
-| マンイーター | 40 |
-| スニッファー | 40 |
-| グールスレイブ | 40 |
-| ヘクサー | 40 |
-| ボルトランナー | 40 |
-| スチラー | 40 |
-| ストーカー | 40 |
-| レピドラ | 60 |
-| フリュード | 40 |
-| ブレインセクト | 40 |
-| スプレダー | 40 |
-| セルガク | 60 |
-| ダークスターの重装歩兵 | 40 |
-| ダークスターの突撃兵 | 40 |
-| インベーダーの卵 | 40 |
-| 大王胞子きのこ | 40 |
+| [アルビトゥム](/ja/enemies/arbitum/) | 60 |
+| [岩の甲殻虫](/ja/enemies/rock-shell-bug/) | 60 |
+| [羽の甲殻虫](/ja/enemies/flying-shell-bug/) | 60 |
+| [甲殻虫](/ja/enemies/shell-bug/) | 60 |
+| [ソルジャープライム](/ja/enemies/soldier-prime/) | 60 |
+| [奈落の虫](/ja/enemies/abyssal-bug/) | 60 |
+| [片刃レプタトゥス](/ja/enemies/single-edged-reptatus/) | 40 |
+| [双刃レプタトゥス](/ja/enemies/double-edged-reptatus/) | 40 |
+| [つるつる硬虫](/ja/enemies/bare-tougherbug/) | 40 |
+| [フォルデ](/ja/enemies/porde/) | 40 |
+| [重甲虫](/ja/enemies/heavy-shell-bug/) | 40 |
+| [ハチミツの壺のフォルデ](/ja/enemies/honey-pot-porde/) | 40 |
+| [トゲの血生虫](/ja/enemies/thorned-hemoptera/) | 40 |
+| [アーマードクルテ](/ja/enemies/armored-kurete/) | 40 |
+| [クルテ](/ja/enemies/kurete/) | 40 |
+| [ソルジャーブレイド](/ja/enemies/soldier-blade/) | 40 |
+| [銑鉄の重甲虫](/ja/enemies/cast-iron-heavy-shell-bug/) | 40 |
+| [ソルジャーシャドー](/ja/enemies/soldier-shadow/) | 40 |
+| [フライングヴァンプ](/ja/enemies/flying-vamp/) | 40 |
+| [血生虫](/ja/enemies/hemoptera/) | 40 |
+| [破裂虫](/ja/enemies/rupture-bug/) | 40 |
+| [ソルジャージャイアント](/ja/enemies/soldier-giant/) | 40 |
+| [カルティストアービター](/ja/enemies/cultist-arbiter/) | 60 |
+| [ロットンリッパー](/ja/enemies/rotten-ripper/) | 60 |
+| [トラッパー](/ja/enemies/trapper/) | 60 |
+| [セブンアームズ](/ja/enemies/seven-arms/) | 60 |
+| [グールアンダーテイカー](/ja/enemies/ghoul-undertaker/) | 40 |
+| [マゴット](/ja/enemies/maggot/) | 40 |
+| [ハンチバック](/ja/enemies/hunchback/) | 40 |
+| [マンイーター](/ja/enemies/man-eater/) | 40 |
+| [スニッファー](/ja/enemies/snipper/) | 40 |
+| [グールスレイブ](/ja/enemies/ghoul-slave/) | 40 |
+| [ヘクサー](/ja/enemies/hexer/) | 40 |
+| [ボルトランナー](/ja/enemies/bolt-runner/) | 40 |
+| [スチラー](/ja/enemies/steeler/) | 40 |
+| [ストーカー](/ja/enemies/stalker/) | 40 |
+| [レピドラ](/ja/enemies/lepidola/) | 60 |
+| [フリュード](/ja/enemies/fluider/) | 40 |
+| [ブレインセクト](/ja/enemies/brainsect/) | 40 |
+| [スプレダー](/ja/enemies/spreader/) | 40 |
+| [セルガク](/ja/enemies/sergarc/) | 60 |
+| [ダークスターの重装歩兵](/ja/enemies/darkstar-shieldman/) | 40 |
+| [ダークスターの突撃兵](/ja/enemies/darkstar-assault-trooper/) | 40 |
+| [インベーダーの卵](/ja/enemies/invader-egg/) | 40 |
+| [大王胞子きのこ](/ja/enemies/giant-spore-mushroom/) | 40 |
 
 ## ボス
 
 | 名前 | 探査ポイント |
 | --- | --- |
-| ベルキュラ | 350 |
-| フォルミカ | 350 |
+| [ベルキュラ](/ja/enemies/bercula/) | 350 |
+| [フォルミカ](/ja/enemies/formica/) | 350 |
 
 ## 装備
 

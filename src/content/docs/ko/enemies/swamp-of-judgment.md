@@ -3,7 +3,7 @@ title: "심판의 늪"
 description: "‘심판의 늪’ 탐사도에 기록된 적의 이름은 보스 2종을 포함해 총 39종이다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "같은 적이 여러 카오스에 등장하면 각 카오스에서 한 번씩 집계한다."
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "Swamp of Judgment"
   - "審判之沼"
@@ -79,3 +79,5 @@ sources:
 | [테스투도](/ko/enemies/testudo/) | 3 |
 | [화산탄](/ko/enemies/volcanic-bomb/) | 0 |
 | [래커](/ko/enemies/wrecker/) | 3 |
+
+- [심판의 늪 별의 기억](/ko/systems/explore-swamp-of-judgment/)

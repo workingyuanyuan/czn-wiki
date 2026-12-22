@@ -3,7 +3,7 @@ title: "藍壺"
 description: "「藍壺」的探索度紀錄有 42 個不同的敵人名稱，其中 2 個是 BOSS。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "同一名敵人可出現在多個卡厄思，每個區域各計一次。"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "The Blue Pot"
   - "蓝罐"
@@ -84,3 +84,5 @@ sources:
 | [跟蹤者](/zh-tw/enemies/stalker/) | 4 |
 | [竊取者](/zh-tw/enemies/steeler/) | 4 |
 | [圖斯特拉](/zh-tw/enemies/tustra/) | 3 |
+
+- [藍壺星辰記憶](/zh-tw/systems/explore-the-blue-pot/)

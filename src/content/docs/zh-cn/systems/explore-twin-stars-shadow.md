@@ -1,9 +1,9 @@
 ---
-title: "Twin Star's Shadow星辰记忆"
-description: "Twin Star's Shadow的星辰记忆收录 35 个区域事件、45 种怪物、2 名首领与 24 件装备。"
+title: "双星的暗影星辰记忆"
+description: "双星的暗影的星辰记忆有 35 个区域事件、45 种怪物、2 名首领与 24 件装备。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "部分选项只在特定条件下出现；掷骰选项在点数达到或超过目标时成功。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Twin Star's Shadow Star Memory"
   - "雙星之影星辰記憶"
@@ -14,6 +14,16 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/模式怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37683
+  - title: "BWIKI Data:Monster/入侵者.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37684
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/卡厄思使团.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37689
+  - title: "BWIKI 模块:Encounter/双星的暗影 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51740
 ---
 
 ## 区域事件
@@ -73,58 +83,58 @@ sources:
 
 | 名称 | 探索点数 |
 | --- | --- |
-| Arbitum | 60 |
-| Rock Shell Bug | 60 |
-| Flying Shell Bug | 60 |
-| Shell Bug | 60 |
-| Soldier Prime | 60 |
-| Abyssal Bug | 60 |
-| Single-edged Reptatus | 40 |
-| Double-edged Reptatus | 40 |
-| Bare Tougherbug | 40 |
-| Porde | 40 |
-| Heavy Shell Bug | 40 |
-| Honey Pot Porde | 40 |
-| Thorned Hemoptera | 40 |
-| Armored Kurete | 40 |
-| Kurete | 40 |
-| Soldier Blade | 40 |
-| Cast Iron Heavy Shell Bug | 40 |
-| Soldier Shadow | 40 |
-| Flying Vamp | 40 |
-| Hemoptera | 40 |
-| Rupture Bug | 40 |
-| Soldier Giant | 40 |
-| Cultist Arbiter | 60 |
-| Rotten Ripper | 60 |
-| Trapper | 60 |
-| Seven Arms | 60 |
-| Ghoul Undertaker | 40 |
-| Maggot | 40 |
-| Hunchback | 40 |
-| Man-Eater | 40 |
-| Snipper | 40 |
-| Ghoul Slave | 40 |
-| Hexer | 40 |
-| Bolt Runner | 40 |
-| Steeler | 40 |
-| Stalker | 40 |
-| Lepidola | 60 |
-| Fluider | 40 |
-| Brainsect | 40 |
-| Spreader | 40 |
-| Sergarc | 60 |
-| Darkstar Shieldman | 40 |
-| Darkstar Assault Trooper | 40 |
-| Invader Egg | 40 |
-| Giant Spore Mushroom | 40 |
+| [阿比图姆](/zh-cn/enemies/arbitum/) | 60 |
+| [岩甲虫](/zh-cn/enemies/rock-shell-bug/) | 60 |
+| [翼甲虫](/zh-cn/enemies/flying-shell-bug/) | 60 |
+| [甲虫](/zh-cn/enemies/shell-bug/) | 60 |
+| [尖兵统领](/zh-cn/enemies/soldier-prime/) | 60 |
+| [深渊虫](/zh-cn/enemies/abyssal-bug/) | 60 |
+| [单刃莱塔图斯](/zh-cn/enemies/single-edged-reptatus/) | 40 |
+| [双刃莱塔图斯](/zh-cn/enemies/double-edged-reptatus/) | 40 |
+| [裸壳虫](/zh-cn/enemies/bare-tougherbug/) | 40 |
+| [波尔德](/zh-cn/enemies/porde/) | 40 |
+| [重甲虫](/zh-cn/enemies/heavy-shell-bug/) | 40 |
+| [蜜罐波尔德](/zh-cn/enemies/honey-pot-porde/) | 40 |
+| [棘刺赤生虫](/zh-cn/enemies/thorned-hemoptera/) | 40 |
+| [装甲库勒提](/zh-cn/enemies/armored-kurete/) | 40 |
+| [库勒提](/zh-cn/enemies/kurete/) | 40 |
+| [刀刃士兵](/zh-cn/enemies/soldier-blade/) | 40 |
+| [钢铁重甲虫](/zh-cn/enemies/cast-iron-heavy-shell-bug/) | 40 |
+| [暗影士兵](/zh-cn/enemies/soldier-shadow/) | 40 |
+| [飞行吸血鬼](/zh-cn/enemies/flying-vamp/) | 40 |
+| [赤生虫](/zh-cn/enemies/hemoptera/) | 40 |
+| [爆裂虫](/zh-cn/enemies/rupture-bug/) | 40 |
+| [重装兵尉](/zh-cn/enemies/soldier-giant/) | 40 |
+| [邪教仲裁者](/zh-cn/enemies/cultist-arbiter/) | 60 |
+| [腐烂收割者](/zh-cn/enemies/rotten-ripper/) | 60 |
+| [捕兽者](/zh-cn/enemies/trapper/) | 60 |
+| [七臂怪](/zh-cn/enemies/seven-arms/) | 60 |
+| [食腐入殓师](/zh-cn/enemies/ghoul-undertaker/) | 40 |
+| [马格特](/zh-cn/enemies/maggot/) | 40 |
+| [驼背兽](/zh-cn/enemies/hunchback/) | 40 |
+| [掠食兽](/zh-cn/enemies/man-eater/) | 40 |
+| [嗅探者](/zh-cn/enemies/snipper/) | 40 |
+| [食腐苦力](/zh-cn/enemies/ghoul-slave/) | 40 |
+| [赫克斯](/zh-cn/enemies/hexer/) | 40 |
+| [疾电奔袭者](/zh-cn/enemies/bolt-runner/) | 40 |
+| [窃取者](/zh-cn/enemies/steeler/) | 40 |
+| [跟踪者](/zh-cn/enemies/stalker/) | 40 |
+| [蕾皮多拉](/zh-cn/enemies/lepidola/) | 60 |
+| [普鲁伊德](/zh-cn/enemies/fluider/) | 40 |
+| [脑虫](/zh-cn/enemies/brainsect/) | 40 |
+| [散布者](/zh-cn/enemies/spreader/) | 40 |
+| [赛尔卡克](/zh-cn/enemies/sergarc/) | 60 |
+| [暗星帮盾兵](/zh-cn/enemies/darkstar-shieldman/) | 40 |
+| [暗星帮突击兵](/zh-cn/enemies/darkstar-assault-trooper/) | 40 |
+| [入侵者之卵](/zh-cn/enemies/invader-egg/) | 40 |
+| [巨孢蘑菇](/zh-cn/enemies/giant-spore-mushroom/) | 40 |
 
 ## 首领
 
 | 名称 | 探索点数 |
 | --- | --- |
-| Bercula | 350 |
-| Formica | 350 |
+| [贝勒库拉](/zh-cn/enemies/bercula/) | 350 |
+| [波勒米卡](/zh-cn/enemies/formica/) | 350 |
 
 ## 装备
 

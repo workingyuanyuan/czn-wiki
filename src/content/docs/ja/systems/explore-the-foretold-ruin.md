@@ -3,17 +3,25 @@ title: "到来した混沌の星の記憶"
 description: "到来した混沌の星の記憶にはエリアのイベント 32、モンスター 34、ボス 2、装備 24 が載る。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "一部の選択肢は条件を満たしたときだけ現れる。ダイスの選択肢は出目が目標以上で成功する。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "The Foretold Ruin Star Memory"
   - "降臨的混沌星辰記憶"
-  - "The Foretold Ruin星辰记忆"
+  - "降临的混沌星辰记忆"
   - "도래된 혼돈 별의 기억"
 sources:
   - title: "Client data build 166: chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/迪亚洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37688
+  - title: "BWIKI Data:Monster/卡厄思使团.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37689
+  - title: "BWIKI 模块:Encounter/降临的混沌 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51743
 ---
 
 ## エリアのイベント
@@ -70,47 +78,47 @@ sources:
 
 | 名前 | 探査ポイント |
 | --- | --- |
-| ドミニオン | 60 |
-| ビームシューター | 60 |
-| スローター | 60 |
-| オートマタカヴァリ | 60 |
-| ヴィア | 40 |
-| リチャージャー | 40 |
-| オートマタヘイロー | 40 |
-| セイントハウンド | 40 |
-| ラッカー | 40 |
-| テンプラー | 40 |
-| 狂信者 | 40 |
-| オートマタゴーレム | 40 |
-| オートマタリッパー | 40 |
-| スカーレットオラクル | 40 |
-| テストゥード | 40 |
-| インディゴオラクル | 40 |
-| カルティストアービター | 60 |
-| ロットンリッパー | 60 |
-| トラッパー | 60 |
-| セブンアームズ | 60 |
-| グールアンダーテイカー | 40 |
-| マゴット | 40 |
-| ハンチバック | 40 |
-| マンイーター | 40 |
-| スニッファー | 40 |
-| グールスレイブ | 40 |
-| ヘクサー | 40 |
-| ボルトランナー | 40 |
-| スチラー | 40 |
-| ストーカー | 40 |
-| ダークスターの重装歩兵 | 40 |
-| ダークスターの突撃兵 | 40 |
-| 啓示の天使 | 60 |
-| APO1001 | 60 |
+| [ドミニオン](/ja/enemies/dominion/) | 60 |
+| [ビームシューター](/ja/enemies/beam-shooter/) | 60 |
+| [スローター](/ja/enemies/slaughter/) | 60 |
+| [オートマタカヴァリ](/ja/enemies/automata-cavalry/) | 60 |
+| [ヴィア](/ja/enemies/via/) | 40 |
+| [リチャージャー](/ja/enemies/recharger/) | 40 |
+| [オートマタヘイロー](/ja/enemies/automata-halo/) | 40 |
+| [セイントハウンド](/ja/enemies/saint-hound/) | 40 |
+| [ラッカー](/ja/enemies/wrecker/) | 40 |
+| [テンプラー](/ja/enemies/templar/) | 40 |
+| [狂信者](/ja/enemies/fanatic/) | 40 |
+| [オートマタゴーレム](/ja/enemies/automata-golem/) | 40 |
+| [オートマタリッパー](/ja/enemies/automata-reaper/) | 40 |
+| [スカーレットオラクル](/ja/enemies/scarlet-oracle/) | 40 |
+| [テストゥード](/ja/enemies/testudo/) | 40 |
+| [インディゴオラクル](/ja/enemies/indigo-oracle/) | 40 |
+| [カルティストアービター](/ja/enemies/cultist-arbiter/) | 60 |
+| [ロットンリッパー](/ja/enemies/rotten-ripper/) | 60 |
+| [トラッパー](/ja/enemies/trapper/) | 60 |
+| [セブンアームズ](/ja/enemies/seven-arms/) | 60 |
+| [グールアンダーテイカー](/ja/enemies/ghoul-undertaker/) | 40 |
+| [マゴット](/ja/enemies/maggot/) | 40 |
+| [ハンチバック](/ja/enemies/hunchback/) | 40 |
+| [マンイーター](/ja/enemies/man-eater/) | 40 |
+| [スニッファー](/ja/enemies/snipper/) | 40 |
+| [グールスレイブ](/ja/enemies/ghoul-slave/) | 40 |
+| [ヘクサー](/ja/enemies/hexer/) | 40 |
+| [ボルトランナー](/ja/enemies/bolt-runner/) | 40 |
+| [スチラー](/ja/enemies/steeler/) | 40 |
+| [ストーカー](/ja/enemies/stalker/) | 40 |
+| [ダークスターの重装歩兵](/ja/enemies/darkstar-shieldman/) | 40 |
+| [ダークスターの突撃兵](/ja/enemies/darkstar-assault-trooper/) | 40 |
+| [啓示の天使](/ja/enemies/angel-of-revelation/) | 60 |
+| [APO1001](/ja/enemies/apo1001/) | 60 |
 
 ## ボス
 
 | 名前 | 探査ポイント |
 | --- | --- |
-| ヴィアデウス | 350 |
-| セラフィオン | 350 |
+| [ヴィアデウス](/ja/enemies/viadeus/) | 350 |
+| [セラフィオン](/ja/enemies/seraphion/) | 350 |
 
 ## 装備
 

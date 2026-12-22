@@ -3,7 +3,7 @@ title: "천상의 방벽 별의 기억"
 description: "천상의 방벽의 별의 기억에는 미확인 구역 이벤트 37개, 몬스터 27종, 보스 3명, 장비 16개가 있다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "일부 선택지는 조건을 만족할 때만 나타나며, 주사위 선택지는 눈이 목표 이상이면 성공한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Celestial Bulwark Star Memory"
   - "天上防護牆星辰記憶"
@@ -14,6 +14,12 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/瑟克洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37681
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/迪亚洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37688
 ---
 
 ## 미확인 구역 이벤트
@@ -80,41 +86,41 @@ sources:
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 도미니온 | 100 |
-| 빔슈터 | 100 |
-| 슬로터 | 100 |
-| 오토마타 카발리 | 100 |
-| 트리니엘 | 100 |
-| 비아 | 70 |
-| 리차져 | 70 |
-| 오토마타 헤일로 | 70 |
-| 세인트 하운드 | 70 |
-| 래커 | 70 |
-| 템플러 | 70 |
-| 광신자 | 70 |
-| 세뇌된 제라 제국 일반병사 | 70 |
-| 정령 캐폭스 | 100 |
-| 악령 듀라한 | 100 |
-| 악령 샐러맨더 | 100 |
-| 정령 피닉스 | 100 |
-| 악령 알라우네 | 70 |
-| 요정 스프리건 | 70 |
-| 악령 서펀트 | 70 |
-| 요정 체인질링 | 70 |
-| 요정 노커 | 70 |
-| 요정 그렘린 | 70 |
-| 화산탄 | 70 |
-| 정령 불카노 | 70 |
-| 다크스타 방패병 | 70 |
-| 다크스타 돌격병 | 70 |
+| [도미니온](/ko/enemies/dominion/) | 100 |
+| [빔슈터](/ko/enemies/beam-shooter/) | 100 |
+| [슬로터](/ko/enemies/slaughter/) | 100 |
+| [오토마타 카발리](/ko/enemies/automata-cavalry/) | 100 |
+| [트리니엘](/ko/enemies/triniel/) | 100 |
+| [비아](/ko/enemies/via/) | 70 |
+| [리차져](/ko/enemies/recharger/) | 70 |
+| [오토마타 헤일로](/ko/enemies/automata-halo/) | 70 |
+| [세인트 하운드](/ko/enemies/saint-hound/) | 70 |
+| [래커](/ko/enemies/wrecker/) | 70 |
+| [템플러](/ko/enemies/templar/) | 70 |
+| [광신자](/ko/enemies/fanatic/) | 70 |
+| [세뇌된 제라 제국 일반병사](/ko/enemies/brainwashed-xera-empire-footsoldier/) | 70 |
+| [정령 캐폭스](/ko/enemies/spirit-kefox/) | 100 |
+| [악령 듀라한](/ko/enemies/evil-spirit-dullahan/) | 100 |
+| [악령 샐러맨더](/ko/enemies/evil-spirit-salamander/) | 100 |
+| [정령 피닉스](/ko/enemies/elemental-phoenix/) | 100 |
+| [악령 알라우네](/ko/enemies/evil-spirit-alraune/) | 70 |
+| [요정 스프리건](/ko/enemies/fairy-spriggan/) | 70 |
+| [악령 서펀트](/ko/enemies/evil-spirit-serpent/) | 70 |
+| [요정 체인질링](/ko/enemies/fairy-changeling/) | 70 |
+| [요정 노커](/ko/enemies/fairy-knocker/) | 70 |
+| [요정 그렘린](/ko/enemies/fairy-gremlin/) | 70 |
+| [화산탄](/ko/enemies/volcanic-bomb/) | 70 |
+| [정령 불카노](/ko/enemies/elemental-vulkano/) | 70 |
+| [다크스타 방패병](/ko/enemies/darkstar-shieldman/) | 70 |
+| [다크스타 돌격병](/ko/enemies/darkstar-assault-trooper/) | 70 |
 
 ## 보스
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 비아데우스 | 350 |
-| 세라피온 | 350 |
-| 심판의 대행자 | 350 |
+| [비아데우스](/ko/enemies/viadeus/) | 350 |
+| [세라피온](/ko/enemies/seraphion/) | 350 |
+| [심판의 대행자](/ko/enemies/herald-of-judgment/) | 350 |
 
 ## 장비
 

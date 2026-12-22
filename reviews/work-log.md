@@ -2,12 +2,19 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-22: Chaos enemies, second review
+
+- Claude Opus 5.6, which wrote none of the section, recomputed all 925 pages from build 166 tables with a script of its own that imports nothing from `pipeline/`: 2,060 area rows, 1,790 phase rows with 3,330 actions, 145 monster card and cost pairs, 4,350 name cells, grades, Tenacity and the file set. No difference. The tables were downloaded again from the content server. Four log entries that the client hides (Via twice, Hunger of Loss, Suppressed Servant) stay out. All 701 Simplified Chinese names match the 46 cited BWIKI revisions, fetched again.
+- Changed after the merge with the exploration, equipment and Captain pages: `pipeline/enemy_names.py` gives every section the same Simplified Chinese name for an area, an enemy and a Monster Card; the monster and boss tables of the ten Star Memory pages link the enemy pages and the area pages link back. The sidebar lists the ten areas and, on an enemy's page, that enemy, because the whole roster with the longer Systems group pushed the answer past 5,000 characters.
+- Not checked: the game itself, and names BWIKI has no page for, which stay in English.
+
 ## 2026-12-19 — Chaos enemies
 
 - Codex wrote the enemy generator, integrated the section, and generated 174 enemy profiles, ten area lists and the index in each of five languages. An independent Sol reader checked the area releases against five STOVE notices and compared all 925 pages with build 166 by script (2,060 area rows, 3,330 phase/action pairs and 145 monster card/cost pairs across the languages). The check separates the two variants of each shared name.
 - A second Sol reader matched BWIKI names. Codex independently checked all 701 names against the 46 cited revisions and rechecked the five languages including the final Simplified Chinese area names. No new story text, descriptions of moves, weakness attributes or encounter probabilities were used.
 - A third Sol reader reviewed the code. Codex and the three readers reviewed 693 prose units including existing sentences whose masked names changed. Six flags concerned two community claims. Removed the clauses about what the Rei and Tressa guides skipped, keeping the advice and its attribution in all five languages. All 11 revised units passed the second read.
 - Checked the local build in Chromium and Firefox, including 390, 1,152, 1,920 and 2,560 px in each language. Adjusted header spacing to keep the language control and unofficial label visible. Outside the enemy section the sidebar links its areas, keeping the answers to the English Blazebell and Rossweisse guides within 5,000 characters.
+
 ## 2026-12-20: Review of the five system changes
 
 - Five independent reviewers each checked one change against build 166. Corrections included diner modes, purchased Potential limits, Prayer prerequisites, Divine Epiphany weights, crafting currency and reward filters. Two flags on the Rei guide were checked against the attributed farming recommendation.

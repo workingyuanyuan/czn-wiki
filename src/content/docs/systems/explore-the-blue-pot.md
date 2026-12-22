@@ -3,10 +3,10 @@ title: "The Blue Pot Star Memory"
 description: "The Blue Pot's Star Memory records 28 events, 41 monsters, 2 bosses and 26 equipment."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Some options appear only under conditions; a dice option succeeds when the roll meets or exceeds its target."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "藍壺星辰記憶"
-  - "The Blue Pot星辰记忆"
+  - "蓝罐星辰记忆"
   - "青い壺の星の記憶"
   - "푸른 항아리 별의 기억"
 sources:
@@ -14,6 +14,16 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/卡厄思使团.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37689
+  - title: "BWIKI Data:Monster/剧情怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37691
+  - title: "BWIKI Data:Monster/变异体.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37709
+  - title: "BWIKI 模块:Encounter/蓝罐 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51739
 ---
 
 ## Unidentified Area events
@@ -66,54 +76,54 @@ sources:
 
 | Name | Exploration Points |
 | --- | --- |
-| Wolves Bane | 60 |
-| Dark Grip | 60 |
-| Winged Humanoid Beast | 60 |
-| Seraphim of Pain | 60 |
-| Gloomy Prime | 40 |
-| Aqua Ball | 40 |
-| Tustra | 40 |
-| Broodling | 40 |
-| Dust Mite | 40 |
-| Gloomy Beast | 40 |
-| Phropto | 40 |
-| Scout Identifier | 40 |
-| Blade Identifier | 40 |
-| Deer Shadow | 40 |
-| Lantern Toad | 40 |
-| Eturok | 40 |
-| Dark Humanoid Beast | 40 |
-| Human Shadow | 40 |
-| Ghoul | 40 |
-| Slash Ghoul | 40 |
-| Snap Ghoul | 40 |
-| Cultist Arbiter | 60 |
-| Rotten Ripper | 60 |
-| Trapper | 60 |
-| Seven Arms | 60 |
-| Ghoul Undertaker | 40 |
-| Maggot | 40 |
-| Hunchback | 40 |
-| Man-Eater | 40 |
-| Snipper | 40 |
-| Ghoul Slave | 40 |
-| Hexer | 40 |
-| Bolt Runner | 40 |
-| Steeler | 40 |
-| Stalker | 40 |
-| Junior Heretic | 40 |
-| Senior Heretic | 40 |
-| Elite Heretic | 40 |
-| Captured Prisoner | 40 |
-| Heretic Interrogator | 40 |
-| Heretic Interrogator | 40 |
+| [Wolves Bane](/enemies/wolves-bane/) | 60 |
+| [Dark Grip](/enemies/dark-grip/) | 60 |
+| [Winged Humanoid Beast](/enemies/winged-humanoid-beast/) | 60 |
+| [Seraphim of Pain](/enemies/seraphim-of-pain/) | 60 |
+| [Gloomy Prime](/enemies/gloomy-prime/) | 40 |
+| [Aqua Ball](/enemies/aqua-ball/) | 40 |
+| [Tustra](/enemies/tustra/) | 40 |
+| [Broodling](/enemies/broodling/) | 40 |
+| [Dust Mite](/enemies/dust-mite/) | 40 |
+| [Gloomy Beast](/enemies/gloomy-beast/) | 40 |
+| [Phropto](/enemies/phropto/) | 40 |
+| [Scout Identifier](/enemies/scout-identifier/) | 40 |
+| [Blade Identifier](/enemies/blade-identifier/) | 40 |
+| [Deer Shadow](/enemies/deer-shadow/) | 40 |
+| [Lantern Toad](/enemies/lantern-toad/) | 40 |
+| [Eturok](/enemies/eturok/) | 40 |
+| [Dark Humanoid Beast](/enemies/dark-humanoid-beast/) | 40 |
+| [Human Shadow](/enemies/human-shadow/) | 40 |
+| [Ghoul](/enemies/ghoul/) | 40 |
+| [Slash Ghoul](/enemies/slash-ghoul/) | 40 |
+| [Snap Ghoul](/enemies/snap-ghoul/) | 40 |
+| [Cultist Arbiter](/enemies/cultist-arbiter/) | 60 |
+| [Rotten Ripper](/enemies/rotten-ripper/) | 60 |
+| [Trapper](/enemies/trapper/) | 60 |
+| [Seven Arms](/enemies/seven-arms/) | 60 |
+| [Ghoul Undertaker](/enemies/ghoul-undertaker/) | 40 |
+| [Maggot](/enemies/maggot/) | 40 |
+| [Hunchback](/enemies/hunchback/) | 40 |
+| [Man-Eater](/enemies/man-eater/) | 40 |
+| [Snipper](/enemies/snipper/) | 40 |
+| [Ghoul Slave](/enemies/ghoul-slave/) | 40 |
+| [Hexer](/enemies/hexer/) | 40 |
+| [Bolt Runner](/enemies/bolt-runner/) | 40 |
+| [Steeler](/enemies/steeler/) | 40 |
+| [Stalker](/enemies/stalker/) | 40 |
+| [Junior Heretic](/enemies/junior-heretic/) | 40 |
+| [Senior Heretic](/enemies/senior-heretic/) | 40 |
+| [Elite Heretic](/enemies/elite-heretic/) | 40 |
+| [Captured Prisoner](/enemies/captured-prisoner/) | 40 |
+| [Heretic Interrogator](/enemies/heretic-interrogator/) | 40 |
+| [Heretic Interrogator](/enemies/heretic-interrogator/) | 40 |
 
 ## Bosses
 
 | Name | Exploration Points |
 | --- | --- |
-| Kentris | 350 |
-| Soul Collector | 350 |
+| [Kentris](/enemies/kentris/) | 350 |
+| [Soul Collector](/enemies/soul-collector/) | 350 |
 
 ## Equipment
 

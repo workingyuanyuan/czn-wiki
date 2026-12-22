@@ -3,7 +3,7 @@ title: "도래된 혼돈"
 description: "‘도래된 혼돈’ 탐사도에 기록된 적의 이름은 보스 2종을 포함해 총 36종이다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "같은 적이 여러 카오스에 등장하면 각 카오스에서 한 번씩 집계한다."
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "The Foretold Ruin"
   - "降臨的混沌"
@@ -76,3 +76,5 @@ sources:
 | [테스투도](/ko/enemies/testudo/) | 3 |
 | [비아](/ko/enemies/via/) | 0 |
 | [래커](/ko/enemies/wrecker/) | 3 |
+
+- [도래된 혼돈 별의 기억](/ko/systems/explore-the-foretold-ruin/)

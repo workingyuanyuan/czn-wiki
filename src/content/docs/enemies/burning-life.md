@@ -3,7 +3,7 @@ title: "Burning Life"
 description: "Burning Life has 45 distinct enemy names in its Exploration Archive, including 3 bosses."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "The same enemy can appear in several Chaos areas and counts once in each area."
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "燃燒的生命"
   - "无间烬土"
@@ -87,3 +87,5 @@ sources:
 | [Tustra](/enemies/tustra/) | 3 |
 | [Verdant Wraith Serpent](/enemies/verdant-wraith-serpent/) | 3 |
 | [Volcanic Bomb](/enemies/volcanic-bomb/) | 0 |
+
+- [Burning Life Star Memory](/systems/explore-burning-life/)

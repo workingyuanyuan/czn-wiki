@@ -3,7 +3,7 @@ title: "霧の都市"
 description: "「霧の都市」の探査度には、ボス2体を含めて42種類の敵の名前がある。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "同じ敵が複数のカオスに登場する場合、それぞれのカオスで1回ずつ数える。"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "City of Mist"
   - "霧之城市"
@@ -84,3 +84,5 @@ sources:
 | [気まずい食客](/ja/enemies/uncomfortable-guest/) | 3 |
 | [止まらない食欲](/ja/enemies/uncontrollable-gluttony/) | 3 |
 | [白い猟犬](/ja/enemies/white-hunting-dog/) | 0 |
+
+- [霧の都市の星の記憶](/ja/systems/explore-city-of-mist/)

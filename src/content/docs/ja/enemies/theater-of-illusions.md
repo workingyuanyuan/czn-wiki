@@ -3,7 +3,7 @@ title: "虚像の劇場"
 description: "「虚像の劇場」の探査度には、ボス4体を含めて38種類の敵の名前がある。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "同じ敵が複数のカオスに登場する場合、それぞれのカオスで1回ずつ数える。"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "Theater of Illusions"
   - "虛像劇場"
@@ -80,3 +80,5 @@ sources:
 | [テストゥード](/ja/enemies/testudo/) | 3 |
 | [アンアンサード](/ja/enemies/unanswered/) | 5 |
 | [ラッカー](/ja/enemies/wrecker/) | 3 |
+
+- [虚像の劇場の星の記憶](/ja/systems/explore-theater-of-illusions/)

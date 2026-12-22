@@ -3,17 +3,27 @@ title: "燃ゆる生命の星の記憶"
 description: "燃ゆる生命の星の記憶にはエリアのイベント 40、モンスター 42、ボス 3、装備 35 が載る。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "一部の選択肢は条件を満たしたときだけ現れる。ダイスの選択肢は出目が目標以上で成功する。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Burning Life Star Memory"
   - "燃燒的生命星辰記憶"
-  - "Burning Life星辰记忆"
+  - "无间烬土星辰记忆"
   - "타오르는 생명 별의 기억"
 sources:
   - title: "Client data build 166: chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/瑟克洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37681
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/剧情怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37691
+  - title: "BWIKI Data:Monster/变异体.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37709
+  - title: "BWIKI 模块:Encounter/无间烬土 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51745
 ---
 
 ## エリアのイベント
@@ -83,56 +93,56 @@ sources:
 
 | 名前 | 探査ポイント |
 | --- | --- |
-| 精霊キャフォックス | 60 |
-| 悪霊デュラハン | 60 |
-| 悪霊サラマンダー | 60 |
-| 精霊フェニックス | 60 |
-| ヴァインロード | 60 |
-| 悪霊アラウネ | 40 |
-| 妖精スプリガン | 40 |
-| 悪霊サーペント | 40 |
-| 妖精チェンジリング | 40 |
-| 妖精ノッカー | 40 |
-| 妖精グレムリン | 40 |
-| 火山弾 | 40 |
-| 精霊ヴルカノ | 40 |
-| 妖精ラヴァ | 40 |
-| 精霊ボガート | 40 |
-| 悪霊アルゴス | 40 |
-| チェンジリングの種 | 40 |
-| 草木の悪霊サーペント | 40 |
-| 花の妖精グレムリン | 40 |
-| 蒼炎弾 | 40 |
-| 蒼炎の精霊ヴルカノ | 40 |
-| ウルブズ・ヴェイン | 60 |
-| 闇の掌中 | 60 |
-| 羽の人面獣 | 60 |
-| 苦痛の熾天使 | 60 |
-| サイボーグ・オートマトン | 60 |
-| グルーミープライム | 40 |
-| トゥストラ | 40 |
-| 産卵虫 | 40 |
-| 粉塵虫 | 40 |
-| グルーミービースト | 40 |
-| プロプト | 40 |
-| 探索識別者 | 40 |
-| 刃の識別者 | 40 |
-| ディアシャドー | 40 |
-| 提灯ガマガエル | 40 |
-| エトゥローク | 40 |
-| 黒色の人面獣 | 40 |
-| ヒューマンシャドー | 40 |
-| ダークスターの重装歩兵 | 40 |
-| ダークスターの突撃兵 | 40 |
-| ルーティ | 40 |
+| [精霊キャフォックス](/ja/enemies/spirit-kefox/) | 60 |
+| [悪霊デュラハン](/ja/enemies/evil-spirit-dullahan/) | 60 |
+| [悪霊サラマンダー](/ja/enemies/evil-spirit-salamander/) | 60 |
+| [精霊フェニックス](/ja/enemies/elemental-phoenix/) | 60 |
+| [ヴァインロード](/ja/enemies/vine-lord/) | 60 |
+| [悪霊アラウネ](/ja/enemies/evil-spirit-alraune/) | 40 |
+| [妖精スプリガン](/ja/enemies/fairy-spriggan/) | 40 |
+| [悪霊サーペント](/ja/enemies/evil-spirit-serpent/) | 40 |
+| [妖精チェンジリング](/ja/enemies/fairy-changeling/) | 40 |
+| [妖精ノッカー](/ja/enemies/fairy-knocker/) | 40 |
+| [妖精グレムリン](/ja/enemies/fairy-gremlin/) | 40 |
+| [火山弾](/ja/enemies/volcanic-bomb/) | 40 |
+| [精霊ヴルカノ](/ja/enemies/elemental-vulkano/) | 40 |
+| [妖精ラヴァ](/ja/enemies/fairy-lava/) | 40 |
+| [精霊ボガート](/ja/enemies/elemental-bogart/) | 40 |
+| [悪霊アルゴス](/ja/enemies/evil-spirit-argos/) | 40 |
+| [チェンジリングの種](/ja/enemies/changeling-seed/) | 40 |
+| [草木の悪霊サーペント](/ja/enemies/verdant-wraith-serpent/) | 40 |
+| [花の妖精グレムリン](/ja/enemies/floral-fairy-gremlin/) | 40 |
+| [蒼炎弾](/ja/enemies/azureflame-mass/) | 40 |
+| [蒼炎の精霊ヴルカノ](/ja/enemies/azureflame-elemental-vulkano/) | 40 |
+| [ウルブズ・ヴェイン](/ja/enemies/wolves-bane/) | 60 |
+| [闇の掌中](/ja/enemies/dark-grip/) | 60 |
+| [羽の人面獣](/ja/enemies/winged-humanoid-beast/) | 60 |
+| [苦痛の熾天使](/ja/enemies/seraphim-of-pain/) | 60 |
+| [サイボーグ・オートマトン](/ja/enemies/cyborg-automaton/) | 60 |
+| [グルーミープライム](/ja/enemies/gloomy-prime/) | 40 |
+| [トゥストラ](/ja/enemies/tustra/) | 40 |
+| [産卵虫](/ja/enemies/broodling/) | 40 |
+| [粉塵虫](/ja/enemies/dust-mite/) | 40 |
+| [グルーミービースト](/ja/enemies/gloomy-beast/) | 40 |
+| [プロプト](/ja/enemies/phropto/) | 40 |
+| [探索識別者](/ja/enemies/scout-identifier/) | 40 |
+| [刃の識別者](/ja/enemies/blade-identifier/) | 40 |
+| [ディアシャドー](/ja/enemies/deer-shadow/) | 40 |
+| [提灯ガマガエル](/ja/enemies/lantern-toad/) | 40 |
+| [エトゥローク](/ja/enemies/eturok/) | 40 |
+| [黒色の人面獣](/ja/enemies/dark-humanoid-beast/) | 40 |
+| [ヒューマンシャドー](/ja/enemies/human-shadow/) | 40 |
+| [ダークスターの重装歩兵](/ja/enemies/darkstar-shieldman/) | 40 |
+| [ダークスターの突撃兵](/ja/enemies/darkstar-assault-trooper/) | 40 |
+| [ルーティ](/ja/enemies/looty/) | 40 |
 
 ## ボス
 
 | 名前 | 探査ポイント |
 | --- | --- |
-| 山神 | 350 |
-| 疫病神 | 350 |
-| 金色のたてがみ | 350 |
+| [山神](/ja/enemies/elemental-spirit/) | 350 |
+| [疫病神](/ja/enemies/plague-lord/) | 350 |
+| [金色のたてがみ](/ja/enemies/golden-mane/) | 350 |
 
 ## 装備
 

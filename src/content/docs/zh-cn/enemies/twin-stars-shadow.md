@@ -3,7 +3,7 @@ title: "双星的暗影"
 description: "「双星的暗影」的探索度记录有 47 个不同的敌人名称，其中 2 个是 BOSS。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "同一名敌人可出现在多个卡厄思，每个区域各计一次。"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "Twin Star's Shadow"
   - "雙星之影"
@@ -89,3 +89,5 @@ sources:
 | [跟踪者](/zh-cn/enemies/stalker/) | 4 |
 | [窃取者](/zh-cn/enemies/steeler/) | 4 |
 | [棘刺赤生虫](/zh-cn/enemies/thorned-hemoptera/) | 3 |
+
+- [双星的暗影星辰记忆](/zh-cn/systems/explore-twin-stars-shadow/)

@@ -3,7 +3,7 @@ title: "The Foretold Ruin"
 description: "The Foretold Ruin has 36 distinct enemy names in its Exploration Archive, including 2 bosses."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "The same enemy can appear in several Chaos areas and counts once in each area."
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 aliases:
   - "降臨的混沌"
   - "降临的混沌"
@@ -76,3 +76,5 @@ sources:
 | [Testudo](/enemies/testudo/) | 3 |
 | [Via](/enemies/via/) | 0 |
 | [Wrecker](/enemies/wrecker/) | 3 |
+
+- [The Foretold Ruin Star Memory](/systems/explore-the-foretold-ruin/)
