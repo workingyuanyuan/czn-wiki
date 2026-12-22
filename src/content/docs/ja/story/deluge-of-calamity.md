@@ -3,7 +3,7 @@ title: "第4章 · 氾濫する災厄"
 description: "「氾濫する災厄」は2026-07-08に改編されたメインストーリー第1幕の第4章。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "再生時も含めて韓国語の話者名と戦闘員名を照合し、一致しない場合はダッシュで示す。遭遇戦とカオスの会話は対象外。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Chapter 4 · Deluge of Calamity"
   - "第 4 章 · 氾濫災厄"
@@ -24,6 +24,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E7%B1%B3%E5%8D%A1
   - title: "BWIKI · 蕾诺娅"
     url: https://wiki.biligame.com/czn/%E8%95%BE%E8%AF%BA%E5%A8%85
+  - title: "BWIKI 模块:Encounter/裁决之沼 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51742
 ---
 
 | 項目 | 内容 |
@@ -54,7 +56,7 @@ sources:
 
 | 話数 | カオス | 推奨レベル |
 | --- | --- | --- |
-| \#05 | 裁きの沼 | 35 |
+| \#05 | [裁きの沼](/ja/enemies/swamp-of-judgment/) | 35 |
 
 ## 各言語の名前
 

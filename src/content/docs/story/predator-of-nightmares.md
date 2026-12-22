@@ -3,7 +3,7 @@ title: "Chapter 5 · Predator of Nightmares"
 description: "Predator of Nightmares is Chapter 5 of Act 1, revised on 2026-07-08."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "A dash means no exact Korean name match in story dialogue, including replays. Encounter and Chaos dialogue is excluded."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "第 5 章 · 惡夢掠食者"
   - "第 5 章 · Predator of Nightmares"
@@ -36,6 +36,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%AC%A7%E6%96%87
   - title: "BWIKI · 蕾伊"
     url: https://wiki.biligame.com/czn/%E8%95%BE%E4%BC%8A
+  - title: "BWIKI 模块:Encounter/降临的混沌 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51743
 ---
 
 | Item | Value |
@@ -72,7 +74,7 @@ sources:
 
 | Episode | Chaos | Recommended level |
 | --- | --- | --- |
-| \#05 | The Foretold Ruin | 45 |
+| \#05 | [The Foretold Ruin](/enemies/the-foretold-ruin/) | 45 |
 
 ## Names
 

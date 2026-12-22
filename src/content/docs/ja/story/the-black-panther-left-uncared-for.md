@@ -3,7 +3,7 @@ title: "S4 第2章 · 顧みない黒豹"
 description: "「顧みない黒豹」は銀河系災害シーズン4の第2章で、2026-08-19に開放された。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "再生時も含めて韓国語の話者名と戦闘員名を照合し、一致しない場合はダッシュで示す。遭遇戦とカオスの会話は対象外。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S4 Chapter 2 · The Black Panther Left Uncared For"
   - "S4 第 2 章 · 不眷顧任何人的黑豹"
@@ -36,6 +36,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%95%BE%E4%BC%8A
   - title: "BWIKI · 希露德"
     url: https://wiki.biligame.com/czn/%E5%B8%8C%E9%9C%B2%E5%BE%B7
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 | 項目 | 内容 |
@@ -71,7 +73,7 @@ sources:
 
 | 話数 | カオス | 推奨レベル |
 | --- | --- | --- |
-| \#08 | 万華鏡の孵化場 | 50 |
+| \#08 | [万華鏡の孵化場](/ja/enemies/the-kaleidoscope-hatchery/) | 50 |
 
 ## 各言語の名前
 

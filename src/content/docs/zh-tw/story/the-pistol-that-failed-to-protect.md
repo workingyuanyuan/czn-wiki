@@ -3,7 +3,7 @@ title: "S4 第 1 章 · 無法守護任何人的手槍"
 description: "「無法守護任何人的手槍」是銀河系災害第 4 季第 1 章，於 2026-07-29 開放。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "發言者按劇情與重播中的韓文署名比對，破折號表示沒有完全相符的戰鬥員姓名。不含遭遇戰和卡厄思中的對白。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S4 Chapter 1 · The Pistol That Failed to Protect"
   - "S4 第 1 章 · The Pistol That Failed to Protect"
@@ -38,6 +38,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%92%82%E8%8F%B2%E6%8B%89
   - title: "BWIKI · 希露德"
     url: https://wiki.biligame.com/czn/%E5%B8%8C%E9%9C%B2%E5%BE%B7
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 | 項目 | 內容 |
@@ -74,7 +76,7 @@ sources:
 
 | 集數 | 卡厄思 | 建議等級 |
 | --- | --- | --- |
-| \#03 | 萬花筒孵化場 | 50 |
+| \#03 | [萬花筒孵化場](/zh-tw/enemies/the-kaleidoscope-hatchery/) | 50 |
 
 ## 各語言名稱
 

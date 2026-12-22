@@ -3,7 +3,7 @@ title: "第2章 · 狼の連弾曲"
 description: "「狼の連弾曲」は2026-07-08に改編されたメインストーリー第1幕の第2章。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "再生時も含めて韓国語の話者名と戦闘員名を照合し、一致しない場合はダッシュで示す。遭遇戦とカオスの会話は対象外。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Chapter 2 · Wolf's Requiem"
   - "第 2 章 · 野狼的合奏"
@@ -36,6 +36,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%AC%A7%E6%96%87
   - title: "BWIKI · 蕾伊"
     url: https://wiki.biligame.com/czn/%E8%95%BE%E4%BC%8A
+  - title: "BWIKI 模块:Encounter/双星的暗影 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51740
 ---
 
 | 項目 | 内容 |
@@ -71,7 +73,7 @@ sources:
 
 | 話数 | カオス | 推奨レベル |
 | --- | --- | --- |
-| \#07 | 連星の影 | 15 |
+| \#07 | [連星の影](/ja/enemies/twin-stars-shadow/) | 15 |
 
 ## 各言語の名前
 

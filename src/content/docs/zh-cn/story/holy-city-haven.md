@@ -3,7 +3,7 @@ title: "第 3 章 · Holy City Haven"
 description: "“Holy City Haven”是主线剧情第一幕第 3 章，第一幕于 2026-07-08 改版。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "发言者按剧情与回放中的韩文署名比对，破折号表示没有完全相符的战斗员姓名。不含遭遇战和卡厄思中的对白。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Chapter 3 · Holy City Haven"
   - "第 3 章 · 聖都哈芬"
@@ -28,6 +28,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%AC%A7%E6%96%87
   - title: "BWIKI · 蕾伊"
     url: https://wiki.biligame.com/czn/%E8%95%BE%E4%BC%8A
+  - title: "BWIKI 模块:Encounter/雾之都市 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51741
 ---
 
 | 项目 | 内容 |
@@ -60,7 +62,7 @@ sources:
 
 | 集数 | 卡厄思 | 推荐等级 |
 | --- | --- | --- |
-| \#05 | City of Mist | 25 |
+| \#05 | [雾之都市](/zh-cn/enemies/city-of-mist/) | 25 |
 
 ## 各语言名称
 

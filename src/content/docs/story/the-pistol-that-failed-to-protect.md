@@ -3,7 +3,7 @@ title: "S4 Chapter 1 · The Pistol That Failed to Protect"
 description: "The Pistol That Failed to Protect opened on 2026-07-29 as Chapter 1 of Galactic Disaster Season 4."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "A dash means no exact Korean name match in story dialogue, including replays. Encounter and Chaos dialogue is excluded."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S4 第 1 章 · 無法守護任何人的手槍"
   - "S4 第 1 章 · The Pistol That Failed to Protect"
@@ -38,6 +38,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%92%82%E8%8F%B2%E6%8B%89
   - title: "BWIKI · 希露德"
     url: https://wiki.biligame.com/czn/%E5%B8%8C%E9%9C%B2%E5%BE%B7
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 | Item | Value |
@@ -74,7 +76,7 @@ sources:
 
 | Episode | Chaos | Recommended level |
 | --- | --- | --- |
-| \#03 | Kaleidoscope Hatchery | 50 |
+| \#03 | [The Kaleidoscope Hatchery](/enemies/the-kaleidoscope-hatchery/) | 50 |
 
 ## Names
 

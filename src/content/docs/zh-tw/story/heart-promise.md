@@ -3,7 +3,7 @@ title: "S2 第 3 章 · 心意與約定"
 description: "「心意與約定」是銀河系災害第 2 季第 3 章，於 2026-03-18 開放。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "發言者按劇情與重播中的韓文署名比對，破折號表示沒有完全相符的戰鬥員姓名。不含遭遇戰和卡厄思中的對白。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S2 Chapter 3 · Heart, Promise"
   - "S2 第 3 章 · Heart, Promise"
@@ -40,6 +40,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%92%82%E8%8F%B2%E6%8B%89
   - title: "BWIKI · 莉妲"
     url: https://wiki.biligame.com/czn/%E8%8E%89%E5%A6%B2
+  - title: "BWIKI 模块:Encounter/无间烬土 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51745
 ---
 
 | 項目 | 內容 |
@@ -76,7 +78,7 @@ sources:
 
 | 集數 | 卡厄思 | 建議等級 |
 | --- | --- | --- |
-| \#07 | 燃燒的生命 | 50 |
+| \#07 | [燃燒的生命](/zh-tw/enemies/burning-life/) | 50 |
 
 ## 各語言名稱
 

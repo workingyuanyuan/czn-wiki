@@ -3,7 +3,7 @@ title: "S4 Chapter 2 · The Black Panther Left Uncared For"
 description: "The Black Panther Left Uncared For opened on 2026-08-19 as Chapter 2 of Galactic Disaster Season 4."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "A dash means no exact Korean name match in story dialogue, including replays. Encounter and Chaos dialogue is excluded."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S4 第 2 章 · 不眷顧任何人的黑豹"
   - "S4 第 2 章 · The Black Panther Left Uncared For"
@@ -36,6 +36,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%95%BE%E4%BC%8A
   - title: "BWIKI · 希露德"
     url: https://wiki.biligame.com/czn/%E5%B8%8C%E9%9C%B2%E5%BE%B7
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 | Item | Value |
@@ -71,7 +73,7 @@ sources:
 
 | Episode | Chaos | Recommended level |
 | --- | --- | --- |
-| \#08 | Kaleidoscope Hatchery | 50 |
+| \#08 | [The Kaleidoscope Hatchery](/enemies/the-kaleidoscope-hatchery/) | 50 |
 
 ## Names
 

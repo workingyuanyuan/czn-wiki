@@ -3,7 +3,7 @@ title: "S1 Chapter 3 · Catalyst of Evolution"
 description: "Catalyst of Evolution opened on 2025-12-24 as Chapter 3 of Galactic Disaster Season 1."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "A dash means no exact Korean name match in story dialogue, including replays. Encounter and Chaos dialogue is excluded."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S1 第 3 章 · 進化的催化劑"
   - "S1 第 3 章 · Catalyst of Evolution"
@@ -38,6 +38,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E5%8D%83%E9%B9%A4
   - title: "BWIKI · 赛雷妮尔"
     url: https://wiki.biligame.com/czn/%E8%B5%9B%E9%9B%B7%E5%A6%AE%E5%B0%94
+  - title: "BWIKI 模块:Encounter/第零研究所 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51744
 ---
 
 | Item | Value |
@@ -69,7 +71,7 @@ sources:
 
 | Episode | Chaos | Recommended level |
 | --- | --- | --- |
-| \#06 | Laboratory 0 | 50 |
+| \#06 | [Laboratory 0](/enemies/laboratory-0/) | 50 |
 
 ## Names
 

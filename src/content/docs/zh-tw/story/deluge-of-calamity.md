@@ -3,7 +3,7 @@ title: "第 4 章 · 氾濫災厄"
 description: "「氾濫災厄」是主線劇情第一幕第 4 章，第一幕於 2026-07-08 改版。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "發言者按劇情與重播中的韓文署名比對，破折號表示沒有完全相符的戰鬥員姓名。不含遭遇戰和卡厄思中的對白。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Chapter 4 · Deluge of Calamity"
   - "第 4 章 · Deluge of Calamity"
@@ -24,6 +24,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E7%B1%B3%E5%8D%A1
   - title: "BWIKI · 蕾诺娅"
     url: https://wiki.biligame.com/czn/%E8%95%BE%E8%AF%BA%E5%A8%85
+  - title: "BWIKI 模块:Encounter/裁决之沼 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51742
 ---
 
 | 項目 | 內容 |
@@ -54,7 +56,7 @@ sources:
 
 | 集數 | 卡厄思 | 建議等級 |
 | --- | --- | --- |
-| \#05 | 審判之沼 | 35 |
+| \#05 | [審判之沼](/zh-tw/enemies/swamp-of-judgment/) | 35 |
 
 ## 各語言名稱
 

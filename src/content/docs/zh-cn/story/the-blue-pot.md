@@ -3,7 +3,7 @@ title: "第 1 章 · The Blue Pot"
 description: "“The Blue Pot”是主线剧情第一幕第 1 章，第一幕于 2026-07-08 改版。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "发言者按剧情与回放中的韩文署名比对，破折号表示没有完全相符的战斗员姓名。不含遭遇战和卡厄思中的对白。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Chapter 1 · The Blue Pot"
   - "第 1 章 · 藍壺"
@@ -28,6 +28,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%AC%A7%E6%96%87
   - title: "BWIKI · 蕾伊"
     url: https://wiki.biligame.com/czn/%E8%95%BE%E4%BC%8A
+  - title: "BWIKI 模块:Encounter/蓝罐 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51739
 ---
 
 ## 主线剧情
@@ -62,7 +64,7 @@ sources:
 
 | 集数 | 卡厄思 | 推荐等级 |
 | --- | --- | --- |
-| \#05 | The Blue Pot | 1 |
+| \#05 | [蓝罐](/zh-cn/enemies/the-blue-pot/) | 1 |
 
 ## 各语言名称
 

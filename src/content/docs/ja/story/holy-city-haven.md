@@ -3,7 +3,7 @@ title: "第3章 · 聖都ヘイブン"
 description: "「聖都ヘイブン」は2026-07-08に改編されたメインストーリー第1幕の第3章。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "再生時も含めて韓国語の話者名と戦闘員名を照合し、一致しない場合はダッシュで示す。遭遇戦とカオスの会話は対象外。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Chapter 3 · Holy City Haven"
   - "第 3 章 · 聖都哈芬"
@@ -28,6 +28,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%AC%A7%E6%96%87
   - title: "BWIKI · 蕾伊"
     url: https://wiki.biligame.com/czn/%E8%95%BE%E4%BC%8A
+  - title: "BWIKI 模块:Encounter/雾之都市 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51741
 ---
 
 | 項目 | 内容 |
@@ -60,7 +62,7 @@ sources:
 
 | 話数 | カオス | 推奨レベル |
 | --- | --- | --- |
-| \#05 | 霧の都市 | 25 |
+| \#05 | [霧の都市](/ja/enemies/city-of-mist/) | 25 |
 
 ## 各言語の名前
 

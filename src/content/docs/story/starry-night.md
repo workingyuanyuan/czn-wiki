@@ -3,7 +3,7 @@ title: "S3 Chapter 3 · Starry Night"
 description: "Starry Night opened on 2026-06-17 as Chapter 3 of Galactic Disaster Season 3."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "A dash means no exact Korean name match in story dialogue, including replays. Encounter and Chaos dialogue is excluded."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S3 第 3 章 · 星光燦爛之夜"
   - "S3 第 3 章 · Starry Night"
@@ -38,6 +38,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%B3%B0%E5%A6%AE%E5%B8%83%E9%87%8C%E9%9B%85
   - title: "BWIKI · 海德玛丽"
     url: https://wiki.biligame.com/czn/%E6%B5%B7%E5%BE%B7%E7%8E%9B%E4%B8%BD
+  - title: "BWIKI 模块:Encounter/幻象剧场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51746
 ---
 
 | Item | Value |
@@ -82,7 +84,7 @@ sources:
 
 | Episode | Chaos | Recommended level |
 | --- | --- | --- |
-| \#12 | Theater of Illusions | 50 |
+| \#12 | [Theater of Illusions](/enemies/theater-of-illusions/) | 50 |
 
 ## Names
 

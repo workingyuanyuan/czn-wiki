@@ -3,7 +3,7 @@ title: "第1章 · 青い壺"
 description: "「青い壺」は2026-07-08に改編されたメインストーリー第1幕の第1章。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "再生時も含めて韓国語の話者名と戦闘員名を照合し、一致しない場合はダッシュで示す。遭遇戦とカオスの会話は対象外。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Chapter 1 · The Blue Pot"
   - "第 1 章 · 藍壺"
@@ -28,6 +28,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%AC%A7%E6%96%87
   - title: "BWIKI · 蕾伊"
     url: https://wiki.biligame.com/czn/%E8%95%BE%E4%BC%8A
+  - title: "BWIKI 模块:Encounter/蓝罐 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51739
 ---
 
 ## メインエピソード
@@ -62,7 +64,7 @@ sources:
 
 | 話数 | カオス | 推奨レベル |
 | --- | --- | --- |
-| \#05 | 青い壺 | 1 |
+| \#05 | [青い壺](/ja/enemies/the-blue-pot/) | 1 |
 
 ## 各言語の名前
 

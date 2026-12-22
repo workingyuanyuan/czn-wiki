@@ -3,7 +3,7 @@ title: "第5章 · 悪夢の捕食者"
 description: "「悪夢の捕食者」は2026-07-08に改編されたメインストーリー第1幕の第5章。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "再生時も含めて韓国語の話者名と戦闘員名を照合し、一致しない場合はダッシュで示す。遭遇戦とカオスの会話は対象外。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Chapter 5 · Predator of Nightmares"
   - "第 5 章 · 惡夢掠食者"
@@ -36,6 +36,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%AC%A7%E6%96%87
   - title: "BWIKI · 蕾伊"
     url: https://wiki.biligame.com/czn/%E8%95%BE%E4%BC%8A
+  - title: "BWIKI 模块:Encounter/降临的混沌 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51743
 ---
 
 | 項目 | 内容 |
@@ -72,7 +74,7 @@ sources:
 
 | 話数 | カオス | 推奨レベル |
 | --- | --- | --- |
-| \#05 | 到来した混沌 | 45 |
+| \#05 | [到来した混沌](/ja/enemies/the-foretold-ruin/) | 45 |
 
 ## 各言語の名前
 

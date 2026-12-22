@@ -3,7 +3,7 @@ title: "S1 第 3 章 · Catalyst of Evolution"
 description: "“Catalyst of Evolution”是银河系灾害第 1 季第 3 章，于 2025-12-24 开放。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "发言者按剧情与回放中的韩文署名比对，破折号表示没有完全相符的战斗员姓名。不含遭遇战和卡厄思中的对白。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S1 Chapter 3 · Catalyst of Evolution"
   - "S1 第 3 章 · 進化的催化劑"
@@ -38,6 +38,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E5%8D%83%E9%B9%A4
   - title: "BWIKI · 赛雷妮尔"
     url: https://wiki.biligame.com/czn/%E8%B5%9B%E9%9B%B7%E5%A6%AE%E5%B0%94
+  - title: "BWIKI 模块:Encounter/第零研究所 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51744
 ---
 
 | 项目 | 内容 |
@@ -69,7 +71,7 @@ sources:
 
 | 集数 | 卡厄思 | 推荐等级 |
 | --- | --- | --- |
-| \#06 | Laboratory 0 | 50 |
+| \#06 | [第零研究所](/zh-cn/enemies/laboratory-0/) | 50 |
 
 ## 各语言名称
 

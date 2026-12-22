@@ -3,7 +3,7 @@ title: "Chapter 1 · The Blue Pot"
 description: "The Blue Pot is Chapter 1 of Act 1, revised on 2026-07-08."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "A dash means no exact Korean name match in story dialogue, including replays. Encounter and Chaos dialogue is excluded."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "第 1 章 · 藍壺"
   - "第 1 章 · The Blue Pot"
@@ -28,6 +28,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%AC%A7%E6%96%87
   - title: "BWIKI · 蕾伊"
     url: https://wiki.biligame.com/czn/%E8%95%BE%E4%BC%8A
+  - title: "BWIKI 模块:Encounter/蓝罐 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51739
 ---
 
 ## Main episodes
@@ -62,7 +64,7 @@ sources:
 
 | Episode | Chaos | Recommended level |
 | --- | --- | --- |
-| \#05 | The Blue Pot | 1 |
+| \#05 | [The Blue Pot](/enemies/the-blue-pot/) | 1 |
 
 ## Names
 

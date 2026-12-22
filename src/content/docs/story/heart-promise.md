@@ -3,7 +3,7 @@ title: "S2 Chapter 3 · Heart, Promise"
 description: "Heart, Promise opened on 2026-03-18 as Chapter 3 of Galactic Disaster Season 2."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "A dash means no exact Korean name match in story dialogue, including replays. Encounter and Chaos dialogue is excluded."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S2 第 3 章 · 心意與約定"
   - "S2 第 3 章 · Heart, Promise"
@@ -40,6 +40,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%92%82%E8%8F%B2%E6%8B%89
   - title: "BWIKI · 莉妲"
     url: https://wiki.biligame.com/czn/%E8%8E%89%E5%A6%B2
+  - title: "BWIKI 模块:Encounter/无间烬土 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51745
 ---
 
 | Item | Value |
@@ -76,7 +78,7 @@ sources:
 
 | Episode | Chaos | Recommended level |
 | --- | --- | --- |
-| \#07 | Burning Life | 50 |
+| \#07 | [Burning Life](/enemies/burning-life/) | 50 |
 
 ## Names
 

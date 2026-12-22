@@ -3,7 +3,7 @@ title: "S2 第 3 章 · Heart, Promise"
 description: "“Heart, Promise”是银河系灾害第 2 季第 3 章，于 2026-03-18 开放。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "发言者按剧情与回放中的韩文署名比对，破折号表示没有完全相符的战斗员姓名。不含遭遇战和卡厄思中的对白。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S2 Chapter 3 · Heart, Promise"
   - "S2 第 3 章 · 心意與約定"
@@ -40,6 +40,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%92%82%E8%8F%B2%E6%8B%89
   - title: "BWIKI · 莉妲"
     url: https://wiki.biligame.com/czn/%E8%8E%89%E5%A6%B2
+  - title: "BWIKI 模块:Encounter/无间烬土 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51745
 ---
 
 | 项目 | 内容 |
@@ -76,7 +78,7 @@ sources:
 
 | 集数 | 卡厄思 | 推荐等级 |
 | --- | --- | --- |
-| \#07 | Burning Life | 50 |
+| \#07 | [无间烬土](/zh-cn/enemies/burning-life/) | 50 |
 
 ## 各语言名称
 

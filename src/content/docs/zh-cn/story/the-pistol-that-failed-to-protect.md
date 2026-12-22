@@ -3,7 +3,7 @@ title: "S4 第 1 章 · The Pistol That Failed to Protect"
 description: "“The Pistol That Failed to Protect”是银河系灾害第 4 季第 1 章，于 2026-07-29 开放。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "发言者按剧情与回放中的韩文署名比对，破折号表示没有完全相符的战斗员姓名。不含遭遇战和卡厄思中的对白。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S4 Chapter 1 · The Pistol That Failed to Protect"
   - "S4 第 1 章 · 無法守護任何人的手槍"
@@ -38,6 +38,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%92%82%E8%8F%B2%E6%8B%89
   - title: "BWIKI · 希露德"
     url: https://wiki.biligame.com/czn/%E5%B8%8C%E9%9C%B2%E5%BE%B7
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 | 项目 | 内容 |
@@ -74,7 +76,7 @@ sources:
 
 | 集数 | 卡厄思 | 推荐等级 |
 | --- | --- | --- |
-| \#03 | Kaleidoscope Hatchery | 50 |
+| \#03 | [万花筒孵化场](/zh-cn/enemies/the-kaleidoscope-hatchery/) | 50 |
 
 ## 各语言名称
 

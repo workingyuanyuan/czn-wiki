@@ -3,7 +3,7 @@ title: "S2 第3章 · 心、約束"
 description: "「心、約束」は銀河系災害シーズン2の第3章で、2026-03-18に開放された。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "再生時も含めて韓国語の話者名と戦闘員名を照合し、一致しない場合はダッシュで示す。遭遇戦とカオスの会話は対象外。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S2 Chapter 3 · Heart, Promise"
   - "S2 第 3 章 · 心意與約定"
@@ -40,6 +40,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%92%82%E8%8F%B2%E6%8B%89
   - title: "BWIKI · 莉妲"
     url: https://wiki.biligame.com/czn/%E8%8E%89%E5%A6%B2
+  - title: "BWIKI 模块:Encounter/无间烬土 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51745
 ---
 
 | 項目 | 内容 |
@@ -76,7 +78,7 @@ sources:
 
 | 話数 | カオス | 推奨レベル |
 | --- | --- | --- |
-| \#07 | 燃ゆる生命 | 50 |
+| \#07 | [燃ゆる生命](/ja/enemies/burning-life/) | 50 |
 
 ## 各言語の名前
 

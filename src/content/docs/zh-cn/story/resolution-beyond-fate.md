@@ -3,7 +3,7 @@ title: "S5 第 1 章 · Resolution Beyond Fate"
 description: "“Resolution Beyond Fate”是银河系灾害第 5 季第 1 章，于 2026-10-21 开放。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "发言者按剧情与回放中的韩文署名比对，破折号表示没有完全相符的战斗员姓名。不含遭遇战和卡厄思中的对白。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S5 Chapter 1 · Resolution Beyond Fate"
   - "S5 第 1 章 · 超越命運的決心"
@@ -67,7 +67,7 @@ sources:
 
 | 集数 | 卡厄思 | 推荐等级 |
 | --- | --- | --- |
-| \#10 | Celestial Bulwark | 50 |
+| \#10 | [Celestial Bulwark](/zh-cn/enemies/celestial-bulwark/) | 50 |
 
 ## 各语言名称
 

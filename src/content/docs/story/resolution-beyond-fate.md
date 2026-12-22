@@ -3,7 +3,7 @@ title: "S5 Chapter 1 · Resolution Beyond Fate"
 description: "Resolution Beyond Fate opened on 2026-10-21 as Chapter 1 of Galactic Disaster Season 5."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "A dash means no exact Korean name match in story dialogue, including replays. Encounter and Chaos dialogue is excluded."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S5 第 1 章 · 超越命運的決心"
   - "S5 第 1 章 · Resolution Beyond Fate"
@@ -67,7 +67,7 @@ sources:
 
 | Episode | Chaos | Recommended level |
 | --- | --- | --- |
-| \#10 | Celestial Bulwark | 50 |
+| \#10 | [Celestial Bulwark](/enemies/celestial-bulwark/) | 50 |
 
 ## Names
 

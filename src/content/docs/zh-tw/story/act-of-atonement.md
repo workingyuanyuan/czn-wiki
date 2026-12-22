@@ -3,7 +3,7 @@ title: "S3 第 1 章 · 贖罪之劇"
 description: "「贖罪之劇」是銀河系災害第 3 季第 1 章，於 2026-04-29 開放。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "發言者按劇情與重播中的韓文署名比對，破折號表示沒有完全相符的戰鬥員姓名。不含遭遇戰和卡厄思中的對白。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S3 Chapter 1 · Act of Atonement"
   - "S3 第 1 章 · Act of Atonement"
@@ -36,6 +36,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%B3%B0%E5%A6%AE%E5%B8%83%E9%87%8C%E9%9B%85
   - title: "BWIKI · 海德玛丽"
     url: https://wiki.biligame.com/czn/%E6%B5%B7%E5%BE%B7%E7%8E%9B%E4%B8%BD
+  - title: "BWIKI 模块:Encounter/幻象剧场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51746
 ---
 
 | 項目 | 內容 |
@@ -76,7 +78,7 @@ sources:
 
 | 集數 | 卡厄思 | 建議等級 |
 | --- | --- | --- |
-| \#08 | 虛像劇場 | 50 |
+| \#08 | [虛像劇場](/zh-tw/enemies/theater-of-illusions/) | 50 |
 
 ## 各語言名稱
 

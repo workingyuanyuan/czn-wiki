@@ -3,7 +3,7 @@ title: "S3 第3章 · 星の輝く夜"
 description: "「星の輝く夜」は銀河系災害シーズン3の第3章で、2026-06-17に開放された。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "再生時も含めて韓国語の話者名と戦闘員名を照合し、一致しない場合はダッシュで示す。遭遇戦とカオスの会話は対象外。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S3 Chapter 3 · Starry Night"
   - "S3 第 3 章 · 星光燦爛之夜"
@@ -38,6 +38,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%B3%B0%E5%A6%AE%E5%B8%83%E9%87%8C%E9%9B%85
   - title: "BWIKI · 海德玛丽"
     url: https://wiki.biligame.com/czn/%E6%B5%B7%E5%BE%B7%E7%8E%9B%E4%B8%BD
+  - title: "BWIKI 模块:Encounter/幻象剧场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51746
 ---
 
 | 項目 | 内容 |
@@ -82,7 +84,7 @@ sources:
 
 | 話数 | カオス | 推奨レベル |
 | --- | --- | --- |
-| \#12 | 虚像の劇場 | 50 |
+| \#12 | [虚像の劇場](/ja/enemies/theater-of-illusions/) | 50 |
 
 ## 各言語の名前
 

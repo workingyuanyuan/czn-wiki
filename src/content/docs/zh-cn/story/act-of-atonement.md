@@ -3,7 +3,7 @@ title: "S3 第 1 章 · Act of Atonement"
 description: "“Act of Atonement”是银河系灾害第 3 季第 1 章，于 2026-04-29 开放。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "发言者按剧情与回放中的韩文署名比对，破折号表示没有完全相符的战斗员姓名。不含遭遇战和卡厄思中的对白。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S3 Chapter 1 · Act of Atonement"
   - "S3 第 1 章 · 贖罪之劇"
@@ -36,6 +36,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%B3%B0%E5%A6%AE%E5%B8%83%E9%87%8C%E9%9B%85
   - title: "BWIKI · 海德玛丽"
     url: https://wiki.biligame.com/czn/%E6%B5%B7%E5%BE%B7%E7%8E%9B%E4%B8%BD
+  - title: "BWIKI 模块:Encounter/幻象剧场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51746
 ---
 
 | 项目 | 内容 |
@@ -76,7 +78,7 @@ sources:
 
 | 集数 | 卡厄思 | 推荐等级 |
 | --- | --- | --- |
-| \#08 | Theater of Illusions | 50 |
+| \#08 | [幻象剧场](/zh-cn/enemies/theater-of-illusions/) | 50 |
 
 ## 各语言名称
 

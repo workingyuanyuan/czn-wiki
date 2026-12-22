@@ -3,7 +3,7 @@ title: "S5 1장 · 운명을 넘어선 결의"
 description: "「운명을 넘어선 결의」는 은하계 재해 시즌 5의 1장으로 2026-10-21에 열렸다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "다시 보기를 포함해 한국어 화자 이름과 전투원 이름이 정확히 일치하지 않으면 대시로 표시한다. 조우와 카오스 대사는 제외한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S5 Chapter 1 · Resolution Beyond Fate"
   - "S5 第 1 章 · 超越命運的決心"
@@ -67,7 +67,7 @@ sources:
 
 | 회차 | 카오스 | 권장 레벨 |
 | --- | --- | --- |
-| \#10 | 천상의 방벽 | 50 |
+| \#10 | [천상의 방벽](/ko/enemies/celestial-bulwark/) | 50 |
 
 ## 언어별 이름
 

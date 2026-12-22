@@ -2,6 +2,12 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-22: story chapters, second review
+
+- Claude Opus 5.6, which wrote none of the section, recomputed the 21 chapters in five languages from build 166 with a script of its own: 1,385 episode rows, 2,980 combatant links, 65 Chaos missions, titles, dates and notices. No difference. The prerequisites of the 21 chapters were compared with the tables by eye, in English.
+- Changed after the merge with the enemy pages: the Chaos mission tables link the area pages and use their names, so that Simplified Chinese has one name for an area. The merge keeps `AGENTS.md` as it is on main.
+- Not checked: the chapters in the game itself.
+
 ## 2026-12-22: Chaos enemies, second review
 
 - Claude Opus 5.6, which wrote none of the section, recomputed all 925 pages from build 166 tables with a script of its own that imports nothing from `pipeline/`: 2,060 area rows, 1,790 phase rows with 3,330 actions, 145 monster card and cost pairs, 4,350 name cells, grades, Tenacity and the file set. No difference. The tables were downloaded again from the content server. Four log entries that the client hides (Via twice, Hunger of Loss, Suppressed Servant) stay out. All 701 Simplified Chinese names match the 46 cited BWIKI revisions, fetched again.

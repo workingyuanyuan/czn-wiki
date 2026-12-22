@@ -3,7 +3,7 @@ title: "2장 · 늑대의 연탄곡"
 description: "「늑대의 연탄곡」은 2026-07-08에 개편된 메인 스토리 1막의 2장이다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "다시 보기를 포함해 한국어 화자 이름과 전투원 이름이 정확히 일치하지 않으면 대시로 표시한다. 조우와 카오스 대사는 제외한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Chapter 2 · Wolf's Requiem"
   - "第 2 章 · 野狼的合奏"
@@ -36,6 +36,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%AC%A7%E6%96%87
   - title: "BWIKI · 蕾伊"
     url: https://wiki.biligame.com/czn/%E8%95%BE%E4%BC%8A
+  - title: "BWIKI 模块:Encounter/双星的暗影 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51740
 ---
 
 | 항목 | 내용 |
@@ -71,7 +73,7 @@ sources:
 
 | 회차 | 카오스 | 권장 레벨 |
 | --- | --- | --- |
-| \#07 | 쌍성의 그림자 | 15 |
+| \#07 | [쌍성의 그림자](/ko/enemies/twin-stars-shadow/) | 15 |
 
 ## 언어별 이름
 

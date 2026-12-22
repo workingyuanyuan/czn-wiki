@@ -3,7 +3,7 @@ title: "第 2 章 · 野狼的合奏"
 description: "「野狼的合奏」是主線劇情第一幕第 2 章，第一幕於 2026-07-08 改版。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "發言者按劇情與重播中的韓文署名比對，破折號表示沒有完全相符的戰鬥員姓名。不含遭遇戰和卡厄思中的對白。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Chapter 2 · Wolf's Requiem"
   - "第 2 章 · Wolf's Requiem"
@@ -36,6 +36,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%AC%A7%E6%96%87
   - title: "BWIKI · 蕾伊"
     url: https://wiki.biligame.com/czn/%E8%95%BE%E4%BC%8A
+  - title: "BWIKI 模块:Encounter/双星的暗影 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51740
 ---
 
 | 項目 | 內容 |
@@ -71,7 +73,7 @@ sources:
 
 | 集數 | 卡厄思 | 建議等級 |
 | --- | --- | --- |
-| \#07 | 雙星之影 | 15 |
+| \#07 | [雙星之影](/zh-tw/enemies/twin-stars-shadow/) | 15 |
 
 ## 各語言名稱
 

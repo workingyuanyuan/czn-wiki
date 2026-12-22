@@ -3,7 +3,7 @@ title: "S1 第 3 章 · 進化的催化劑"
 description: "「進化的催化劑」是銀河系災害第 1 季第 3 章，於 2025-12-24 開放。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "發言者按劇情與重播中的韓文署名比對，破折號表示沒有完全相符的戰鬥員姓名。不含遭遇戰和卡厄思中的對白。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S1 Chapter 3 · Catalyst of Evolution"
   - "S1 第 3 章 · Catalyst of Evolution"
@@ -38,6 +38,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E5%8D%83%E9%B9%A4
   - title: "BWIKI · 赛雷妮尔"
     url: https://wiki.biligame.com/czn/%E8%B5%9B%E9%9B%B7%E5%A6%AE%E5%B0%94
+  - title: "BWIKI 模块:Encounter/第零研究所 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51744
 ---
 
 | 項目 | 內容 |
@@ -69,7 +71,7 @@ sources:
 
 | 集數 | 卡厄思 | 建議等級 |
 | --- | --- | --- |
-| \#06 | 第0研究所 | 50 |
+| \#06 | [第0研究所](/zh-tw/enemies/laboratory-0/) | 50 |
 
 ## 各語言名稱
 

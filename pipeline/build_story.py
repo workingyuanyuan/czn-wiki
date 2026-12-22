@@ -8,6 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_pages as B
 import build_systems as S
 import build_updates as U
+import enemy_names as EN
 import tables as T
 from pagetext import cell, slug
 
@@ -191,7 +192,15 @@ def sources(c, update, cast, rows):
             srcs.append({"title": "BWIKI · " + bw["name"], "url": B.bw_url(bw["page"])})
         elif cid in B.ZHCN and B.ZHCN[cid]["source"] not in {s["url"] for s in srcs}:
             srcs.append({"title": "卡厄思梦境 BWIKI：主战员图鉴", "url": B.ZHCN[cid]["source"]})
-    return srcs
+    return srcs + EN.sources([key for _, key, _ in missions_of(rows)])
+
+
+def missions_of(rows):
+    """[(episode, area name key, recommended level)] of the chapter's Chaos missions."""
+    table = T.rows("story_map_chaos_mission@story_map_chaos_mission.db")
+    found = [(r, table[r["node_multiple_link"]]) for r in rows
+             if r["node_type"] in ("STORY_NODE_TYPE_CHAOS", "STORY_NODE_TYPE_CHAOS_STORY")]
+    return [(r, EN.area_key(m["chaos_name"]), m["recommend_level"]) for r, m in found]
 
 
 def chapter_page(c, update, lang, lookup, roles):
@@ -220,11 +229,8 @@ def chapter_page(c, update, lang, lookup, roles):
         if entries:
             body += ["## " + heading[lang], ""]
             body += table([EP[lang], B.L["name"][lang], SPEAKERS[lang]], entries)
-    missions = []
-    for r in rows:
-        if r["node_type"] in ("STORY_NODE_TYPE_CHAOS", "STORY_NODE_TYPE_CHAOS_STORY"):
-            m = T.rows("story_map_chaos_mission@story_map_chaos_mission.db")[r["node_multiple_link"]]
-            missions.append([cell(code(r, lang)), cell(U.key_name(m["chaos_name"], lang)), m["recommend_level"]])
+    missions = [[cell(code(r, lang)), f"[{cell(EN.word(key, lang))}]({EN.path(key, lang)})", level]
+                for r, key, level in missions_of(rows)]
     if missions:
         body += ["## " + MISSIONS[lang], ""]
         body += table([EP[lang], CHAOS[lang], LEVEL[lang]], missions)

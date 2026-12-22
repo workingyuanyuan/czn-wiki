@@ -3,7 +3,7 @@ title: "S3 1장 · 속죄의 연극"
 description: "「속죄의 연극」은 은하계 재해 시즌 3의 1장으로 2026-04-29에 열렸다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "다시 보기를 포함해 한국어 화자 이름과 전투원 이름이 정확히 일치하지 않으면 대시로 표시한다. 조우와 카오스 대사는 제외한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S3 Chapter 1 · Act of Atonement"
   - "S3 第 1 章 · 贖罪之劇"
@@ -36,6 +36,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E6%B3%B0%E5%A6%AE%E5%B8%83%E9%87%8C%E9%9B%85
   - title: "BWIKI · 海德玛丽"
     url: https://wiki.biligame.com/czn/%E6%B5%B7%E5%BE%B7%E7%8E%9B%E4%B8%BD
+  - title: "BWIKI 模块:Encounter/幻象剧场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51746
 ---
 
 | 항목 | 내용 |
@@ -76,7 +78,7 @@ sources:
 
 | 회차 | 카오스 | 권장 레벨 |
 | --- | --- | --- |
-| \#08 | 허상의 극장 | 50 |
+| \#08 | [허상의 극장](/ko/enemies/theater-of-illusions/) | 50 |
 
 ## 언어별 이름
 

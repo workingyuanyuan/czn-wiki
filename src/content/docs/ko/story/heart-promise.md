@@ -3,7 +3,7 @@ title: "S2 3장 · 마음, 약속"
 description: "「마음, 약속」은 은하계 재해 시즌 2의 3장으로 2026-03-18에 열렸다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "다시 보기를 포함해 한국어 화자 이름과 전투원 이름이 정확히 일치하지 않으면 대시로 표시한다. 조우와 카오스 대사는 제외한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S2 Chapter 3 · Heart, Promise"
   - "S2 第 3 章 · 心意與約定"
@@ -40,6 +40,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%92%82%E8%8F%B2%E6%8B%89
   - title: "BWIKI · 莉妲"
     url: https://wiki.biligame.com/czn/%E8%8E%89%E5%A6%B2
+  - title: "BWIKI 模块:Encounter/无间烬土 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51745
 ---
 
 | 항목 | 내용 |
@@ -76,7 +78,7 @@ sources:
 
 | 회차 | 카오스 | 권장 레벨 |
 | --- | --- | --- |
-| \#07 | 타오르는 생명 | 50 |
+| \#07 | [타오르는 생명](/ko/enemies/burning-life/) | 50 |
 
 ## 언어별 이름
 

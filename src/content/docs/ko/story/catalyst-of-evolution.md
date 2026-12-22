@@ -3,7 +3,7 @@ title: "S1 3장 · 진화의 촉매"
 description: "「진화의 촉매」는 은하계 재해 시즌 1의 3장으로 2025-12-24에 열렸다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "다시 보기를 포함해 한국어 화자 이름과 전투원 이름이 정확히 일치하지 않으면 대시로 표시한다. 조우와 카오스 대사는 제외한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S1 Chapter 3 · Catalyst of Evolution"
   - "S1 第 3 章 · 進化的催化劑"
@@ -38,6 +38,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E5%8D%83%E9%B9%A4
   - title: "BWIKI · 赛雷妮尔"
     url: https://wiki.biligame.com/czn/%E8%B5%9B%E9%9B%B7%E5%A6%AE%E5%B0%94
+  - title: "BWIKI 模块:Encounter/第零研究所 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51744
 ---
 
 | 항목 | 내용 |
@@ -69,7 +71,7 @@ sources:
 
 | 회차 | 카오스 | 권장 레벨 |
 | --- | --- | --- |
-| \#06 | 제 0 연구소 | 50 |
+| \#06 | [제 0 연구소](/ko/enemies/laboratory-0/) | 50 |
 
 ## 언어별 이름
 

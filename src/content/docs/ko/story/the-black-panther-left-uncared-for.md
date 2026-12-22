@@ -3,7 +3,7 @@ title: "S4 2장 · 돌보지 않는 흑표"
 description: "「돌보지 않는 흑표」는 은하계 재해 시즌 4의 2장으로 2026-08-19에 열렸다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "다시 보기를 포함해 한국어 화자 이름과 전투원 이름이 정확히 일치하지 않으면 대시로 표시한다. 조우와 카오스 대사는 제외한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S4 Chapter 2 · The Black Panther Left Uncared For"
   - "S4 第 2 章 · 不眷顧任何人的黑豹"
@@ -36,6 +36,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%95%BE%E4%BC%8A
   - title: "BWIKI · 希露德"
     url: https://wiki.biligame.com/czn/%E5%B8%8C%E9%9C%B2%E5%BE%B7
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 | 항목 | 내용 |
@@ -71,7 +73,7 @@ sources:
 
 | 회차 | 카오스 | 권장 레벨 |
 | --- | --- | --- |
-| \#08 | 만화경의 부화장 | 50 |
+| \#08 | [만화경의 부화장](/ko/enemies/the-kaleidoscope-hatchery/) | 50 |
 
 ## 언어별 이름
 

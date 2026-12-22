@@ -3,7 +3,7 @@ title: "S1 第3章 · 進化の触媒"
 description: "「進化の触媒」は銀河系災害シーズン1の第3章で、2025-12-24に開放された。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "再生時も含めて韓国語の話者名と戦闘員名を照合し、一致しない場合はダッシュで示す。遭遇戦とカオスの会話は対象外。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "S1 Chapter 3 · Catalyst of Evolution"
   - "S1 第 3 章 · 進化的催化劑"
@@ -38,6 +38,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E5%8D%83%E9%B9%A4
   - title: "BWIKI · 赛雷妮尔"
     url: https://wiki.biligame.com/czn/%E8%B5%9B%E9%9B%B7%E5%A6%AE%E5%B0%94
+  - title: "BWIKI 模块:Encounter/第零研究所 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51744
 ---
 
 | 項目 | 内容 |
@@ -69,7 +71,7 @@ sources:
 
 | 話数 | カオス | 推奨レベル |
 | --- | --- | --- |
-| \#06 | 第0研究所 | 50 |
+| \#06 | [第0研究所](/ja/enemies/laboratory-0/) | 50 |
 
 ## 各言語の名前
 
