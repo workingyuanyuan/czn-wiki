@@ -3,7 +3,7 @@ title: "トラウマコード · レノア"
 description: "「朝を待つ薔薇」はレノアのトラウマコードで、隠しエンディング1つを含む全5種類の結末がある。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "分岐を選んだ後は、その先のエンディングを1つクリアすると他の選択肢を選べる。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Renoa"
   - "創傷單元碼 · 蕾歐娜"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 蕾诺娅 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E8%95%BE%E8%AF%BA%E5%A8%85
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## エピソード

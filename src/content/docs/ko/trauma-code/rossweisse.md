@@ -3,7 +3,7 @@ title: "트라우마 코드 · 로스바이세"
 description: "「순환을 겨누는 검끝」은 로스바이세의 트라우마 코드로 히든 엔딩 1개를 포함해 엔딩이 4개다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "분기를 선택한 뒤 해당 분기에 연결된 엔딩 하나를 완료하면 다른 선택지를 고를 수 있다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Rossweisse"
   - "創傷單元碼 · 羅斯薇瑟"
@@ -17,6 +17,8 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "04/29 (Wed) Update Notice"
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## 에피소드

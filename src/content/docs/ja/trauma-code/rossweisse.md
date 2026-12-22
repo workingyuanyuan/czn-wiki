@@ -3,7 +3,7 @@ title: "トラウマコード · ロスヴァイセ"
 description: "「循環を狙う剣先」はロスヴァイセのトラウマコードで、隠しエンディング1つを含む全4種類の結末がある。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "分岐を選んだ後は、その先のエンディングを1つクリアすると他の選択肢を選べる。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Rossweisse"
   - "創傷單元碼 · 羅斯薇瑟"
@@ -17,6 +17,8 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "04/29 (Wed) Update Notice"
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## エピソード

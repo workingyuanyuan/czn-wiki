@@ -3,7 +3,7 @@ title: "トラウマコード · ルーク"
 description: "「深紅チェックメイト」はルークのトラウマコードで、隠しエンディング1つを含む全4種類の結末がある。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "第3話の英語のヒントは選択肢が逆になっている。繁体字のヒントと選択結果の通り、証を渡すと第3話に進む。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Luke"
   - "創傷單元碼 · 路克"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 卢克 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E5%8D%A2%E5%85%8B
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## エピソード

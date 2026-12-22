@@ -3,7 +3,7 @@ title: "トラウマコード · フェイ"
 description: "「継承者の道しるべ」はフェイのトラウマコードで、隠しエンディング1つを含む全5種類の結末がある。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "分岐を選んだ後は、その先のエンディングを1つクリアすると他の選択肢を選べる。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Fei"
   - "創傷單元碼 · 菲"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 绯 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E7%BB%AF
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## エピソード

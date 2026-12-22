@@ -3,7 +3,7 @@ title: "Trauma Code · 卢克"
 description: "“Crimson Checkmate”是卢克的个人剧情，含 1 个隐藏结局在内共 4 个结局。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "英文提示把第 3 话的信物选项写反了。繁中提示与选项效果一致，交出信物才能进入第 3 话。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Luke"
   - "創傷單元碼 · 路克"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 卢克 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E5%8D%A2%E5%85%8B
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## 剧情分支
@@ -64,13 +66,13 @@ sources:
 | 项目 | 每话或每个结局 | 每场战斗，不含目标奖励 |
 | --- | --- | --- |
 | Coordinates of Record | 200 | 200 |
-| Crystals | 20 | 20 |
-| Advanced Battle Memory | 18 | — |
-| Advanced Support Data | 12 | — |
-| Unit | 40000 | 40000 |
-| Great Growth Stone of Order | — | 8 |
-| Advanced Hunter Manual | — | 4 |
-| Advanced Hunter Certificate | — | 3 |
+| 水晶 | 20 | 20 |
+| 中阶战斗记忆 | 18 | — |
+| 中阶支援数据 | 12 | — |
+| 单元币 | 40000 | 40000 |
+| 中阶秩序成长石 | — | 8 |
+| 中阶猎人教科书 | — | 4 |
+| 中阶猎人认证书 | — | 3 |
 
 - [卢克](/zh-cn/combatants/luke/)
 - [Trauma Code](/zh-cn/trauma-code/)

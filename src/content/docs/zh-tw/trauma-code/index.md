@@ -3,7 +3,7 @@ title: "創傷單元碼"
 description: "《卡厄思夢境》的創傷單元碼有 6 名戰鬥員的個人劇情，每篇都有隱藏結局。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "選定一條分支後，先達成該分支的任一結局，才能改選其他選項。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code"
   - "トラウマコード"
@@ -26,6 +26,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E5%A8%9C%E5%98%89
   - title: "BWIKI · 绯 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E7%BB%AF
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
   - title: "01/14 (Wed) Update"
     url: https://page.onstove.com/chaoszeronightmare/en/view/11778007
   - title: "Client data build 166: unlock, story_map, story_map(story), text/en,zht,ja,ko"

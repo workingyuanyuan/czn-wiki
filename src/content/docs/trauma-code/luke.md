@@ -3,7 +3,7 @@ title: "Trauma Code · Luke"
 description: "Luke’s Trauma Code story, Crimson Checkmate, has 4 endings, including one hidden ending."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "The English hint for #03 reverses the token choice. Giving the token opens #03, as the Traditional Chinese hint and the choice result indicate."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "創傷單元碼 · 路克"
   - "Trauma Code · 卢克"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 卢克 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E5%8D%A2%E5%85%8B
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## Episodes

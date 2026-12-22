@@ -3,7 +3,7 @@ title: "Trauma Code · 娜嘉"
 description: "“Law of Preserved Hope in Confinement”是娜嘉的个人剧情，含 1 个隐藏结局在内共 5 个结局。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "地图上第 5、6 话的提示互相颠倒。解锁时的弹窗与第 4 话的选项结果一致。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Narja"
   - "創傷單元碼 · 娜嘉"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 娜嘉 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E5%A8%9C%E5%98%89
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## 剧情分支
@@ -65,13 +67,13 @@ sources:
 | 项目 | 每话或每个结局 | 每场战斗，不含目标奖励 |
 | --- | --- | --- |
 | Coordinates of Record | 200 | 200 |
-| Crystals | 20 | 20 |
-| Advanced Battle Memory | 16 | — |
-| Advanced Support Data | 10 | — |
-| Unit | 38000 | 38000 |
-| Great Growth Stone of Instinct | — | 8 |
-| Advanced Controller Manual | — | 4 |
-| Advanced Controller Certificate | — | 3 |
+| 水晶 | 20 | 20 |
+| 中阶战斗记忆 | 16 | — |
+| 中阶支援数据 | 10 | — |
+| 单元币 | 38000 | 38000 |
+| 中阶本能成长石 | — | 8 |
+| 中阶操控师教科书 | — | 4 |
+| 中阶操控师认证书 | — | 3 |
 
 - [娜嘉](/zh-cn/combatants/narja/)
 - [Trauma Code](/zh-cn/trauma-code/)

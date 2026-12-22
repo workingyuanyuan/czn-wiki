@@ -3,7 +3,7 @@ title: "創傷單元碼 · 蕾歐娜"
 description: "「等待黎明的玫瑰」是蕾歐娜的創傷單元碼，共有 5 個結局，其中 1 個是隱藏結局。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "選定一條分支後，先達成該分支的任一結局，才能改選其他選項。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Renoa"
   - "Trauma Code · 蕾诺娅"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 蕾诺娅 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E8%95%BE%E8%AF%BA%E5%A8%85
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## 劇情分支

@@ -3,7 +3,7 @@ title: "트라우마 코드"
 description: "《카오스 제로 나이트메어》 트라우마 코드에는 전투원 6명의 이야기가 있고 각각 히든 엔딩이 있다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "분기를 선택한 뒤 해당 분기에 연결된 엔딩 하나를 완료하면 다른 선택지를 고를 수 있다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code"
   - "創傷單元碼"
@@ -26,6 +26,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E5%A8%9C%E5%98%89
   - title: "BWIKI · 绯 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E7%BB%AF
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
   - title: "01/14 (Wed) Update"
     url: https://page.onstove.com/chaoszeronightmare/en/view/11778007
   - title: "Client data build 166: unlock, story_map, story_map(story), text/en,zht,ja,ko"

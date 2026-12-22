@@ -3,7 +3,7 @@ title: "트라우마 코드 · 하루"
 description: "「녹슨 닻에 일렁이는 빛무리」는 하루의 트라우마 코드로 히든 엔딩 1개를 포함해 엔딩이 4개다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "분기를 선택한 뒤 해당 분기에 연결된 엔딩 하나를 완료하면 다른 선택지를 고를 수 있다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Haru"
   - "創傷單元碼 · 小春"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 小春 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E5%B0%8F%E6%98%A5
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## 에피소드

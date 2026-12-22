@@ -3,7 +3,7 @@ title: "トラウマコード · ナージャ"
 description: "「幽閉されし希望の保存則」はナージャのトラウマコードで、隠しエンディング1つを含む全5種類の結末がある。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "マップの第5話と第6話のヒントは逆になっている。解放時のポップアップは第4話の選択結果と一致する。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Narja"
   - "創傷單元碼 · 娜嘉"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 娜嘉 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E5%A8%9C%E5%98%89
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## エピソード

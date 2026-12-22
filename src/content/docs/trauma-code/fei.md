@@ -3,7 +3,7 @@ title: "Trauma Code · Fei"
 description: "Fei’s Trauma Code story, Successor's Guiding Light, has 5 endings, including one hidden ending."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "After taking one branch, finish an ending on that branch to open the other choices."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "創傷單元碼 · 菲"
   - "Trauma Code · 绯"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 绯 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E7%BB%AF
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## Episodes

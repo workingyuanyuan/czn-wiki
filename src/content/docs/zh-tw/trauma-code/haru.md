@@ -3,7 +3,7 @@ title: "創傷單元碼 · 小春"
 description: "「生鏽錨上的閃耀光芒」是小春的創傷單元碼，共有 4 個結局，其中 1 個是隱藏結局。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "選定一條分支後，先達成該分支的任一結局，才能改選其他選項。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Haru"
   - "Trauma Code · 小春"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 小春 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E5%B0%8F%E6%98%A5
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## 劇情分支

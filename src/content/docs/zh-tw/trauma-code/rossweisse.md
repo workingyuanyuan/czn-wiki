@@ -3,7 +3,7 @@ title: "創傷單元碼 · 羅斯薇瑟"
 description: "「指向循環的劍尖」是羅斯薇瑟的創傷單元碼，共有 4 個結局，其中 1 個是隱藏結局。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "選定一條分支後，先達成該分支的任一結局，才能改選其他選項。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Rossweisse"
   - "トラウマコード · ロスヴァイセ"
@@ -17,6 +17,8 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "04/29 (Wed) Update Notice"
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## 劇情分支

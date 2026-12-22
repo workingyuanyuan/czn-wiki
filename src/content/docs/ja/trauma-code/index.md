@@ -3,7 +3,7 @@ title: "トラウマコード"
 description: "『カオスゼロナイトメア』のトラウマコードには戦闘員6人の物語があり、それぞれに隠しエンディングがある。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "分岐を選んだ後は、その先のエンディングを1つクリアすると他の選択肢を選べる。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code"
   - "創傷單元碼"
@@ -26,6 +26,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E5%A8%9C%E5%98%89
   - title: "BWIKI · 绯 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E7%BB%AF
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
   - title: "01/14 (Wed) Update"
     url: https://page.onstove.com/chaoszeronightmare/en/view/11778007
   - title: "Client data build 166: unlock, story_map, story_map(story), text/en,zht,ja,ko"

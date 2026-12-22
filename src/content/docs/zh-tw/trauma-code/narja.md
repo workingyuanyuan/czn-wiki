@@ -3,7 +3,7 @@ title: "創傷單元碼 · 娜嘉"
 description: "「禁錮希望的守恆法則」是娜嘉的創傷單元碼，共有 5 個結局，其中 1 個是隱藏結局。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "地圖上第 5、6 話的提示互相顛倒。解鎖時的彈窗與第 4 話的選項結果一致。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Narja"
   - "Trauma Code · 娜嘉"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 娜嘉 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E5%A8%9C%E5%98%89
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## 劇情分支

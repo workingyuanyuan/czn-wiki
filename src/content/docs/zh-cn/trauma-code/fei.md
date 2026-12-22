@@ -3,7 +3,7 @@ title: "Trauma Code · 绯"
 description: "“Successor's Guiding Light”是绯的个人剧情，含 1 个隐藏结局在内共 5 个结局。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "选定一条分支后，先达成该分支的任一结局，才能改选其他选项。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Fei"
   - "創傷單元碼 · 菲"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 绯 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E7%BB%AF
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## 剧情分支
@@ -68,13 +70,13 @@ sources:
 | 项目 | 每话或每个结局 | 每场战斗，不含目标奖励 |
 | --- | --- | --- |
 | Coordinates of Record | 200 | 200 |
-| Crystals | 20 | 20 |
-| Advanced Battle Memory | 12 | — |
-| Advanced Support Data | 8 | — |
-| Unit | 32000 | 32000 |
-| Great Growth Stone of the Void | — | 8 |
-| Advanced Ranger Manual | — | 4 |
-| Advanced Ranger Certificate | — | 3 |
+| 水晶 | 20 | 20 |
+| 中阶战斗记忆 | 12 | — |
+| 中阶支援数据 | 8 | — |
+| 单元币 | 32000 | 32000 |
+| 中阶空虚成长石 | — | 8 |
+| 中阶游侠教科书 | — | 4 |
+| 中阶游侠认证书 | — | 3 |
 
 - [绯](/zh-cn/combatants/fei/)
 - [Trauma Code](/zh-cn/trauma-code/)

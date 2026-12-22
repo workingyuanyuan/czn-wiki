@@ -66,7 +66,7 @@ QUOTE = labels("“{}”", "「{}」", "“{}”", "「{}」", "「{}」")
 EXTRA = labels(
     "For {luke} and {narja}, the {date} update also required Captain Level 10 and one {item} per story.",
     "{date} 新增的{luke}與{narja}篇另需艦長等級達 10 級，每篇消耗 1 個{item}。",
-    "{date} 新增的{luke}与{narja}篇另需舰长等级达到 10 级，每篇消耗 1 个 {item}。",
+    "{date} 新增的{luke}与{narja}篇另需舰长等级达到 10 级，每篇消耗 1 个{item}。",
     "{date}に追加された{luke}編と{narja}編は、艦長レベル10に加え、各編の解放に{item}が1個必要。",
     "{date}에 추가된 {luke} 및 {narja} 편은 함장 레벨 10이 필요하며 각 편을 해금할 때 {item} 1개를 소모한다.")
 BATTLE = labels("Battle missions", "戰鬥任務", "战斗任务", "戦闘任務", "전투 임무")
@@ -78,7 +78,7 @@ ACCESS = labels("Unlock and synchronization", "解鎖與同步", "解锁与同�
 COST = labels("Unlock item", "解鎖道具", "解锁道具", "解放アイテム", "해금 아이템")
 BUY = labels("Purchase location", "購買地點", "购买地点", "購入場所", "구매처")
 OPEN = labels("Main Story requirement", "主線條件", "主线条件", "メインストーリー条件", "메인 스토리 조건")
-SHOP = labels("Shop in Ark City", "方舟都市的商店", "Ark City 的商店", "箱舟都市のショップ", "방주도시 상점")
+SHOP = labels("Shop in Ark City", "方舟都市的商店", "方舟都市的商店", "箱舟都市のショップ", "방주도시 상점")
 NEED = labels("Synchronization requirement", "同步條件", "同步条件", "同期化条件", "동기화 조건")
 CLAIM = labels("Claim all battle mission rewards", "領取所有戰鬥任務達成獎勵", "领取所有战斗任务达成奖励", "すべての戦闘任務の達成報酬を獲得", "모든 전투 임무 달성 보상 획득")
 SYNC = labels("Reward for synchronizing at 100%", "進度 100% 時的同步獎勵", "进度 100% 时的同步奖励", "進捗度100%での同期化報酬", "진행도 100% 동기화 보상")
@@ -88,6 +88,16 @@ GOALS = labels(
     "每场战斗有三个目标，每项可得 {n} 水晶。分别是让{name}上阵并获胜、在 {a} 回合内获胜、在 {b} 回合内获胜。",
     "各戦闘には3つの目標があり、達成するごとにクリスタルを{n}個獲得できる。{name}を編成して勝利、{a}ターン以内に勝利、{b}ターン以内に勝利の3つ。",
     "각 전투의 목표는 {name} 편성 후 승리, {a}턴 이내 승리, {b}턴 이내 승리로 총 3개다. 목표마다 크리스탈 {n}개를 받는다.")
+
+
+# BWIKI's Item/data revision, matched by item ID and icon.
+CN_ITEMS = json.loads((B.ROOT / "records/trauma-zh-cn.json").read_text())
+
+
+def item(key, lang):
+    if lang == "zh-CN" and key in CN_ITEMS["items"]:
+        return CN_ITEMS["items"][key]
+    return text("item@name@" + key, lang)
 
 
 def code(r):
@@ -220,7 +230,7 @@ def sources(ids):
             out.append({"title": "BWIKI · " + bw["name"] + " (CC BY-NC-SA 3.0)", "url": B.bw_url(bw["page"])})
         elif cid in B.ZHCN:
             out.append({"title": "卡厄思梦境 BWIKI：主战员图鉴", "url": B.ZHCN[cid]["source"]})
-    return out
+    return out + [CN_ITEMS["source"]]
 
 
 def title(cid, lang):
@@ -247,8 +257,8 @@ def detail(cid, chapter, groups, lang):
     battle = stage_rewards(groups["B"])
     body += ["## " + REWARDS[lang], ""]
     body += table([B.L["item"][lang], PER_STORY[lang], PER_BATTLE[lang]],
-                  [(cell(text("item@name@" + item, lang)), story.get(item, "—"), battle.get(item, "—"))
-                   for item in story | battle])
+                  [(cell(item(key, lang)), story.get(key, "—"), battle.get(key, "—"))
+                   for key in story | battle])
     body += [f"- [{name}]({prefix}/combatants/{B.RELEASED[cid]['slug']}/)",
              f"- [{MODE[lang]}]({prefix}/trauma-code/)"]
     aliases = [title(cid, l) for l in B.LANGS] + [text(chapter["name"], l) for l in B.LANGS]
@@ -275,12 +285,12 @@ def index(data, lang):
     body += [f"## {ACCESS[lang]}", ""]
     body += table([B.L["item"][lang], B.L["value"][lang]], [
         [OPEN[lang], CLEAR[lang].format(x=ch + " · " + text(node["name"], lang))],
-        [COST[lang], text("item@name@2000022", lang)],
+        [COST[lang], item("2000022", lang)],
         [BUY[lang], f"[{SHOP[lang]}]({NOTICES['14593128']['url']})"],
         [NEED[lang], CLAIM[lang]],
-        [SYNC[lang], text("item@name@2000010", lang) + " × 2"]])
+        [SYNC[lang], item("2000010", lang) + " × 2"]])
     body += [EXTRA[lang].format(luke=U.cname("1004", lang), narja=U.cname("1052", lang),
-                                date=JANUARY["date"], item=text("item@name@2000022", lang)), ""]
+                                date=JANUARY["date"], item=item("2000022", lang)), ""]
     srcs = sources([cid for cid, _, _ in data]) + [JANUARY["notice"]]
     srcs += [S.src("unlock, story_map, story_map(story), text/en,zht,ja,ko"), NOTICES["14593128"]]
     return S.page(MODE[lang], INDEX_DESC[lang].format(n=len(data)), NOTE[lang], srcs, ALIASES, body[:-1], lang)

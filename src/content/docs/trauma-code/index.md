@@ -3,7 +3,7 @@ title: "Trauma Code"
 description: "Trauma Code in Chaos Zero Nightmare has 6 combatant stories, each with a hidden ending."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "After taking one branch, finish an ending on that branch to open the other choices."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "創傷單元碼"
   - "トラウマコード"
@@ -26,6 +26,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E5%A8%9C%E5%98%89
   - title: "BWIKI · 绯 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E7%BB%AF
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
   - title: "01/14 (Wed) Update"
     url: https://page.onstove.com/chaoszeronightmare/en/view/11778007
   - title: "Client data build 166: unlock, story_map, story_map(story), text/en,zht,ja,ko"

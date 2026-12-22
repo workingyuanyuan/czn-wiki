@@ -3,7 +3,7 @@ title: "Trauma Code · Narja"
 description: "Narja’s Trauma Code story, Law of Preserved Hope in Confinement, has 5 endings, including one hidden ending."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "The map hints for #05 and #06 are reversed. The unlock pop-ups match the results of the choices in #04."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "創傷單元碼 · 娜嘉"
   - "Trauma Code · 娜嘉"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 娜嘉 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E5%A8%9C%E5%98%89
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## Episodes

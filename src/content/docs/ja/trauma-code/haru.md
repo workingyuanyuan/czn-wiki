@@ -3,7 +3,7 @@ title: "トラウマコード · ハル"
 description: "「錆鎖に揺れる光」はハルのトラウマコードで、隠しエンディング1つを含む全4種類の結末がある。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "分岐を選んだ後は、その先のエンディングを1つクリアすると他の選択肢を選べる。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Haru"
   - "創傷單元碼 · 小春"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 小春 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E5%B0%8F%E6%98%A5
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## エピソード

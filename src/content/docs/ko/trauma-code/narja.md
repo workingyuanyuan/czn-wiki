@@ -3,7 +3,7 @@ title: "트라우마 코드 · 나르쟈"
 description: "「유폐된 희망의 보존 법칙」은 나르쟈의 트라우마 코드로 히든 엔딩 1개를 포함해 엔딩이 5개다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "지도에서 5화와 6화의 안내가 서로 바뀌어 있다. 해금 팝업은 4화의 선택 결과와 일치한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Narja"
   - "創傷單元碼 · 娜嘉"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 娜嘉 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E5%A8%9C%E5%98%89
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## 에피소드

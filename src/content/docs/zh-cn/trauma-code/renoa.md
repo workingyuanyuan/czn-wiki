@@ -3,7 +3,7 @@ title: "Trauma Code · 蕾诺娅"
 description: "“Roses Awaiting the Coming Morning”是蕾诺娅的个人剧情，含 1 个隐藏结局在内共 5 个结局。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "选定一条分支后，先达成该分支的任一结局，才能改选其他选项。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Renoa"
   - "創傷單元碼 · 蕾歐娜"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 蕾诺娅 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E8%95%BE%E8%AF%BA%E5%A8%85
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## 剧情分支
@@ -69,13 +71,13 @@ sources:
 | 项目 | 每话或每个结局 | 每场战斗，不含目标奖励 |
 | --- | --- | --- |
 | Coordinates of Record | 200 | 200 |
-| Crystals | 20 | 20 |
-| Advanced Battle Memory | 12 | — |
-| Advanced Support Data | 8 | — |
-| Unit | 30000 | 30000 |
-| Great Growth Stone of the Void | — | 10 |
-| Advanced Hunter Manual | — | 5 |
-| Advanced Ranger Certificate | — | 4 |
+| 水晶 | 20 | 20 |
+| 中阶战斗记忆 | 12 | — |
+| 中阶支援数据 | 8 | — |
+| 单元币 | 30000 | 30000 |
+| 中阶空虚成长石 | — | 10 |
+| 中阶猎人教科书 | — | 5 |
+| 中阶游侠认证书 | — | 4 |
 
 - [蕾诺娅](/zh-cn/combatants/renoa/)
 - [Trauma Code](/zh-cn/trauma-code/)

@@ -3,7 +3,7 @@ title: "創傷單元碼 · 路克"
 description: "「血色將軍」是路克的創傷單元碼，共有 4 個結局，其中 1 個是隱藏結局。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "英文提示把第 3 話的標誌選項寫反了。繁中提示與選項效果一致，給予標誌才能進入第 3 話。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Trauma Code · Luke"
   - "Trauma Code · 卢克"
@@ -20,6 +20,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "BWIKI · 卢克 (CC BY-NC-SA 3.0)"
     url: https://wiki.biligame.com/czn/%E5%8D%A2%E5%85%8B
+  - title: "卡厄思梦境 BWIKI：模块:Item/data（CC BY-NC-SA 3.0）"
+    url: https://wiki.biligame.com/czn/Special:PermanentLink/24262
 ---
 
 ## 劇情分支

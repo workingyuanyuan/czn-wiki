@@ -50,7 +50,7 @@ python3 -I pipeline/cdn.py "$(node -p 'require("./records/pins.json").build')" g
 python3 -I pipeline/build_trauma.py
 ```
 
-The generator checks each name against the combatant page, writes `trauma-code/` in each language and orders the chapters in `src/trauma-code.json`. Run `build_pages.py` again for links from the combatant profiles and home pages. On a build change, check the Luke and Narja hints again, including whether the repeat-choice messages still agree with the choice effects. Keep the access and branch conditions in sync with the update notices.
+The generator checks each name against the combatant page, writes `trauma-code/` in each language and orders the chapters in `src/trauma-code.json`. Run `build_pages.py` again for links from the combatant profiles and home pages. On a build change, check the Luke and Narja hints again, including whether the repeat-choice messages still agree with the choice effects. Keep the access and branch conditions in sync with the update notices. `records/trauma-zh-cn.json` holds the Simplified Chinese item names from BWIKI Item/data, matched by item ID and icon.
 
 ## Systems and character data
 
