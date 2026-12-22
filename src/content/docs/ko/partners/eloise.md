@@ -3,7 +3,7 @@ title: "엘로이즈"
 description: "엘로이즈는 지원 클래스가 사이오닉인 4성 파트너다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "사이오닉 추가 효과는 담당 전투원이 사이오닉일 때만 적용된다."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Eloise"
   - "艾洛伊絲"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E7%88%B1%E6%B4%9B%E4%BE%9D%E4%B8%9D
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | 등급 | 4성 |
 | 지원 클래스 | 사이오닉 |
 | 소속 | 테라시온 (플래닛 본) |
+| 종족 | 인간 |
+| 생일 | 8월 29일 |
+| 이능력 | 없음 |
+| 성우 (한국어) | 성예원 |
+| 성우 (일본어) | 모리야마 유리카 |
+| 성우 (중국어) | Hou Xiaofei |
+
+## 기본 능력치
+
+| 능력치 | 내용 |
+| --- | --- |
+| 공격력 | +16 |
 
 ## 에고 스킬
 
@@ -57,6 +71,15 @@ sources:
 | 3 | 담당 전투원이 처음으로 카드를 소멸하거나, 상태이상(상태이상에서 변경된 카드 포함) 카드를 획득하면 1턴간 공격 카드의 피해량이 18% 증가합니다. |
 | 4 | 담당 전투원이 처음으로 카드를 소멸하거나, 상태이상(상태이상에서 변경된 카드 포함) 카드를 획득하면 1턴간 공격 카드의 피해량이 21% 증가합니다. |
 | 5 | 담당 전투원이 처음으로 카드를 소멸하거나, 상태이상(상태이상에서 변경된 카드 포함) 카드를 획득하면 1턴간 공격 카드의 피해량이 24% 증가합니다. |
+
+## 탐사 패시브
+
+| 이름 | 레벨 | 에고 발현 | 효과 |
+| --- | --- | --- | --- |
+| 탁월한 정찰 | 1 | 0 | 희귀 등급 미확인 구역 등장 확률 6% 증가 |
+| 탁월한 정찰 | 2 | 2 | 희귀 등급 미확인 구역 등장 확률 12% 증가 |
+| 자금 조달 | 1 | 0 | 카오스/출격 진입 시 최초 크레딧 보유량 +30 |
+| 자금 조달 | 2 | 4 | 카오스/출격 진입 시 최초 크레딧 보유량 +60 |
 
 ## 언어별 이름
 

@@ -2,8 +2,8 @@
 title: "テネブレア"
 description: "テネブレアは情熱属性の★5サイオニック戦闘員で、所属はテラシオン。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
-caveat: "カードの数値は基本カードのもので、ヒラメキと潜在能力がカオスの中で変える。"
-lastVerified: 2026-12-11
+caveat: "テネブレアの固有能力値強化は攻撃力 600 超過分の 20 ごとに日本語・繁体字・韓国語で +2%、英語で +1%。"
+lastVerified: 2026-12-20
 aliases:
   - "Tenebria"
   - "泰妮布里雅"
@@ -13,7 +13,11 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13671850
   - title: "Client data build 166: char_base, char_combatant, card, card_r_spark, skill_eff, cs tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: combatant_info, stat_list, potential_node, potential_node_effect, potential_node_type_define, char_growth_material, combatant_limit_break, collapse_passive, dice_technique tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: potential_node@desc@unique@1069_7 (en, zht, ja, ko)"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "卡厄思梦境 BWIKI：泰妮布里雅及其卡牌页（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E6%B3%B0%E5%A6%AE%E5%B8%83%E9%87%8C%E9%9B%85
@@ -28,6 +32,13 @@ sources:
 | 属性 | 情熱 |
 | 所属 | テラシオン (プラネットボーン) |
 | グローバル版実装 | 2026-06-17 (ピックアップ後に恒常プール) |
+| 種族 | 人間 |
+| 誕生日 | 7月20日 |
+| 異能力 | 感情吸収 |
+| 声優（韓国語） | チョン・ヘウォン |
+| 声優（日本語） | 沼倉愛美 |
+| 声優（中国語） | Xiao Gan |
+| パーティーの特性 | 話術 +3 |
 
 ## 基本カード
 
@@ -522,6 +533,60 @@ sources:
 ### リズム：アルペジオ
 
 攻撃 · 希少 · コスト 5
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 攻撃力 | 150 |
+| 防御力 | 50 |
+| HP | 85 |
+| 会心率 | 3% |
+| 会心ダメージ | 125% |
+| 弱点ダメージ量 | 125% |
+
+- [レベルと昇格によるステータス成長](/ja/systems/roster-levels/)
+
+## 潜在力
+
+| ノード | レベルごとの値 | 昇格 | 強化上限での効果（エゴ発現を除く） |
+| --- | --- | --- | --- |
+| ヒラメキボーナス |  | 1 | カオス進入時、ランダムな希少カードのうち1枚をヒラメキで獲得します。 |
+| 基本カード強化 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>エゴ発現第5段階：22 / 24 / 26 | 1 (Lv. 1–5), 2 (Lv. 6–10) | 基本カードダメージ量、シールド獲得量、治癒量20%増加 |
+| 共用カード強化 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>エゴ発現第5段階：22 / 24 / 26 | 2 (Lv. 1–2), 3 (Lv. 3–6), 4 (Lv. 7–10) | 共用カードダメージ量、シールド獲得量、治癒量20%増加 |
+| 基本カード熟練 |  | 2 | サウンドチェックカードに焼却：治癒50%効果が追加されます。 |
+| 固有カード強化 | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>エゴ発現第5段階：22 / 24 / 26 | 3 (Lv. 1–5), 4 (Lv. 6–8), 5 (Lv. 9–10) | 固有カードダメージ量、シールド獲得量、治癒量20%増加 |
+| 会心率熟練 | 2 / 4 / 6 / 8 / 10 | 4 (Lv. 1–2), 5 (Lv. 3–5) | 会心率+10% |
+| 基本カード熟練 |  | 4 | 戦闘開始時、テネブレアのリズムカードダメージ量10%増加、テネブレアの攻撃力が500以上なら、他の戦闘員のリズムカードダメージ量を追加で10%増加 |
+| 神ヒラメキ適応 |  | 4 | 神ヒラメキの登場確率が25%増加します。 |
+| 会心ダメージ熟練 | 2.4 / 4.8 / 7.2 / 9.6 / 12 | 5 | 会心ダメージ+12% |
+| 固有能力値強化 |  | 5 | テネブレアの攻撃力が600以上なら、情熱属性ダメージ量+5%、超過した攻撃力20につき、この数値を追加で+2%(最大で追加10%) |
+
+| 素材 | アイテム |
+| --- | --- |
+| 素材 1 | 情熱の成長石(下級) |
+| 素材 2 | 情熱の成長石(中級) |
+| 素材 3 | 情熱の成長石(上級) |
+| 素材 4 | 泣き叫ぶ道楽者の目 |
+| 素材 5 | 断罪の破片 |
+| 素材 6 | 未確定のエゴ結晶体 |
+
+- [潜在力](/ja/systems/roster-potential/)
+
+## エゴ発現
+
+| 段階 | 名前 | 種類 |
+| --- | --- | --- |
+| 1 | 眠っている記憶 | 神話カード強化 |
+| 2 | 目覚める記憶 | 戦闘パッシブ強化 |
+| 3 | 鮮明な記憶 | エゴスキル強化 |
+| 4 | 内面の記憶 | 戦闘パッシブ強化 |
+| 5 | 完全な記憶 | ステータス強化 |
+| 6 | 解放された記憶 | 戦闘パッシブ強化 |
+
+## 崩壊
+
+### 眩惑
 
 ## 各言語の名前
 

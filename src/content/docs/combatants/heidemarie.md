@@ -3,7 +3,7 @@ title: "Heidemarie"
 description: "Heidemarie is a 5-star Passion Ranger combatant of the Terrascion faction."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Card values are those of the base card; Epiphanies and potentials change them during a Chaos run."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "海德瑪麗"
   - "海德玛丽"
@@ -18,6 +18,8 @@ sources:
   - title: "04/29 (Wed) Update Notice"
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "Client data build 166: char_base, char_combatant, card, card_r_spark, skill_eff, cs tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: combatant_info, stat_list, potential_node, potential_node_effect, potential_node_type_define, char_growth_material, combatant_limit_break, collapse_passive, dice_technique tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -36,6 +38,12 @@ sources:
 | Attribute | Passion |
 | Faction | Terrascion (Planet-Born) |
 | Global release | 2026-04-29 (seasonal combatant, outside the standard pool) |
+| Race | Human |
+| Birthdate | February 4 |
+| Gift | Greatsword of Light Creation |
+| Voice actor (Korean) | Hari Choi |
+| Voice actor (Japanese) | Momoko Seto |
+| Team Talent | Dexterous +3 |
 
 ## Basic Card
 
@@ -75,9 +83,33 @@ Attack · Rare · Cost 1
 >
 > Attunement Create 2 Effulgent Blade
 
+**Epiphany 2** · Cost 2
+
+> \[Haste\]
+>
+> 180% Damage
+>
+> Add 1 Hit for each Effulgent Blade in hand before activation
+>
+> Attunement Create 1 Effulgent Blade
+
+**Epiphany 3** · Cost 1
+
+> Proc 5 Effulgent Blade in Graveyard against the target as an Extra Attack
+
+At most 5 Effulgent Blades can activate.
+
 **Epiphany 4** · Cost 1
 
 > Create 2 Effulgent Blade, then apply Retrieve to those cards
+
+**Epiphany 5** · Cost 3
+
+> \[Exhaust\] \[Finale\] \[Retain\] \[Unique\]
+>
+> 500% Damage to all enemies
+>
+> If Effulgent Release is in hand, Exhaust it, and +100% Damage Amount to this card for each Effulgent Blade in Graveyard
 
 ## Signature Card
 
@@ -203,6 +235,12 @@ Skill · Legendary · Cost 2
 >
 > +200% Damage Amount to the next 2 Effulgent Blade
 
+**Epiphany 3** · Cost 2
+
+> \[Linked\]
+>
+> Create Effulgent Blade for each Linked card in hand
+
 **Epiphany 4** · Cost 2
 
 > \[Linked\] \[Quietus\]
@@ -264,6 +302,68 @@ Attack · Rare · Cost 1
 ### Effulgent Release
 
 Attack · Mythic · Cost 0
+
+> \[Unique\]
+>
+> 500% Damage
+>
+> Exhaust all Effulgent Blade in Graveyard, then +100% base Damage Amount for each Exhausted
+>
+> At the end of the turn, change this card into Effulgent Compression
+
+## Base stats
+
+| Stat | Value |
+| --- | --- |
+| Attack | 180 |
+| Defense | 40 |
+| Health | 75 |
+| Critical Chance | 3% |
+| Critical Damage | 125% |
+| Weakness Damage | 125% |
+
+- [Stat gains by level and Promotion](/systems/roster-levels/)
+
+## Potential
+
+| Node | Value by level | Promotion | Effect at the highest purchased level |
+| --- | --- | --- | --- |
+| Epiphany Bonus |  | 1 | When entering Chaos, obtain 1 random Rare Card with an activated Epiphany. |
+| Basic Card Upgrade | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>Ego Manifestation stage 5: 22 / 24 / 26 | 1 (Lv. 1–5), 2 (Lv. 6–10) | Increase Damage, Shield Gain, and Heal Amounts of Basic Cards by 20% |
+| Common Card Upgrade | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>Ego Manifestation stage 5: 22 / 24 / 26 | 2 (Lv. 1–2), 3 (Lv. 3–6), 4 (Lv. 7–10) | Increase Damage, Shield Gain, and Heal Amounts of Common Cards by 20% |
+| Basic Card Proficiency |  | 2 | Add the following effect to the Sword Flash card: +30% Damage Amount to Effulgent Blade for 1 turn. |
+| Signature Card Upgrade | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>Ego Manifestation stage 5: 22 / 24 / 26 | 3 (Lv. 1–5), 4 (Lv. 6–8), 5 (Lv. 9–10) | Increase Damage, Shield Gain, and Heal Amounts of Signature Cards by 20% |
+| Critical Damage Proficiency | 2.4 / 4.8 / 7.2 / 9.6 / 12 | 4 (Lv. 1–2), 5 (Lv. 3–5) | +12% Critical Damage |
+| Basic Card Proficiency |  | 4 | +5% Damage Amount to Heidemarie’s Sword Flash, and if Heidemarie’s Attack is 500 or higher, add an additional +5% to the modifier. |
+| Divine Epiphany Adaptation |  | 4 | Increases the chance for a Divine Epiphany to appear by 25%. |
+| Critical Chance Proficiency | 2 / 4 / 6 / 8 / 10 | 5 | +10% Critical Chance |
+| Unique Stat Upgrade |  | 5 | If Heidemarie’s Attack is 600 or higher, +5% Passion Attribute Damage Amount, and for every 20 Attack exceeding 600, add an additional +2% / (additional +10% max) |
+
+| Materials | Item |
+| --- | --- |
+| Material 1 | Common Growth Stone of Passion |
+| Material 2 | Great Growth Stone of Passion |
+| Material 3 | Premium Growth Stone of Passion |
+| Material 4 | Eye of Wailing Prodigal |
+| Material 5 | Shards of Condemnation |
+| Material 6 | Undetermined Ego Crystal |
+
+- [Potential](/systems/roster-potential/)
+
+## Ego Manifestation
+
+| Stage | Name | Kind |
+| --- | --- | --- |
+| 1 | Sleeping Memory | Mythic Card Upgrade |
+| 2 | Awakening Memory | Battle Passive Upgrade |
+| 3 | Vivid Memory | Ego Skill Upgrade |
+| 4 | Inner Memory | Battle Passive Upgrade |
+| 5 | Complete Memory | Stat Upgrade |
+| 6 | Liberated Memory | Battle Passive Upgrade |
+
+## Mental Breakdown
+
+### Guilt
 
 ## Names
 

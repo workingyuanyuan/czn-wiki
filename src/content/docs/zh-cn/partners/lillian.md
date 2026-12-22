@@ -3,7 +3,7 @@ title: "莉莉安"
 description: "莉莉安是支援职业为前锋的4星伙伴。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "前锋追加效果只在负责战斗员是前锋时生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Lillian"
   - "リリアン"
@@ -14,6 +14,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：莉莉安（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E8%8E%89%E8%8E%89%E5%AE%89
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -26,6 +28,16 @@ sources:
 | 稀有度 | 4 星 |
 | 支援职业 | 前锋 |
 | 所属 | 希安联邦 (正义号) |
+| 生日 | 7 月 9 日 |
+| 配音演员（韩语） | Seonghee Kim |
+| 配音演员（日语） | Akiho Suzumoto |
+| 配音演员（中文） | Jin Na |
+
+## 基础数值
+
+| 能力值 | 内容 |
+| --- | --- |
+| Attack | +16 |
 
 ## 自我意识技能
 
@@ -58,6 +70,15 @@ sources:
 | 3 | 搭档主战员使用技能卡牌时，1回合内攻击卡牌伤害量+15%（最多叠加3层）。 |
 | 4 | 搭档主战员使用技能卡牌时，1回合内攻击卡牌伤害量+18%（最多叠加3层）。 |
 | 5 | 搭档主战员使用技能卡牌时，1回合内攻击卡牌伤害量+20%（最多叠加3层）。 |
+
+## 探索被动
+
+| 名称 | 等级 | 显现自我意识 |
+| --- | --- | --- |
+| Strategic Advice | 1 | 0 |
+| Strategic Advice | 2 | 2 |
+| Arcane Knowledge | 1 | 0 |
+| Arcane Knowledge | 2 | 4 |
 
 ## 各语言名称
 
