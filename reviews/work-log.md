@@ -6,6 +6,8 @@ Who wrote and checked what. Newest first.
 
 - Claude Opus 5.6, which wrote none of the section, recomputed the 21 chapters in five languages from build 166 with a script of its own: 1,385 episode rows, 2,980 combatant links, 65 Chaos missions, titles, dates and notices. No difference. The prerequisites of the 21 chapters were compared with the tables by eye, in English.
 - Changed after the merge with the enemy pages: the Chaos mission tables link the area pages and use their names, so that Simplified Chinese has one name for an area. The merge keeps `AGENTS.md` as it is on main.
+- With Enemies and Story the header has seven section links, and the language menu left the window by up to 22 px in English and 8 px in Japanese. Narrowed the links below 98rem and measured the header in Chromium in five languages at every eighth pixel from 1,152 to 1,936.
+- A second Claude Opus 5.6, which wrote none of the changes, reviewed them: the 65 mission links are right by table ID. It found the header overflow.
 - Not checked: the chapters in the game itself.
 
 ## 2026-12-22: Chaos enemies, second review
