@@ -44,6 +44,8 @@ sources:
 | 配音演员（中文） | Chen Yu |
 | 队伍特性 | Analysis +3 |
 
+- [Trauma Code · 蕾诺娅](/zh-cn/trauma-code/renoa/)
+
 ## 基本卡牌
 
 ### 歼灭射击

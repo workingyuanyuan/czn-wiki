@@ -46,6 +46,8 @@ sources:
 | Voice actor (Chinese) | Li Chunyin |
 | Team Talent | Analysis +3 |
 
+- [Trauma Code · Luke](/trauma-code/luke/)
+
 ## Basic Card
 
 ### Single Shot

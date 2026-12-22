@@ -2,6 +2,13 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-22: Trauma Code, second review
+
+- Claude Opus 5.6, which wrote none of the section, recomputed the six chapters in five languages from build 166 with a script of its own: 500 episode, ending and battle rows with their entry conditions, 87 battle objectives and 330 reward cells. No difference. The hints that contradict the choices (Luke #03, Narja #05 and #06) were confirmed in the tables, and the unlock terms in the notices of January 14, April 29 and October 21.
+- Changed: the Simplified Chinese item names come from BWIKI, 18 of 19 matched by item ID and icon; the page text already said 水晶 where its table said Crystals.
+- A second Claude Opus 5.6, which wrote none of the changes, matched the item names with IDs and icons again; no name was wrong.
+- Not checked: a campaign played in the game.
+
 ## 2026-12-22: story chapters, second review
 
 - Claude Opus 5.6, which wrote none of the section, recomputed the 21 chapters in five languages from build 166 with a script of its own: 1,385 episode rows, 2,980 combatant links, 65 Chaos missions, titles, dates and notices. No difference. The prerequisites of the 21 chapters were compared with the tables by eye, in English.
@@ -16,6 +23,12 @@ Who wrote and checked what. Newest first.
 - Changed after the merge with the exploration, equipment and Captain pages: `pipeline/enemy_names.py` gives the enemy, system and update pages the same Simplified Chinese name for an area, an enemy and a Monster Card (the community pages still show area names in English, except in a creator's own words); the monster and boss tables of the ten Star Memory pages link the enemy pages and the area pages link back. The sidebar lists the ten areas and, on an enemy's page, that enemy, because the whole roster with the longer Systems group pushed the answer past 5,000 characters.
 - A second Claude Opus 5.6, which wrote none of the changes, reviewed them: 2,065 links by table ID and 692 names by ID had no error. It found the area name in the Captain pages, a wrong comment and an undated source, now corrected.
 - Not checked: the game itself, and names BWIKI has no page for, which stay in English.
+
+## 2026-12-20: Trauma Code
+
+- Codex generated one index and six campaign pages in each of five languages. Added links from home and combatant profiles and checked phone and desktop layouts locally in Chromium and Firefox. The narrow header uses the same spacing as the enemy and story changes.
+- Independent readers checked the English STOVE update notices, BWIKI name coverage and the build 166 tables. Compared 500 localized episode, ending and battle rows, all 87 battle objectives and 240 localized item rows. Verified each combatant link and all five home pages. Luke's token choice and Narja's two reversed map hints are qualified in the page notes. Synchronization requires collecting all battle mission rewards.
+- Codex read 221 prose units, with zero remaining after the last build. The unreleased-name scan also matches a shopkeeper in the shop name, so the purchase location uses the city and a link to the notice. `pnpm verify` passed on 690 pages. `pnpm upstream` reported the existing rescue note and held update 14659038.
 
 ## 2026-12-20: story chapters
 

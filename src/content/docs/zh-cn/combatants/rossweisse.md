@@ -40,6 +40,8 @@ sources:
 | 配音演员（日语） | Ayaka Suwa |
 | 队伍特性 | Trickery +3 |
 
+- [Trauma Code · Rossweisse](/zh-cn/trauma-code/rossweisse/)
+
 ## 基本卡牌
 
 ### Sword Slash

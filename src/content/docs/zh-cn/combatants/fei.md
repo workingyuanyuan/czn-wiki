@@ -37,6 +37,8 @@ sources:
 | 配音演员（中文） | Zhang Ruoyu |
 | 队伍特性 | Insight +3 |
 
+- [Trauma Code · 绯](/zh-cn/trauma-code/fei/)
+
 ## 基本卡牌
 
 ### 苍炎

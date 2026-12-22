@@ -42,6 +42,8 @@ sources:
 | Voice actor (Japanese) | Ayaka Suwa |
 | Team Talent | Trickery +3 |
 
+- [Trauma Code · Rossweisse](/trauma-code/rossweisse/)
+
 ## Basic Card
 
 ### Sword Slash

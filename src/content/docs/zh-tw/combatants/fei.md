@@ -39,6 +39,8 @@ sources:
 | 配音員（中文） | Zhang Ruoyu |
 | 隊伍特性 | 識破 +3 |
 
+- [創傷單元碼 · 菲](/zh-tw/trauma-code/fei/)
+
 ## 基本卡牌
 
 ### 蒼炎

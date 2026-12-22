@@ -42,6 +42,8 @@ sources:
 | 配音演员（日语） | You Taichi |
 | 队伍特性 | Dexterous +3 |
 
+- [Trauma Code · 娜嘉](/zh-cn/trauma-code/narja/)
+
 ## 基本卡牌
 
 ### NA：攻击反应

@@ -39,6 +39,7 @@ sources:
 | 类别 | 国际服 |
 | --- | --- |
 | [战斗员](/zh-cn/combatants/) | 40 名战斗员，2025-10-22 至 2026-11-11 推出 |
+| [Trauma Code](/zh-cn/trauma-code/) | [蕾诺娅](/zh-cn/trauma-code/renoa/) · [小春](/zh-cn/trauma-code/haru/) · [卢克](/zh-cn/trauma-code/luke/) · [娜嘉](/zh-cn/trauma-code/narja/) · [绯](/zh-cn/trauma-code/fei/) · [Rossweisse](/zh-cn/trauma-code/rossweisse/) |
 | [伙伴](/zh-cn/partners/) | 42 名伙伴 |
 
 ## 敌人

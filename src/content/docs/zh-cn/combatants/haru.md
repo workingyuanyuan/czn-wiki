@@ -43,6 +43,8 @@ sources:
 | 配音演员（中文） | Mi Hu |
 | 队伍特性 | Eloquence +3 |
 
+- [Trauma Code · 小春](/zh-cn/trauma-code/haru/)
+
 ## 基本卡牌
 
 ### 锚

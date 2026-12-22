@@ -46,6 +46,8 @@ sources:
 | 성우 (중국어) | Li Chunyin |
 | 파티 특성 | 분석 +3 |
 
+- [트라우마 코드 · 루크](/ko/trauma-code/luke/)
+
 ## 기본 카드
 
 ### 단발 사격

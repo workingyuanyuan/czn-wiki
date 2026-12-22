@@ -39,6 +39,8 @@ sources:
 | Voice actor (Chinese) | Zhang Ruoyu |
 | Team Talent | Insight +3 |
 
+- [Trauma Code · Fei](/trauma-code/fei/)
+
 ## Basic Card
 
 ### Azure Flame

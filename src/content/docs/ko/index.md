@@ -39,6 +39,7 @@ sources:
 | 종류 | 글로벌 서비스 |
 | --- | --- |
 | [전투원](/ko/combatants/) | 전투원 40명, 2025-10-22~2026-11-11 출시 |
+| [트라우마 코드](/ko/trauma-code/) | [레노아](/ko/trauma-code/renoa/) · [하루](/ko/trauma-code/haru/) · [루크](/ko/trauma-code/luke/) · [나르쟈](/ko/trauma-code/narja/) · [페이](/ko/trauma-code/fei/) · [로스바이세](/ko/trauma-code/rossweisse/) |
 | [파트너](/ko/partners/) | 파트너 42명 |
 
 ## 적

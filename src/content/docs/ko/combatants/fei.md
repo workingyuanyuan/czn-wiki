@@ -39,6 +39,8 @@ sources:
 | 성우 (중국어) | Zhang Ruoyu |
 | 파티 특성 | 간파 +3 |
 
+- [트라우마 코드 · 페이](/ko/trauma-code/fei/)
+
 ## 기본 카드
 
 ### 창염

@@ -45,6 +45,8 @@ sources:
 | Voice actor (Chinese) | Mi Hu |
 | Team Talent | Eloquence +3 |
 
+- [Trauma Code · Haru](/trauma-code/haru/)
+
 ## Basic Card
 
 ### Anchor

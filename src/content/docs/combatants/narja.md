@@ -44,6 +44,8 @@ sources:
 | Voice actor (Japanese) | You Taichi |
 | Team Talent | Dexterous +3 |
 
+- [Trauma Code · Narja](/trauma-code/narja/)
+
 ## Basic Card
 
 ### NA: Attack Response

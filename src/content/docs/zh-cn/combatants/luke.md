@@ -44,6 +44,8 @@ sources:
 | 配音演员（中文） | Li Chunyin |
 | 队伍特性 | Analysis +3 |
 
+- [Trauma Code · 卢克](/zh-cn/trauma-code/luke/)
+
 ## 基本卡牌
 
 ### 单发射击

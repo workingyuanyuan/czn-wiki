@@ -46,6 +46,8 @@ sources:
 | Voice actor (Chinese) | Chen Yu |
 | Team Talent | Analysis +3 |
 
+- [Trauma Code · Renoa](/trauma-code/renoa/)
+
 ## Basic Card
 
 ### Annihilation Shot
