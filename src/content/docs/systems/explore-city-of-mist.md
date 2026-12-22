@@ -3,10 +3,10 @@ title: "City of Mist Star Memory"
 description: "City of Mist's Star Memory records 34 events, 40 monsters, 2 bosses and 26 equipment."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Some options appear only under conditions; a dice option succeeds when the roll meets or exceeds its target."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "霧之城市星辰記憶"
-  - "City of Mist星辰记忆"
+  - "雾之都市星辰记忆"
   - "霧の都市の星の記憶"
   - "안개의 도시 별의 기억"
 sources:
@@ -14,6 +14,16 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/尼希勒姆.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37682
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/剧情怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37691
+  - title: "BWIKI Data:Monster/变异体.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37709
+  - title: "BWIKI 模块:Encounter/雾之都市 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51741
 ---
 
 ## Unidentified Area events
@@ -72,53 +82,53 @@ sources:
 
 | Name | Exploration Points |
 | --- | --- |
-| Sorrowful Godfather | 60 |
-| Gloomy Godmother | 60 |
-| Shy Gardener | 60 |
-| Hunger of the Void | 60 |
-| White Hunting Dog | 40 |
-| Hearty Appetite | 40 |
-| Pale Messenger | 40 |
-| Growing Gluttony | 40 |
-| Pale Guard Dog | 40 |
-| Uncontrollable Gluttony | 40 |
-| Uncomfortable Guest | 40 |
-| Picky Palate | 40 |
-| The Devoured One | 40 |
-| Fickle Taste | 40 |
-| Empty Mouths | 40 |
-| Empty Gatekeeper | 40 |
-| Wolves Bane | 60 |
-| Dark Grip | 60 |
-| Winged Humanoid Beast | 60 |
-| Seraphim of Pain | 60 |
-| Gloomy Prime | 40 |
-| Tustra | 40 |
-| Broodling | 40 |
-| Dust Mite | 40 |
-| Gloomy Beast | 40 |
-| Phropto | 40 |
-| Scout Identifier | 40 |
-| Blade Identifier | 40 |
-| Deer Shadow | 40 |
-| Lantern Toad | 40 |
-| Eturok | 40 |
-| Dark Humanoid Beast | 40 |
-| Human Shadow | 40 |
-| Doctor Mosus | 40 |
-| Corrupted Darkstar Shieldman | 40 |
-| Corrupted Darkstar Assault Trooper | 40 |
-| Overindulgent Eater | 40 |
-| Moss Robot | 40 |
-| Gluttonous Mother-of-Pearl | 40 |
-| Giant Gluttonous Mother-of-Pearl | 40 |
+| [Sorrowful Godfather](/enemies/sorrowful-godfather/) | 60 |
+| [Gloomy Godmother](/enemies/gloomy-godmother/) | 60 |
+| [Shy Gardener](/enemies/shy-gardener/) | 60 |
+| [Hunger of the Void](/enemies/hunger-of-the-void/) | 60 |
+| [White Hunting Dog](/enemies/white-hunting-dog/) | 40 |
+| [Hearty Appetite](/enemies/hearty-appetite/) | 40 |
+| [Pale Messenger](/enemies/pale-messenger/) | 40 |
+| [Growing Gluttony](/enemies/growing-gluttony/) | 40 |
+| [Pale Guard Dog](/enemies/pale-guard-dog/) | 40 |
+| [Uncontrollable Gluttony](/enemies/uncontrollable-gluttony/) | 40 |
+| [Uncomfortable Guest](/enemies/uncomfortable-guest/) | 40 |
+| [Picky Palate](/enemies/picky-palate/) | 40 |
+| [The Devoured One](/enemies/the-devoured-one/) | 40 |
+| [Fickle Taste](/enemies/fickle-taste/) | 40 |
+| [Empty Mouths](/enemies/empty-mouths/) | 40 |
+| [Empty Gatekeeper](/enemies/empty-gatekeeper/) | 40 |
+| [Wolves Bane](/enemies/wolves-bane/) | 60 |
+| [Dark Grip](/enemies/dark-grip/) | 60 |
+| [Winged Humanoid Beast](/enemies/winged-humanoid-beast/) | 60 |
+| [Seraphim of Pain](/enemies/seraphim-of-pain/) | 60 |
+| [Gloomy Prime](/enemies/gloomy-prime/) | 40 |
+| [Tustra](/enemies/tustra/) | 40 |
+| [Broodling](/enemies/broodling/) | 40 |
+| [Dust Mite](/enemies/dust-mite/) | 40 |
+| [Gloomy Beast](/enemies/gloomy-beast/) | 40 |
+| [Phropto](/enemies/phropto/) | 40 |
+| [Scout Identifier](/enemies/scout-identifier/) | 40 |
+| [Blade Identifier](/enemies/blade-identifier/) | 40 |
+| [Deer Shadow](/enemies/deer-shadow/) | 40 |
+| [Lantern Toad](/enemies/lantern-toad/) | 40 |
+| [Eturok](/enemies/eturok/) | 40 |
+| [Dark Humanoid Beast](/enemies/dark-humanoid-beast/) | 40 |
+| [Human Shadow](/enemies/human-shadow/) | 40 |
+| [Doctor Mosus](/enemies/doctor-mosus/) | 40 |
+| [Corrupted Darkstar Shieldman](/enemies/corrupted-darkstar-shieldman/) | 40 |
+| [Corrupted Darkstar Assault Trooper](/enemies/corrupted-darkstar-assault-trooper/) | 40 |
+| [Overindulgent Eater](/enemies/overindulgent-eater/) | 40 |
+| [Moss Robot](/enemies/moss-robot/) | 40 |
+| [Gluttonous Mother-of-Pearl](/enemies/gluttonous-mother-of-pearl/) | 40 |
+| [Giant Gluttonous Mother-of-Pearl](/enemies/giant-gluttonous-mother-of-pearl/) | 40 |
 
 ## Bosses
 
 | Name | Exploration Points |
 | --- | --- |
-| Family Head | 350 |
-| Sweet Dream | 350 |
+| [Family Head](/enemies/family-head/) | 350 |
+| [Sweet Dream](/enemies/sweet-dream/) | 350 |
 
 ## Equipment
 

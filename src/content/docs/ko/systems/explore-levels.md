@@ -3,7 +3,7 @@ title: "탐사도 레벨"
 description: "카오스 10곳은 각각 30레벨의 탐사도가 있으며, 별의 기억 수집으로 얻는 탐사 포인트로 오른다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "레벨 표는 모든 카오스가 같고(최고 레벨까지 5150포인트), 탐사 기록 60건은 카오스마다 다르다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Exploration Archive levels"
   - "探索度等級"
@@ -18,6 +18,24 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI 模块:Encounter/蓝罐 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51739
+  - title: "BWIKI 模块:Encounter/双星的暗影 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51740
+  - title: "BWIKI 模块:Encounter/雾之都市 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51741
+  - title: "BWIKI 模块:Encounter/裁决之沼 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51742
+  - title: "BWIKI 模块:Encounter/降临的混沌 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51743
+  - title: "BWIKI 模块:Encounter/第零研究所 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51744
+  - title: "BWIKI 模块:Encounter/无间烬土 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51745
+  - title: "BWIKI 模块:Encounter/幻象剧场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51746
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 ## 레벨과 보상

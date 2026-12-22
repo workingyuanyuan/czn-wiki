@@ -3,10 +3,10 @@ title: "The Foretold Ruin Star Memory"
 description: "The Foretold Ruin's Star Memory records 32 events, 34 monsters, 2 bosses and 24 equipment."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Some options appear only under conditions; a dice option succeeds when the roll meets or exceeds its target."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "降臨的混沌星辰記憶"
-  - "The Foretold Ruin星辰记忆"
+  - "降临的混沌星辰记忆"
   - "到来した混沌の星の記憶"
   - "도래된 혼돈 별의 기억"
 sources:
@@ -14,6 +14,14 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/迪亚洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37688
+  - title: "BWIKI Data:Monster/卡厄思使团.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37689
+  - title: "BWIKI 模块:Encounter/降临的混沌 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51743
 ---
 
 ## Unidentified Area events
@@ -70,47 +78,47 @@ sources:
 
 | Name | Exploration Points |
 | --- | --- |
-| Dominion | 60 |
-| Beam Shooter | 60 |
-| Slaughter | 60 |
-| Automata Cavalry | 60 |
-| Via | 40 |
-| Recharger | 40 |
-| Automata Halo | 40 |
-| Saint Hound | 40 |
-| Wrecker | 40 |
-| Templar | 40 |
-| Fanatic | 40 |
-| Automata Golem | 40 |
-| Automata Reaper | 40 |
-| Scarlet Oracle | 40 |
-| Testudo | 40 |
-| Indigo Oracle | 40 |
-| Cultist Arbiter | 60 |
-| Rotten Ripper | 60 |
-| Trapper | 60 |
-| Seven Arms | 60 |
-| Ghoul Undertaker | 40 |
-| Maggot | 40 |
-| Hunchback | 40 |
-| Man-Eater | 40 |
-| Snipper | 40 |
-| Ghoul Slave | 40 |
-| Hexer | 40 |
-| Bolt Runner | 40 |
-| Steeler | 40 |
-| Stalker | 40 |
-| Darkstar Shieldman | 40 |
-| Darkstar Assault Trooper | 40 |
-| Angel of Revelation | 60 |
-| APO1001 | 60 |
+| [Dominion](/enemies/dominion/) | 60 |
+| [Beam Shooter](/enemies/beam-shooter/) | 60 |
+| [Slaughter](/enemies/slaughter/) | 60 |
+| [Automata Cavalry](/enemies/automata-cavalry/) | 60 |
+| [Via](/enemies/via/) | 40 |
+| [Recharger](/enemies/recharger/) | 40 |
+| [Automata Halo](/enemies/automata-halo/) | 40 |
+| [Saint Hound](/enemies/saint-hound/) | 40 |
+| [Wrecker](/enemies/wrecker/) | 40 |
+| [Templar](/enemies/templar/) | 40 |
+| [Fanatic](/enemies/fanatic/) | 40 |
+| [Automata Golem](/enemies/automata-golem/) | 40 |
+| [Automata Reaper](/enemies/automata-reaper/) | 40 |
+| [Scarlet Oracle](/enemies/scarlet-oracle/) | 40 |
+| [Testudo](/enemies/testudo/) | 40 |
+| [Indigo Oracle](/enemies/indigo-oracle/) | 40 |
+| [Cultist Arbiter](/enemies/cultist-arbiter/) | 60 |
+| [Rotten Ripper](/enemies/rotten-ripper/) | 60 |
+| [Trapper](/enemies/trapper/) | 60 |
+| [Seven Arms](/enemies/seven-arms/) | 60 |
+| [Ghoul Undertaker](/enemies/ghoul-undertaker/) | 40 |
+| [Maggot](/enemies/maggot/) | 40 |
+| [Hunchback](/enemies/hunchback/) | 40 |
+| [Man-Eater](/enemies/man-eater/) | 40 |
+| [Snipper](/enemies/snipper/) | 40 |
+| [Ghoul Slave](/enemies/ghoul-slave/) | 40 |
+| [Hexer](/enemies/hexer/) | 40 |
+| [Bolt Runner](/enemies/bolt-runner/) | 40 |
+| [Steeler](/enemies/steeler/) | 40 |
+| [Stalker](/enemies/stalker/) | 40 |
+| [Darkstar Shieldman](/enemies/darkstar-shieldman/) | 40 |
+| [Darkstar Assault Trooper](/enemies/darkstar-assault-trooper/) | 40 |
+| [Angel of Revelation](/enemies/angel-of-revelation/) | 60 |
+| [APO1001](/enemies/apo1001/) | 60 |
 
 ## Bosses
 
 | Name | Exploration Points |
 | --- | --- |
-| Viadeus | 350 |
-| Seraphion | 350 |
+| [Viadeus](/enemies/viadeus/) | 350 |
+| [Seraphion](/enemies/seraphion/) | 350 |
 
 ## Equipment
 

@@ -1,9 +1,9 @@
 ---
 title: "Celestial Bulwark星辰记忆"
-description: "Celestial Bulwark的星辰记忆收录 37 个区域事件、27 种怪物、3 名首领与 16 件装备。"
+description: "Celestial Bulwark的星辰记忆有 37 个区域事件、27 种怪物、3 名首领与 16 件装备。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "部分选项只在特定条件下出现；掷骰选项在点数达到或超过目标时成功。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Celestial Bulwark Star Memory"
   - "天上防護牆星辰記憶"
@@ -14,6 +14,12 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/瑟克洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37681
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/迪亚洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37688
 ---
 
 ## 区域事件
@@ -80,41 +86,41 @@ sources:
 
 | 名称 | 探索点数 |
 | --- | --- |
-| Dominion | 100 |
-| Beam Shooter | 100 |
-| Slaughter | 100 |
-| Automata Cavalry | 100 |
-| Triniel | 100 |
-| Via | 70 |
-| Recharger | 70 |
-| Automata Halo | 70 |
-| Saint Hound | 70 |
-| Wrecker | 70 |
-| Templar | 70 |
-| Fanatic | 70 |
-| Brainwashed Xera Empire Footsoldier | 70 |
-| Spirit Kefox | 100 |
-| Evil Spirit Dullahan | 100 |
-| Evil Spirit Salamander | 100 |
-| Elemental Phoenix | 100 |
-| Evil Spirit Alraune | 70 |
-| Fairy Spriggan | 70 |
-| Evil Spirit Serpent | 70 |
-| Fairy Changeling | 70 |
-| Fairy Knocker | 70 |
-| Fairy Gremlin | 70 |
-| Volcanic Bomb | 70 |
-| Elemental Vulkano | 70 |
-| Darkstar Shieldman | 70 |
-| Darkstar Assault Trooper | 70 |
+| [主宰者](/zh-cn/enemies/dominion/) | 100 |
+| [光束射手](/zh-cn/enemies/beam-shooter/) | 100 |
+| [毁灭者](/zh-cn/enemies/slaughter/) | 100 |
+| [卡瓦利机兵](/zh-cn/enemies/automata-cavalry/) | 100 |
+| [Triniel](/zh-cn/enemies/triniel/) | 100 |
+| [维亚](/zh-cn/enemies/via/) | 70 |
+| [充能机兵](/zh-cn/enemies/recharger/) | 70 |
+| [光轮机兵](/zh-cn/enemies/automata-halo/) | 70 |
+| [圣犬](/zh-cn/enemies/saint-hound/) | 70 |
+| [镀漆者](/zh-cn/enemies/wrecker/) | 70 |
+| [光明殿骑士](/zh-cn/enemies/templar/) | 70 |
+| [狂信者](/zh-cn/enemies/fanatic/) | 70 |
+| [Brainwashed Xera Empire Footsoldier](/zh-cn/enemies/brainwashed-xera-empire-footsoldier/) | 70 |
+| [精灵凯福克斯](/zh-cn/enemies/spirit-kefox/) | 100 |
+| [恶灵杜拉汉](/zh-cn/enemies/evil-spirit-dullahan/) | 100 |
+| [恶灵火蜥蜴](/zh-cn/enemies/evil-spirit-salamander/) | 100 |
+| [精灵凤凰](/zh-cn/enemies/elemental-phoenix/) | 100 |
+| [恶灵阿劳涅](/zh-cn/enemies/evil-spirit-alraune/) | 70 |
+| [精灵斯普里根](/zh-cn/enemies/fairy-spriggan/) | 70 |
+| [恶灵蛇妖](/zh-cn/enemies/evil-spirit-serpent/) | 70 |
+| [精灵换生灵](/zh-cn/enemies/fairy-changeling/) | 70 |
+| [精灵诺克](/zh-cn/enemies/fairy-knocker/) | 70 |
+| [精灵葛雷姆林](/zh-cn/enemies/fairy-gremlin/) | 70 |
+| [火山弹](/zh-cn/enemies/volcanic-bomb/) | 70 |
+| [精灵火山](/zh-cn/enemies/elemental-vulkano/) | 70 |
+| [暗星帮盾兵](/zh-cn/enemies/darkstar-shieldman/) | 70 |
+| [暗星帮突击兵](/zh-cn/enemies/darkstar-assault-trooper/) | 70 |
 
 ## 首领
 
 | 名称 | 探索点数 |
 | --- | --- |
-| Viadeus | 350 |
-| Seraphion | 350 |
-| Herald of Judgment | 350 |
+| [维亚迪乌斯](/zh-cn/enemies/viadeus/) | 350 |
+| [塞拉菲翁](/zh-cn/enemies/seraphion/) | 350 |
+| [Herald of Judgment](/zh-cn/enemies/herald-of-judgment/) | 350 |
 
 ## 装备
 

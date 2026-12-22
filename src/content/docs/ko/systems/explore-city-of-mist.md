@@ -3,17 +3,27 @@ title: "안개의 도시 별의 기억"
 description: "안개의 도시의 별의 기억에는 미확인 구역 이벤트 34개, 몬스터 40종, 보스 2명, 장비 26개가 있다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "일부 선택지는 조건을 만족할 때만 나타나며, 주사위 선택지는 눈이 목표 이상이면 성공한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "City of Mist Star Memory"
   - "霧之城市星辰記憶"
-  - "City of Mist星辰记忆"
+  - "雾之都市星辰记忆"
   - "霧の都市の星の記憶"
 sources:
   - title: "Client data build 166: chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/尼希勒姆.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37682
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/剧情怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37691
+  - title: "BWIKI Data:Monster/变异体.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37709
+  - title: "BWIKI 模块:Encounter/雾之都市 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51741
 ---
 
 ## 미확인 구역 이벤트
@@ -72,53 +82,53 @@ sources:
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 음울한 대부 | 60 |
-| 음산한 대모 | 60 |
-| 수줍은 정원사 | 60 |
-| 공허의 굶주림 | 60 |
-| 하얀 사냥개 | 40 |
-| 왕성한 식욕 | 40 |
-| 창백한 급사 | 40 |
-| 커지는 식탐 | 40 |
-| 창백한 경비견 | 40 |
-| 주체 못할 식탐 | 40 |
-| 불편한 식객 | 40 |
-| 까다로운 입맛 | 40 |
-| 존재가 먹힌 자 | 40 |
-| 변덕스러운 식성 | 40 |
-| 공허한 식솔 | 40 |
-| 공허한 문지기 | 40 |
-| 울브즈 베인 | 60 |
-| 어둠 손아귀 | 60 |
-| 날개 인면수 | 60 |
-| 고통의 치천사 | 60 |
-| 글루미 프라임 | 40 |
-| 투스트라 | 40 |
-| 산란충 | 40 |
-| 분진충 | 40 |
-| 글루미 비스트 | 40 |
-| 프롭토 | 40 |
-| 탐색 식별자 | 40 |
-| 칼날 식별자 | 40 |
-| 디어 섀도 | 40 |
-| 초롱 두껍 | 40 |
-| 에투로크 | 40 |
-| 흑색 인면수 | 40 |
-| 휴먼 섀도 | 40 |
-| 닥터 모수스 | 40 |
-| 오염된 다크스타 방패병 | 40 |
-| 오염된 다크스타 돌격병 | 40 |
-| 과식한 식객 | 40 |
-| 모스 로봇 | 40 |
-| 탐식 자개 | 40 |
-| 거대 탐식 자개 | 40 |
+| [음울한 대부](/ko/enemies/sorrowful-godfather/) | 60 |
+| [음산한 대모](/ko/enemies/gloomy-godmother/) | 60 |
+| [수줍은 정원사](/ko/enemies/shy-gardener/) | 60 |
+| [공허의 굶주림](/ko/enemies/hunger-of-the-void/) | 60 |
+| [하얀 사냥개](/ko/enemies/white-hunting-dog/) | 40 |
+| [왕성한 식욕](/ko/enemies/hearty-appetite/) | 40 |
+| [창백한 급사](/ko/enemies/pale-messenger/) | 40 |
+| [커지는 식탐](/ko/enemies/growing-gluttony/) | 40 |
+| [창백한 경비견](/ko/enemies/pale-guard-dog/) | 40 |
+| [주체 못할 식탐](/ko/enemies/uncontrollable-gluttony/) | 40 |
+| [불편한 식객](/ko/enemies/uncomfortable-guest/) | 40 |
+| [까다로운 입맛](/ko/enemies/picky-palate/) | 40 |
+| [존재가 먹힌 자](/ko/enemies/the-devoured-one/) | 40 |
+| [변덕스러운 식성](/ko/enemies/fickle-taste/) | 40 |
+| [공허한 식솔](/ko/enemies/empty-mouths/) | 40 |
+| [공허한 문지기](/ko/enemies/empty-gatekeeper/) | 40 |
+| [울브즈 베인](/ko/enemies/wolves-bane/) | 60 |
+| [어둠 손아귀](/ko/enemies/dark-grip/) | 60 |
+| [날개 인면수](/ko/enemies/winged-humanoid-beast/) | 60 |
+| [고통의 치천사](/ko/enemies/seraphim-of-pain/) | 60 |
+| [글루미 프라임](/ko/enemies/gloomy-prime/) | 40 |
+| [투스트라](/ko/enemies/tustra/) | 40 |
+| [산란충](/ko/enemies/broodling/) | 40 |
+| [분진충](/ko/enemies/dust-mite/) | 40 |
+| [글루미 비스트](/ko/enemies/gloomy-beast/) | 40 |
+| [프롭토](/ko/enemies/phropto/) | 40 |
+| [탐색 식별자](/ko/enemies/scout-identifier/) | 40 |
+| [칼날 식별자](/ko/enemies/blade-identifier/) | 40 |
+| [디어 섀도](/ko/enemies/deer-shadow/) | 40 |
+| [초롱 두껍](/ko/enemies/lantern-toad/) | 40 |
+| [에투로크](/ko/enemies/eturok/) | 40 |
+| [흑색 인면수](/ko/enemies/dark-humanoid-beast/) | 40 |
+| [휴먼 섀도](/ko/enemies/human-shadow/) | 40 |
+| [닥터 모수스](/ko/enemies/doctor-mosus/) | 40 |
+| [오염된 다크스타 방패병](/ko/enemies/corrupted-darkstar-shieldman/) | 40 |
+| [오염된 다크스타 돌격병](/ko/enemies/corrupted-darkstar-assault-trooper/) | 40 |
+| [과식한 식객](/ko/enemies/overindulgent-eater/) | 40 |
+| [모스 로봇](/ko/enemies/moss-robot/) | 40 |
+| [탐식 자개](/ko/enemies/gluttonous-mother-of-pearl/) | 40 |
+| [거대 탐식 자개](/ko/enemies/giant-gluttonous-mother-of-pearl/) | 40 |
 
 ## 보스
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 가주 | 350 |
-| 단꿈 | 350 |
+| [가주](/ko/enemies/family-head/) | 350 |
+| [단꿈](/ko/enemies/sweet-dream/) | 350 |
 
 ## 장비
 

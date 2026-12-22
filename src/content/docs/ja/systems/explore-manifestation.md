@@ -3,7 +3,7 @@ title: "カオス具現化"
 description: "カオス具現化では 5 のカオスを繰り返し挑戦でき、それぞれ 6 段階の難易度で敵レベルと報酬が異なる。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "各カオスの最初の難易度はストーリーのクリアで解放される。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Chaos Manifestation"
   - "卡厄思顯現"
@@ -13,6 +13,16 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI 模块:Encounter/蓝罐 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51739
+  - title: "BWIKI 模块:Encounter/双星的暗影 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51740
+  - title: "BWIKI 模块:Encounter/雾之都市 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51741
+  - title: "BWIKI 模块:Encounter/裁决之沼 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51742
+  - title: "BWIKI 模块:Encounter/降临的混沌 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51743
 ---
 
 ## 青い壺

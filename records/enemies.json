@@ -1,0 +1,23 @@
+{
+ "_about": "Released Chaos areas. Each row gives the client title, an English STOVE notice in updates.json naming the area, and the number of Exploration Archive monster and boss entries with hide=NO checked in this build. Review both the areas and their membership before changing builds.",
+ "build": 166,
+ "areas": {
+  "chaos_01": ["The Blue Pot", "12012929", 43],
+  "chaos_02": ["Twin Star's Shadow", "12012929", 47],
+  "chaos_03": ["City of Mist", "12012929", 42],
+  "chaos_04": ["Swamp of Judgment", "12012929", 39],
+  "chaos_05": ["The Foretold Ruin", "12012929", 36],
+  "chaos_06": ["Laboratory 0", "11202695", 42],
+  "chaos_07": ["Burning Life", "12012929", 45],
+  "chaos_08": ["Theater of Illusions", "13168282", 38],
+  "chaos_09": ["The Kaleidoscope Hatchery", "14123773", 51],
+  "chaos_10": ["Celestial Bulwark", "14593128", 30]
+ },
+ "_actionNames": "Exact client names that also occur in the prose checker’s hedge patterns, checked against each edition on generation.",
+ "actionNames": {
+  "card@name@1005010_01_pt1_10": {"en": "Unknown", "zh-TW": "未知", "zh-CN": "未知", "ja": "不明", "ko": "알 수 없음"},
+  "card@name@3000281_50_pt1_10": {"en": "Attack Signal", "zh-TW": "攻擊信號", "zh-CN": "攻击信号", "ja": "攻撃信号", "ko": "공격 신호"},
+  "card@name@3000281_50_pt1_11": {"en": "Random Signal", "zh-TW": "隨機信號", "zh-CN": "随机信号", "ja": "ランダム信号", "ko": "무작위 신호"},
+  "card@name@3000281_50_pt1_14": {"en": "Uncertain Signal", "zh-TW": "不穩定的信號", "zh-CN": "不明信号", "ja": "不確かな信号", "ko": "불확실 신호"}
+ }
+}

@@ -1,12 +1,12 @@
 ---
 title: "第0研究所星辰記憶"
-description: "第0研究所的星辰記憶收錄 39 個區域事件、39 種怪物、3 名首領與 32 件裝備。"
+description: "第0研究所的星辰記憶有 39 個區域事件、39 種怪物、3 名首領與 32 件裝備。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "部分選項只在特定條件下出現；擲骰選項在點數達到或超過目標時成功。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Laboratory 0 Star Memory"
-  - "Laboratory 0星辰记忆"
+  - "第零研究所星辰记忆"
   - "第0研究所の星の記憶"
   - "제 0 연구소 별의 기억"
 sources:
@@ -14,6 +14,18 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/尼希勒姆.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37682
+  - title: "BWIKI Data:Monster/模式怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37683
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/剧情怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37691
+  - title: "BWIKI Data:Monster/变异体.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37709
+  - title: "BWIKI 模块:Encounter/第零研究所 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51744
 ---
 
 ## 區域事件
@@ -82,53 +94,53 @@ sources:
 
 | 名稱 | 探索點數 |
 | --- | --- |
-| 憂鬱的教父 | 60 |
-| 陰森的教母 | 60 |
-| 害羞的園丁 | 60 |
-| 虛無飢餓 | 60 |
-| 喪失的飢餓 | 60 |
-| 冷酷的教父 | 60 |
-| 白色獵犬 | 40 |
-| 旺盛的食欲 | 40 |
-| 蒼白的僕從 | 40 |
-| 增強的食欲 | 40 |
-| 蒼白的警衛犬 | 40 |
-| 無法克制的食欲 | 40 |
-| 不便的食客 | 40 |
-| 挑剔的口味 | 40 |
-| 被吞噬的存在 | 40 |
-| 善變的口味 | 40 |
-| 虛無的家人 | 40 |
-| 虛無的門衛 | 40 |
-| 狼之剋星 | 60 |
-| 暗影之爪 | 60 |
-| 翅翼人面獸 | 60 |
-| 痛苦熾天使 | 60 |
-| 格魯米．普萊姆 | 40 |
-| 圖斯特拉 | 40 |
-| 產卵蟲 | 40 |
-| 粉塵蟲 | 40 |
-| 陰鬱獸 | 40 |
-| 弗洛普托 | 40 |
-| 搜索識別者 | 40 |
-| 刀刃識別者 | 40 |
-| 鹿之暗影 | 40 |
-| 燈籠蟾蜍 | 40 |
-| 埃圖洛克 | 40 |
-| 黑色人面獸 | 40 |
-| 人類暗影 | 40 |
-| 特殊資產回收專家 | 40 |
-| 劃傷魔 | 40 |
-| 迪貝倫 | 40 |
-| 受壓制的僕人 | 60 |
+| [憂鬱的教父](/zh-tw/enemies/sorrowful-godfather/) | 60 |
+| [陰森的教母](/zh-tw/enemies/gloomy-godmother/) | 60 |
+| [害羞的園丁](/zh-tw/enemies/shy-gardener/) | 60 |
+| [虛無飢餓](/zh-tw/enemies/hunger-of-the-void/) | 60 |
+| [喪失的飢餓](/zh-tw/enemies/hunger-of-loss/) | 60 |
+| [冷酷的教父](/zh-tw/enemies/chilling-godfather/) | 60 |
+| [白色獵犬](/zh-tw/enemies/white-hunting-dog/) | 40 |
+| [旺盛的食欲](/zh-tw/enemies/hearty-appetite/) | 40 |
+| [蒼白的僕從](/zh-tw/enemies/pale-messenger/) | 40 |
+| [增強的食欲](/zh-tw/enemies/growing-gluttony/) | 40 |
+| [蒼白的警衛犬](/zh-tw/enemies/pale-guard-dog/) | 40 |
+| [無法克制的食欲](/zh-tw/enemies/uncontrollable-gluttony/) | 40 |
+| [不便的食客](/zh-tw/enemies/uncomfortable-guest/) | 40 |
+| [挑剔的口味](/zh-tw/enemies/picky-palate/) | 40 |
+| [被吞噬的存在](/zh-tw/enemies/the-devoured-one/) | 40 |
+| [善變的口味](/zh-tw/enemies/fickle-taste/) | 40 |
+| [虛無的家人](/zh-tw/enemies/empty-mouths/) | 40 |
+| [虛無的門衛](/zh-tw/enemies/empty-gatekeeper/) | 40 |
+| [狼之剋星](/zh-tw/enemies/wolves-bane/) | 60 |
+| [暗影之爪](/zh-tw/enemies/dark-grip/) | 60 |
+| [翅翼人面獸](/zh-tw/enemies/winged-humanoid-beast/) | 60 |
+| [痛苦熾天使](/zh-tw/enemies/seraphim-of-pain/) | 60 |
+| [格魯米．普萊姆](/zh-tw/enemies/gloomy-prime/) | 40 |
+| [圖斯特拉](/zh-tw/enemies/tustra/) | 40 |
+| [產卵蟲](/zh-tw/enemies/broodling/) | 40 |
+| [粉塵蟲](/zh-tw/enemies/dust-mite/) | 40 |
+| [陰鬱獸](/zh-tw/enemies/gloomy-beast/) | 40 |
+| [弗洛普托](/zh-tw/enemies/phropto/) | 40 |
+| [搜索識別者](/zh-tw/enemies/scout-identifier/) | 40 |
+| [刀刃識別者](/zh-tw/enemies/blade-identifier/) | 40 |
+| [鹿之暗影](/zh-tw/enemies/deer-shadow/) | 40 |
+| [燈籠蟾蜍](/zh-tw/enemies/lantern-toad/) | 40 |
+| [埃圖洛克](/zh-tw/enemies/eturok/) | 40 |
+| [黑色人面獸](/zh-tw/enemies/dark-humanoid-beast/) | 40 |
+| [人類暗影](/zh-tw/enemies/human-shadow/) | 40 |
+| [特殊資產回收專家](/zh-tw/enemies/special-asset-recovery-specialist/) | 40 |
+| [劃傷魔](/zh-tw/enemies/scratcher/) | 40 |
+| [迪貝倫](/zh-tw/enemies/dibellum/) | 40 |
+| [受壓制的僕人](/zh-tw/enemies/oppressed-servant/) | 60 |
 
 ## 首領
 
 | 名稱 | 探索點數 |
 | --- | --- |
-| 家主 | 350 |
-| 美夢 | 350 |
-| 渴望的啟動 | 350 |
+| [家主](/zh-tw/enemies/family-head/) | 350 |
+| [美夢](/zh-tw/enemies/sweet-dream/) | 350 |
+| [渴望的啟動](/zh-tw/enemies/beginning-of-desire/) | 350 |
 
 ## 裝備
 

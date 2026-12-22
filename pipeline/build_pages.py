@@ -788,14 +788,16 @@ def home(lang):
             f"## {SEC['title'][lang]}", "", f"| {SEC['section'][lang]} | {SEC['count'][lang]} |", "| --- | --- |",
             f"| [{h['combatants']}]({prefix}/combatants/) | {SEC['n_comb'][lang].format(n=len(RELEASED), a=min(r['date'] for r in RELEASED.values()), b=max(r['date'] for r in RELEASED.values()))} |",
             f"| [{PL['idx_title'][lang]}]({prefix}/partners/) | {SEC['n_part'][lang].format(n=len(PARTNERS))} |", ""]
-    # The systems and update history sections, once build_systems.py and build_updates.py have written them.
+    # Each Chaos area links its enemies, so every enemy is two links from home.
     base = DOCS / folder if folder else DOCS
-    for sec, order in (("systems", "systems.json"), ("updates", "updates.json")):
+    for sec, order in (("enemies", "enemies.json"), ("systems", "systems.json"), ("updates", "updates.json")):
         idx = base / sec / "index.md"
         if not idx.exists():
             continue
         body += [f"## {page_title(idx)}", "", f"- [{page_title(idx)}]({prefix}/{sec}/)"]
         subs = json.loads((ROOT / "src" / order).read_text())
+        if sec == "enemies":
+            subs = subs["areas"]
         # System topic indexes link their detail pages. Keep the full list in the sidebar.
         if sec == "systems":
             topics = {p.stem.removeprefix("system_") for p in Path(__file__).parent.glob("system_*.py")}

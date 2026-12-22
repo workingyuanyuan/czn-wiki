@@ -1,12 +1,12 @@
 ---
 title: "萬花筒孵化場星辰記憶"
-description: "萬花筒孵化場的星辰記憶收錄 41 個區域事件、47 種怪物、4 名首領與 18 件裝備。"
+description: "萬花筒孵化場的星辰記憶有 41 個區域事件、47 種怪物、4 名首領與 18 件裝備。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "部分選項只在特定條件下出現；擲骰選項在點數達到或超過目標時成功。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "The Kaleidoscope Hatchery Star Memory"
-  - "The Kaleidoscope Hatchery星辰记忆"
+  - "万花筒孵化场星辰记忆"
   - "万華鏡の孵化場の星の記憶"
   - "만화경의 부화장 별의 기억"
 sources:
@@ -14,6 +14,16 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/尼希勒姆.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37682
+  - title: "BWIKI Data:Monster/模式怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37683
+  - title: "BWIKI Data:Monster/入侵者.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37684
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 ## 區域事件
@@ -84,62 +94,62 @@ sources:
 
 | 名稱 | 探索點數 |
 | --- | --- |
-| 阿瓦里提亞 | 40 |
-| 拉瓦加格 | 40 |
-| 阿比圖姆 | 60 |
-| 岩甲蟲 | 60 |
-| 翼甲蟲 | 60 |
-| 甲蟲 | 60 |
-| 菁英士兵 | 60 |
-| 深淵蟲 | 60 |
-| 單刃雷普塔斯 | 40 |
-| 雙刃雷普塔斯 | 40 |
-| 光禿鐵殼蟲 | 40 |
-| 波爾德 | 40 |
-| 重甲蟲 | 40 |
-| 蜂蜜罐波爾德 | 40 |
-| 尖刺血生蟲 | 40 |
-| 裝甲庫勒提 | 40 |
-| 庫勒提 | 40 |
-| 刀刃士兵 | 40 |
-| 鋼鐵重甲蟲 | 40 |
-| 暗影士兵 | 40 |
-| 飛行吸血鬼 | 40 |
-| 血生蟲 | 40 |
-| 爆裂蟲 | 40 |
-| 巨人士兵 | 40 |
-| 憂鬱的教父 | 60 |
-| 陰森的教母 | 60 |
-| 害羞的園丁 | 60 |
-| 虛無飢餓 | 60 |
-| 白色獵犬 | 40 |
-| 旺盛的食欲 | 40 |
-| 蒼白的僕從 | 40 |
-| 增強的食欲 | 40 |
-| 蒼白的警衛犬 | 40 |
-| 無法克制的食欲 | 40 |
-| 不便的食客 | 40 |
-| 挑剔的口味 | 40 |
-| 被吞噬的存在 | 40 |
-| 善變的口味 | 40 |
-| 虛無的家人 | 40 |
-| 虛無的門衛 | 40 |
-| 生物學家費歐 | 40 |
-| 鋼鐵之雨士兵 | 40 |
-| 散佈者 | 40 |
-| 普魯伊德 | 40 |
-| 暗星盾兵 | 40 |
-| 暗星突擊兵 | 40 |
-| 暗星研究員 | 40 |
+| [阿瓦里提亞](/zh-tw/enemies/avaritia/) | 40 |
+| [拉瓦加格](/zh-tw/enemies/rabagagh/) | 40 |
+| [阿比圖姆](/zh-tw/enemies/arbitum/) | 60 |
+| [岩甲蟲](/zh-tw/enemies/rock-shell-bug/) | 60 |
+| [翼甲蟲](/zh-tw/enemies/flying-shell-bug/) | 60 |
+| [甲蟲](/zh-tw/enemies/shell-bug/) | 60 |
+| [菁英士兵](/zh-tw/enemies/soldier-prime/) | 60 |
+| [深淵蟲](/zh-tw/enemies/abyssal-bug/) | 60 |
+| [單刃雷普塔斯](/zh-tw/enemies/single-edged-reptatus/) | 40 |
+| [雙刃雷普塔斯](/zh-tw/enemies/double-edged-reptatus/) | 40 |
+| [光禿鐵殼蟲](/zh-tw/enemies/bare-tougherbug/) | 40 |
+| [波爾德](/zh-tw/enemies/porde/) | 40 |
+| [重甲蟲](/zh-tw/enemies/heavy-shell-bug/) | 40 |
+| [蜂蜜罐波爾德](/zh-tw/enemies/honey-pot-porde/) | 40 |
+| [尖刺血生蟲](/zh-tw/enemies/thorned-hemoptera/) | 40 |
+| [裝甲庫勒提](/zh-tw/enemies/armored-kurete/) | 40 |
+| [庫勒提](/zh-tw/enemies/kurete/) | 40 |
+| [刀刃士兵](/zh-tw/enemies/soldier-blade/) | 40 |
+| [鋼鐵重甲蟲](/zh-tw/enemies/cast-iron-heavy-shell-bug/) | 40 |
+| [暗影士兵](/zh-tw/enemies/soldier-shadow/) | 40 |
+| [飛行吸血鬼](/zh-tw/enemies/flying-vamp/) | 40 |
+| [血生蟲](/zh-tw/enemies/hemoptera/) | 40 |
+| [爆裂蟲](/zh-tw/enemies/rupture-bug/) | 40 |
+| [巨人士兵](/zh-tw/enemies/soldier-giant/) | 40 |
+| [憂鬱的教父](/zh-tw/enemies/sorrowful-godfather/) | 60 |
+| [陰森的教母](/zh-tw/enemies/gloomy-godmother/) | 60 |
+| [害羞的園丁](/zh-tw/enemies/shy-gardener/) | 60 |
+| [虛無飢餓](/zh-tw/enemies/hunger-of-the-void/) | 60 |
+| [白色獵犬](/zh-tw/enemies/white-hunting-dog/) | 40 |
+| [旺盛的食欲](/zh-tw/enemies/hearty-appetite/) | 40 |
+| [蒼白的僕從](/zh-tw/enemies/pale-messenger/) | 40 |
+| [增強的食欲](/zh-tw/enemies/growing-gluttony/) | 40 |
+| [蒼白的警衛犬](/zh-tw/enemies/pale-guard-dog/) | 40 |
+| [無法克制的食欲](/zh-tw/enemies/uncontrollable-gluttony/) | 40 |
+| [不便的食客](/zh-tw/enemies/uncomfortable-guest/) | 40 |
+| [挑剔的口味](/zh-tw/enemies/picky-palate/) | 40 |
+| [被吞噬的存在](/zh-tw/enemies/the-devoured-one/) | 40 |
+| [善變的口味](/zh-tw/enemies/fickle-taste/) | 40 |
+| [虛無的家人](/zh-tw/enemies/empty-mouths/) | 40 |
+| [虛無的門衛](/zh-tw/enemies/empty-gatekeeper/) | 40 |
+| [生物學家費歐](/zh-tw/enemies/biologist-pio/) | 40 |
+| [鋼鐵之雨士兵](/zh-tw/enemies/ironrain-soldier/) | 40 |
+| [散佈者](/zh-tw/enemies/spreader/) | 40 |
+| [普魯伊德](/zh-tw/enemies/fluider/) | 40 |
+| [暗星盾兵](/zh-tw/enemies/darkstar-shieldman/) | 40 |
+| [暗星突擊兵](/zh-tw/enemies/darkstar-assault-trooper/) | 40 |
+| [暗星研究員](/zh-tw/enemies/dark-star-research-center/) | 40 |
 
 ## 首領
 
 | 名稱 | 探索點數 |
 | --- | --- |
-| 貝勒庫拉 | 350 |
-| 波勒米卡 | 350 |
-| 阿巴爾克 | 350 |
-| 艾妮絲 | 350 |
+| [貝勒庫拉](/zh-tw/enemies/bercula/) | 350 |
+| [波勒米卡](/zh-tw/enemies/formica/) | 350 |
+| [阿巴爾克](/zh-tw/enemies/aavarck/) | 350 |
+| [艾妮絲](/zh-tw/enemies/anis/) | 350 |
 
 ## 裝備
 

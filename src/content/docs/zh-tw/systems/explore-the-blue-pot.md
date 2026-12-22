@@ -1,12 +1,12 @@
 ---
 title: "藍壺星辰記憶"
-description: "藍壺的星辰記憶收錄 28 個區域事件、41 種怪物、2 名首領與 26 件裝備。"
+description: "藍壺的星辰記憶有 28 個區域事件、41 種怪物、2 名首領與 26 件裝備。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "部分選項只在特定條件下出現；擲骰選項在點數達到或超過目標時成功。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "The Blue Pot Star Memory"
-  - "The Blue Pot星辰记忆"
+  - "蓝罐星辰记忆"
   - "青い壺の星の記憶"
   - "푸른 항아리 별의 기억"
 sources:
@@ -14,6 +14,16 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/卡厄思使团.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37689
+  - title: "BWIKI Data:Monster/剧情怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37691
+  - title: "BWIKI Data:Monster/变异体.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37709
+  - title: "BWIKI 模块:Encounter/蓝罐 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51739
 ---
 
 ## 區域事件
@@ -66,54 +76,54 @@ sources:
 
 | 名稱 | 探索點數 |
 | --- | --- |
-| 狼之剋星 | 60 |
-| 暗影之爪 | 60 |
-| 翅翼人面獸 | 60 |
-| 痛苦熾天使 | 60 |
-| 格魯米．普萊姆 | 40 |
-| 水球 | 40 |
-| 圖斯特拉 | 40 |
-| 產卵蟲 | 40 |
-| 粉塵蟲 | 40 |
-| 陰鬱獸 | 40 |
-| 弗洛普托 | 40 |
-| 搜索識別者 | 40 |
-| 刀刃識別者 | 40 |
-| 鹿之暗影 | 40 |
-| 燈籠蟾蜍 | 40 |
-| 埃圖洛克 | 40 |
-| 黑色人面獸 | 40 |
-| 人類暗影 | 40 |
-| 食屍鬼 | 40 |
-| 凶戾食屍鬼 | 40 |
-| 狂暴食屍鬼 | 40 |
-| 密教仲裁者 | 60 |
-| 腐爛收割者 | 60 |
-| 捕獸者 | 60 |
-| 七臂怪 | 60 |
-| 送葬者食屍鬼 | 40 |
-| 馬格特 | 40 |
-| 駝背獸 | 40 |
-| 食人魔 | 40 |
-| 嗅探者 | 40 |
-| 奴隸食屍鬼 | 40 |
-| 赫克斯 | 40 |
-| 迅雷跑者 | 40 |
-| 竊取者 | 40 |
-| 跟蹤者 | 40 |
-| 初階教徒 | 40 |
-| 中階教徒 | 40 |
-| 高階教徒 | 40 |
-| 被捕的俘虜 | 40 |
-| 異端審問官 | 40 |
-| 異端審問官 | 40 |
+| [狼之剋星](/zh-tw/enemies/wolves-bane/) | 60 |
+| [暗影之爪](/zh-tw/enemies/dark-grip/) | 60 |
+| [翅翼人面獸](/zh-tw/enemies/winged-humanoid-beast/) | 60 |
+| [痛苦熾天使](/zh-tw/enemies/seraphim-of-pain/) | 60 |
+| [格魯米．普萊姆](/zh-tw/enemies/gloomy-prime/) | 40 |
+| [水球](/zh-tw/enemies/aqua-ball/) | 40 |
+| [圖斯特拉](/zh-tw/enemies/tustra/) | 40 |
+| [產卵蟲](/zh-tw/enemies/broodling/) | 40 |
+| [粉塵蟲](/zh-tw/enemies/dust-mite/) | 40 |
+| [陰鬱獸](/zh-tw/enemies/gloomy-beast/) | 40 |
+| [弗洛普托](/zh-tw/enemies/phropto/) | 40 |
+| [搜索識別者](/zh-tw/enemies/scout-identifier/) | 40 |
+| [刀刃識別者](/zh-tw/enemies/blade-identifier/) | 40 |
+| [鹿之暗影](/zh-tw/enemies/deer-shadow/) | 40 |
+| [燈籠蟾蜍](/zh-tw/enemies/lantern-toad/) | 40 |
+| [埃圖洛克](/zh-tw/enemies/eturok/) | 40 |
+| [黑色人面獸](/zh-tw/enemies/dark-humanoid-beast/) | 40 |
+| [人類暗影](/zh-tw/enemies/human-shadow/) | 40 |
+| [食屍鬼](/zh-tw/enemies/ghoul/) | 40 |
+| [凶戾食屍鬼](/zh-tw/enemies/slash-ghoul/) | 40 |
+| [狂暴食屍鬼](/zh-tw/enemies/snap-ghoul/) | 40 |
+| [密教仲裁者](/zh-tw/enemies/cultist-arbiter/) | 60 |
+| [腐爛收割者](/zh-tw/enemies/rotten-ripper/) | 60 |
+| [捕獸者](/zh-tw/enemies/trapper/) | 60 |
+| [七臂怪](/zh-tw/enemies/seven-arms/) | 60 |
+| [送葬者食屍鬼](/zh-tw/enemies/ghoul-undertaker/) | 40 |
+| [馬格特](/zh-tw/enemies/maggot/) | 40 |
+| [駝背獸](/zh-tw/enemies/hunchback/) | 40 |
+| [食人魔](/zh-tw/enemies/man-eater/) | 40 |
+| [嗅探者](/zh-tw/enemies/snipper/) | 40 |
+| [奴隸食屍鬼](/zh-tw/enemies/ghoul-slave/) | 40 |
+| [赫克斯](/zh-tw/enemies/hexer/) | 40 |
+| [迅雷跑者](/zh-tw/enemies/bolt-runner/) | 40 |
+| [竊取者](/zh-tw/enemies/steeler/) | 40 |
+| [跟蹤者](/zh-tw/enemies/stalker/) | 40 |
+| [初階教徒](/zh-tw/enemies/junior-heretic/) | 40 |
+| [中階教徒](/zh-tw/enemies/senior-heretic/) | 40 |
+| [高階教徒](/zh-tw/enemies/elite-heretic/) | 40 |
+| [被捕的俘虜](/zh-tw/enemies/captured-prisoner/) | 40 |
+| [異端審問官](/zh-tw/enemies/heretic-interrogator/) | 40 |
+| [異端審問官](/zh-tw/enemies/heretic-interrogator/) | 40 |
 
 ## 首領
 
 | 名稱 | 探索點數 |
 | --- | --- |
-| 肯特里斯 | 350 |
-| 靈魂收割者 | 350 |
+| [肯特里斯](/zh-tw/enemies/kentris/) | 350 |
+| [靈魂收割者](/zh-tw/enemies/soul-collector/) | 350 |
 
 ## 裝備
 

@@ -3,17 +3,25 @@ title: "심판의 늪 별의 기억"
 description: "심판의 늪의 별의 기억에는 미확인 구역 이벤트 32개, 몬스터 37종, 보스 2명, 장비 27개가 있다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "일부 선택지는 조건을 만족할 때만 나타나며, 주사위 선택지는 눈이 목표 이상이면 성공한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Swamp of Judgment Star Memory"
   - "審判之沼星辰記憶"
-  - "Swamp of Judgment星辰记忆"
+  - "裁决之沼星辰记忆"
   - "裁きの沼の星の記憶"
 sources:
   - title: "Client data build 166: chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/瑟克洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37681
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/迪亚洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37688
+  - title: "BWIKI 模块:Encounter/裁决之沼 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51742
 ---
 
 ## 미확인 구역 이벤트
@@ -70,50 +78,50 @@ sources:
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 정령 캐폭스 | 60 |
-| 악령 듀라한 | 60 |
-| 악령 샐러맨더 | 60 |
-| 정령 피닉스 | 60 |
-| 악령 알라우네 | 40 |
-| 요정 스프리건 | 40 |
-| 악령 서펀트 | 40 |
-| 요정 체인질링 | 40 |
-| 요정 노커 | 40 |
-| 요정 그렘린 | 40 |
-| 화산탄 | 40 |
-| 정령 불카노 | 40 |
-| 요정 라바 | 40 |
-| 정령 보가트 | 40 |
-| 악령 아르고스 | 40 |
-| 체인질링 씨앗 | 40 |
-| 도미니온 | 60 |
-| 빔슈터 | 60 |
-| 슬로터 | 60 |
-| 오토마타 카발리 | 60 |
-| 리차져 | 40 |
-| 오토마타 헤일로 | 40 |
-| 세인트 하운드 | 40 |
-| 래커 | 40 |
-| 템플러 | 40 |
-| 광신자 | 40 |
-| 오토마타 골렘 | 40 |
-| 오토마타 리퍼 | 40 |
-| 스칼렛 오라클 | 40 |
-| 테스투도 | 40 |
-| 인디고 오라클 | 40 |
-| 다크스타 방패병 | 40 |
-| 다크스타 돌격병 | 40 |
-| 다크스타 연구원 | 40 |
-| 루티 | 40 |
-| 노신 | 60 |
-| 숲지기 | 60 |
+| [정령 캐폭스](/ko/enemies/spirit-kefox/) | 60 |
+| [악령 듀라한](/ko/enemies/evil-spirit-dullahan/) | 60 |
+| [악령 샐러맨더](/ko/enemies/evil-spirit-salamander/) | 60 |
+| [정령 피닉스](/ko/enemies/elemental-phoenix/) | 60 |
+| [악령 알라우네](/ko/enemies/evil-spirit-alraune/) | 40 |
+| [요정 스프리건](/ko/enemies/fairy-spriggan/) | 40 |
+| [악령 서펀트](/ko/enemies/evil-spirit-serpent/) | 40 |
+| [요정 체인질링](/ko/enemies/fairy-changeling/) | 40 |
+| [요정 노커](/ko/enemies/fairy-knocker/) | 40 |
+| [요정 그렘린](/ko/enemies/fairy-gremlin/) | 40 |
+| [화산탄](/ko/enemies/volcanic-bomb/) | 40 |
+| [정령 불카노](/ko/enemies/elemental-vulkano/) | 40 |
+| [요정 라바](/ko/enemies/fairy-lava/) | 40 |
+| [정령 보가트](/ko/enemies/elemental-bogart/) | 40 |
+| [악령 아르고스](/ko/enemies/evil-spirit-argos/) | 40 |
+| [체인질링 씨앗](/ko/enemies/changeling-seed/) | 40 |
+| [도미니온](/ko/enemies/dominion/) | 60 |
+| [빔슈터](/ko/enemies/beam-shooter/) | 60 |
+| [슬로터](/ko/enemies/slaughter/) | 60 |
+| [오토마타 카발리](/ko/enemies/automata-cavalry/) | 60 |
+| [리차져](/ko/enemies/recharger/) | 40 |
+| [오토마타 헤일로](/ko/enemies/automata-halo/) | 40 |
+| [세인트 하운드](/ko/enemies/saint-hound/) | 40 |
+| [래커](/ko/enemies/wrecker/) | 40 |
+| [템플러](/ko/enemies/templar/) | 40 |
+| [광신자](/ko/enemies/fanatic/) | 40 |
+| [오토마타 골렘](/ko/enemies/automata-golem/) | 40 |
+| [오토마타 리퍼](/ko/enemies/automata-reaper/) | 40 |
+| [스칼렛 오라클](/ko/enemies/scarlet-oracle/) | 40 |
+| [테스투도](/ko/enemies/testudo/) | 40 |
+| [인디고 오라클](/ko/enemies/indigo-oracle/) | 40 |
+| [다크스타 방패병](/ko/enemies/darkstar-shieldman/) | 40 |
+| [다크스타 돌격병](/ko/enemies/darkstar-assault-trooper/) | 40 |
+| [다크스타 연구원](/ko/enemies/dark-star-research-center/) | 40 |
+| [루티](/ko/enemies/looty/) | 40 |
+| [노신](/ko/enemies/senior-vassal/) | 60 |
+| [숲지기](/ko/enemies/forest-keeper/) | 60 |
 
 ## 보스
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 산신 | 350 |
-| 역신 | 350 |
+| [산신](/ko/enemies/elemental-spirit/) | 350 |
+| [역신](/ko/enemies/plague-lord/) | 350 |
 
 ## 장비
 

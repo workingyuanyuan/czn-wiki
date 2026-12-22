@@ -3,17 +3,27 @@ title: "万華鏡の孵化場の星の記憶"
 description: "万華鏡の孵化場の星の記憶にはエリアのイベント 41、モンスター 47、ボス 4、装備 18 が載る。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "一部の選択肢は条件を満たしたときだけ現れる。ダイスの選択肢は出目が目標以上で成功する。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "The Kaleidoscope Hatchery Star Memory"
   - "萬花筒孵化場星辰記憶"
-  - "The Kaleidoscope Hatchery星辰记忆"
+  - "万花筒孵化场星辰记忆"
   - "만화경의 부화장 별의 기억"
 sources:
   - title: "Client data build 166: chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/尼希勒姆.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37682
+  - title: "BWIKI Data:Monster/模式怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37683
+  - title: "BWIKI Data:Monster/入侵者.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37684
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 ## エリアのイベント
@@ -84,62 +94,62 @@ sources:
 
 | 名前 | 探査ポイント |
 | --- | --- |
-| アヴァリティア | 40 |
-| ラバガグ | 40 |
-| アルビトゥム | 60 |
-| 岩の甲殻虫 | 60 |
-| 羽の甲殻虫 | 60 |
-| 甲殻虫 | 60 |
-| ソルジャープライム | 60 |
-| 奈落の虫 | 60 |
-| 片刃レプタトゥス | 40 |
-| 双刃レプタトゥス | 40 |
-| つるつる硬虫 | 40 |
-| フォルデ | 40 |
-| 重甲虫 | 40 |
-| ハチミツの壺のフォルデ | 40 |
-| トゲの血生虫 | 40 |
-| アーマードクルテ | 40 |
-| クルテ | 40 |
-| ソルジャーブレイド | 40 |
-| 銑鉄の重甲虫 | 40 |
-| ソルジャーシャドー | 40 |
-| フライングヴァンプ | 40 |
-| 血生虫 | 40 |
-| 破裂虫 | 40 |
-| ソルジャージャイアント | 40 |
-| 鬱陶しい代父 | 60 |
-| 陰気な代母 | 60 |
-| 恥ずかしがり屋の庭師 | 60 |
-| 空虚な飢え | 60 |
-| 白い猟犬 | 40 |
-| 旺盛な食欲 | 40 |
-| 青白い給仕 | 40 |
-| 強まる食欲 | 40 |
-| 青白い番犬 | 40 |
-| 止まらない食欲 | 40 |
-| 気まずい食客 | 40 |
-| 激しい好き嫌い | 40 |
-| 存在を喰われた者 | 40 |
-| 気まぐれな好き嫌い | 40 |
-| 空虚な家族 | 40 |
-| 空虚な門番 | 40 |
-| 生物学者ピオ | 40 |
-| アイアンレイン兵 | 40 |
-| スプレダー | 40 |
-| フリュード | 40 |
-| ダークスターの重装歩兵 | 40 |
-| ダークスターの突撃兵 | 40 |
-| ダークスター研究員 | 40 |
+| [アヴァリティア](/ja/enemies/avaritia/) | 40 |
+| [ラバガグ](/ja/enemies/rabagagh/) | 40 |
+| [アルビトゥム](/ja/enemies/arbitum/) | 60 |
+| [岩の甲殻虫](/ja/enemies/rock-shell-bug/) | 60 |
+| [羽の甲殻虫](/ja/enemies/flying-shell-bug/) | 60 |
+| [甲殻虫](/ja/enemies/shell-bug/) | 60 |
+| [ソルジャープライム](/ja/enemies/soldier-prime/) | 60 |
+| [奈落の虫](/ja/enemies/abyssal-bug/) | 60 |
+| [片刃レプタトゥス](/ja/enemies/single-edged-reptatus/) | 40 |
+| [双刃レプタトゥス](/ja/enemies/double-edged-reptatus/) | 40 |
+| [つるつる硬虫](/ja/enemies/bare-tougherbug/) | 40 |
+| [フォルデ](/ja/enemies/porde/) | 40 |
+| [重甲虫](/ja/enemies/heavy-shell-bug/) | 40 |
+| [ハチミツの壺のフォルデ](/ja/enemies/honey-pot-porde/) | 40 |
+| [トゲの血生虫](/ja/enemies/thorned-hemoptera/) | 40 |
+| [アーマードクルテ](/ja/enemies/armored-kurete/) | 40 |
+| [クルテ](/ja/enemies/kurete/) | 40 |
+| [ソルジャーブレイド](/ja/enemies/soldier-blade/) | 40 |
+| [銑鉄の重甲虫](/ja/enemies/cast-iron-heavy-shell-bug/) | 40 |
+| [ソルジャーシャドー](/ja/enemies/soldier-shadow/) | 40 |
+| [フライングヴァンプ](/ja/enemies/flying-vamp/) | 40 |
+| [血生虫](/ja/enemies/hemoptera/) | 40 |
+| [破裂虫](/ja/enemies/rupture-bug/) | 40 |
+| [ソルジャージャイアント](/ja/enemies/soldier-giant/) | 40 |
+| [鬱陶しい代父](/ja/enemies/sorrowful-godfather/) | 60 |
+| [陰気な代母](/ja/enemies/gloomy-godmother/) | 60 |
+| [恥ずかしがり屋の庭師](/ja/enemies/shy-gardener/) | 60 |
+| [空虚な飢え](/ja/enemies/hunger-of-the-void/) | 60 |
+| [白い猟犬](/ja/enemies/white-hunting-dog/) | 40 |
+| [旺盛な食欲](/ja/enemies/hearty-appetite/) | 40 |
+| [青白い給仕](/ja/enemies/pale-messenger/) | 40 |
+| [強まる食欲](/ja/enemies/growing-gluttony/) | 40 |
+| [青白い番犬](/ja/enemies/pale-guard-dog/) | 40 |
+| [止まらない食欲](/ja/enemies/uncontrollable-gluttony/) | 40 |
+| [気まずい食客](/ja/enemies/uncomfortable-guest/) | 40 |
+| [激しい好き嫌い](/ja/enemies/picky-palate/) | 40 |
+| [存在を喰われた者](/ja/enemies/the-devoured-one/) | 40 |
+| [気まぐれな好き嫌い](/ja/enemies/fickle-taste/) | 40 |
+| [空虚な家族](/ja/enemies/empty-mouths/) | 40 |
+| [空虚な門番](/ja/enemies/empty-gatekeeper/) | 40 |
+| [生物学者ピオ](/ja/enemies/biologist-pio/) | 40 |
+| [アイアンレイン兵](/ja/enemies/ironrain-soldier/) | 40 |
+| [スプレダー](/ja/enemies/spreader/) | 40 |
+| [フリュード](/ja/enemies/fluider/) | 40 |
+| [ダークスターの重装歩兵](/ja/enemies/darkstar-shieldman/) | 40 |
+| [ダークスターの突撃兵](/ja/enemies/darkstar-assault-trooper/) | 40 |
+| [ダークスター研究員](/ja/enemies/dark-star-research-center/) | 40 |
 
 ## ボス
 
 | 名前 | 探査ポイント |
 | --- | --- |
-| ベルキュラ | 350 |
-| フォルミカ | 350 |
-| アヴァルク | 350 |
-| アネス | 350 |
+| [ベルキュラ](/ja/enemies/bercula/) | 350 |
+| [フォルミカ](/ja/enemies/formica/) | 350 |
+| [アヴァルク](/ja/enemies/aavarck/) | 350 |
+| [アネス](/ja/enemies/anis/) | 350 |
 
 ## 装備
 

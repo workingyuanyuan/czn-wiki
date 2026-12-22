@@ -3,7 +3,7 @@ title: "天上の防壁の星の記憶"
 description: "天上の防壁の星の記憶にはエリアのイベント 37、モンスター 27、ボス 3、装備 16 が載る。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "一部の選択肢は条件を満たしたときだけ現れる。ダイスの選択肢は出目が目標以上で成功する。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Celestial Bulwark Star Memory"
   - "天上防護牆星辰記憶"
@@ -14,6 +14,12 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/瑟克洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37681
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/迪亚洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37688
 ---
 
 ## エリアのイベント
@@ -80,41 +86,41 @@ sources:
 
 | 名前 | 探査ポイント |
 | --- | --- |
-| ドミニオン | 100 |
-| ビームシューター | 100 |
-| スローター | 100 |
-| オートマタカヴァリ | 100 |
-| トリニエル | 100 |
-| ヴィア | 70 |
-| リチャージャー | 70 |
-| オートマタヘイロー | 70 |
-| セイントハウンド | 70 |
-| ラッカー | 70 |
-| テンプラー | 70 |
-| 狂信者 | 70 |
-| 洗脳されたジェラ帝国の一般兵士 | 70 |
-| 精霊キャフォックス | 100 |
-| 悪霊デュラハン | 100 |
-| 悪霊サラマンダー | 100 |
-| 精霊フェニックス | 100 |
-| 悪霊アラウネ | 70 |
-| 妖精スプリガン | 70 |
-| 悪霊サーペント | 70 |
-| 妖精チェンジリング | 70 |
-| 妖精ノッカー | 70 |
-| 妖精グレムリン | 70 |
-| 火山弾 | 70 |
-| 精霊ヴルカノ | 70 |
-| ダークスターの重装歩兵 | 70 |
-| ダークスターの突撃兵 | 70 |
+| [ドミニオン](/ja/enemies/dominion/) | 100 |
+| [ビームシューター](/ja/enemies/beam-shooter/) | 100 |
+| [スローター](/ja/enemies/slaughter/) | 100 |
+| [オートマタカヴァリ](/ja/enemies/automata-cavalry/) | 100 |
+| [トリニエル](/ja/enemies/triniel/) | 100 |
+| [ヴィア](/ja/enemies/via/) | 70 |
+| [リチャージャー](/ja/enemies/recharger/) | 70 |
+| [オートマタヘイロー](/ja/enemies/automata-halo/) | 70 |
+| [セイントハウンド](/ja/enemies/saint-hound/) | 70 |
+| [ラッカー](/ja/enemies/wrecker/) | 70 |
+| [テンプラー](/ja/enemies/templar/) | 70 |
+| [狂信者](/ja/enemies/fanatic/) | 70 |
+| [洗脳されたジェラ帝国の一般兵士](/ja/enemies/brainwashed-xera-empire-footsoldier/) | 70 |
+| [精霊キャフォックス](/ja/enemies/spirit-kefox/) | 100 |
+| [悪霊デュラハン](/ja/enemies/evil-spirit-dullahan/) | 100 |
+| [悪霊サラマンダー](/ja/enemies/evil-spirit-salamander/) | 100 |
+| [精霊フェニックス](/ja/enemies/elemental-phoenix/) | 100 |
+| [悪霊アラウネ](/ja/enemies/evil-spirit-alraune/) | 70 |
+| [妖精スプリガン](/ja/enemies/fairy-spriggan/) | 70 |
+| [悪霊サーペント](/ja/enemies/evil-spirit-serpent/) | 70 |
+| [妖精チェンジリング](/ja/enemies/fairy-changeling/) | 70 |
+| [妖精ノッカー](/ja/enemies/fairy-knocker/) | 70 |
+| [妖精グレムリン](/ja/enemies/fairy-gremlin/) | 70 |
+| [火山弾](/ja/enemies/volcanic-bomb/) | 70 |
+| [精霊ヴルカノ](/ja/enemies/elemental-vulkano/) | 70 |
+| [ダークスターの重装歩兵](/ja/enemies/darkstar-shieldman/) | 70 |
+| [ダークスターの突撃兵](/ja/enemies/darkstar-assault-trooper/) | 70 |
 
 ## ボス
 
 | 名前 | 探査ポイント |
 | --- | --- |
-| ヴィアデウス | 350 |
-| セラフィオン | 350 |
-| 審判の代理人 | 350 |
+| [ヴィアデウス](/ja/enemies/viadeus/) | 350 |
+| [セラフィオン](/ja/enemies/seraphion/) | 350 |
+| [審判の代理人](/ja/enemies/herald-of-judgment/) | 350 |
 
 ## 装備
 

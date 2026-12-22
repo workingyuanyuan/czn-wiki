@@ -375,6 +375,15 @@ starlight-toc a[aria-current='true'] {
 		margin-inline: 0;
 	}
 }
+/* Leave room for the section links at the narrow end of the desktop layout. */
+@media (72rem <= width < 86rem) {
+	:root[data-has-sidebar] header.header {
+		padding-inline: 0.75rem;
+	}
+	:root[data-has-sidebar] header.header > .header {
+		gap: 0.5rem;
+	}
+}
 /* Very wide windows: header, sidebar, text and table of contents in one centred frame.
    --frame-gap is 0 up to 120rem (1920 px); % resolves against the viewport (fixed boxes) or the page. */
 @media (min-width: 72rem) {

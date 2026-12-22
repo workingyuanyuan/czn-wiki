@@ -3,7 +3,7 @@ title: "伙伴"
 description: "《卡厄思梦境》国际服有 42 名伙伴，其中 34 名是 5 星。"
 appliesTo: "《卡厄思梦境》国际服"
 caveat: "赛季伙伴在概率提升招募结束后不进入常驻伙伴招募卡池。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 sources:
   - title: "03/18 (Wed) Update"
     url: https://page.onstove.com/chaoszeronightmare/en/view/12440443
@@ -56,7 +56,7 @@ sources:
 | [布莱亚](/zh-cn/partners/bria/) | 5 星 | 奥义师 |  |
 | [克拉拉](/zh-cn/partners/clara/) | 5 星 | 守卫 | 2026-05-27 |
 | [艾舒伦](/zh-cn/partners/eishlen/) | 5 星 | 守卫 |  |
-| [Emilie](/zh-cn/partners/emilie/) | 5 星 | Psionic | 2026-09-09 |
+| [Emilie](/zh-cn/partners/emilie/) | 5 星 | 奥义师 | 2026-09-09 |
 | [艾莉可](/zh-cn/partners/erica/) | 5 星 | 守卫 |  |
 | [温妮](/zh-cn/partners/eunie/) | 5 星 | 游侠 | 2026-07-29 |
 | [莎耶](/zh-cn/partners/gaya/) | 5 星 | 操控师 | 2026-01-14 |
@@ -64,7 +64,7 @@ sources:
 | [艾薇](/zh-cn/partners/ivy/) | 5 星 | 奥义师 | 2026-03-18 |
 | [珍妮特](/zh-cn/partners/janet/) | 5 星 | 猎人 |  |
 | [奇雅](/zh-cn/partners/kiara/) | 5 星 | 猎人 |  |
-| [Licinia](/zh-cn/partners/licinia/) | 5 星 | Striker | 2026-08-19 |
+| [Licinia](/zh-cn/partners/licinia/) | 5 星 | 前锋 | 2026-08-19 |
 | [玛丽安妮](/zh-cn/partners/marianne/) | 5 星 | 前锋 |  |
 | [漪](/zh-cn/partners/marin/) | 5 星 | 游侠 |  |
 | [诺盈](/zh-cn/partners/noel/) | 5 星 | 操控师 |  |
@@ -74,13 +74,13 @@ sources:
 | [芮香](/zh-cn/partners/ruixiang/) | 5 星 | 游侠 | 2026-07-08 |
 | [斯嘉丽](/zh-cn/partners/scarlet/) | 5 星 | 前锋 |  |
 | [萨丽缇雅](/zh-cn/partners/serithea/) | 5 星 | 猎人 |  |
-| [Sig](/zh-cn/partners/sig/) | 5 星 | Striker | 2026-10-21 |
+| [Sig](/zh-cn/partners/sig/) | 5 星 | 前锋 | 2026-10-21 |
 | [索里亚](/zh-cn/partners/solia/) | 5 星 | 游侠 |  |
 | [索菲亚](/zh-cn/partners/sophia/) | 5 星 | 猎人 | 2026-04-08 |
 | [西尔维亚](/zh-cn/partners/sylvia/) | 5 星 | 游侠 | 2026-04-29 |
 | [蒂亚娜](/zh-cn/partners/tiana/) | 5 星 | 操控师 | 2026-02-25 |
 | [缇娜](/zh-cn/partners/tina/) | 5 星 | 游侠 |  |
-| [Vivian](/zh-cn/partners/vivian/) | 5 星 | Controller | 2026-11-11 |
+| [Vivian](/zh-cn/partners/vivian/) | 5 星 | 操控师 | 2026-11-11 |
 | [威斯特马科特](/zh-cn/partners/westmacott/) | 5 星 | 前锋 | 2025-11-12 |
 | [泽塔](/zh-cn/partners/zeta/) | 5 星 | 守卫 |  |
 | [阿卡](/zh-cn/partners/akad/) | 4 星 | 猎人 |  |

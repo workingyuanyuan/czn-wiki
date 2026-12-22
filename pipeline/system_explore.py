@@ -25,6 +25,7 @@ from pathlib import Path
 
 import build_pages as B
 import build_systems as S
+import enemy_names as EN
 import tables as T
 
 ROOT, LANGS, PINS = B.ROOT, B.LANGS, B.PINS
@@ -483,7 +484,12 @@ def page(title, desc, caveat, tables, aliases, body, lang, extra_sources=()):
 
 
 def chaos_name(c, lang):
-    return G(c["title"], lang)
+    return strip(EN.word(c["title"], lang))
+
+
+def enemy_link(r, lang):
+    key = MON[r["link_monster_id"]]["name"]
+    return f"[{cell(strip(EN.word(key, lang)))}]({EN.path(key, lang)})"
 
 
 def zone_slug(c):
@@ -581,7 +587,8 @@ def levels_page(lang):
     desc = W("lv_desc", lang, n=len(lv), c=len(CHAOS))
     cav = W("lv_cav", lang, t=total, d=ndisc)
     aliases = [L["lv_title"][l2] for l2 in LANGS] + [G("ui_chaos_exploration_discovery_reward", l2) for l2 in LANGS]
-    return page(title, desc, cav, "chaos, chaos_exploration, discovery, relic, fate, card, item", aliases, body, lang)
+    return page(title, desc, cav, "chaos, chaos_exploration, discovery, relic, fate, card, item", aliases, body, lang,
+                EN.sources([c["title"] for c in CHAOS]))
 
 
 L.update({
@@ -620,11 +627,11 @@ def zone_page(c, lang):
     mons = [r for r in coll_rows(C_MON, c) if r["hide"] == "NO"]
     if mons:
         body += ["", f"## {W('monsters', lang)}", ""]
-        body += table([W("name", lang), W("points", lang)], [[cell(G(MON[r["link_monster_id"]]["name"], lang)), r["point"]] for r in mons if r["link_monster_id"] in MON])
+        body += table([W("name", lang), W("points", lang)], [[enemy_link(r, lang), r["point"]] for r in mons])
     boss = [r for r in coll_rows(C_BOSS, c) if r["hide"] == "NO"]
     if boss:
         body += ["", f"## {W('bosses', lang)}", ""]
-        body += table([W("name", lang), W("points", lang)], [[cell(G(MON[r["link_monster_id"]]["name"], lang)), r["point"]] for r in boss if r["link_monster_id"] in MON])
+        body += table([W("name", lang), W("points", lang)], [[enemy_link(r, lang), r["point"]] for r in boss])
     rel = coll_rows(C_REL, c)
     if rel:
         pts = {r["point"] for r in rel}
@@ -660,7 +667,8 @@ def zone_page(c, lang):
     cav = W("zone_cav", lang)
     aliases = [W("zone_title", l2, c=chaos_name(c, l2)) for l2 in LANGS]
     zone_page.unknown.update(unknown)
-    return page(title, desc, cav, "chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item", aliases, body, lang)
+    return page(title, desc, cav, "chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item", aliases, body, lang,
+                EN.sources([c["title"], *(MON[r["link_monster_id"]]["name"] for r in mons + boss)]))
 
 
 zone_page.unknown = Counter()
@@ -668,7 +676,7 @@ zone_page.unknown = Counter()
 L.update({
     "zone_notation": {"en": "Option numbers are ordering values within an event. A dash marks a branch with no specified reward or action.", "zh-TW": "選項號碼是事件內的識別序號。破折號表示分支沒有指定的獎勵或動作。", "zh-CN": "选项号码是事件内的识别序号。破折号表示分支没有指定的奖励或动作。", "ja": "選択肢の番号はイベント内の識別番号。ダッシュは報酬や行動の指定がない分岐を表す。", "ko": "선택지 번호는 이벤트 내 식별 번호다. 대시는 보상이나 행동이 지정되지 않은 분기를 뜻한다."},
     "zone_title": {"en": "{c} Star Memory", "zh-TW": "{c}星辰記憶", "zh-CN": "{c}星辰记忆", "ja": "{c}の星の記憶", "ko": "{c} 별의 기억"},
-    "zone_desc": {"en": "{c}'s Star Memory records {e} events, {m} monsters, {b} bosses and {r} equipment.", "zh-TW": "{c}的星辰記憶收錄 {e} 個區域事件、{m} 種怪物、{b} 名首領與 {r} 件裝備。", "zh-CN": "{c}的星辰记忆收录 {e} 个区域事件、{m} 种怪物、{b} 名首领与 {r} 件装备。", "ja": "{c}の星の記憶にはエリアのイベント {e}、モンスター {m}、ボス {b}、装備 {r} が載る。", "ko": "{c}의 별의 기억에는 미확인 구역 이벤트 {e}개, 몬스터 {m}종, 보스 {b}명, 장비 {r}개가 있다."},
+    "zone_desc": {"en": "{c}'s Star Memory records {e} events, {m} monsters, {b} bosses and {r} equipment.", "zh-TW": "{c}的星辰記憶有 {e} 個區域事件、{m} 種怪物、{b} 名首領與 {r} 件裝備。", "zh-CN": "{c}的星辰记忆有 {e} 个区域事件、{m} 种怪物、{b} 名首领与 {r} 件装备。", "ja": "{c}の星の記憶にはエリアのイベント {e}、モンスター {m}、ボス {b}、装備 {r} が載る。", "ko": "{c}의 별의 기억에는 미확인 구역 이벤트 {e}개, 몬스터 {m}종, 보스 {b}명, 장비 {r}개가 있다."},
     "zone_cav": {"en": "Some options appear only under conditions; a dice option succeeds when the roll meets or exceeds its target.",
                  "zh-TW": "部分選項只在特定條件下出現；擲骰選項在點數達到或超過目標時成功。",
                  "zh-CN": "部分选项只在特定条件下出现；掷骰选项在点数达到或超过目标时成功。",
@@ -701,7 +709,8 @@ def manifestation_page(lang):
     assert set(counts) == EMB.keys() and len(set(counts.values())) == 1
     desc = W("emb_desc", lang, n=n, d=next(iter(counts.values())))
     aliases = [G("top_menu@scene_name@scene_ai_zero_chaos", l2) for l2 in LANGS]
-    return page(title, desc, W("emb_cav", lang), "embody_chaos_define, embody_chaos_list, tier_monster_stat, unlock_condition_state, story_map_node, item", aliases, body, lang)
+    return page(title, desc, W("emb_cav", lang), "embody_chaos_define, embody_chaos_list, tier_monster_stat, unlock_condition_state, story_map_node, item", aliases, body, lang,
+                EN.sources([next(c["title"] for c in CHAOS if c["id"] == d["link_chaos_id"]) for d in EMB.values()]))
 
 
 L.update({
@@ -1142,7 +1151,8 @@ def index_page(lang):
     title = W("idx_title", lang)
     desc = W("idx_desc", lang, n=len(CHAOS), e=sum(len(coll_rows(C_ENC, c)) for c in CHAOS))
     aliases = [W("idx_title", l2) for l2 in LANGS] + [G("ui_journal", l2) for l2 in LANGS]
-    return page(title, desc, W("idx_cav", lang, b=PINS["build_number"]), "chaos, chaos_collection_encounter", aliases, body, lang, SEASON_NOTICES.values())
+    return page(title, desc, W("idx_cav", lang, b=PINS["build_number"]), "chaos, chaos_collection_encounter", aliases, body, lang,
+                [*SEASON_NOTICES.values(), *EN.sources([c["title"] for c in CHAOS])])
 
 
 L.update({

@@ -3,17 +3,25 @@ title: "裁きの沼の星の記憶"
 description: "裁きの沼の星の記憶にはエリアのイベント 32、モンスター 37、ボス 2、装備 27 が載る。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "一部の選択肢は条件を満たしたときだけ現れる。ダイスの選択肢は出目が目標以上で成功する。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Swamp of Judgment Star Memory"
   - "審判之沼星辰記憶"
-  - "Swamp of Judgment星辰记忆"
+  - "裁决之沼星辰记忆"
   - "심판의 늪 별의 기억"
 sources:
   - title: "Client data build 166: chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/瑟克洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37681
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/迪亚洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37688
+  - title: "BWIKI 模块:Encounter/裁决之沼 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51742
 ---
 
 ## エリアのイベント
@@ -70,50 +78,50 @@ sources:
 
 | 名前 | 探査ポイント |
 | --- | --- |
-| 精霊キャフォックス | 60 |
-| 悪霊デュラハン | 60 |
-| 悪霊サラマンダー | 60 |
-| 精霊フェニックス | 60 |
-| 悪霊アラウネ | 40 |
-| 妖精スプリガン | 40 |
-| 悪霊サーペント | 40 |
-| 妖精チェンジリング | 40 |
-| 妖精ノッカー | 40 |
-| 妖精グレムリン | 40 |
-| 火山弾 | 40 |
-| 精霊ヴルカノ | 40 |
-| 妖精ラヴァ | 40 |
-| 精霊ボガート | 40 |
-| 悪霊アルゴス | 40 |
-| チェンジリングの種 | 40 |
-| ドミニオン | 60 |
-| ビームシューター | 60 |
-| スローター | 60 |
-| オートマタカヴァリ | 60 |
-| リチャージャー | 40 |
-| オートマタヘイロー | 40 |
-| セイントハウンド | 40 |
-| ラッカー | 40 |
-| テンプラー | 40 |
-| 狂信者 | 40 |
-| オートマタゴーレム | 40 |
-| オートマタリッパー | 40 |
-| スカーレットオラクル | 40 |
-| テストゥード | 40 |
-| インディゴオラクル | 40 |
-| ダークスターの重装歩兵 | 40 |
-| ダークスターの突撃兵 | 40 |
-| ダークスター研究員 | 40 |
-| ルーティ | 40 |
-| 老神 | 60 |
-| 森の番人 | 60 |
+| [精霊キャフォックス](/ja/enemies/spirit-kefox/) | 60 |
+| [悪霊デュラハン](/ja/enemies/evil-spirit-dullahan/) | 60 |
+| [悪霊サラマンダー](/ja/enemies/evil-spirit-salamander/) | 60 |
+| [精霊フェニックス](/ja/enemies/elemental-phoenix/) | 60 |
+| [悪霊アラウネ](/ja/enemies/evil-spirit-alraune/) | 40 |
+| [妖精スプリガン](/ja/enemies/fairy-spriggan/) | 40 |
+| [悪霊サーペント](/ja/enemies/evil-spirit-serpent/) | 40 |
+| [妖精チェンジリング](/ja/enemies/fairy-changeling/) | 40 |
+| [妖精ノッカー](/ja/enemies/fairy-knocker/) | 40 |
+| [妖精グレムリン](/ja/enemies/fairy-gremlin/) | 40 |
+| [火山弾](/ja/enemies/volcanic-bomb/) | 40 |
+| [精霊ヴルカノ](/ja/enemies/elemental-vulkano/) | 40 |
+| [妖精ラヴァ](/ja/enemies/fairy-lava/) | 40 |
+| [精霊ボガート](/ja/enemies/elemental-bogart/) | 40 |
+| [悪霊アルゴス](/ja/enemies/evil-spirit-argos/) | 40 |
+| [チェンジリングの種](/ja/enemies/changeling-seed/) | 40 |
+| [ドミニオン](/ja/enemies/dominion/) | 60 |
+| [ビームシューター](/ja/enemies/beam-shooter/) | 60 |
+| [スローター](/ja/enemies/slaughter/) | 60 |
+| [オートマタカヴァリ](/ja/enemies/automata-cavalry/) | 60 |
+| [リチャージャー](/ja/enemies/recharger/) | 40 |
+| [オートマタヘイロー](/ja/enemies/automata-halo/) | 40 |
+| [セイントハウンド](/ja/enemies/saint-hound/) | 40 |
+| [ラッカー](/ja/enemies/wrecker/) | 40 |
+| [テンプラー](/ja/enemies/templar/) | 40 |
+| [狂信者](/ja/enemies/fanatic/) | 40 |
+| [オートマタゴーレム](/ja/enemies/automata-golem/) | 40 |
+| [オートマタリッパー](/ja/enemies/automata-reaper/) | 40 |
+| [スカーレットオラクル](/ja/enemies/scarlet-oracle/) | 40 |
+| [テストゥード](/ja/enemies/testudo/) | 40 |
+| [インディゴオラクル](/ja/enemies/indigo-oracle/) | 40 |
+| [ダークスターの重装歩兵](/ja/enemies/darkstar-shieldman/) | 40 |
+| [ダークスターの突撃兵](/ja/enemies/darkstar-assault-trooper/) | 40 |
+| [ダークスター研究員](/ja/enemies/dark-star-research-center/) | 40 |
+| [ルーティ](/ja/enemies/looty/) | 40 |
+| [老神](/ja/enemies/senior-vassal/) | 60 |
+| [森の番人](/ja/enemies/forest-keeper/) | 60 |
 
 ## ボス
 
 | 名前 | 探査ポイント |
 | --- | --- |
-| 山神 | 350 |
-| 疫病神 | 350 |
+| [山神](/ja/enemies/elemental-spirit/) | 350 |
+| [疫病神](/ja/enemies/plague-lord/) | 350 |
 
 ## 装備
 

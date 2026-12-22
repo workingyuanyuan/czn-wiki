@@ -65,3 +65,22 @@ The section 社群攻略 (`/community/`, `../../COMMUNITY.md`) is written from `
 4. `build_pages.py` links the section from the home page once `community/index.md` exists: run it after `build_community.py` when the first guide arrives.
 
 Records: `sources.json` (one per guide video: creator, platform, title, address, dates, server, season `S1`..`S5`, the combatant), `claims.json` (one per piece of advice: kind, topic, sentences in en, zh-tw, ja, ko with placeholders), `names.json` (mainland names BWIKI lacks, with the guide frame that shows them), `watch.json` and `seen.json` (`pnpm scout`). Each record file's `_about` gives its fields. A page shows only the newest season that has a guide for the combatant; zh-cn sentences are the zh-tw ones converted by OpenCC tw2s, and a term without a mainland name shows its English name.
+
+## Enemies
+
+Run `python3 -I pipeline/build_enemies.py` before `build_pages.py`. It writes `enemies/` in all five languages and the area and enemy order in `src/enemies.json`. The home page links each area, and each area links its enemies.
+
+Fetch these additional named tables with step 2 (the four text tables and `db/card(monster)@card.db` are already in step 2):
+
+```bash
+build=$(node -p 'require("./records/pins.json").build')
+python3 -I pipeline/cdn.py "$build" get \
+  db/chaos@chaos.db db/chaos_collection@chaos_collection.db \
+  db/chaos_collection_monster@chaos_collection_monster.db \
+  db/chaos_collection_boss@chaos_collection_boss.db \
+  db/monster\({chaos_religion,diallos,encounter,invader,mode,nihilum,secred,story,variant}\)@{monster,monster_pattern_set,monster_pattern,monster_pattern_card,monster_card}.db
+```
+
+- `records/enemies.json` pins each area to a STOVE notice in `records/updates.json` and the reviewed archive count before merging same-name entries. On a build change, recheck the archive membership and area notices before updating the build and counts. Review any stale page reported by the generator. The four localized action names there let the prose check recognize the game’s own terms, including “Unknown”.
+- `records/enemy-names-zh-cn.json` stores the Simplified Chinese names used by these pages and their BWIKI revisions. `pipeline/enemy_names.py` reads it for the enemy, system and update pages, so that an area, an enemy or a Monster Card has one name there. The community pages take area names from `community_terms.py`, in English on the Simplified Chinese ones unless a creator's own words are quoted. Match monster and model IDs, action card IDs, monster reward card IDs and area encounter IDs as described in `SOURCES.md`. Keep the global stats and English fallback for missing names.
+- Follow the monster’s pattern set through each phase to the pattern and its slots. Include named opening, regular, extra and passive actions. Group identical display names within a phase and action type. Variant numbers follow the ascending monster IDs for each shared name.

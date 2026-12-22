@@ -1,9 +1,9 @@
 ---
-title: "Swamp of Judgment星辰记忆"
-description: "Swamp of Judgment的星辰记忆收录 32 个区域事件、37 种怪物、2 名首领与 27 件装备。"
+title: "裁决之沼星辰记忆"
+description: "裁决之沼的星辰记忆有 32 个区域事件、37 种怪物、2 名首领与 27 件装备。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "部分选项只在特定条件下出现；掷骰选项在点数达到或超过目标时成功。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Swamp of Judgment Star Memory"
   - "審判之沼星辰記憶"
@@ -14,6 +14,14 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/瑟克洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37681
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/迪亚洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37688
+  - title: "BWIKI 模块:Encounter/裁决之沼 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51742
 ---
 
 ## 区域事件
@@ -70,50 +78,50 @@ sources:
 
 | 名称 | 探索点数 |
 | --- | --- |
-| Spirit Kefox | 60 |
-| Evil Spirit Dullahan | 60 |
-| Evil Spirit Salamander | 60 |
-| Elemental Phoenix | 60 |
-| Evil Spirit Alraune | 40 |
-| Fairy Spriggan | 40 |
-| Evil Spirit Serpent | 40 |
-| Fairy Changeling | 40 |
-| Fairy Knocker | 40 |
-| Fairy Gremlin | 40 |
-| Volcanic Bomb | 40 |
-| Elemental Vulkano | 40 |
-| Fairy Lava | 40 |
-| Elemental Bogart | 40 |
-| Evil Spirit Argos | 40 |
-| Changeling Seed | 40 |
-| Dominion | 60 |
-| Beam Shooter | 60 |
-| Slaughter | 60 |
-| Automata Cavalry | 60 |
-| Recharger | 40 |
-| Automata Halo | 40 |
-| Saint Hound | 40 |
-| Wrecker | 40 |
-| Templar | 40 |
-| Fanatic | 40 |
-| Automata Golem | 40 |
-| Automata Reaper | 40 |
-| Scarlet Oracle | 40 |
-| Testudo | 40 |
-| Indigo Oracle | 40 |
-| Darkstar Shieldman | 40 |
-| Darkstar Assault Trooper | 40 |
-| Dark Star Research Center | 40 |
-| Looty | 40 |
-| Senior Vassal | 60 |
-| Forest Keeper | 60 |
+| [精灵凯福克斯](/zh-cn/enemies/spirit-kefox/) | 60 |
+| [恶灵杜拉汉](/zh-cn/enemies/evil-spirit-dullahan/) | 60 |
+| [恶灵火蜥蜴](/zh-cn/enemies/evil-spirit-salamander/) | 60 |
+| [精灵凤凰](/zh-cn/enemies/elemental-phoenix/) | 60 |
+| [恶灵阿劳涅](/zh-cn/enemies/evil-spirit-alraune/) | 40 |
+| [精灵斯普里根](/zh-cn/enemies/fairy-spriggan/) | 40 |
+| [恶灵蛇妖](/zh-cn/enemies/evil-spirit-serpent/) | 40 |
+| [精灵换生灵](/zh-cn/enemies/fairy-changeling/) | 40 |
+| [精灵诺克](/zh-cn/enemies/fairy-knocker/) | 40 |
+| [精灵葛雷姆林](/zh-cn/enemies/fairy-gremlin/) | 40 |
+| [火山弹](/zh-cn/enemies/volcanic-bomb/) | 40 |
+| [精灵火山](/zh-cn/enemies/elemental-vulkano/) | 40 |
+| [精灵岩浆](/zh-cn/enemies/fairy-lava/) | 40 |
+| [精灵博格特](/zh-cn/enemies/elemental-bogart/) | 40 |
+| [恶灵阿尔戈斯](/zh-cn/enemies/evil-spirit-argos/) | 40 |
+| [换生灵种子](/zh-cn/enemies/changeling-seed/) | 40 |
+| [主宰者](/zh-cn/enemies/dominion/) | 60 |
+| [光束射手](/zh-cn/enemies/beam-shooter/) | 60 |
+| [毁灭者](/zh-cn/enemies/slaughter/) | 60 |
+| [卡瓦利机兵](/zh-cn/enemies/automata-cavalry/) | 60 |
+| [充能机兵](/zh-cn/enemies/recharger/) | 40 |
+| [光轮机兵](/zh-cn/enemies/automata-halo/) | 40 |
+| [圣犬](/zh-cn/enemies/saint-hound/) | 40 |
+| [镀漆者](/zh-cn/enemies/wrecker/) | 40 |
+| [光明殿骑士](/zh-cn/enemies/templar/) | 40 |
+| [狂信者](/zh-cn/enemies/fanatic/) | 40 |
+| [魔像机兵](/zh-cn/enemies/automata-golem/) | 40 |
+| [收割机兵](/zh-cn/enemies/automata-reaper/) | 40 |
+| [绯红祝祷者](/zh-cn/enemies/scarlet-oracle/) | 40 |
+| [龟甲兵](/zh-cn/enemies/testudo/) | 40 |
+| [靛蓝祝祷者](/zh-cn/enemies/indigo-oracle/) | 40 |
+| [暗星帮盾兵](/zh-cn/enemies/darkstar-shieldman/) | 40 |
+| [暗星帮突击兵](/zh-cn/enemies/darkstar-assault-trooper/) | 40 |
+| [暗星帮研究员](/zh-cn/enemies/dark-star-research-center/) | 40 |
+| [露滴](/zh-cn/enemies/looty/) | 40 |
+| [怒神](/zh-cn/enemies/senior-vassal/) | 60 |
+| [森林看守](/zh-cn/enemies/forest-keeper/) | 60 |
 
 ## 首领
 
 | 名称 | 探索点数 |
 | --- | --- |
-| Elemental Spirit | 350 |
-| Plague Lord | 350 |
+| [山神](/zh-cn/enemies/elemental-spirit/) | 350 |
+| [瘟神](/zh-cn/enemies/plague-lord/) | 350 |
 
 ## 装备
 

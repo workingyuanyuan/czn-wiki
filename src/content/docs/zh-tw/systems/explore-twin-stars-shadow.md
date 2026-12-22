@@ -1,12 +1,12 @@
 ---
 title: "雙星之影星辰記憶"
-description: "雙星之影的星辰記憶收錄 35 個區域事件、45 種怪物、2 名首領與 24 件裝備。"
+description: "雙星之影的星辰記憶有 35 個區域事件、45 種怪物、2 名首領與 24 件裝備。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "部分選項只在特定條件下出現；擲骰選項在點數達到或超過目標時成功。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Twin Star's Shadow Star Memory"
-  - "Twin Star's Shadow星辰记忆"
+  - "双星的暗影星辰记忆"
   - "連星の影の星の記憶"
   - "쌍성의 그림자 별의 기억"
 sources:
@@ -14,6 +14,16 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/模式怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37683
+  - title: "BWIKI Data:Monster/入侵者.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37684
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/卡厄思使团.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37689
+  - title: "BWIKI 模块:Encounter/双星的暗影 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51740
 ---
 
 ## 區域事件
@@ -73,58 +83,58 @@ sources:
 
 | 名稱 | 探索點數 |
 | --- | --- |
-| 阿比圖姆 | 60 |
-| 岩甲蟲 | 60 |
-| 翼甲蟲 | 60 |
-| 甲蟲 | 60 |
-| 菁英士兵 | 60 |
-| 深淵蟲 | 60 |
-| 單刃雷普塔斯 | 40 |
-| 雙刃雷普塔斯 | 40 |
-| 光禿鐵殼蟲 | 40 |
-| 波爾德 | 40 |
-| 重甲蟲 | 40 |
-| 蜂蜜罐波爾德 | 40 |
-| 尖刺血生蟲 | 40 |
-| 裝甲庫勒提 | 40 |
-| 庫勒提 | 40 |
-| 刀刃士兵 | 40 |
-| 鋼鐵重甲蟲 | 40 |
-| 暗影士兵 | 40 |
-| 飛行吸血鬼 | 40 |
-| 血生蟲 | 40 |
-| 爆裂蟲 | 40 |
-| 巨人士兵 | 40 |
-| 密教仲裁者 | 60 |
-| 腐爛收割者 | 60 |
-| 捕獸者 | 60 |
-| 七臂怪 | 60 |
-| 送葬者食屍鬼 | 40 |
-| 馬格特 | 40 |
-| 駝背獸 | 40 |
-| 食人魔 | 40 |
-| 嗅探者 | 40 |
-| 奴隸食屍鬼 | 40 |
-| 赫克斯 | 40 |
-| 迅雷跑者 | 40 |
-| 竊取者 | 40 |
-| 跟蹤者 | 40 |
-| 蕾皮朵拉 | 60 |
-| 普魯伊德 | 40 |
-| 腦蟲 | 40 |
-| 散佈者 | 40 |
-| 賽爾加克 | 60 |
-| 暗星盾兵 | 40 |
-| 暗星突擊兵 | 40 |
-| 侵略者之卵 | 40 |
-| 巨型孢子蘑菇 | 40 |
+| [阿比圖姆](/zh-tw/enemies/arbitum/) | 60 |
+| [岩甲蟲](/zh-tw/enemies/rock-shell-bug/) | 60 |
+| [翼甲蟲](/zh-tw/enemies/flying-shell-bug/) | 60 |
+| [甲蟲](/zh-tw/enemies/shell-bug/) | 60 |
+| [菁英士兵](/zh-tw/enemies/soldier-prime/) | 60 |
+| [深淵蟲](/zh-tw/enemies/abyssal-bug/) | 60 |
+| [單刃雷普塔斯](/zh-tw/enemies/single-edged-reptatus/) | 40 |
+| [雙刃雷普塔斯](/zh-tw/enemies/double-edged-reptatus/) | 40 |
+| [光禿鐵殼蟲](/zh-tw/enemies/bare-tougherbug/) | 40 |
+| [波爾德](/zh-tw/enemies/porde/) | 40 |
+| [重甲蟲](/zh-tw/enemies/heavy-shell-bug/) | 40 |
+| [蜂蜜罐波爾德](/zh-tw/enemies/honey-pot-porde/) | 40 |
+| [尖刺血生蟲](/zh-tw/enemies/thorned-hemoptera/) | 40 |
+| [裝甲庫勒提](/zh-tw/enemies/armored-kurete/) | 40 |
+| [庫勒提](/zh-tw/enemies/kurete/) | 40 |
+| [刀刃士兵](/zh-tw/enemies/soldier-blade/) | 40 |
+| [鋼鐵重甲蟲](/zh-tw/enemies/cast-iron-heavy-shell-bug/) | 40 |
+| [暗影士兵](/zh-tw/enemies/soldier-shadow/) | 40 |
+| [飛行吸血鬼](/zh-tw/enemies/flying-vamp/) | 40 |
+| [血生蟲](/zh-tw/enemies/hemoptera/) | 40 |
+| [爆裂蟲](/zh-tw/enemies/rupture-bug/) | 40 |
+| [巨人士兵](/zh-tw/enemies/soldier-giant/) | 40 |
+| [密教仲裁者](/zh-tw/enemies/cultist-arbiter/) | 60 |
+| [腐爛收割者](/zh-tw/enemies/rotten-ripper/) | 60 |
+| [捕獸者](/zh-tw/enemies/trapper/) | 60 |
+| [七臂怪](/zh-tw/enemies/seven-arms/) | 60 |
+| [送葬者食屍鬼](/zh-tw/enemies/ghoul-undertaker/) | 40 |
+| [馬格特](/zh-tw/enemies/maggot/) | 40 |
+| [駝背獸](/zh-tw/enemies/hunchback/) | 40 |
+| [食人魔](/zh-tw/enemies/man-eater/) | 40 |
+| [嗅探者](/zh-tw/enemies/snipper/) | 40 |
+| [奴隸食屍鬼](/zh-tw/enemies/ghoul-slave/) | 40 |
+| [赫克斯](/zh-tw/enemies/hexer/) | 40 |
+| [迅雷跑者](/zh-tw/enemies/bolt-runner/) | 40 |
+| [竊取者](/zh-tw/enemies/steeler/) | 40 |
+| [跟蹤者](/zh-tw/enemies/stalker/) | 40 |
+| [蕾皮朵拉](/zh-tw/enemies/lepidola/) | 60 |
+| [普魯伊德](/zh-tw/enemies/fluider/) | 40 |
+| [腦蟲](/zh-tw/enemies/brainsect/) | 40 |
+| [散佈者](/zh-tw/enemies/spreader/) | 40 |
+| [賽爾加克](/zh-tw/enemies/sergarc/) | 60 |
+| [暗星盾兵](/zh-tw/enemies/darkstar-shieldman/) | 40 |
+| [暗星突擊兵](/zh-tw/enemies/darkstar-assault-trooper/) | 40 |
+| [侵略者之卵](/zh-tw/enemies/invader-egg/) | 40 |
+| [巨型孢子蘑菇](/zh-tw/enemies/giant-spore-mushroom/) | 40 |
 
 ## 首領
 
 | 名稱 | 探索點數 |
 | --- | --- |
-| 貝勒庫拉 | 350 |
-| 波勒米卡 | 350 |
+| [貝勒庫拉](/zh-tw/enemies/bercula/) | 350 |
+| [波勒米卡](/zh-tw/enemies/formica/) | 350 |
 
 ## 裝備
 

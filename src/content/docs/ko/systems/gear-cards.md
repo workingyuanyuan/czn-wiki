@@ -3,7 +3,7 @@ title: "중립 카드와 몬스터 카드"
 description: "카드 도감에는 중립 카드 54장과 6개 분류의 몬스터 카드 29장이 있다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "도감은 중립 카드 3장을 여섯 클래스 모두에, 나머지 51장은 각각 두 클래스에 분류한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Neutral and monster cards"
   - "中立與怪物卡牌"
@@ -22,6 +22,8 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Card:card mon, read 2026-12-22 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/Special:PrefixIndex/Card:card_mon
 ---
 
 ## 중립 카드

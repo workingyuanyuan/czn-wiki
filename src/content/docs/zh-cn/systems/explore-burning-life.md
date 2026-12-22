@@ -1,9 +1,9 @@
 ---
-title: "Burning Life星辰记忆"
-description: "Burning Life的星辰记忆收录 40 个区域事件、42 种怪物、3 名首领与 35 件装备。"
+title: "无间烬土星辰记忆"
+description: "无间烬土的星辰记忆有 40 个区域事件、42 种怪物、3 名首领与 35 件装备。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "部分选项只在特定条件下出现；掷骰选项在点数达到或超过目标时成功。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Burning Life Star Memory"
   - "燃燒的生命星辰記憶"
@@ -14,6 +14,16 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/瑟克洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37681
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/剧情怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37691
+  - title: "BWIKI Data:Monster/变异体.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37709
+  - title: "BWIKI 模块:Encounter/无间烬土 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51745
 ---
 
 ## 区域事件
@@ -83,56 +93,56 @@ sources:
 
 | 名称 | 探索点数 |
 | --- | --- |
-| Spirit Kefox | 60 |
-| Evil Spirit Dullahan | 60 |
-| Evil Spirit Salamander | 60 |
-| Elemental Phoenix | 60 |
-| Vine Lord | 60 |
-| Evil Spirit Alraune | 40 |
-| Fairy Spriggan | 40 |
-| Evil Spirit Serpent | 40 |
-| Fairy Changeling | 40 |
-| Fairy Knocker | 40 |
-| Fairy Gremlin | 40 |
-| Volcanic Bomb | 40 |
-| Elemental Vulkano | 40 |
-| Fairy Lava | 40 |
-| Elemental Bogart | 40 |
-| Evil Spirit Argos | 40 |
-| Changeling Seed | 40 |
-| Verdant Wraith Serpent | 40 |
-| Floral Fairy Gremlin | 40 |
-| Azureflame Mass | 40 |
-| Azureflame Elemental Vulkano | 40 |
-| Wolves Bane | 60 |
-| Dark Grip | 60 |
-| Winged Humanoid Beast | 60 |
-| Seraphim of Pain | 60 |
-| Cyborg Automaton | 60 |
-| Gloomy Prime | 40 |
-| Tustra | 40 |
-| Broodling | 40 |
-| Dust Mite | 40 |
-| Gloomy Beast | 40 |
-| Phropto | 40 |
-| Scout Identifier | 40 |
-| Blade Identifier | 40 |
-| Deer Shadow | 40 |
-| Lantern Toad | 40 |
-| Eturok | 40 |
-| Dark Humanoid Beast | 40 |
-| Human Shadow | 40 |
-| Darkstar Shieldman | 40 |
-| Darkstar Assault Trooper | 40 |
-| Looty | 40 |
+| [精灵凯福克斯](/zh-cn/enemies/spirit-kefox/) | 60 |
+| [恶灵杜拉汉](/zh-cn/enemies/evil-spirit-dullahan/) | 60 |
+| [恶灵火蜥蜴](/zh-cn/enemies/evil-spirit-salamander/) | 60 |
+| [精灵凤凰](/zh-cn/enemies/elemental-phoenix/) | 60 |
+| [维因罗德](/zh-cn/enemies/vine-lord/) | 60 |
+| [恶灵阿劳涅](/zh-cn/enemies/evil-spirit-alraune/) | 40 |
+| [精灵斯普里根](/zh-cn/enemies/fairy-spriggan/) | 40 |
+| [恶灵蛇妖](/zh-cn/enemies/evil-spirit-serpent/) | 40 |
+| [精灵换生灵](/zh-cn/enemies/fairy-changeling/) | 40 |
+| [精灵诺克](/zh-cn/enemies/fairy-knocker/) | 40 |
+| [精灵葛雷姆林](/zh-cn/enemies/fairy-gremlin/) | 40 |
+| [火山弹](/zh-cn/enemies/volcanic-bomb/) | 40 |
+| [精灵火山](/zh-cn/enemies/elemental-vulkano/) | 40 |
+| [精灵岩浆](/zh-cn/enemies/fairy-lava/) | 40 |
+| [精灵博格特](/zh-cn/enemies/elemental-bogart/) | 40 |
+| [恶灵阿尔戈斯](/zh-cn/enemies/evil-spirit-argos/) | 40 |
+| [换生灵种子](/zh-cn/enemies/changeling-seed/) | 40 |
+| [藤蔓恶灵蛇妖](/zh-cn/enemies/verdant-wraith-serpent/) | 40 |
+| [花朵精灵葛雷姆林](/zh-cn/enemies/floral-fairy-gremlin/) | 40 |
+| [苍炎弹](/zh-cn/enemies/azureflame-mass/) | 40 |
+| [苍炎精灵火山](/zh-cn/enemies/azureflame-elemental-vulkano/) | 40 |
+| [狼群韦恩](/zh-cn/enemies/wolves-bane/) | 60 |
+| [暗影之爪](/zh-cn/enemies/dark-grip/) | 60 |
+| [翅翼人面兽](/zh-cn/enemies/winged-humanoid-beast/) | 60 |
+| [受难使徒](/zh-cn/enemies/seraphim-of-pain/) | 60 |
+| [机械人偶士兵](/zh-cn/enemies/cyborg-automaton/) | 60 |
+| [阴郁首领](/zh-cn/enemies/gloomy-prime/) | 40 |
+| [图斯特拉](/zh-cn/enemies/tustra/) | 40 |
+| [产卵虫](/zh-cn/enemies/broodling/) | 40 |
+| [粉尘虫](/zh-cn/enemies/dust-mite/) | 40 |
+| [阴郁野兽](/zh-cn/enemies/gloomy-beast/) | 40 |
+| [弗洛普托](/zh-cn/enemies/phropto/) | 40 |
+| [搜索识别者](/zh-cn/enemies/scout-identifier/) | 40 |
+| [刀刃识别者](/zh-cn/enemies/blade-identifier/) | 40 |
+| [鹿之暗影](/zh-cn/enemies/deer-shadow/) | 40 |
+| [灯笼蟾蜍](/zh-cn/enemies/lantern-toad/) | 40 |
+| [埃图洛克](/zh-cn/enemies/eturok/) | 40 |
+| [黑色人面兽](/zh-cn/enemies/dark-humanoid-beast/) | 40 |
+| [人形暗影](/zh-cn/enemies/human-shadow/) | 40 |
+| [暗星帮盾兵](/zh-cn/enemies/darkstar-shieldman/) | 40 |
+| [暗星帮突击兵](/zh-cn/enemies/darkstar-assault-trooper/) | 40 |
+| [露滴](/zh-cn/enemies/looty/) | 40 |
 
 ## 首领
 
 | 名称 | 探索点数 |
 | --- | --- |
-| Elemental Spirit | 350 |
-| Plague Lord | 350 |
-| Golden Mane | 350 |
+| [山神](/zh-cn/enemies/elemental-spirit/) | 350 |
+| [瘟神](/zh-cn/enemies/plague-lord/) | 350 |
+| [金色鬃毛](/zh-cn/enemies/golden-mane/) | 350 |
 
 ## 装备
 

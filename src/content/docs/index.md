@@ -41,6 +41,20 @@ sources:
 | [Combatants](/combatants/) | 40 combatants, released 2025-10-22 to 2026-11-11 |
 | [Partners](/partners/) | 42 partners |
 
+## Enemies
+
+- [Enemies](/enemies/)
+- [The Blue Pot](/enemies/the-blue-pot/)
+- [Twin Star's Shadow](/enemies/twin-stars-shadow/)
+- [City of Mist](/enemies/city-of-mist/)
+- [Swamp of Judgment](/enemies/swamp-of-judgment/)
+- [The Foretold Ruin](/enemies/the-foretold-ruin/)
+- [Laboratory 0](/enemies/laboratory-0/)
+- [Burning Life](/enemies/burning-life/)
+- [Theater of Illusions](/enemies/theater-of-illusions/)
+- [The Kaleidoscope Hatchery](/enemies/the-kaleidoscope-hatchery/)
+- [Celestial Bulwark](/enemies/celestial-bulwark/)
+
 ## Systems
 
 - [Systems](/systems/)

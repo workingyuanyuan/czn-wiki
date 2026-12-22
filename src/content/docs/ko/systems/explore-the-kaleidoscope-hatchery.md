@@ -3,17 +3,27 @@ title: "만화경의 부화장 별의 기억"
 description: "만화경의 부화장의 별의 기억에는 미확인 구역 이벤트 41개, 몬스터 47종, 보스 4명, 장비 18개가 있다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "일부 선택지는 조건을 만족할 때만 나타나며, 주사위 선택지는 눈이 목표 이상이면 성공한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "The Kaleidoscope Hatchery Star Memory"
   - "萬花筒孵化場星辰記憶"
-  - "The Kaleidoscope Hatchery星辰记忆"
+  - "万花筒孵化场星辰记忆"
   - "万華鏡の孵化場の星の記憶"
 sources:
   - title: "Client data build 166: chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/尼希勒姆.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37682
+  - title: "BWIKI Data:Monster/模式怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37683
+  - title: "BWIKI Data:Monster/入侵者.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37684
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 ## 미확인 구역 이벤트
@@ -84,62 +94,62 @@ sources:
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 아바리티아 | 40 |
-| 라바가그 | 40 |
-| 알비툼 | 60 |
-| 바위 갑각충 | 60 |
-| 날개 갑각충 | 60 |
-| 갑각충 | 60 |
-| 솔저 프라임 | 60 |
-| 나락충 | 60 |
-| 외날 렙타투스 | 40 |
-| 쌍수 렙타투스 | 40 |
-| 민둥딱딱충이 | 40 |
-| 포르데 | 40 |
-| 중갑충 | 40 |
-| 꿀단지 포르데 | 40 |
-| 가시 혈우충 | 40 |
-| 아머드 쿠르테 | 40 |
-| 쿠르테 | 40 |
-| 솔저 블레이드 | 40 |
-| 무쇠 중갑충 | 40 |
-| 솔저 섀도우 | 40 |
-| 플라잉 뱀프 | 40 |
-| 혈우충 | 40 |
-| 파열충 | 40 |
-| 솔저 자이언트 | 40 |
-| 음울한 대부 | 60 |
-| 음산한 대모 | 60 |
-| 수줍은 정원사 | 60 |
-| 공허의 굶주림 | 60 |
-| 하얀 사냥개 | 40 |
-| 왕성한 식욕 | 40 |
-| 창백한 급사 | 40 |
-| 커지는 식탐 | 40 |
-| 창백한 경비견 | 40 |
-| 주체 못할 식탐 | 40 |
-| 불편한 식객 | 40 |
-| 까다로운 입맛 | 40 |
-| 존재가 먹힌 자 | 40 |
-| 변덕스러운 식성 | 40 |
-| 공허한 식솔 | 40 |
-| 공허한 문지기 | 40 |
-| 생물학자 피오 | 40 |
-| 아이언 레인 병사 | 40 |
-| 스프레더 | 40 |
-| 플루이더 | 40 |
-| 다크스타 방패병 | 40 |
-| 다크스타 돌격병 | 40 |
-| 다크스타 연구원 | 40 |
+| [아바리티아](/ko/enemies/avaritia/) | 40 |
+| [라바가그](/ko/enemies/rabagagh/) | 40 |
+| [알비툼](/ko/enemies/arbitum/) | 60 |
+| [바위 갑각충](/ko/enemies/rock-shell-bug/) | 60 |
+| [날개 갑각충](/ko/enemies/flying-shell-bug/) | 60 |
+| [갑각충](/ko/enemies/shell-bug/) | 60 |
+| [솔저 프라임](/ko/enemies/soldier-prime/) | 60 |
+| [나락충](/ko/enemies/abyssal-bug/) | 60 |
+| [외날 렙타투스](/ko/enemies/single-edged-reptatus/) | 40 |
+| [쌍수 렙타투스](/ko/enemies/double-edged-reptatus/) | 40 |
+| [민둥딱딱충이](/ko/enemies/bare-tougherbug/) | 40 |
+| [포르데](/ko/enemies/porde/) | 40 |
+| [중갑충](/ko/enemies/heavy-shell-bug/) | 40 |
+| [꿀단지 포르데](/ko/enemies/honey-pot-porde/) | 40 |
+| [가시 혈우충](/ko/enemies/thorned-hemoptera/) | 40 |
+| [아머드 쿠르테](/ko/enemies/armored-kurete/) | 40 |
+| [쿠르테](/ko/enemies/kurete/) | 40 |
+| [솔저 블레이드](/ko/enemies/soldier-blade/) | 40 |
+| [무쇠 중갑충](/ko/enemies/cast-iron-heavy-shell-bug/) | 40 |
+| [솔저 섀도우](/ko/enemies/soldier-shadow/) | 40 |
+| [플라잉 뱀프](/ko/enemies/flying-vamp/) | 40 |
+| [혈우충](/ko/enemies/hemoptera/) | 40 |
+| [파열충](/ko/enemies/rupture-bug/) | 40 |
+| [솔저 자이언트](/ko/enemies/soldier-giant/) | 40 |
+| [음울한 대부](/ko/enemies/sorrowful-godfather/) | 60 |
+| [음산한 대모](/ko/enemies/gloomy-godmother/) | 60 |
+| [수줍은 정원사](/ko/enemies/shy-gardener/) | 60 |
+| [공허의 굶주림](/ko/enemies/hunger-of-the-void/) | 60 |
+| [하얀 사냥개](/ko/enemies/white-hunting-dog/) | 40 |
+| [왕성한 식욕](/ko/enemies/hearty-appetite/) | 40 |
+| [창백한 급사](/ko/enemies/pale-messenger/) | 40 |
+| [커지는 식탐](/ko/enemies/growing-gluttony/) | 40 |
+| [창백한 경비견](/ko/enemies/pale-guard-dog/) | 40 |
+| [주체 못할 식탐](/ko/enemies/uncontrollable-gluttony/) | 40 |
+| [불편한 식객](/ko/enemies/uncomfortable-guest/) | 40 |
+| [까다로운 입맛](/ko/enemies/picky-palate/) | 40 |
+| [존재가 먹힌 자](/ko/enemies/the-devoured-one/) | 40 |
+| [변덕스러운 식성](/ko/enemies/fickle-taste/) | 40 |
+| [공허한 식솔](/ko/enemies/empty-mouths/) | 40 |
+| [공허한 문지기](/ko/enemies/empty-gatekeeper/) | 40 |
+| [생물학자 피오](/ko/enemies/biologist-pio/) | 40 |
+| [아이언 레인 병사](/ko/enemies/ironrain-soldier/) | 40 |
+| [스프레더](/ko/enemies/spreader/) | 40 |
+| [플루이더](/ko/enemies/fluider/) | 40 |
+| [다크스타 방패병](/ko/enemies/darkstar-shieldman/) | 40 |
+| [다크스타 돌격병](/ko/enemies/darkstar-assault-trooper/) | 40 |
+| [다크스타 연구원](/ko/enemies/dark-star-research-center/) | 40 |
 
 ## 보스
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 베르큘라 | 350 |
-| 포르미카 | 350 |
-| 아바르크 | 350 |
-| 아네스 | 350 |
+| [베르큘라](/ko/enemies/bercula/) | 350 |
+| [포르미카](/ko/enemies/formica/) | 350 |
+| [아바르크](/ko/enemies/aavarck/) | 350 |
+| [아네스](/ko/enemies/anis/) | 350 |
 
 ## 장비
 

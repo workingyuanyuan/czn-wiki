@@ -3,7 +3,7 @@ title: "Partners"
 description: "Chaos Zero Nightmare's global service has 42 partners, 34 of them 5-star."
 appliesTo: "Chaos Zero Nightmare, global service"
 caveat: "Seasonal partners do not join the standard partner rescue pool after their rate-up."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 sources:
   - title: "03/18 (Wed) Update"
     url: https://page.onstove.com/chaoszeronightmare/en/view/12440443

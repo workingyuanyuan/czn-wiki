@@ -3,17 +3,25 @@ title: "도래된 혼돈 별의 기억"
 description: "도래된 혼돈의 별의 기억에는 미확인 구역 이벤트 32개, 몬스터 34종, 보스 2명, 장비 24개가 있다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "일부 선택지는 조건을 만족할 때만 나타나며, 주사위 선택지는 눈이 목표 이상이면 성공한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "The Foretold Ruin Star Memory"
   - "降臨的混沌星辰記憶"
-  - "The Foretold Ruin星辰记忆"
+  - "降临的混沌星辰记忆"
   - "到来した混沌の星の記憶"
 sources:
   - title: "Client data build 166: chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/迪亚洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37688
+  - title: "BWIKI Data:Monster/卡厄思使团.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37689
+  - title: "BWIKI 模块:Encounter/降临的混沌 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51743
 ---
 
 ## 미확인 구역 이벤트
@@ -70,47 +78,47 @@ sources:
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 도미니온 | 60 |
-| 빔슈터 | 60 |
-| 슬로터 | 60 |
-| 오토마타 카발리 | 60 |
-| 비아 | 40 |
-| 리차져 | 40 |
-| 오토마타 헤일로 | 40 |
-| 세인트 하운드 | 40 |
-| 래커 | 40 |
-| 템플러 | 40 |
-| 광신자 | 40 |
-| 오토마타 골렘 | 40 |
-| 오토마타 리퍼 | 40 |
-| 스칼렛 오라클 | 40 |
-| 테스투도 | 40 |
-| 인디고 오라클 | 40 |
-| 컬티스트 아비터 | 60 |
-| 로튼 리퍼 | 60 |
-| 트래퍼 | 60 |
-| 세븐 암즈 | 60 |
-| 구울 언더테이커 | 40 |
-| 마고트 | 40 |
-| 헌치백 | 40 |
-| 맨이터 | 40 |
-| 스니퍼 | 40 |
-| 구울 슬레이브 | 40 |
-| 헥서 | 40 |
-| 볼트 러너 | 40 |
-| 스틸러 | 40 |
-| 스토커 | 40 |
-| 다크스타 방패병 | 40 |
-| 다크스타 돌격병 | 40 |
-| 계시의 천사 | 60 |
-| APO1001 | 60 |
+| [도미니온](/ko/enemies/dominion/) | 60 |
+| [빔슈터](/ko/enemies/beam-shooter/) | 60 |
+| [슬로터](/ko/enemies/slaughter/) | 60 |
+| [오토마타 카발리](/ko/enemies/automata-cavalry/) | 60 |
+| [비아](/ko/enemies/via/) | 40 |
+| [리차져](/ko/enemies/recharger/) | 40 |
+| [오토마타 헤일로](/ko/enemies/automata-halo/) | 40 |
+| [세인트 하운드](/ko/enemies/saint-hound/) | 40 |
+| [래커](/ko/enemies/wrecker/) | 40 |
+| [템플러](/ko/enemies/templar/) | 40 |
+| [광신자](/ko/enemies/fanatic/) | 40 |
+| [오토마타 골렘](/ko/enemies/automata-golem/) | 40 |
+| [오토마타 리퍼](/ko/enemies/automata-reaper/) | 40 |
+| [스칼렛 오라클](/ko/enemies/scarlet-oracle/) | 40 |
+| [테스투도](/ko/enemies/testudo/) | 40 |
+| [인디고 오라클](/ko/enemies/indigo-oracle/) | 40 |
+| [컬티스트 아비터](/ko/enemies/cultist-arbiter/) | 60 |
+| [로튼 리퍼](/ko/enemies/rotten-ripper/) | 60 |
+| [트래퍼](/ko/enemies/trapper/) | 60 |
+| [세븐 암즈](/ko/enemies/seven-arms/) | 60 |
+| [구울 언더테이커](/ko/enemies/ghoul-undertaker/) | 40 |
+| [마고트](/ko/enemies/maggot/) | 40 |
+| [헌치백](/ko/enemies/hunchback/) | 40 |
+| [맨이터](/ko/enemies/man-eater/) | 40 |
+| [스니퍼](/ko/enemies/snipper/) | 40 |
+| [구울 슬레이브](/ko/enemies/ghoul-slave/) | 40 |
+| [헥서](/ko/enemies/hexer/) | 40 |
+| [볼트 러너](/ko/enemies/bolt-runner/) | 40 |
+| [스틸러](/ko/enemies/steeler/) | 40 |
+| [스토커](/ko/enemies/stalker/) | 40 |
+| [다크스타 방패병](/ko/enemies/darkstar-shieldman/) | 40 |
+| [다크스타 돌격병](/ko/enemies/darkstar-assault-trooper/) | 40 |
+| [계시의 천사](/ko/enemies/angel-of-revelation/) | 60 |
+| [APO1001](/ko/enemies/apo1001/) | 60 |
 
 ## 보스
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 비아데우스 | 350 |
-| 세라피온 | 350 |
+| [비아데우스](/ko/enemies/viadeus/) | 350 |
+| [세라피온](/ko/enemies/seraphion/) | 350 |
 
 ## 장비
 

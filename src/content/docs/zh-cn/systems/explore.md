@@ -3,7 +3,7 @@ title: "探索与模式"
 description: "《卡厄思梦境》有 10 个可探索的卡厄思、360 个区域事件与常驻模式。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "第 6 至 10 个卡厄思是银河灾难第 1 至 5 赛季的卡厄思。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Exploration and modes"
   - "探索與模式"
@@ -28,21 +28,39 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/14123773
   - title: "10/21(Wed) Update Notice"
     url: https://page.onstove.com/chaoszeronightmare/en/view/14593128
+  - title: "BWIKI 模块:Encounter/蓝罐 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51739
+  - title: "BWIKI 模块:Encounter/双星的暗影 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51740
+  - title: "BWIKI 模块:Encounter/雾之都市 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51741
+  - title: "BWIKI 模块:Encounter/裁决之沼 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51742
+  - title: "BWIKI 模块:Encounter/降临的混沌 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51743
+  - title: "BWIKI 模块:Encounter/第零研究所 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51744
+  - title: "BWIKI 模块:Encounter/无间烬土 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51745
+  - title: "BWIKI 模块:Encounter/幻象剧场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51746
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 ## 卡厄思
 
 | 卡厄思 | 规模 | 赛季 | 区域事件 |
 | --- | --- | --- | --- |
-| [The Blue Pot](/zh-cn/systems/explore-the-blue-pot/) | S |  | 28 |
-| [Twin Star's Shadow](/zh-cn/systems/explore-twin-stars-shadow/) | M |  | 35 |
-| [City of Mist](/zh-cn/systems/explore-city-of-mist/) | M |  | 34 |
-| [Swamp of Judgment](/zh-cn/systems/explore-swamp-of-judgment/) | XL |  | 32 |
-| [The Foretold Ruin](/zh-cn/systems/explore-the-foretold-ruin/) | XL |  | 32 |
-| [Laboratory 0](/zh-cn/systems/explore-laboratory-0/) | XL | 1 | 39 |
-| [Burning Life](/zh-cn/systems/explore-burning-life/) | XL | 2 | 40 |
-| [Theater of Illusions](/zh-cn/systems/explore-theater-of-illusions/) | XL | 3 | 42 |
-| [The Kaleidoscope Hatchery](/zh-cn/systems/explore-the-kaleidoscope-hatchery/) | XL | 4 | 41 |
+| [蓝罐](/zh-cn/systems/explore-the-blue-pot/) | S |  | 28 |
+| [双星的暗影](/zh-cn/systems/explore-twin-stars-shadow/) | M |  | 35 |
+| [雾之都市](/zh-cn/systems/explore-city-of-mist/) | M |  | 34 |
+| [裁决之沼](/zh-cn/systems/explore-swamp-of-judgment/) | XL |  | 32 |
+| [降临的混沌](/zh-cn/systems/explore-the-foretold-ruin/) | XL |  | 32 |
+| [第零研究所](/zh-cn/systems/explore-laboratory-0/) | XL | 1 | 39 |
+| [无间烬土](/zh-cn/systems/explore-burning-life/) | XL | 2 | 40 |
+| [幻象剧场](/zh-cn/systems/explore-theater-of-illusions/) | XL | 3 | 42 |
+| [万花筒孵化场](/zh-cn/systems/explore-the-kaleidoscope-hatchery/) | XL | 4 | 41 |
 | [Celestial Bulwark](/zh-cn/systems/explore-celestial-bulwark/) | XL | 5 | 37 |
 
 ## 模式

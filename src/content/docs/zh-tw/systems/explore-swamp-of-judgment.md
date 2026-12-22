@@ -1,12 +1,12 @@
 ---
 title: "審判之沼星辰記憶"
-description: "審判之沼的星辰記憶收錄 32 個區域事件、37 種怪物、2 名首領與 27 件裝備。"
+description: "審判之沼的星辰記憶有 32 個區域事件、37 種怪物、2 名首領與 27 件裝備。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "部分選項只在特定條件下出現；擲骰選項在點數達到或超過目標時成功。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Swamp of Judgment Star Memory"
-  - "Swamp of Judgment星辰记忆"
+  - "裁决之沼星辰记忆"
   - "裁きの沼の星の記憶"
   - "심판의 늪 별의 기억"
 sources:
@@ -14,6 +14,14 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/瑟克洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37681
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/迪亚洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37688
+  - title: "BWIKI 模块:Encounter/裁决之沼 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51742
 ---
 
 ## 區域事件
@@ -70,50 +78,50 @@ sources:
 
 | 名稱 | 探索點數 |
 | --- | --- |
-| 精靈凱福克斯 | 60 |
-| 惡靈杜拉漢 | 60 |
-| 惡靈火蜥蜴 | 60 |
-| 精靈鳳凰 | 60 |
-| 惡靈阿勞涅 | 40 |
-| 妖精斯普里根 | 40 |
-| 惡靈蛇妖 | 40 |
-| 妖精換生靈 | 40 |
-| 妖精諾克 | 40 |
-| 妖精葛雷姆林 | 40 |
-| 火山彈 | 40 |
-| 精靈火山 | 40 |
-| 妖精岩漿 | 40 |
-| 精靈博格特 | 40 |
-| 惡靈阿爾戈斯 | 40 |
-| 換生靈種子 | 40 |
-| 主宰者 | 60 |
-| 光束射手 | 60 |
-| 殺戮者 | 60 |
-| 卡瓦利自動機 | 60 |
-| 充能者 | 40 |
-| 光環自動機 | 40 |
-| 聖犬 | 40 |
-| 鍍漆者 | 40 |
-| 聖殿騎士 | 40 |
-| 狂信者 | 40 |
-| 魔像自動機 | 40 |
-| 收割者自動機 | 40 |
-| 緋紅神諭者 | 40 |
-| 龜甲兵 | 40 |
-| 靛藍神諭者 | 40 |
-| 暗星盾兵 | 40 |
-| 暗星突擊兵 | 40 |
-| 暗星研究員 | 40 |
-| 路堤 | 40 |
-| 怒神 | 60 |
-| 森林守衛 | 60 |
+| [精靈凱福克斯](/zh-tw/enemies/spirit-kefox/) | 60 |
+| [惡靈杜拉漢](/zh-tw/enemies/evil-spirit-dullahan/) | 60 |
+| [惡靈火蜥蜴](/zh-tw/enemies/evil-spirit-salamander/) | 60 |
+| [精靈鳳凰](/zh-tw/enemies/elemental-phoenix/) | 60 |
+| [惡靈阿勞涅](/zh-tw/enemies/evil-spirit-alraune/) | 40 |
+| [妖精斯普里根](/zh-tw/enemies/fairy-spriggan/) | 40 |
+| [惡靈蛇妖](/zh-tw/enemies/evil-spirit-serpent/) | 40 |
+| [妖精換生靈](/zh-tw/enemies/fairy-changeling/) | 40 |
+| [妖精諾克](/zh-tw/enemies/fairy-knocker/) | 40 |
+| [妖精葛雷姆林](/zh-tw/enemies/fairy-gremlin/) | 40 |
+| [火山彈](/zh-tw/enemies/volcanic-bomb/) | 40 |
+| [精靈火山](/zh-tw/enemies/elemental-vulkano/) | 40 |
+| [妖精岩漿](/zh-tw/enemies/fairy-lava/) | 40 |
+| [精靈博格特](/zh-tw/enemies/elemental-bogart/) | 40 |
+| [惡靈阿爾戈斯](/zh-tw/enemies/evil-spirit-argos/) | 40 |
+| [換生靈種子](/zh-tw/enemies/changeling-seed/) | 40 |
+| [主宰者](/zh-tw/enemies/dominion/) | 60 |
+| [光束射手](/zh-tw/enemies/beam-shooter/) | 60 |
+| [殺戮者](/zh-tw/enemies/slaughter/) | 60 |
+| [卡瓦利自動機](/zh-tw/enemies/automata-cavalry/) | 60 |
+| [充能者](/zh-tw/enemies/recharger/) | 40 |
+| [光環自動機](/zh-tw/enemies/automata-halo/) | 40 |
+| [聖犬](/zh-tw/enemies/saint-hound/) | 40 |
+| [鍍漆者](/zh-tw/enemies/wrecker/) | 40 |
+| [聖殿騎士](/zh-tw/enemies/templar/) | 40 |
+| [狂信者](/zh-tw/enemies/fanatic/) | 40 |
+| [魔像自動機](/zh-tw/enemies/automata-golem/) | 40 |
+| [收割者自動機](/zh-tw/enemies/automata-reaper/) | 40 |
+| [緋紅神諭者](/zh-tw/enemies/scarlet-oracle/) | 40 |
+| [龜甲兵](/zh-tw/enemies/testudo/) | 40 |
+| [靛藍神諭者](/zh-tw/enemies/indigo-oracle/) | 40 |
+| [暗星盾兵](/zh-tw/enemies/darkstar-shieldman/) | 40 |
+| [暗星突擊兵](/zh-tw/enemies/darkstar-assault-trooper/) | 40 |
+| [暗星研究員](/zh-tw/enemies/dark-star-research-center/) | 40 |
+| [路堤](/zh-tw/enemies/looty/) | 40 |
+| [怒神](/zh-tw/enemies/senior-vassal/) | 60 |
+| [森林守衛](/zh-tw/enemies/forest-keeper/) | 60 |
 
 ## 首領
 
 | 名稱 | 探索點數 |
 | --- | --- |
-| 山神 | 350 |
-| 瘟神 | 350 |
+| [山神](/zh-tw/enemies/elemental-spirit/) | 350 |
+| [瘟神](/zh-tw/enemies/plague-lord/) | 350 |
 
 ## 裝備
 

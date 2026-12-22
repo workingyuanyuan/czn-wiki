@@ -3,17 +3,27 @@ title: "青い壺の星の記憶"
 description: "青い壺の星の記憶にはエリアのイベント 28、モンスター 41、ボス 2、装備 26 が載る。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "一部の選択肢は条件を満たしたときだけ現れる。ダイスの選択肢は出目が目標以上で成功する。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "The Blue Pot Star Memory"
   - "藍壺星辰記憶"
-  - "The Blue Pot星辰记忆"
+  - "蓝罐星辰记忆"
   - "푸른 항아리 별의 기억"
 sources:
   - title: "Client data build 166: chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/卡厄思使团.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37689
+  - title: "BWIKI Data:Monster/剧情怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37691
+  - title: "BWIKI Data:Monster/变异体.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37709
+  - title: "BWIKI 模块:Encounter/蓝罐 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51739
 ---
 
 ## エリアのイベント
@@ -66,54 +76,54 @@ sources:
 
 | 名前 | 探査ポイント |
 | --- | --- |
-| ウルブズ・ヴェイン | 60 |
-| 闇の掌中 | 60 |
-| 羽の人面獣 | 60 |
-| 苦痛の熾天使 | 60 |
-| グルーミープライム | 40 |
-| アクアボール | 40 |
-| トゥストラ | 40 |
-| 産卵虫 | 40 |
-| 粉塵虫 | 40 |
-| グルーミービースト | 40 |
-| プロプト | 40 |
-| 探索識別者 | 40 |
-| 刃の識別者 | 40 |
-| ディアシャドー | 40 |
-| 提灯ガマガエル | 40 |
-| エトゥローク | 40 |
-| 黒色の人面獣 | 40 |
-| ヒューマンシャドー | 40 |
-| グール | 40 |
-| スラッシュグール | 40 |
-| スナップグール | 40 |
-| カルティストアービター | 60 |
-| ロットンリッパー | 60 |
-| トラッパー | 60 |
-| セブンアームズ | 60 |
-| グールアンダーテイカー | 40 |
-| マゴット | 40 |
-| ハンチバック | 40 |
-| マンイーター | 40 |
-| スニッファー | 40 |
-| グールスレイブ | 40 |
-| ヘクサー | 40 |
-| ボルトランナー | 40 |
-| スチラー | 40 |
-| ストーカー | 40 |
-| 下級教徒 | 40 |
-| 中級教徒 | 40 |
-| 上級教徒 | 40 |
-| 捕らわれた捕虜 | 40 |
-| 異端審問官 | 40 |
-| 異端審問官 | 40 |
+| [ウルブズ・ヴェイン](/ja/enemies/wolves-bane/) | 60 |
+| [闇の掌中](/ja/enemies/dark-grip/) | 60 |
+| [羽の人面獣](/ja/enemies/winged-humanoid-beast/) | 60 |
+| [苦痛の熾天使](/ja/enemies/seraphim-of-pain/) | 60 |
+| [グルーミープライム](/ja/enemies/gloomy-prime/) | 40 |
+| [アクアボール](/ja/enemies/aqua-ball/) | 40 |
+| [トゥストラ](/ja/enemies/tustra/) | 40 |
+| [産卵虫](/ja/enemies/broodling/) | 40 |
+| [粉塵虫](/ja/enemies/dust-mite/) | 40 |
+| [グルーミービースト](/ja/enemies/gloomy-beast/) | 40 |
+| [プロプト](/ja/enemies/phropto/) | 40 |
+| [探索識別者](/ja/enemies/scout-identifier/) | 40 |
+| [刃の識別者](/ja/enemies/blade-identifier/) | 40 |
+| [ディアシャドー](/ja/enemies/deer-shadow/) | 40 |
+| [提灯ガマガエル](/ja/enemies/lantern-toad/) | 40 |
+| [エトゥローク](/ja/enemies/eturok/) | 40 |
+| [黒色の人面獣](/ja/enemies/dark-humanoid-beast/) | 40 |
+| [ヒューマンシャドー](/ja/enemies/human-shadow/) | 40 |
+| [グール](/ja/enemies/ghoul/) | 40 |
+| [スラッシュグール](/ja/enemies/slash-ghoul/) | 40 |
+| [スナップグール](/ja/enemies/snap-ghoul/) | 40 |
+| [カルティストアービター](/ja/enemies/cultist-arbiter/) | 60 |
+| [ロットンリッパー](/ja/enemies/rotten-ripper/) | 60 |
+| [トラッパー](/ja/enemies/trapper/) | 60 |
+| [セブンアームズ](/ja/enemies/seven-arms/) | 60 |
+| [グールアンダーテイカー](/ja/enemies/ghoul-undertaker/) | 40 |
+| [マゴット](/ja/enemies/maggot/) | 40 |
+| [ハンチバック](/ja/enemies/hunchback/) | 40 |
+| [マンイーター](/ja/enemies/man-eater/) | 40 |
+| [スニッファー](/ja/enemies/snipper/) | 40 |
+| [グールスレイブ](/ja/enemies/ghoul-slave/) | 40 |
+| [ヘクサー](/ja/enemies/hexer/) | 40 |
+| [ボルトランナー](/ja/enemies/bolt-runner/) | 40 |
+| [スチラー](/ja/enemies/steeler/) | 40 |
+| [ストーカー](/ja/enemies/stalker/) | 40 |
+| [下級教徒](/ja/enemies/junior-heretic/) | 40 |
+| [中級教徒](/ja/enemies/senior-heretic/) | 40 |
+| [上級教徒](/ja/enemies/elite-heretic/) | 40 |
+| [捕らわれた捕虜](/ja/enemies/captured-prisoner/) | 40 |
+| [異端審問官](/ja/enemies/heretic-interrogator/) | 40 |
+| [異端審問官](/ja/enemies/heretic-interrogator/) | 40 |
 
 ## ボス
 
 | 名前 | 探査ポイント |
 | --- | --- |
-| ケントリス | 350 |
-| ソウルコレクター | 350 |
+| [ケントリス](/ja/enemies/kentris/) | 350 |
+| [ソウルコレクター](/ja/enemies/soul-collector/) | 350 |
 
 ## 装備
 

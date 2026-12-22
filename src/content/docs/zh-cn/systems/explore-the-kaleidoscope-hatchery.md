@@ -1,9 +1,9 @@
 ---
-title: "The Kaleidoscope Hatchery星辰记忆"
-description: "The Kaleidoscope Hatchery的星辰记忆收录 41 个区域事件、47 种怪物、4 名首领与 18 件装备。"
+title: "万花筒孵化场星辰记忆"
+description: "万花筒孵化场的星辰记忆有 41 个区域事件、47 种怪物、4 名首领与 18 件装备。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "部分选项只在特定条件下出现；掷骰选项在点数达到或超过目标时成功。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "The Kaleidoscope Hatchery Star Memory"
   - "萬花筒孵化場星辰記憶"
@@ -14,6 +14,16 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/尼希勒姆.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37682
+  - title: "BWIKI Data:Monster/模式怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37683
+  - title: "BWIKI Data:Monster/入侵者.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37684
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 ## 区域事件
@@ -84,62 +94,62 @@ sources:
 
 | 名称 | 探索点数 |
 | --- | --- |
-| Avaritia | 40 |
-| Rabagagh | 40 |
-| Arbitum | 60 |
-| Rock Shell Bug | 60 |
-| Flying Shell Bug | 60 |
-| Shell Bug | 60 |
-| Soldier Prime | 60 |
-| Abyssal Bug | 60 |
-| Single-edged Reptatus | 40 |
-| Double-edged Reptatus | 40 |
-| Bare Tougherbug | 40 |
-| Porde | 40 |
-| Heavy Shell Bug | 40 |
-| Honey Pot Porde | 40 |
-| Thorned Hemoptera | 40 |
-| Armored Kurete | 40 |
-| Kurete | 40 |
-| Soldier Blade | 40 |
-| Cast Iron Heavy Shell Bug | 40 |
-| Soldier Shadow | 40 |
-| Flying Vamp | 40 |
-| Hemoptera | 40 |
-| Rupture Bug | 40 |
-| Soldier Giant | 40 |
-| Sorrowful Godfather | 60 |
-| Gloomy Godmother | 60 |
-| Shy Gardener | 60 |
-| Hunger of the Void | 60 |
-| White Hunting Dog | 40 |
-| Hearty Appetite | 40 |
-| Pale Messenger | 40 |
-| Growing Gluttony | 40 |
-| Pale Guard Dog | 40 |
-| Uncontrollable Gluttony | 40 |
-| Uncomfortable Guest | 40 |
-| Picky Palate | 40 |
-| The Devoured One | 40 |
-| Fickle Taste | 40 |
-| Empty Mouths | 40 |
-| Empty Gatekeeper | 40 |
-| Biologist Pio | 40 |
-| Ironrain Soldier | 40 |
-| Spreader | 40 |
-| Fluider | 40 |
-| Darkstar Shieldman | 40 |
-| Darkstar Assault Trooper | 40 |
-| Dark Star Research Center | 40 |
+| [Avaritia](/zh-cn/enemies/avaritia/) | 40 |
+| [Rabagagh](/zh-cn/enemies/rabagagh/) | 40 |
+| [阿比图姆](/zh-cn/enemies/arbitum/) | 60 |
+| [岩甲虫](/zh-cn/enemies/rock-shell-bug/) | 60 |
+| [翼甲虫](/zh-cn/enemies/flying-shell-bug/) | 60 |
+| [甲虫](/zh-cn/enemies/shell-bug/) | 60 |
+| [尖兵统领](/zh-cn/enemies/soldier-prime/) | 60 |
+| [深渊虫](/zh-cn/enemies/abyssal-bug/) | 60 |
+| [单刃莱塔图斯](/zh-cn/enemies/single-edged-reptatus/) | 40 |
+| [双刃莱塔图斯](/zh-cn/enemies/double-edged-reptatus/) | 40 |
+| [裸壳虫](/zh-cn/enemies/bare-tougherbug/) | 40 |
+| [波尔德](/zh-cn/enemies/porde/) | 40 |
+| [重甲虫](/zh-cn/enemies/heavy-shell-bug/) | 40 |
+| [蜜罐波尔德](/zh-cn/enemies/honey-pot-porde/) | 40 |
+| [棘刺赤生虫](/zh-cn/enemies/thorned-hemoptera/) | 40 |
+| [装甲库勒提](/zh-cn/enemies/armored-kurete/) | 40 |
+| [库勒提](/zh-cn/enemies/kurete/) | 40 |
+| [刀刃士兵](/zh-cn/enemies/soldier-blade/) | 40 |
+| [钢铁重甲虫](/zh-cn/enemies/cast-iron-heavy-shell-bug/) | 40 |
+| [暗影士兵](/zh-cn/enemies/soldier-shadow/) | 40 |
+| [飞行吸血鬼](/zh-cn/enemies/flying-vamp/) | 40 |
+| [赤生虫](/zh-cn/enemies/hemoptera/) | 40 |
+| [爆裂虫](/zh-cn/enemies/rupture-bug/) | 40 |
+| [重装兵尉](/zh-cn/enemies/soldier-giant/) | 40 |
+| [忧郁的契父](/zh-cn/enemies/sorrowful-godfather/) | 60 |
+| [阴森的契母](/zh-cn/enemies/gloomy-godmother/) | 60 |
+| [害羞的园丁](/zh-cn/enemies/shy-gardener/) | 60 |
+| [虚无吞噬者](/zh-cn/enemies/hunger-of-the-void/) | 60 |
+| [白骨猎犬](/zh-cn/enemies/white-hunting-dog/) | 40 |
+| [狂噬巨口](/zh-cn/enemies/hearty-appetite/) | 40 |
+| [苍白仆从](/zh-cn/enemies/pale-messenger/) | 40 |
+| [贪噬巨口](/zh-cn/enemies/growing-gluttony/) | 40 |
+| [苍白猎犬](/zh-cn/enemies/pale-guard-dog/) | 40 |
+| [暴噬巨口](/zh-cn/enemies/uncontrollable-gluttony/) | 40 |
+| [不详食客](/zh-cn/enemies/uncomfortable-guest/) | 40 |
+| [挑食巨口](/zh-cn/enemies/picky-palate/) | 40 |
+| [被吞噬者](/zh-cn/enemies/the-devoured-one/) | 40 |
+| [无常巨口](/zh-cn/enemies/fickle-taste/) | 40 |
+| [虚无家人](/zh-cn/enemies/empty-mouths/) | 40 |
+| [虚无门卫](/zh-cn/enemies/empty-gatekeeper/) | 40 |
+| [Biologist Pio](/zh-cn/enemies/biologist-pio/) | 40 |
+| [Ironrain Soldier](/zh-cn/enemies/ironrain-soldier/) | 40 |
+| [散布者](/zh-cn/enemies/spreader/) | 40 |
+| [普鲁伊德](/zh-cn/enemies/fluider/) | 40 |
+| [暗星帮盾兵](/zh-cn/enemies/darkstar-shieldman/) | 40 |
+| [暗星帮突击兵](/zh-cn/enemies/darkstar-assault-trooper/) | 40 |
+| [暗星帮研究员](/zh-cn/enemies/dark-star-research-center/) | 40 |
 
 ## 首领
 
 | 名称 | 探索点数 |
 | --- | --- |
-| Bercula | 350 |
-| Formica | 350 |
-| Aavarck | 350 |
-| Anis | 350 |
+| [贝勒库拉](/zh-cn/enemies/bercula/) | 350 |
+| [波勒米卡](/zh-cn/enemies/formica/) | 350 |
+| [Aavarck](/zh-cn/enemies/aavarck/) | 350 |
+| [Anis](/zh-cn/enemies/anis/) | 350 |
 
 ## 装备
 

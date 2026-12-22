@@ -41,6 +41,20 @@ sources:
 | [전투원](/ko/combatants/) | 전투원 40명, 2025-10-22~2026-11-11 출시 |
 | [파트너](/ko/partners/) | 파트너 42명 |
 
+## 적
+
+- [적](/ko/enemies/)
+- [푸른 항아리](/ko/enemies/the-blue-pot/)
+- [쌍성의 그림자](/ko/enemies/twin-stars-shadow/)
+- [안개의 도시](/ko/enemies/city-of-mist/)
+- [심판의 늪](/ko/enemies/swamp-of-judgment/)
+- [도래된 혼돈](/ko/enemies/the-foretold-ruin/)
+- [제 0 연구소](/ko/enemies/laboratory-0/)
+- [타오르는 생명](/ko/enemies/burning-life/)
+- [허상의 극장](/ko/enemies/theater-of-illusions/)
+- [만화경의 부화장](/ko/enemies/the-kaleidoscope-hatchery/)
+- [천상의 방벽](/ko/enemies/celestial-bulwark/)
+
 ## 시스템
 
 - [시스템](/ko/systems/)

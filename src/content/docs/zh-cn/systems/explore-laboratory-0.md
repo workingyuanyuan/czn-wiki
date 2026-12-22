@@ -1,9 +1,9 @@
 ---
-title: "Laboratory 0星辰记忆"
-description: "Laboratory 0的星辰记忆收录 39 个区域事件、39 种怪物、3 名首领与 32 件装备。"
+title: "第零研究所星辰记忆"
+description: "第零研究所的星辰记忆有 39 个区域事件、39 种怪物、3 名首领与 32 件装备。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "部分选项只在特定条件下出现；掷骰选项在点数达到或超过目标时成功。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Laboratory 0 Star Memory"
   - "第0研究所星辰記憶"
@@ -14,6 +14,18 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/尼希勒姆.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37682
+  - title: "BWIKI Data:Monster/模式怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37683
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/剧情怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37691
+  - title: "BWIKI Data:Monster/变异体.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37709
+  - title: "BWIKI 模块:Encounter/第零研究所 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51744
 ---
 
 ## 区域事件
@@ -82,53 +94,53 @@ sources:
 
 | 名称 | 探索点数 |
 | --- | --- |
-| Sorrowful Godfather | 60 |
-| Gloomy Godmother | 60 |
-| Shy Gardener | 60 |
-| Hunger of the Void | 60 |
-| Hunger of Loss | 60 |
-| Chilling Godfather | 60 |
-| White Hunting Dog | 40 |
-| Hearty Appetite | 40 |
-| Pale Messenger | 40 |
-| Growing Gluttony | 40 |
-| Pale Guard Dog | 40 |
-| Uncontrollable Gluttony | 40 |
-| Uncomfortable Guest | 40 |
-| Picky Palate | 40 |
-| The Devoured One | 40 |
-| Fickle Taste | 40 |
-| Empty Mouths | 40 |
-| Empty Gatekeeper | 40 |
-| Wolves Bane | 60 |
-| Dark Grip | 60 |
-| Winged Humanoid Beast | 60 |
-| Seraphim of Pain | 60 |
-| Gloomy Prime | 40 |
-| Tustra | 40 |
-| Broodling | 40 |
-| Dust Mite | 40 |
-| Gloomy Beast | 40 |
-| Phropto | 40 |
-| Scout Identifier | 40 |
-| Blade Identifier | 40 |
-| Deer Shadow | 40 |
-| Lantern Toad | 40 |
-| Eturok | 40 |
-| Dark Humanoid Beast | 40 |
-| Human Shadow | 40 |
-| Special Asset Recovery Specialist | 40 |
-| Scratcher | 40 |
-| Dibellum | 40 |
-| Oppressed Servant | 60 |
+| [忧郁的契父](/zh-cn/enemies/sorrowful-godfather/) | 60 |
+| [阴森的契母](/zh-cn/enemies/gloomy-godmother/) | 60 |
+| [害羞的园丁](/zh-cn/enemies/shy-gardener/) | 60 |
+| [虚无吞噬者](/zh-cn/enemies/hunger-of-the-void/) | 60 |
+| [失落吞噬者](/zh-cn/enemies/hunger-of-loss/) | 60 |
+| [冷酷的契父](/zh-cn/enemies/chilling-godfather/) | 60 |
+| [白骨猎犬](/zh-cn/enemies/white-hunting-dog/) | 40 |
+| [狂噬巨口](/zh-cn/enemies/hearty-appetite/) | 40 |
+| [苍白仆从](/zh-cn/enemies/pale-messenger/) | 40 |
+| [贪噬巨口](/zh-cn/enemies/growing-gluttony/) | 40 |
+| [苍白猎犬](/zh-cn/enemies/pale-guard-dog/) | 40 |
+| [暴噬巨口](/zh-cn/enemies/uncontrollable-gluttony/) | 40 |
+| [不详食客](/zh-cn/enemies/uncomfortable-guest/) | 40 |
+| [挑食巨口](/zh-cn/enemies/picky-palate/) | 40 |
+| [被吞噬者](/zh-cn/enemies/the-devoured-one/) | 40 |
+| [无常巨口](/zh-cn/enemies/fickle-taste/) | 40 |
+| [虚无家人](/zh-cn/enemies/empty-mouths/) | 40 |
+| [虚无门卫](/zh-cn/enemies/empty-gatekeeper/) | 40 |
+| [狼群韦恩](/zh-cn/enemies/wolves-bane/) | 60 |
+| [暗影之爪](/zh-cn/enemies/dark-grip/) | 60 |
+| [翅翼人面兽](/zh-cn/enemies/winged-humanoid-beast/) | 60 |
+| [受难使徒](/zh-cn/enemies/seraphim-of-pain/) | 60 |
+| [阴郁首领](/zh-cn/enemies/gloomy-prime/) | 40 |
+| [图斯特拉](/zh-cn/enemies/tustra/) | 40 |
+| [产卵虫](/zh-cn/enemies/broodling/) | 40 |
+| [粉尘虫](/zh-cn/enemies/dust-mite/) | 40 |
+| [阴郁野兽](/zh-cn/enemies/gloomy-beast/) | 40 |
+| [弗洛普托](/zh-cn/enemies/phropto/) | 40 |
+| [搜索识别者](/zh-cn/enemies/scout-identifier/) | 40 |
+| [刀刃识别者](/zh-cn/enemies/blade-identifier/) | 40 |
+| [鹿之暗影](/zh-cn/enemies/deer-shadow/) | 40 |
+| [灯笼蟾蜍](/zh-cn/enemies/lantern-toad/) | 40 |
+| [埃图洛克](/zh-cn/enemies/eturok/) | 40 |
+| [黑色人面兽](/zh-cn/enemies/dark-humanoid-beast/) | 40 |
+| [人形暗影](/zh-cn/enemies/human-shadow/) | 40 |
+| [特殊资产回收专家](/zh-cn/enemies/special-asset-recovery-specialist/) | 40 |
+| [划伤怪](/zh-cn/enemies/scratcher/) | 40 |
+| [迪贝伦](/zh-cn/enemies/dibellum/) | 40 |
+| [被禁锢的仆从](/zh-cn/enemies/oppressed-servant/) | 60 |
 
 ## 首领
 
 | 名称 | 探索点数 |
 | --- | --- |
-| Family Head | 350 |
-| Sweet Dream | 350 |
-| Beginning of Desire | 350 |
+| [家主](/zh-cn/enemies/family-head/) | 350 |
+| [美梦](/zh-cn/enemies/sweet-dream/) | 350 |
+| [执念之魔](/zh-cn/enemies/beginning-of-desire/) | 350 |
 
 ## 装备
 

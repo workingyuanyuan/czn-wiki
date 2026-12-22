@@ -1,9 +1,9 @@
 ---
-title: "The Foretold Ruin星辰记忆"
-description: "The Foretold Ruin的星辰记忆收录 32 个区域事件、34 种怪物、2 名首领与 24 件装备。"
+title: "降临的混沌星辰记忆"
+description: "降临的混沌的星辰记忆有 32 个区域事件、34 种怪物、2 名首领与 24 件装备。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "部分选项只在特定条件下出现；掷骰选项在点数达到或超过目标时成功。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "The Foretold Ruin Star Memory"
   - "降臨的混沌星辰記憶"
@@ -14,6 +14,14 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/迪亚洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37688
+  - title: "BWIKI Data:Monster/卡厄思使团.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37689
+  - title: "BWIKI 模块:Encounter/降临的混沌 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51743
 ---
 
 ## 区域事件
@@ -70,47 +78,47 @@ sources:
 
 | 名称 | 探索点数 |
 | --- | --- |
-| Dominion | 60 |
-| Beam Shooter | 60 |
-| Slaughter | 60 |
-| Automata Cavalry | 60 |
-| Via | 40 |
-| Recharger | 40 |
-| Automata Halo | 40 |
-| Saint Hound | 40 |
-| Wrecker | 40 |
-| Templar | 40 |
-| Fanatic | 40 |
-| Automata Golem | 40 |
-| Automata Reaper | 40 |
-| Scarlet Oracle | 40 |
-| Testudo | 40 |
-| Indigo Oracle | 40 |
-| Cultist Arbiter | 60 |
-| Rotten Ripper | 60 |
-| Trapper | 60 |
-| Seven Arms | 60 |
-| Ghoul Undertaker | 40 |
-| Maggot | 40 |
-| Hunchback | 40 |
-| Man-Eater | 40 |
-| Snipper | 40 |
-| Ghoul Slave | 40 |
-| Hexer | 40 |
-| Bolt Runner | 40 |
-| Steeler | 40 |
-| Stalker | 40 |
-| Darkstar Shieldman | 40 |
-| Darkstar Assault Trooper | 40 |
-| Angel of Revelation | 60 |
-| APO1001 | 60 |
+| [主宰者](/zh-cn/enemies/dominion/) | 60 |
+| [光束射手](/zh-cn/enemies/beam-shooter/) | 60 |
+| [毁灭者](/zh-cn/enemies/slaughter/) | 60 |
+| [卡瓦利机兵](/zh-cn/enemies/automata-cavalry/) | 60 |
+| [维亚](/zh-cn/enemies/via/) | 40 |
+| [充能机兵](/zh-cn/enemies/recharger/) | 40 |
+| [光轮机兵](/zh-cn/enemies/automata-halo/) | 40 |
+| [圣犬](/zh-cn/enemies/saint-hound/) | 40 |
+| [镀漆者](/zh-cn/enemies/wrecker/) | 40 |
+| [光明殿骑士](/zh-cn/enemies/templar/) | 40 |
+| [狂信者](/zh-cn/enemies/fanatic/) | 40 |
+| [魔像机兵](/zh-cn/enemies/automata-golem/) | 40 |
+| [收割机兵](/zh-cn/enemies/automata-reaper/) | 40 |
+| [绯红祝祷者](/zh-cn/enemies/scarlet-oracle/) | 40 |
+| [龟甲兵](/zh-cn/enemies/testudo/) | 40 |
+| [靛蓝祝祷者](/zh-cn/enemies/indigo-oracle/) | 40 |
+| [邪教仲裁者](/zh-cn/enemies/cultist-arbiter/) | 60 |
+| [腐烂收割者](/zh-cn/enemies/rotten-ripper/) | 60 |
+| [捕兽者](/zh-cn/enemies/trapper/) | 60 |
+| [七臂怪](/zh-cn/enemies/seven-arms/) | 60 |
+| [食腐入殓师](/zh-cn/enemies/ghoul-undertaker/) | 40 |
+| [马格特](/zh-cn/enemies/maggot/) | 40 |
+| [驼背兽](/zh-cn/enemies/hunchback/) | 40 |
+| [掠食兽](/zh-cn/enemies/man-eater/) | 40 |
+| [嗅探者](/zh-cn/enemies/snipper/) | 40 |
+| [食腐苦力](/zh-cn/enemies/ghoul-slave/) | 40 |
+| [赫克斯](/zh-cn/enemies/hexer/) | 40 |
+| [疾电奔袭者](/zh-cn/enemies/bolt-runner/) | 40 |
+| [窃取者](/zh-cn/enemies/steeler/) | 40 |
+| [跟踪者](/zh-cn/enemies/stalker/) | 40 |
+| [暗星帮盾兵](/zh-cn/enemies/darkstar-shieldman/) | 40 |
+| [暗星帮突击兵](/zh-cn/enemies/darkstar-assault-trooper/) | 40 |
+| [启示使者](/zh-cn/enemies/angel-of-revelation/) | 60 |
+| [APO1001](/zh-cn/enemies/apo1001/) | 60 |
 
 ## 首领
 
 | 名称 | 探索点数 |
 | --- | --- |
-| Viadeus | 350 |
-| Seraphion | 350 |
+| [维亚迪乌斯](/zh-cn/enemies/viadeus/) | 350 |
+| [塞拉菲翁](/zh-cn/enemies/seraphion/) | 350 |
 
 ## 装备
 

@@ -3,17 +3,27 @@ title: "타오르는 생명 별의 기억"
 description: "타오르는 생명의 별의 기억에는 미확인 구역 이벤트 40개, 몬스터 42종, 보스 3명, 장비 35개가 있다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "일부 선택지는 조건을 만족할 때만 나타나며, 주사위 선택지는 눈이 목표 이상이면 성공한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "Burning Life Star Memory"
   - "燃燒的生命星辰記憶"
-  - "Burning Life星辰记忆"
+  - "无间烬土星辰记忆"
   - "燃ゆる生命の星の記憶"
 sources:
   - title: "Client data build 166: chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI Data:Monster/瑟克洛斯.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37681
+  - title: "BWIKI Data:Monster/遭遇战.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37686
+  - title: "BWIKI Data:Monster/剧情怪物.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37691
+  - title: "BWIKI Data:Monster/变异体.json (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=37709
+  - title: "BWIKI 模块:Encounter/无间烬土 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51745
 ---
 
 ## 미확인 구역 이벤트
@@ -83,56 +93,56 @@ sources:
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 정령 캐폭스 | 60 |
-| 악령 듀라한 | 60 |
-| 악령 샐러맨더 | 60 |
-| 정령 피닉스 | 60 |
-| 바인 로드 | 60 |
-| 악령 알라우네 | 40 |
-| 요정 스프리건 | 40 |
-| 악령 서펀트 | 40 |
-| 요정 체인질링 | 40 |
-| 요정 노커 | 40 |
-| 요정 그렘린 | 40 |
-| 화산탄 | 40 |
-| 정령 불카노 | 40 |
-| 요정 라바 | 40 |
-| 정령 보가트 | 40 |
-| 악령 아르고스 | 40 |
-| 체인질링 씨앗 | 40 |
-| 초목의 악령 서펀트 | 40 |
-| 꽃의 요정 그렘린 | 40 |
-| 창염탄 | 40 |
-| 창염의 정령 불카노 | 40 |
-| 울브즈 베인 | 60 |
-| 어둠 손아귀 | 60 |
-| 날개 인면수 | 60 |
-| 고통의 치천사 | 60 |
-| 사이보그 오토마톤 | 60 |
-| 글루미 프라임 | 40 |
-| 투스트라 | 40 |
-| 산란충 | 40 |
-| 분진충 | 40 |
-| 글루미 비스트 | 40 |
-| 프롭토 | 40 |
-| 탐색 식별자 | 40 |
-| 칼날 식별자 | 40 |
-| 디어 섀도 | 40 |
-| 초롱 두껍 | 40 |
-| 에투로크 | 40 |
-| 흑색 인면수 | 40 |
-| 휴먼 섀도 | 40 |
-| 다크스타 방패병 | 40 |
-| 다크스타 돌격병 | 40 |
-| 루티 | 40 |
+| [정령 캐폭스](/ko/enemies/spirit-kefox/) | 60 |
+| [악령 듀라한](/ko/enemies/evil-spirit-dullahan/) | 60 |
+| [악령 샐러맨더](/ko/enemies/evil-spirit-salamander/) | 60 |
+| [정령 피닉스](/ko/enemies/elemental-phoenix/) | 60 |
+| [바인 로드](/ko/enemies/vine-lord/) | 60 |
+| [악령 알라우네](/ko/enemies/evil-spirit-alraune/) | 40 |
+| [요정 스프리건](/ko/enemies/fairy-spriggan/) | 40 |
+| [악령 서펀트](/ko/enemies/evil-spirit-serpent/) | 40 |
+| [요정 체인질링](/ko/enemies/fairy-changeling/) | 40 |
+| [요정 노커](/ko/enemies/fairy-knocker/) | 40 |
+| [요정 그렘린](/ko/enemies/fairy-gremlin/) | 40 |
+| [화산탄](/ko/enemies/volcanic-bomb/) | 40 |
+| [정령 불카노](/ko/enemies/elemental-vulkano/) | 40 |
+| [요정 라바](/ko/enemies/fairy-lava/) | 40 |
+| [정령 보가트](/ko/enemies/elemental-bogart/) | 40 |
+| [악령 아르고스](/ko/enemies/evil-spirit-argos/) | 40 |
+| [체인질링 씨앗](/ko/enemies/changeling-seed/) | 40 |
+| [초목의 악령 서펀트](/ko/enemies/verdant-wraith-serpent/) | 40 |
+| [꽃의 요정 그렘린](/ko/enemies/floral-fairy-gremlin/) | 40 |
+| [창염탄](/ko/enemies/azureflame-mass/) | 40 |
+| [창염의 정령 불카노](/ko/enemies/azureflame-elemental-vulkano/) | 40 |
+| [울브즈 베인](/ko/enemies/wolves-bane/) | 60 |
+| [어둠 손아귀](/ko/enemies/dark-grip/) | 60 |
+| [날개 인면수](/ko/enemies/winged-humanoid-beast/) | 60 |
+| [고통의 치천사](/ko/enemies/seraphim-of-pain/) | 60 |
+| [사이보그 오토마톤](/ko/enemies/cyborg-automaton/) | 60 |
+| [글루미 프라임](/ko/enemies/gloomy-prime/) | 40 |
+| [투스트라](/ko/enemies/tustra/) | 40 |
+| [산란충](/ko/enemies/broodling/) | 40 |
+| [분진충](/ko/enemies/dust-mite/) | 40 |
+| [글루미 비스트](/ko/enemies/gloomy-beast/) | 40 |
+| [프롭토](/ko/enemies/phropto/) | 40 |
+| [탐색 식별자](/ko/enemies/scout-identifier/) | 40 |
+| [칼날 식별자](/ko/enemies/blade-identifier/) | 40 |
+| [디어 섀도](/ko/enemies/deer-shadow/) | 40 |
+| [초롱 두껍](/ko/enemies/lantern-toad/) | 40 |
+| [에투로크](/ko/enemies/eturok/) | 40 |
+| [흑색 인면수](/ko/enemies/dark-humanoid-beast/) | 40 |
+| [휴먼 섀도](/ko/enemies/human-shadow/) | 40 |
+| [다크스타 방패병](/ko/enemies/darkstar-shieldman/) | 40 |
+| [다크스타 돌격병](/ko/enemies/darkstar-assault-trooper/) | 40 |
+| [루티](/ko/enemies/looty/) | 40 |
 
 ## 보스
 
 | 이름 | 탐사 포인트 |
 | --- | --- |
-| 산신 | 350 |
-| 역신 | 350 |
-| 금빛 갈기 | 350 |
+| [산신](/ko/enemies/elemental-spirit/) | 350 |
+| [역신](/ko/enemies/plague-lord/) | 350 |
+| [금빛 갈기](/ko/enemies/golden-mane/) | 350 |
 
 ## 장비
 
