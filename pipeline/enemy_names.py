@@ -40,4 +40,5 @@ def area_key(key):
     def plain(name):
         return name.removeprefix("The ")
     en = T.text("en")
-    return next((r["title"] for r in T.rows("chaos@chaos.db").values() if plain(en[r["title"]]) == plain(en[key])), key)
+    match, = [r["title"] for r in T.rows("chaos@chaos.db").values() if plain(en[r["title"]]) == plain(en[key])]
+    return match
