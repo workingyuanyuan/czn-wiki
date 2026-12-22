@@ -26,7 +26,14 @@ when its effect is a damage, shield or heal coefficient (`COEFF_EFFS`), and not 
   #cs_tv_max_<status id>#                  that status's most stacks (overlay_value_max)
   #skill_eff_ev_<effect id>#               the value of the skill effect with that id
   #final_ectc_N#, #hand_count# and others  counts the game knows only in battle: 0 (IN_BATTLE)
+  #cs_tv_<status id>#                      a status's stacks: 0, in a sum or not
   #n_result_damage_N# and others           a figure the game adds in battle: nothing (BATTLE_NOTE)
+  #condition_value_stack_N_M#,             the running count the game adds after "for each" in
+  #condition_count_value_stack_N_M#        battle: nothing (BATTLE_NOTE); the client's own outside-
+                                           battle texts (desc_outgame) leave it out, and so does
+                                           BWIKI; inside a sum the text is left out
+  #match_comb_char#, #own_char#            the assigned combatant: the words the client's own
+                                           outside-battle texts use (`assigned`, from the caller)
   {cal}expr{/}                             a sum the game works out in battle; counts are 0 here,
                                            and so is a status's stacks (#cs_tv_<status id>#)
   $Word$, ^TRIGGER^                        keyword; trigger label from the tooltip table
@@ -111,7 +118,10 @@ def _attr_pct(e, name):
 # Counts the game knows only in battle; outside battle it shows 0.
 IN_BATTLE = {"final_ectc", "hand_count", "hand_count_except_char", "hand_connect_count", "bind_count"}
 # A worked-out figure the game adds after a value in battle; outside battle it shows nothing.
-BATTLE_NOTE = {"n_result_damage", "n_result_vt_mul", "n_final_ecv", "n_result_vt_ecv_mul"}
+BATTLE_NOTE = {"n_result_damage", "n_result_vt_mul", "n_final_ecv", "n_result_vt_ecv_mul",
+               "condition_value_stack", "condition_count_value_stack"}
+# Words the caller gives in the page's language: the assigned combatant.
+ASSIGNED = {"match_comb_char", "own_char"}
 
 
 def _during(effs, n, m, se):
@@ -122,8 +132,16 @@ def _during(effs, n, m, se):
     return se[d]
 
 
-def _fill(m, effs, cs, se):
+def _fill(m, effs, cs, se, assigned=None):
     full = m.group(0)[1:-1]
+    if full in ASSIGNED:
+        if not assigned:
+            raise Unresolved(full)
+        return assigned
+    if full.startswith("cs_tv_") and not full.startswith("cs_tv_max_"):
+        if full[len("cs_tv_"):] not in cs:
+            raise Unresolved(full)
+        return "0"
     if full.startswith("cs_tv_max_"):
         st = cs.get(full[len("cs_tv_max_"):])
         if st is None:
@@ -165,7 +183,10 @@ def _cal(expr):
         return _cal(expr.replace("%", "")) + "%"
     if not re.fullmatch(r"[0-9+\-*/(). ]+", expr):
         raise Unresolved("{cal}" + expr)
-    v = eval(expr, {"__builtins__": {}})  # digits and operators only, checked above
+    try:
+        v = eval(expr, {"__builtins__": {}})  # digits and operators only, checked above
+    except (SyntaxError, ZeroDivisionError):
+        raise Unresolved("{cal}" + expr)
     return _num(v)
 
 
@@ -179,12 +200,14 @@ def _talent(tag, talent_name):
     return name
 
 
-def render(card, text, se, cs, tooltip_title, talent_name, parent=None):
+def render(card, text, se, cs, tooltip_title, talent_name, parent=None, assigned=None):
     """The card's text in one language: `text` maps text keys to strings of that language;
     `tooltip_title(id)` and `talent_name(id)` give labels in it; `se` holds the skill effects of
-    cards and of statuses. An Epiphany variant whose `desc` is `none` shows the text of the card it
-    varies (`parent`) with its own values, if its effects are of the same kinds. The text the game
-    shows outside battle (`desc_outgame`) comes before the battle text (`desc`). Returns lines."""
+    cards and of statuses. `assigned` is the page language's words for the assigned combatant,
+    or None. An Epiphany
+    variant whose `desc` is `none` shows the text of the card it varies (`parent`) with its own
+    values, if its effects are of the same kinds. The text the game shows outside battle
+    (`desc_outgame`) comes before the battle text (`desc`). Returns lines."""
     raw = source = None
     for c in (card, parent or {}):
         for field in ("desc_outgame", "desc"):
@@ -197,9 +220,15 @@ def render(card, text, se, cs, tooltip_title, talent_name, parent=None):
     if source is not card and [e and e.get("eff") for e in effs] != [e and e.get("eff") for e in _effects(source, se)]:
         raise Unresolved("variant effects differ from the text's card")
     raw = re.sub(r"\$([^$#]+)#\d+\$", r"$\1$", raw)  # $Morale#1$: a keyword's variant
+    # Anchor Shot's parenthesized counter tracks activations in battle only.
+    raw = re.sub(r"[(（]<cc>#cs_tv_cs01_0611#</>[)）]", "", raw)
+    if assigned and assigned[0].isascii():  # "of#match_comb_char#'s": the client's outside text has "of the"
+        raw = re.sub(r"(?<=[A-Za-z])(?=#(?:match_comb_char|own_char)#)", " ", raw)
+    if re.search(r"\{cal\}[^{]*#condition_(?:count_)?value_stack_", raw):
+        raise Unresolved("running count in a sum")
     raw = re.sub(r"\{cal\}(.*?)\{/\}", lambda m: "{cal}" + re.sub(r"#cs_tv_(?!max_)\w+#", "0", m.group(1)) + "{/}", raw)
     raw = re.sub(r"#skill_eff_ev_(\w+)#", lambda m: _num((se.get(m.group(1)) or {}).get("eff_value")), raw)
-    s = re.sub(r"#([a-z_]+?\d*(?:_\d+)*)#", lambda m: _fill(m, effs, cs, se), raw)
+    s = re.sub(r"#([a-z_]+?\d*(?:_\d+)*)#", lambda m: _fill(m, effs, cs, se, assigned), raw)
     s = re.sub(r"\{cal\}(.*?)\{/\}", lambda m: _cal(m.group(1)), s)
     if "#" in s or "{cal}" in s:
         raise Unresolved("left: " + s)

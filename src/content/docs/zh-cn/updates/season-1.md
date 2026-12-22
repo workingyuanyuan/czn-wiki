@@ -3,7 +3,7 @@ title: "第 1 季：Forbidden Catalyst"
 description: "银河系灾害第 1 季「Forbidden Catalyst」2025-11-12 开始，新增 4 名战斗员。"
 appliesTo: "《卡厄思梦境》国际服；2025-11-12 至 2026-01-14 的更新公告"
 caveat: "日期是国际服的更新日；国服的赛季日期不同。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 aliases:
   - "Season 1: Forbidden Catalyst"
   - "第 1 季：禁忌催化劑"
@@ -25,6 +25,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/11778007
   - title: "Client data build 166: disaster_season, story_map_chapter, piece_set_option; text/en"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI 模块:Encounter/第零研究所 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51744
 ---
 
 ## 赛季
@@ -33,15 +35,15 @@ sources:
 | --- | --- |
 | 开始 | 2025-11-12 |
 | 结束 | 2026-01-13 |
-| 赛季卡厄思 | Laboratory 0 |
+| 赛季卡厄思 | 第零研究所 |
 
 ## 剧情章节
 
 | 章节 | 开始 |
 | --- | --- |
-| Unwelcome Visitor from Afar | 2025-11-12 |
-| Seals and Forbidden | 2025-12-03 |
-| Catalyst of Evolution | 2025-12-24 |
+| [Unwelcome Visitor from Afar](/zh-cn/story/unwelcome-visitor-from-afar/) | 2025-11-12 |
+| [Seals and Forbidden](/zh-cn/story/seals-and-forbidden/) | 2025-12-03 |
+| [Catalyst of Evolution](/zh-cn/story/catalyst-of-evolution/) | 2025-12-24 |
 
 ## 更新
 

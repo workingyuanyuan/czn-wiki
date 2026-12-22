@@ -56,7 +56,7 @@ sources:
 | Tip | The creator finds the Advanced Shadow Dagger created by Shadow Reload friendly for the early-game transition: it deals more damage, is not Exhausted, has Retain and Retrieve, and applies more Agony. |
 | Reason | The creator's reason: with the Shadow Reload enhancement, the healing card among her basic cards also turns into damage, which saves Faint Memory PT as well. |
 | Tip | In the chart the creator pinned under the video, the priority for Epiphanies and copies: Shadow Reload high, Unsheathe Dagger medium, Curse, Vital Attack and Cursed Gouge low. |
-| Tip | Replying to a viewer who said Vital Attack matters when Tressa is the main damage dealer in ABYSS without Hugo, the creator agrees: it is a standard 2-cost single-target card and a very good 2-cost burst after an Epiphany, mentioned little only because it is less card-efficient than her own cards. |
+| Tip | Replying to a viewer who said Vital Attack matters when Tressa is the main damage dealer in ABYSS without Hugo, the creator agrees: it is a standard 2-cost single-target card and a very good 2-cost burst after an Epiphany, though less card-efficient than her own cards. |
 
 | Item | [松鼠年糕鱼](https://www.bilibili.com/video/BV1XzqpByEsN/) |
 | --- | --- |

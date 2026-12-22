@@ -3,7 +3,7 @@ title: "웨스트매컷"
 description: "웨스트매컷은 지원 클래스가 스트라이커인 5성 파트너다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "스트라이커 추가 효과는 담당 전투원이 스트라이커일 때만 적용된다."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Westmacott"
   - "威斯特馬科特"
@@ -15,6 +15,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：威斯特马科特（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E5%A8%81%E6%96%AF%E7%89%B9%E9%A9%AC%E7%A7%91%E7%89%B9
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -28,6 +30,18 @@ sources:
 | 지원 클래스 | 스트라이커 |
 | 소속 | 테라시온 (특수 사건 수사부) |
 | 픽업 | 2025-11-12 (픽업 후 상시 풀) |
+| 종족 | 인간 |
+| 생일 | 9월 15일 |
+| 이능력 | 없음 |
+| 성우 (한국어) | 유보라 |
+| 성우 (일본어) | 칸노 마이 |
+
+## 기본 능력치
+
+| 능력치 | 내용 |
+| --- | --- |
+| 공격력 | +27 |
+| 체력 | +1 |
 
 ## 에고 스킬
 
@@ -60,6 +74,16 @@ sources:
 | 3 | 담당 전투원의 영감 효과를 보유한 카드의 피해량이 30% 증가합니다. |
 | 4 | 담당 전투원의 영감 효과를 보유한 카드의 피해량이 35% 증가합니다. |
 | 5 | 담당 전투원의 영감 효과를 보유한 카드의 피해량이 40% 증가합니다. |
+
+## 탐사 패시브
+
+| 이름 | 레벨 | 에고 발현 | 효과 |
+| --- | --- | --- | --- |
+| 멘탈 케어 | 1 | 0 | 카오스/출격 진행 중 담당 전투원의 붕괴 회복 시 필요한 카드 수 1장 감소 |
+| 자금 조달 | 1 | 0 | 카오스/출격 진입 시 최초 크레딧 보유량 +30 |
+| 자금 조달 | 2 | 2 | 카오스/출격 진입 시 최초 크레딧 보유량 +60 |
+| 전략적 조언 | 1 | 0 | 주사위 굴림 효과 +1 |
+| 전략적 조언 | 2 | 4 | 주사위 굴림 효과 +2 |
 
 ## 언어별 이름
 

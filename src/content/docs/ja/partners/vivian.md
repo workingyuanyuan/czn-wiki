@@ -3,7 +3,7 @@ title: "ヴィヴィアン"
 description: "ヴィヴィアンはサポートクラスがコントローラーの★5パートナー。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "コントローラー追加効果は、担当戦闘員がコントローラーのときだけ有効。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Vivian"
   - "薇薇安"
@@ -12,6 +12,8 @@ sources:
   - title: "11/11(Wed) Update Notice"
     url: https://page.onstove.com/chaoszeronightmare/en/view/14625528
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -25,6 +27,19 @@ sources:
 | サポートクラス | コントローラー |
 | 所属 | シレイマ |
 | ピックアップ | 2026-11-11 (ピックアップ後に恒常プール) |
+| 種族 | シレイマ |
+| 誕生日 | 6月16日 |
+| 異能力 | 濃厚な霧 |
+| 声優（韓国語） | イ・エリサ |
+| 声優（日本語） | 田澤茉純 |
+| 声優（中国語） | Hou Xiaofei |
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 防御力 | +9 |
+| HP | +1 |
 
 ## エゴスキル
 
@@ -59,6 +74,16 @@ sources:
 | 3 | 担当戦闘員が正義カード結束重複時、1ターンの間、正義属性の味方の会心率が+9%になります。(重複不可) |
 | 4 | 担当戦闘員が正義カード結束重複時、1ターンの間、正義属性の味方の会心率が+11%になります。(重複不可) |
 | 5 | 担当戦闘員が正義カード結束重複時、1ターンの間、正義属性の味方の会心率が+12%になります。(重複不可) |
+
+## 探査パッシブ
+
+| 名前 | レベル | エゴ発現 | 効果 |
+| --- | --- | --- | --- |
+| 雲霧 | 1 | 0 |  |
+| 戦略的助言 | 1 | 0 | ダイスロール効果+1 |
+| 戦略的助言 | 2 | 2 | ダイスロール効果+2 |
+| 徹底した準備 | 1 | 0 | カオス/出撃進入時、希少装備1個獲得 |
+| 徹底した準備 | 2 | 4 | カオス/出撃進入時、伝説装備1個獲得 |
 
 ## 各言語の名前
 

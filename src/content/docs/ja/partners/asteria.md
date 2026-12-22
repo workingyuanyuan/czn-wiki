@@ -3,7 +3,7 @@ title: "アステリア"
 description: "アステリアはサポートクラスがストライカーの★5パートナー。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "ストライカー追加効果は、担当戦闘員がストライカーのときだけ有効。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Asteria"
   - "阿斯特莉亞"
@@ -15,6 +15,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：星遥（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E6%98%9F%E9%81%A5
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -28,6 +30,19 @@ sources:
 | サポートクラス | ストライカー |
 | 所属 | テラシオン (プラネットボーン) |
 | ピックアップ | 2025-10-22 (リリース時のピックアップ) |
+| 種族 | 人間 |
+| 誕生日 | 1月31日 |
+| 異能力 | 座標指定 |
+| 声優（韓国語） | カン・ハンビョル |
+| 声優（日本語） | 水希凜 |
+| 声優（中国語） | Song Yuanyuan |
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 攻撃力 | +27 |
+| HP | +1 |
 
 ## エゴスキル
 
@@ -58,6 +73,16 @@ sources:
 | 3 | 担当戦闘員の粉砕カードのダメージ量が30%増加します。 |
 | 4 | 担当戦闘員の粉砕カードのダメージ量が35%増加します。 |
 | 5 | 担当戦闘員の粉砕カードのダメージ量が40%増加します。 |
+
+## 探査パッシブ
+
+| 名前 | レベル | エゴ発現 | 効果 |
+| --- | --- | --- | --- |
+| 揺るぎない信頼 | 1 | 0 | 戦闘中、担当戦闘員のカードの神ヒラメキ率20%増加 |
+| 柔軟な交渉 | 1 | 0 | カオス/出撃でデランショップ4%割引 |
+| 柔軟な交渉 | 2 | 2 | カオス/出撃でデランショップ8%割引 |
+| 戦利品確保 | 1 | 0 | クレジット獲得量4%増加 |
+| 戦利品確保 | 2 | 4 | クレジット獲得量8%増加 |
 
 ## 各言語の名前
 

@@ -1,0 +1,1878 @@
+{
+ "_about": "The client's own strings that the bonds pages (pipeline/system_bonds.py) show, per client language, so that pipeline/check_prose.py reads them as game text. Written by pipeline/system_bonds.py; not edited by hand.",
+ "build": 166,
+ "names": [
+  {
+   "en": "Undo Current Turn",
+   "zh-tw": "還原目前回合",
+   "ja": "ターンを巻き戻す",
+   "ko": "현재 턴 되돌리기"
+  },
+  {
+   "en": "Reroll Dice",
+   "zh-tw": "重新擲骰",
+   "ja": "ダイスを振り直す",
+   "ko": "주사위 다시 굴리기"
+  },
+  {
+   "en": "EP Skill Redraw",
+   "zh-tw": "重新抽取EP技能",
+   "ja": "エゴスキルをもう一度引く",
+   "ko": "EP 스킬 다시 뽑기"
+  },
+  {
+   "en": "Forget Me Not",
+   "zh-tw": "勿忘我",
+   "ja": "Forget Me Not",
+   "ko": "Forget Me Not"
+  },
+  {
+   "en": "Addiction to Performance",
+   "zh-tw": "演奏上癮",
+   "ja": "演奏中毒",
+   "ko": "연주 중독"
+  },
+  {
+   "en": "Noise Cancelling",
+   "zh-tw": "降噪",
+   "ja": "ノイズキャンセリング",
+   "ko": "노이즈 캔슬링"
+  },
+  {
+   "en": "Excessive Vigilance",
+   "zh-tw": "過度的警戒狀態",
+   "ja": "過剰な警戒態勢",
+   "ko": "과도한 경계 태세"
+  },
+  {
+   "en": "Swamp of Guilt",
+   "zh-tw": "罪惡感之沼",
+   "ja": "罪悪感の沼",
+   "ko": "죄책감의 늪"
+  },
+  {
+   "en": "Anxiety and Obsession",
+   "zh-tw": "不安與強迫",
+   "ja": "不安と強迫",
+   "ko": "불안과 강박"
+  },
+  {
+   "en": "Ghost of Existence",
+   "zh-tw": "存在的幽靈",
+   "ja": "存在の幽霊",
+   "ko": "존재의 유령"
+  },
+  {
+   "en": "Beyond the Fog",
+   "zh-tw": "霧中的彼方",
+   "ja": "霧の中の彼方",
+   "ko": "안개 속의 저편"
+  },
+  {
+   "en": "Bullet of Silence",
+   "zh-tw": "沉默的彈藥",
+   "ja": "沈黙の弾丸",
+   "ko": "침묵의 탄환"
+  },
+  {
+   "en": "Weight of the Commander",
+   "zh-tw": "指揮官的重量",
+   "ja": "指揮者の重さ",
+   "ko": "지휘자의 무게"
+  },
+  {
+   "en": "When It's Time to Let Go",
+   "zh-tw": "該放下的時候",
+   "ja": "放すべき時",
+   "ko": "내려놓아야 할 때"
+  },
+  {
+   "en": "Awakened Instinct",
+   "zh-tw": "被喚醒的本能",
+   "ja": "目覚めた本能",
+   "ko": "깨어난 본능"
+  },
+  {
+   "en": "Memory of Escape",
+   "zh-tw": "逃跑的記憶",
+   "ja": "逃走の記憶",
+   "ko": "도주의 기억"
+  },
+  {
+   "en": "Memory of Concealment",
+   "zh-tw": "隱身的記憶",
+   "ja": "見隠れの記憶",
+   "ko": "은신의 기억"
+  },
+  {
+   "en": "Memory of Misfortune",
+   "zh-tw": "不幸的記憶",
+   "ja": "不幸の記憶",
+   "ko": "불운의 기억"
+  },
+  {
+   "en": "Abandonment Anxiety",
+   "zh-tw": "被拋棄的不安",
+   "ja": "遺棄不安",
+   "ko": "유기 불안"
+  },
+  {
+   "en": "Endless Adventure",
+   "zh-tw": "永無止盡的冒險",
+   "ja": "終わらない冒険",
+   "ko": "끝나지 않는 모험"
+  },
+  {
+   "en": "Overtraining",
+   "zh-tw": "過度訓練",
+   "ja": "オーバートレーニング",
+   "ko": "오버트레이닝"
+  },
+  {
+   "en": "A Withered, Twisted Heart",
+   "zh-tw": "乾枯的內心",
+   "ja": "荒んだ心",
+   "ko": "말라비틀어진 마음"
+  },
+  {
+   "en": "Things Left Unprotected",
+   "zh-tw": "沒能守護的事物",
+   "ja": "守れなかったもの",
+   "ko": "지켜내지 못한 것들"
+  },
+  {
+   "en": "All or Nothing",
+   "zh-tw": "孤注一擲",
+   "ja": "一か八か",
+   "ko": "모 아니면 도"
+  },
+  {
+   "en": "Hollow Gears",
+   "zh-tw": "虛無的齒輪",
+   "ja": "空虚な歯車",
+   "ko": "공허한 톱니바퀴"
+  },
+  {
+   "en": "Chains of Rules",
+   "zh-tw": "規則的枷鎖",
+   "ja": "規則という足かせ",
+   "ko": "규칙이라는 족쇄"
+  },
+  {
+   "en": "Ranks and Files",
+   "zh-tw": "行與列",
+   "ja": "縦と横",
+   "ko": "오와 열"
+  },
+  {
+   "en": "Overlaying Memories",
+   "zh-tw": "疊加的記憶",
+   "ja": "重ね描く記憶",
+   "ko": "덧그리는 기억"
+  },
+  {
+   "en": "Mayday Heartbeat",
+   "zh-tw": "求救心跳",
+   "ja": "メーデー・ハートビート",
+   "ko": "메이데이 하트비트"
+  },
+  {
+   "en": "Throbbing of Emotions",
+   "zh-tw": "情感的悸動",
+   "ja": "感情のドキドキ",
+   "ko": "감정의 두근거림"
+  },
+  {
+   "en": "How to Revive Him",
+   "zh-tw": "喚醒他的方式",
+   "ja": "彼を奮い立たせる方法",
+   "ko": "그를 일으키는 법"
+  },
+  {
+   "en": "Tag with No Name",
+   "zh-tw": "被抹去名字的識別標籤",
+   "ja": "名前が消された認識票",
+   "ko": "이름이 지워진 인식표"
+  },
+  {
+   "en": "How to Boost Self-Efficacy",
+   "zh-tw": "提升自我效能的方法",
+   "ja": "自己効力感を上げる方法",
+   "ko": "자기효능감을 올리는 법"
+  },
+  {
+   "en": "Eternal Sleep",
+   "zh-tw": "永恆沉眠",
+   "ja": "永遠の眠り",
+   "ko": "영원한 잠"
+  },
+  {
+   "en": "Rampage of the Spirit",
+   "zh-tw": "精靈的暴走",
+   "ja": "精霊たちの暴走",
+   "ko": "정령들의 폭주"
+  },
+  {
+   "en": "Prophecy of Nightmares",
+   "zh-tw": "惡夢的預言",
+   "ja": "悪夢の予言",
+   "ko": "악몽의 예언"
+  },
+  {
+   "en": "Fear of the Gaze",
+   "zh-tw": "凝視的恐懼",
+   "ja": "視線の恐怖",
+   "ko": "시선의 공포"
+  },
+  {
+   "en": "Perfect Executor",
+   "zh-tw": "完美的執行者",
+   "ja": "完璧な遂行者",
+   "ko": "완벽한 수행자"
+  },
+  {
+   "en": "Lack of Love",
+   "zh-tw": "愛的缺乏",
+   "ja": "愛の欠乏",
+   "ko": "사랑의 결핍"
+  },
+  {
+   "en": "No Excuses to Offer",
+   "zh-tw": "無言以對",
+   "ja": "無言",
+   "ko": "유구무언"
+  },
+  {
+   "en": "Safe Zones",
+   "zh-tw": "安全區域",
+   "ja": "セーフティエリア",
+   "ko": "안전 구역"
+  },
+  {
+   "en": "Bodyguard",
+   "zh-tw": "保鑣",
+   "ja": "ボディーガード",
+   "ko": "보디가드"
+  },
+  {
+   "en": "Origin of the Rabbit Mouse",
+   "zh-tw": "鼠兔的起源",
+   "ja": "ウサネズミ​の起源",
+   "ko": "토끼쥐의 기원"
+  },
+  {
+   "en": "Adventure to the Demon King's Castle",
+   "zh-tw": "通往魔王城的冒險",
+   "ja": "魔王城への冒険",
+   "ko": "마왕성으로의 모험"
+  },
+  {
+   "en": "The Villain’s Coping Methods",
+   "zh-tw": "應對反派的方法",
+   "ja": "悪党の対処法",
+   "ko": "악당의 대처법"
+  },
+  {
+   "en": "Sinking Memories",
+   "zh-tw": "沉沒的記憶",
+   "ja": "沈潜する記憶",
+   "ko": "침잠하는 기억"
+  },
+  {
+   "en": "The Moment I Hate Myself",
+   "zh-tw": "厭惡自己的瞬間",
+   "ja": "自分が嫌になる瞬間",
+   "ko": "내가 싫어지는 순간"
+  },
+  {
+   "en": "Droplet Hitting the Floor",
+   "zh-tw": "掉落地面的水滴",
+   "ja": "床を打つ水滴",
+   "ko": "바닥을 치는 물방울"
+  },
+  {
+   "en": "Dizzy and Wobbling",
+   "zh-tw": "迷迷糊糊、昏昏沉沉",
+   "ja": "フワフワ、クラクラ",
+   "ko": "울렁울렁 헤롱헤롱"
+  },
+  {
+   "en": "Energy Overload",
+   "zh-tw": "能量過載",
+   "ja": "エネルギー供給過剰",
+   "ko": "에너지 과공급"
+  },
+  {
+   "en": "True Feelings in Silence",
+   "zh-tw": "沉默的真心",
+   "ja": "沈黙の中の本音",
+   "ko": "침묵 속의 진심"
+  },
+  {
+   "en": "Last Stand",
+   "zh-tw": "最後的抗戰",
+   "ja": "最後の抗戦",
+   "ko": "최후의 항전"
+  },
+  {
+   "en": "Survivor",
+   "zh-tw": "唯一的生存者",
+   "ja": "唯一の生存者",
+   "ko": "유일한 생존자"
+  },
+  {
+   "en": "Blooming Rose",
+   "zh-tw": "盛開的玫瑰",
+   "ja": "満開のバラ",
+   "ko": "만개하는 장미"
+  },
+  {
+   "en": "Time of the Beasts",
+   "zh-tw": "野獸之時",
+   "ja": "獣の時間",
+   "ko": "짐승의 시간"
+  },
+  {
+   "en": "Assassin’s Melancholy",
+   "zh-tw": "暗殺者的憂鬱",
+   "ja": "暗殺者の憂鬱",
+   "ko": "암살자의 우울"
+  },
+  {
+   "en": "Teeth of the Hound",
+   "zh-tw": "獵犬之牙",
+   "ja": "狩猟の牙",
+   "ko": "사냥개의 이빨"
+  },
+  {
+   "en": "The Magician's Lethargy",
+   "zh-tw": "魔術師的無力感",
+   "ja": "マジシャンの無力感",
+   "ko": "마술사의 무력감"
+  },
+  {
+   "en": "Override",
+   "zh-tw": "超壓",
+   "ja": "オーバーライド",
+   "ko": "오버라이드"
+  },
+  {
+   "en": "Reboot Required",
+   "zh-tw": "需要重啟",
+   "ja": "再起動が必要",
+   "ko": "재부팅 필요"
+  },
+  {
+   "en": "The Flightless Paper Plane",
+   "zh-tw": "無法飛翔的紙飛機",
+   "ja": "飛べない紙飛行機",
+   "ko": "날지 못하는 종이비행기"
+  },
+  {
+   "en": "Facing Weakness",
+   "zh-tw": "面對脆弱",
+   "ja": "惰弱と向き合う",
+   "ko": "나약함과 마주하며"
+  },
+  {
+   "en": "A Place to Breathe",
+   "zh-tw": "能夠呼吸的地方",
+   "ja": "息ができる場所",
+   "ko": "숨을 쉴 수 있는 장소"
+  },
+  {
+   "en": "Existential Confusion",
+   "zh-tw": "對存在意義的困惑",
+   "ja": "存在意義に対する混乱",
+   "ko": "존재 의미에 대한 혼란"
+  },
+  {
+   "en": "Existential Worthlessness",
+   "zh-tw": "對自身存在感到無價值",
+   "ja": "自己存在に対する無価値感",
+   "ko": "자기 존재에 대한 무가치감"
+  },
+  {
+   "en": "Identity Collapse",
+   "zh-tw": "自我認同的崩潰",
+   "ja": "アイデンティティの崩壊",
+   "ko": "정체성의 붕괴"
+  },
+  {
+   "en": "This is Fairyland",
+   "zh-tw": "這裡是妖精國度",
+   "ja": "ここは妖精の国だよ",
+   "ko": "여긴 요정 나라야"
+  },
+  {
+   "en": "We Must Go to a Safe Place",
+   "zh-tw": "必須前往安全的地方",
+   "ja": "安全な場所へ行かないと",
+   "ko": "안전한 곳으로 가야만 해"
+  },
+  {
+   "en": "Fear of the Witch’s Curse",
+   "zh-tw": "魔女的詛咒好可怕",
+   "ja": "魔女の呪いは怖い",
+   "ko": "마녀의 저주는 무서워"
+  },
+  {
+   "en": "Body Out of Control",
+   "zh-tw": "失控的身體",
+   "ja": "身体制御不可",
+   "ko": "신체 제어 불가"
+  },
+  {
+   "en": "Fear and Panic",
+   "zh-tw": "恐懼與驚慌",
+   "ja": "恐怖とパニック",
+   "ko": "공포와 패닉"
+  },
+  {
+   "en": "Loss of Reality",
+   "zh-tw": "喪失現實感",
+   "ja": "現実感喪失",
+   "ko": "현실감 상실"
+  },
+  {
+   "en": "Captain in the Hallucination",
+   "zh-tw": "幻覺中的艦長",
+   "ja": "幻覚内の艦長",
+   "ko": "환각 속의 함장"
+  },
+  {
+   "en": "Loss Anxiety",
+   "zh-tw": "對失去的不安",
+   "ja": "喪失に対する不安",
+   "ko": "상실에 대한 불안"
+  },
+  {
+   "en": "Stress-Induced Self-Harm",
+   "zh-tw": "因壓力自殘",
+   "ja": "ストレスによる自傷",
+   "ko": "스트레스로 인한 자해"
+  },
+  {
+   "en": "Light and Shadow",
+   "zh-tw": "光與影",
+   "ja": "光と影",
+   "ko": "빛과 그림자"
+  },
+  {
+   "en": "Whispers of Darkness",
+   "zh-tw": "黑暗低語",
+   "ja": "暗闇のささやき",
+   "ko": "어둠의 속삭임"
+  },
+  {
+   "en": "Invincibility",
+   "zh-tw": "不敗",
+   "ja": "不敗",
+   "ko": "불패"
+  },
+  {
+   "en": "Responsibility of Choice",
+   "zh-tw": "選擇的責任",
+   "ja": "選択の責任",
+   "ko": "선택의 책임"
+  },
+  {
+   "en": "Aimless Resentment",
+   "zh-tw": "無處宣洩的憤慨",
+   "ja": "行き場のない鬱憤",
+   "ko": "갈 곳 없는 울분"
+  },
+  {
+   "en": "Love and Futility",
+   "zh-tw": "愛與虛無",
+   "ja": "愛と虚無",
+   "ko": "사랑과 허무"
+  },
+  {
+   "en": "Trapped Mind, Trapped Space",
+   "zh-tw": "困住的心與空間",
+   "ja": "閉ざされた心、閉ざされた空間",
+   "ko": "갇힌 마음, 갇힌 공간"
+  },
+  {
+   "en": "Endless Hunger",
+   "zh-tw": "無盡的飢餓",
+   "ja": "果てしない空腹",
+   "ko": "끝없는 배고픔"
+  },
+  {
+   "en": "Alone Once Again",
+   "zh-tw": "再次孤身一人",
+   "ja": "また一人",
+   "ko": "다시 또 혼자"
+  },
+  {
+   "en": "Crack in the Void",
+   "zh-tw": "虛無中的裂縫",
+   "ja": "空虚内の亀裂",
+   "ko": "공허 속 균열"
+  },
+  {
+   "en": "Unstable Balance",
+   "zh-tw": "不穩的平衡",
+   "ja": "不安定なバランス",
+   "ko": "불안한 균형"
+  },
+  {
+   "en": "Oblivion of the Superhuman",
+   "zh-tw": "超越者的遺忘",
+   "ja": "超人の忘却",
+   "ko": "초인의 망각"
+  },
+  {
+   "en": "Reason for Surviving",
+   "zh-tw": "活下來的理由",
+   "ja": "生き残った理由",
+   "ko": "살아남은 이유"
+  },
+  {
+   "en": "Lost Voice",
+   "zh-tw": "失去的聲音",
+   "ja": "失われた声",
+   "ko": "잃어버린 목소리"
+  },
+  {
+   "en": "Blood on Her Hands",
+   "zh-tw": "沾在手上的鮮血",
+   "ja": "手についた血",
+   "ko": "손에 묻은 피"
+  },
+  {
+   "en": "Obsession with safety and survival",
+   "zh-tw": "生存型安全執著",
+   "ja": "生存型安全執着",
+   "ko": "생존형 안전 집착"
+  },
+  {
+   "en": "Combat-borne anxiety avoidance",
+   "zh-tw": "戰鬥性不安迴避",
+   "ja": "戦闘的不安回避",
+   "ko": "전투적 불안 회피"
+  },
+  {
+   "en": "Craving for destructive protection",
+   "zh-tw": "破壞性保護渴求",
+   "ja": "破壊的保護渇望",
+   "ko": "파괴적 보호 갈구"
+  },
+  {
+   "en": "Qualifications of a Successor",
+   "zh-tw": "繼承者資格",
+   "ja": "継承者の資格",
+   "ko": "계승자의 자격"
+  },
+  {
+   "en": "Endless Training",
+   "zh-tw": "無盡修行",
+   "ja": "終わりなき修行",
+   "ko": "끝없는 수행"
+  },
+  {
+   "en": "Day the Arks Fell",
+   "zh-tw": "方舟墜落那天",
+   "ja": "箱舟が墜ちた日",
+   "ko": "방주가 추락한 날"
+  },
+  {
+   "en": "Obsession and Guilt",
+   "zh-tw": "執著與罪惡感",
+   "ja": "執着と罪悪感",
+   "ko": "집착과 죄책감"
+  },
+  {
+   "en": "Fear and Anxiety",
+   "zh-tw": "恐懼與害怕",
+   "ja": "恐怖と怯え",
+   "ko": "공포와 두려움"
+  },
+  {
+   "en": "Hallucinating",
+   "zh-tw": "幻覺狀態",
+   "ja": "幻覚状態",
+   "ko": "환각 상태"
+  },
+  {
+   "en": "The younger sister met in a hallucination",
+   "zh-tw": "幻覺中遇見的妹妹",
+   "ja": "幻覚の中で出会った妹",
+   "ko": "환각 속에서 만난 여동생"
+  },
+  {
+   "en": "Sinking endlessly to the bottom",
+   "zh-tw": "無止盡地沉入深淵",
+   "ja": "果てなく底へ沈みながら",
+   "ko": "바닥으로 끝없이 침잠하며"
+  },
+  {
+   "en": "Abnormal manifestation of psychic ability",
+   "zh-tw": "異能異常顯現狀態",
+   "ja": "異能力異常発現状態",
+   "ko": "이능력 이상 발현 상태"
+  },
+  {
+   "en": "I Can't Do Anything",
+   "zh-tw": "什麼都做不到的我",
+   "ja": "何もできない自分",
+   "ko": "아무것도 할 수 없는 나"
+  },
+  {
+   "en": "Loneliness in a Crowd",
+   "zh-tw": "人群中的孤獨",
+   "ja": "群衆の中の孤独",
+   "ko": "군중 속의 고독"
+  },
+  {
+   "en": "Encounter with Phantoms of the Past",
+   "zh-tw": "過往去幻象的邂逅",
+   "ja": "過去の幻想との遭遇",
+   "ko": "과거의 환상과 조우"
+  },
+  {
+   "en": "Escapist Memory Contamination",
+   "zh-tw": "逃避型記憶混雜",
+   "ja": "逃避型の記憶混在",
+   "ko": "도피형 기억 혼재"
+  },
+  {
+   "en": "Self-Destructive Solitude",
+   "zh-tw": "自我毀滅性孤獨",
+   "ja": "自己破滅的な孤独",
+   "ko": "자기파멸적 고독"
+  },
+  {
+   "en": "Self-Abusive Mental Disorder",
+   "zh-tw": "自虐性精神混亂",
+   "ja": "自虐的な精神の混乱",
+   "ko": "자학적 정신 혼란"
+  },
+  {
+   "en": "Failed Strategist",
+   "zh-tw": "失敗的戰略家",
+   "ja": "失敗した戦略家",
+   "ko": "실패한 전략가"
+  },
+  {
+   "en": "Helpless Human",
+   "zh-tw": "無力的人類",
+   "ja": "無力な人間",
+   "ko": "무력한 인간"
+  },
+  {
+   "en": "Past and Present",
+   "zh-tw": "過去與現在",
+   "ja": "過去と現在",
+   "ko": "과거와 현재"
+  },
+  {
+   "en": "A Past Left Hanging",
+   "zh-tw": "放不下的過去",
+   "ja": "引きずる過去",
+   "ko": "매달린 과거"
+  },
+  {
+   "en": "An Empty Life",
+   "zh-tw": "虛無的人生",
+   "ja": "空虚な人生",
+   "ko": "공허한 삶"
+  },
+  {
+   "en": "The Worth of Worthlessness",
+   "zh-tw": "無價值的價值",
+   "ja": "無価値の価値",
+   "ko": "무가치의 가치"
+  },
+  {
+   "en": "Irreversible",
+   "zh-tw": "無法挽回的",
+   "ja": "取り返しのつかない",
+   "ko": "돌이킬 수 없는"
+  },
+  {
+   "en": "Loneliness and the Empty Space",
+   "zh-tw": "孤獨與空缺",
+   "ja": "孤独と空白",
+   "ko": "외로움과 빈 자리"
+  },
+  {
+   "en": "Cursed Fate",
+   "zh-tw": "受詛咒的命運",
+   "ja": "呪われた運命",
+   "ko": "저주받은 운명"
+  },
+  {
+   "en": "One Immortal Soul",
+   "zh-tw": "不朽之人",
+   "ja": "不滅の一人",
+   "ko": "불멸하는 한 사람"
+  },
+  {
+   "en": "The Lone Wolf",
+   "zh-tw": "孤獨之狼",
+   "ja": "孤独なオオカミ",
+   "ko": "고독한 늑대"
+  },
+  {
+   "en": "A Cruel Fate",
+   "zh-tw": "殘酷的命運",
+   "ja": "過酷な運命",
+   "ko": "가혹한 운명"
+  },
+  {
+   "en": "Stains on Her Hands",
+   "zh-tw": "手上沾染的痕跡",
+   "ja": "手についた痕跡",
+   "ko": "손에 묻은 흔적"
+  },
+  {
+   "en": "The Undying Fire",
+   "zh-tw": "不熄之火",
+   "ja": "消えない炎",
+   "ko": "꺼지지 않는 불"
+  },
+  {
+   "en": "The Lost Memento",
+   "zh-tw": "遺失的遺物",
+   "ja": "失われた形見",
+   "ko": "잃어버린 유품"
+  },
+  {
+   "en": "Instinct",
+   "zh-tw": "本能",
+   "ja": "本能",
+   "ko": "본능"
+  },
+  {
+   "en": "Passion",
+   "zh-tw": "熱情",
+   "ja": "情熱",
+   "ko": "열정"
+  },
+  {
+   "en": "Unit",
+   "zh-tw": "單元幣",
+   "ja": "ユニット",
+   "ko": "유닛"
+  },
+  {
+   "en": "Aether",
+   "zh-tw": "埃忒耳",
+   "ja": "エーテル",
+   "ko": "에테르"
+  },
+  {
+   "en": "Crystals",
+   "zh-tw": "水晶",
+   "ja": "クリスタル",
+   "ko": "크리스탈"
+  },
+  {
+   "en": "Research Notes",
+   "zh-tw": "研究筆記",
+   "ja": "研究ノート",
+   "ko": "연구 노트"
+  },
+  {
+   "en": "Prism Lens",
+   "zh-tw": "稜鏡鏡頭",
+   "ja": "プリズムレンズ",
+   "ko": "프리즘 렌즈"
+  },
+  {
+   "en": "Aether Bean Powder",
+   "zh-tw": "埃忒耳豆粉",
+   "ja": "エーテルの瓶の粉末",
+   "ko": "에테르 빈 파우더"
+  },
+  {
+   "en": "Policy Point",
+   "zh-tw": "政策點數",
+   "ja": "政策ポイント",
+   "ko": "정책 포인트"
+  },
+  {
+   "en": "Communication Pass",
+   "zh-tw": "交流通行證",
+   "ja": "コミュニケーションパス",
+   "ko": "커뮤니케이션 패스"
+  },
+  {
+   "en": "Clockwork of Time",
+   "zh-tw": "時間的發條",
+   "ja": "時間の歯車",
+   "ko": "시간의 태엽"
+  },
+  {
+   "en": "Basic Battle Memory",
+   "zh-tw": "初階戰鬥記憶",
+   "ja": "戦闘メモリー(下級)",
+   "ko": "하급 전투 메모리"
+  },
+  {
+   "en": "Advanced Battle Memory",
+   "zh-tw": "中階戰鬥記憶",
+   "ja": "戦闘メモリー(中級)",
+   "ko": "중급 전투 메모리"
+  },
+  {
+   "en": "Basic Support Data",
+   "zh-tw": "初階支援資料",
+   "ja": "サポートデータ(下級)",
+   "ko": "하급 지원 데이터"
+  },
+  {
+   "en": "Advanced Support Data",
+   "zh-tw": "中階支援資料",
+   "ja": "サポートデータ(中級)",
+   "ko": "중급 지원 데이터"
+  },
+  {
+   "en": "Core of Memory",
+   "zh-tw": "記憶核心",
+   "ja": "記憶の核",
+   "ko": "기억의 핵"
+  },
+  {
+   "en": "Traces of Memory",
+   "zh-tw": "記憶之痕",
+   "ja": "記憶の痕跡",
+   "ko": "기억의 흔적"
+  },
+  {
+   "en": "Sweet Choconilla",
+   "zh-tw": "甜蜜巧克力香草",
+   "ja": "あま～いチョコニラ",
+   "ko": "달달한 초코닐라"
+  },
+  {
+   "en": "Exquisite Slice of Cake",
+   "zh-tw": "迷人蛋糕切片",
+   "ja": "至福のピースケーキ",
+   "ko": "황홀 한 조각 케이크"
+  },
+  {
+   "en": "Wing Step A-50",
+   "zh-tw": "翼步A-50",
+   "ja": "ウィングステップA-50",
+   "ko": "윙스텝 A-50"
+  },
+  {
+   "en": "Mysterious Encyclopedia",
+   "zh-tw": "神祕字典",
+   "ja": "不思議な辞典",
+   "ko": "신비로운 사전"
+  },
+  {
+   "en": "Perfect Spray Gun",
+   "zh-tw": "完美噴槍",
+   "ja": "パーフェクトスプレーガン",
+   "ko": "퍼펙트 스프레이건"
+  },
+  {
+   "en": "Locket Necklace of Memories",
+   "zh-tw": "充滿回憶的火箭項鍊",
+   "ja": "思い出が詰まったロケットネックレス",
+   "ko": "추억이 담긴 로켓 목걸이"
+  },
+  {
+   "en": "Excellent Merit Badge",
+   "zh-tw": "優秀功勳徽章",
+   "ja": "優秀功勲バッジ",
+   "ko": "우수 공훈 뱃지"
+  },
+  {
+   "en": "Lucky Sachet",
+   "zh-tw": "幸運香包",
+   "ja": "幸運の香袋",
+   "ko": "행운의 향낭"
+  },
+  {
+   "en": "Hidden Card",
+   "zh-tw": "底牌",
+   "ja": "切り札",
+   "ko": "비장의 카드"
+  },
+  {
+   "en": "Strange Decoration",
+   "zh-tw": "詭異的飾品",
+   "ja": "奇怪な装飾品",
+   "ko": "기괴한 장식품"
+  },
+  {
+   "en": "Carefully Handwritten Letter",
+   "zh-tw": "誠意的手寫信",
+   "ja": "心のこもった手紙",
+   "ko": "정성스런 손편지"
+  },
+  {
+   "en": "Heartbeat Perfume",
+   "zh-tw": "怦然心動的香水",
+   "ja": "ワクワク香水",
+   "ko": "두근두근 향수"
+  },
+  {
+   "en": "Cute Rabbit Doll",
+   "zh-tw": "可愛的兔子娃娃",
+   "ja": "可愛いウサギのぬいぐるみ",
+   "ko": "귀여운 토끼 인형"
+  },
+  {
+   "en": "Nightmare-Repelling Dreamcatcher",
+   "zh-tw": "驅逐惡夢的捕夢網",
+   "ja": "悪夢を追い払うドリームキャッチャー",
+   "ko": "악몽을 쫓는 드림캐쳐"
+  },
+  {
+   "en": "Legendary Combat Manual",
+   "zh-tw": "傳說的戰鬥課本",
+   "ja": "伝説の戦闘教本",
+   "ko": "전설의 전투 교본"
+  },
+  {
+   "en": "Handmade Wooden Doll",
+   "zh-tw": "手工木雕娃娃",
+   "ja": "手作りの木彫り人形",
+   "ko": "수제 목각 인형"
+  },
+  {
+   "en": "Heartfelt Guitar Pick",
+   "zh-tw": "蘊含心意的吉他撥片",
+   "ja": "思いが詰まったギターピック",
+   "ko": "마음이 담긴 기타 피크"
+  },
+  {
+   "en": "A Not So Boring Wait",
+   "zh-tw": "不乏味的等待",
+   "ja": "退屈しない待ち時間",
+   "ko": "지루하지 않은 기다림"
+  },
+  {
+   "en": "Midsummer Night Fireworks",
+   "zh-tw": "仲夏夜的煙火",
+   "ja": "真夏の夜の花火",
+   "ko": "한여름 밤의 불꽃놀이"
+  },
+  {
+   "en": "Limited Edition Teddy Bear",
+   "zh-tw": "限量版熊娃娃",
+   "ja": "限定版のクマのぬいぐるみ",
+   "ko": "한정판 곰인형"
+  },
+  {
+   "en": "Petite Rin",
+   "zh-tw": "小琳",
+   "ja": "プチリン",
+   "ko": "쁘띠 린"
+  },
+  {
+   "en": "Petite Orlea",
+   "zh-tw": "小奧爾萊亞",
+   "ja": "プチオルレア",
+   "ko": "쁘띠 오를레아"
+  },
+  {
+   "en": "Petite Tressa",
+   "zh-tw": "小德蕾莎",
+   "ja": "プチトレサ",
+   "ko": "쁘띠 트리사"
+  },
+  {
+   "en": "Petit Owen",
+   "zh-tw": "小歐文",
+   "ja": "プチオーウェン",
+   "ko": "쁘띠 오웬"
+  },
+  {
+   "en": "Petite Beryl",
+   "zh-tw": "小百麗兒",
+   "ja": "プチベリル",
+   "ko": "쁘띠 베릴"
+  },
+  {
+   "en": "Petite Renoa 2",
+   "zh-tw": "小蕾歐娜2",
+   "ja": "プチレノア2",
+   "ko": "쁘띠 레노아 2"
+  },
+  {
+   "en": "Petite Rei",
+   "zh-tw": "小蕾伊",
+   "ja": "プチレイ",
+   "ko": "쁘띠 레이"
+  },
+  {
+   "en": "Petite Mika",
+   "zh-tw": "小米卡",
+   "ja": "プチミカ",
+   "ko": "쁘띠 미카"
+  },
+  {
+   "en": "Petite Veronica",
+   "zh-tw": "小維若妮卡",
+   "ja": "プチベロニカ",
+   "ko": "쁘띠 베로니카"
+  },
+  {
+   "en": "Petite Haru",
+   "zh-tw": "小小春",
+   "ja": "プチハル",
+   "ko": "쁘띠 하루"
+  },
+  {
+   "en": "Petite Mei Lin",
+   "zh-tw": "小梅鈴",
+   "ja": "プチメイリン",
+   "ko": "쁘띠 메이린"
+  },
+  {
+   "en": "Petit Luke",
+   "zh-tw": "小路克",
+   "ja": "プチルーク",
+   "ko": "쁘띠 루크"
+  },
+  {
+   "en": "Petit Kayron",
+   "zh-tw": "小凱隆",
+   "ja": "プチカイロン",
+   "ko": "쁘띠 카일론"
+  },
+  {
+   "en": "Petite Khalipe",
+   "zh-tw": "小卡莉佩",
+   "ja": "プチカリーペ",
+   "ko": "쁘띠 칼리페"
+  },
+  {
+   "en": "Petite Maribell",
+   "zh-tw": "小瑪莉貝爾",
+   "ja": "プチマリベル",
+   "ko": "쁘띠 마리벨"
+  },
+  {
+   "en": "Petite Nia",
+   "zh-tw": "小妮雅",
+   "ja": "プチニア",
+   "ko": "쁘띠 니아"
+  },
+  {
+   "en": "Petit Lucas",
+   "zh-tw": "小盧卡斯",
+   "ja": "プチルーカス",
+   "ko": "쁘띠 루카스"
+  },
+  {
+   "en": "Petite Selena",
+   "zh-tw": "小席琳娜",
+   "ja": "プチセレーナ",
+   "ko": "쁘띠 셀레나"
+  },
+  {
+   "en": "Petit Cassius",
+   "zh-tw": "小凱西烏斯",
+   "ja": "プチカシウス",
+   "ko": "쁘띠 카시우스"
+  },
+  {
+   "en": "Petite Amir",
+   "zh-tw": "小艾美",
+   "ja": "プチアミール",
+   "ko": "쁘띠 아미르"
+  },
+  {
+   "en": "Petite Magna",
+   "zh-tw": "小麥格納",
+   "ja": "プチマグナ",
+   "ko": "쁘띠 마그나"
+  },
+  {
+   "en": "Petit Hugo",
+   "zh-tw": "小雨果",
+   "ja": "プチヒューゴ",
+   "ko": "쁘띠 휴고"
+  },
+  {
+   "en": "Petite Yuki",
+   "zh-tw": "小友紀",
+   "ja": "プチユキ",
+   "ko": "쁘띠 유키"
+  },
+  {
+   "en": "Petite Chizuru",
+   "zh-tw": "小千鶴",
+   "ja": "プチチズル",
+   "ko": "쁘띠 치즈루"
+  },
+  {
+   "en": "Petite Sereniel",
+   "zh-tw": "小賽雷妮爾",
+   "ja": "プチセレニエル",
+   "ko": "쁘띠 세레니엘"
+  },
+  {
+   "en": "Petite Narja",
+   "zh-tw": "小娜嘉",
+   "ja": "プチナージャ",
+   "ko": "쁘띠 나르쟈"
+  },
+  {
+   "en": "Petite Nine",
+   "zh-tw": "小奈音",
+   "ja": "プチナイン",
+   "ko": "쁘띠 나인"
+  },
+  {
+   "en": "Petite Tiphera",
+   "zh-tw": "小蒂菲拉",
+   "ja": "プチティペラ",
+   "ko": "쁘띠 티페라"
+  },
+  {
+   "en": "Petite Rita",
+   "zh-tw": "小麗塔",
+   "ja": "プチリタ",
+   "ko": "쁘띠 리타"
+  },
+  {
+   "en": "Petite Diana",
+   "zh-tw": "小黛安娜",
+   "ja": "プチディアナ",
+   "ko": "쁘띠 디아나"
+  },
+  {
+   "en": "Petite Fei",
+   "zh-tw": "小菲",
+   "ja": "プチフェイ",
+   "ko": "쁘띠 페이"
+  },
+  {
+   "en": "Petite Heidemarie",
+   "zh-tw": "小海德瑪麗",
+   "ja": "プチハイデマリ",
+   "ko": "쁘띠 하이데마리"
+  },
+  {
+   "en": "Petite Adelheid",
+   "zh-tw": "小阿黛海特",
+   "ja": "プチアーデルハイト",
+   "ko": "쁘띠 아델하이트"
+  },
+  {
+   "en": "Petite Tenebria",
+   "zh-tw": "小泰妮布里雅",
+   "ja": "プチテネブレア",
+   "ko": "쁘띠 테네브리아"
+  },
+  {
+   "en": "Petite Hilde",
+   "zh-tw": "小希爾德",
+   "ja": "プチヒルデ",
+   "ko": "쁘띠 힐데"
+  },
+  {
+   "en": "Petite Arabella",
+   "zh-tw": "小艾拉貝拉",
+   "ja": "プチアラベラ",
+   "ko": "쁘띠 아라벨라"
+  },
+  {
+   "en": "Petite Olga",
+   "zh-tw": "小奧爾嘉",
+   "ja": "プチオルガ",
+   "ko": "쁘띠 올가"
+  },
+  {
+   "en": "Petite Anika",
+   "zh-tw": "小阿尼卡",
+   "ja": "プチアニカ",
+   "ko": "쁘띠 아니카"
+  },
+  {
+   "en": "Petit Rossweisse",
+   "zh-tw": "小羅斯薇瑟",
+   "ja": "プチロスヴァイセ",
+   "ko": "쁘띠 로스바이세"
+  },
+  {
+   "en": "Petite Blazebell",
+   "zh-tw": "小布蕾茲貝爾",
+   "ja": "プチブレイズベル",
+   "ko": "쁘띠 블레이즈벨"
+  },
+  {
+   "en": "Warm steamed meat bun",
+   "zh-tw": "熱騰騰的肉包",
+   "ja": "あつあつ肉まん",
+   "ko": "따끈따끈 고기 찐빵"
+  },
+  {
+   "en": "Fluffy steamed peach bun",
+   "zh-tw": "鬆軟的蜜桃包",
+   "ja": "ふわふわ桃まん",
+   "ko": "포실포실 복숭아 찐빵"
+  },
+  {
+   "en": "Sweet and Savory Teriyaki Skewers",
+   "zh-tw": "甜味照燒烤串",
+   "ja": "甘辛テリヤキ串",
+   "ko": "달짝지근 데리야키 꼬치"
+  },
+  {
+   "en": "Juicy Charcoal-Grilled Skewers",
+   "zh-tw": "爆汁炭火燒烤串",
+   "ja": "肉汁たっぷり直火串焼き",
+   "ko": "육즙가득 직화구이 꼬치"
+  },
+  {
+   "en": "Ocean Breeze Sushi Set",
+   "zh-tw": "海味壽司組合",
+   "ja": "海の香り寿司セット",
+   "ko": "바다향기 초밥 세트"
+  },
+  {
+   "en": "Melt-in-Your-Mouth Sushi Set",
+   "zh-tw": "入口即化壽司組合",
+   "ja": "とろける寿司セット",
+   "ko": "살살녹는 초밥 세트"
+  },
+  {
+   "en": "Hearty Hamburger Steak Meal",
+   "zh-tw": "份量十足漢堡排",
+   "ja": "腹持ちの良いハンバーグステーキ",
+   "ko": "든든한끼 함박스테이크"
+  },
+  {
+   "en": "Cheesy Hamburger Steak",
+   "zh-tw": "起司風味漢堡排",
+   "ja": "チーズ風味ハンバーグステーキ",
+   "ko": "치즈풍미 함박스테이크"
+  },
+  {
+   "en": "Attack",
+   "zh-tw": "攻擊力",
+   "ja": "攻撃力",
+   "ko": "공격력"
+  },
+  {
+   "en": "Critical Damage",
+   "zh-tw": "暴擊傷害",
+   "ja": "会心ダメージ",
+   "ko": "치명피해"
+  },
+  {
+   "en": "Defense",
+   "zh-tw": "防禦力",
+   "ja": "防御力",
+   "ko": "방어력"
+  },
+  {
+   "en": "Health",
+   "zh-tw": "HP",
+   "ja": "HP",
+   "ko": "체력"
+  },
+  {
+   "en": "Ark City",
+   "zh-tw": "方舟都市",
+   "ja": "箱舟都市",
+   "ko": "방주도시"
+  },
+  {
+   "en": "Academy",
+   "zh-tw": "學院",
+   "ja": "アカデミー",
+   "ko": "아카데미"
+  },
+  {
+   "en": "Administrative District",
+   "zh-tw": "行政區域",
+   "ja": "行政エリア",
+   "ko": "행정 구역"
+  },
+  {
+   "en": "Main Street",
+   "zh-tw": "市中心",
+   "ja": "中心街",
+   "ko": "중심가"
+  },
+  {
+   "en": "Vacation Spot",
+   "zh-tw": "渡假區",
+   "ja": "リゾート",
+   "ko": "휴양지"
+  },
+  {
+   "en": "Garden Cafe",
+   "zh-tw": "庭院咖啡廳",
+   "ja": "庭園カフェ",
+   "ko": "정원 카페"
+  },
+  {
+   "en": "Happiness",
+   "zh-tw": "幸福度",
+   "ja": "幸福度",
+   "ko": "행복도"
+  },
+  {
+   "en": "Administrative Index",
+   "zh-tw": "行政指數",
+   "ja": "行政指数",
+   "ko": "행정 지수"
+  },
+  {
+   "en": "Economic Activity",
+   "zh-tw": "經濟活動",
+   "ja": "経済活動",
+   "ko": "경제 활동"
+  },
+  {
+   "en": "Public Order Index",
+   "zh-tw": "治安指數",
+   "ja": "治安指数",
+   "ko": "치안 지수"
+  },
+  {
+   "en": "Agent Campus",
+   "zh-tw": "幹員校園",
+   "ja": "要員キャンパス",
+   "ko": "에이전트 캠퍼스"
+  },
+  {
+   "en": "Chaos Lab",
+   "zh-tw": "卡厄思實驗室",
+   "ja": "カオスラボ",
+   "ko": "카오스 랩"
+  },
+  {
+   "en": "Level Up Hub",
+   "zh-tw": "升級中心",
+   "ja": "レベルアップハブ",
+   "ko": "레벨업 허브"
+  },
+  {
+   "en": "Academy House",
+   "zh-tw": "學院宿舍",
+   "ja": "アカデミーハウス",
+   "ko": "아카데미 하우스"
+  },
+  {
+   "en": "Central City",
+   "zh-tw": "中央都市",
+   "ja": "セントラルシティ",
+   "ko": "센트럴 시티"
+  },
+  {
+   "en": "STA",
+   "zh-tw": "STA",
+   "ja": "STA",
+   "ko": "STA"
+  },
+  {
+   "en": "Ark Service Network",
+   "zh-tw": "方舟服務網路",
+   "ja": "アークサービスネットワーク",
+   "ko": "아크 서비스 네트워크"
+  },
+  {
+   "en": "Mecha Tower",
+   "zh-tw": "機械塔",
+   "ja": "メカタワー",
+   "ko": "메카 타워"
+  },
+  {
+   "en": "Infinity World",
+   "zh-tw": "無盡世界",
+   "ja": "インフィニティワールド",
+   "ko": "인피니티 월드"
+  },
+  {
+   "en": "Financial Plaza",
+   "zh-tw": "金融廣場",
+   "ja": "ファイナンシャルプラザ",
+   "ko": "파이낸셜 플라자"
+  },
+  {
+   "en": "Mega Stadium",
+   "zh-tw": "巨型體育館",
+   "ja": "メガスタジアム",
+   "ko": "메가 스타디움"
+  },
+  {
+   "en": "Heritage Museum",
+   "zh-tw": "文化博物館",
+   "ja": "ヘリテージミュージアム",
+   "ko": "헤리티지 뮤지엄"
+  },
+  {
+   "en": "Ecology Architect",
+   "zh-tw": "生態保育館",
+   "ja": "エコロジーアーキテクト",
+   "ko": "에콜로지 아키텍트"
+  },
+  {
+   "en": "Paradise Resort",
+   "zh-tw": "天堂渡假村",
+   "ja": "パラダイスリゾート",
+   "ko": "파라다이스 리조트"
+  },
+  {
+   "en": "Adventure Starport",
+   "zh-tw": "冒險星港",
+   "ja": "アドベンチャースターポート",
+   "ko": "어드벤쳐 스타포트"
+  },
+  {
+   "en": "Omatsuri Town",
+   "zh-tw": "奧馬茲里小鎮",
+   "ja": "お祭りタウン",
+   "ko": "오마츠리 타운"
+  },
+  {
+   "en": "Entering an asteroid belt",
+   "zh-tw": "進入小行星地帶",
+   "ja": "小惑星地帯に進入",
+   "ko": "소행성 지대 진입"
+  },
+  {
+   "en": "Detecting a Chaos energy storm",
+   "zh-tw": "發生卡厄思能量風暴",
+   "ja": "カオスエネルギーの嵐発生",
+   "ko": "카오스 에너지 폭풍 발생"
+  },
+  {
+   "en": "Plasma Explosion Occurrence",
+   "zh-tw": "發生電漿爆炸",
+   "ja": "プラズマ爆発発生",
+   "ko": "플라스마 폭발 발생"
+  },
+  {
+   "en": "Dark matter vortex identified",
+   "zh-tw": "發生暗黑物質漩渦",
+   "ja": "暗黒物質の渦発生",
+   "ko": "암흑 물질 소용돌이 발생"
+  },
+  {
+   "en": "Approaching an unidentified meteor shower",
+   "zh-tw": "未確認流星雨接近",
+   "ja": "未確認流星群接近",
+   "ko": "미확인 유성우 접근"
+  },
+  {
+   "en": "Epiphany Occurrence Theory Study",
+   "zh-tw": "靈光一閃觸發原理研究",
+   "ja": "ヒラメキ発生原理研究",
+   "ko": "번뜩임 발생 원리 연구"
+  },
+  {
+   "en": "Advanced Policy Management",
+   "zh-tw": "政策管理調整",
+   "ja": "政策管理高度化",
+   "ko": "정책 관리 고도화"
+  },
+  {
+   "en": "Next Generation Policy Research",
+   "zh-tw": "次世代政策研究",
+   "ja": "次世代政策研究",
+   "ko": "차세대 정책 연구"
+  },
+  {
+   "en": "Clockwork of Time Research",
+   "zh-tw": "研究時間的發條",
+   "ja": "時間の歯車研究",
+   "ko": "시간의 태엽 연구"
+  },
+  {
+   "en": "Clockwork of Time Research Upgrade",
+   "zh-tw": "時間的發條研究改良",
+   "ja": "時間の歯車の研究改良",
+   "ko": "시간의 태엽 연구 개량"
+  },
+  {
+   "en": "Epione Cost Reduction",
+   "zh-tw": "治療中心費用減免",
+   "ja": "エピオネコスト削減",
+   "ko": "에피오네 비용 절감"
+  },
+  {
+   "en": "Nono's Shop Training Support",
+   "zh-tw": "諾諾商店訓練支援",
+   "ja": "ノノショップ訓練サポート",
+   "ko": "노노상점 훈련 지원"
+  },
+  {
+   "en": "Additional Aether Storage",
+   "zh-tw": "新增埃忒耳儲存庫",
+   "ja": "エーテル保存庫追加",
+   "ko": "에테르 저장고 추가"
+  },
+  {
+   "en": "Materials Merge Cost Reduction",
+   "zh-tw": "材料合成費用減免",
+   "ja": "素材合成コスト削減",
+   "ko": "재료 합성 비용 절감"
+  },
+  {
+   "en": "Upgrade Cost Reduction",
+   "zh-tw": "強化費用減免",
+   "ja": "強化コスト削減",
+   "ko": "강화 비용 절감"
+  },
+  {
+   "en": "Nono's Shop Upgrade Support",
+   "zh-tw": "諾諾商店強化支援",
+   "ja": "ノノショップ強化サポート",
+   "ko": "노노상점 강화 지원"
+  },
+  {
+   "en": "Unofficial Excursion Permit",
+   "zh-tw": "非正式外出許可書",
+   "ja": "非公式お出かけ認可書",
+   "ko": "비공식 외출 인가서"
+  },
+  {
+   "en": "Trust Protocol",
+   "zh-tw": "信賴協定書",
+   "ja": "信頼議定書",
+   "ko": "신뢰 의정서"
+  },
+  {
+   "en": "Resonating Heart",
+   "zh-tw": "共鳴之心",
+   "ja": "共鳴する心",
+   "ko": "공명하는 마음"
+  },
+  {
+   "en": "Improve Policy Process",
+   "zh-tw": "改善政策流程",
+   "ja": "政策プロセス改善",
+   "ko": "정책 프로세스 개선"
+  },
+  {
+   "en": "Advanced Policy Research",
+   "zh-tw": "研究深化政策",
+   "ja": "深刻化政策研究",
+   "ko": "심화 정책 연구"
+  },
+  {
+   "en": "Nono's Shop Equipment Support",
+   "zh-tw": "諾諾商店裝備支援",
+   "ja": "ノノショップ装備サポート",
+   "ko": "노노상점 장비 지원"
+  },
+  {
+   "en": "Tourist Density Expansion Program",
+   "zh-tw": "觀光密度提升方案",
+   "ja": "観光密度増大プログラム",
+   "ko": "관광밀도 증대 프로그램"
+  },
+  {
+   "en": "Ark Tourism Promotion Plan",
+   "zh-tw": "方舟觀光促進方案",
+   "ja": "箱舟観光促進案",
+   "ko": "방주관광 촉진안"
+  },
+  {
+   "en": "Concentrated Tourist Area Development Plan",
+   "zh-tw": "觀光地區集中開發",
+   "ja": "観光エリア集中開発",
+   "ko": "관광지역 집중 개발"
+  },
+  {
+   "en": "Main Street Revitalization Policy",
+   "zh-tw": "活絡市區政策",
+   "ja": "中心街活性化政策",
+   "ko": "중심가 활성화 정책"
+  },
+  {
+   "en": "Urban Regeneration Policy",
+   "zh-tw": "都市重建政策",
+   "ja": "都心再生政策",
+   "ko": "도심재생 정책"
+  },
+  {
+   "en": "Major Building Expansion Plan",
+   "zh-tw": "主要建築增建計畫",
+   "ja": "重要建築増築計画",
+   "ko": "주요 건물 증축 계획"
+  },
+  {
+   "en": "Administrative Network Reinforcement",
+   "zh-tw": "強化行政連結網",
+   "ja": "行政ネットワーク強化",
+   "ko": "행정 연결망 강화"
+  },
+  {
+   "en": "Infrastructure Enhancement Policy",
+   "zh-tw": "基礎建設強化方案",
+   "ja": "インフラ強化策",
+   "ko": "인프라 강화책"
+  },
+  {
+   "en": "Administrative District Advancement",
+   "zh-tw": "行政區域高度化",
+   "ja": "行政エリア高度化",
+   "ko": "행정 지역 고도화"
+  },
+  {
+   "en": "Academy District Revitalization",
+   "zh-tw": "活化學院區",
+   "ja": "学習塾エリア活性化",
+   "ko": "학원가 활성화"
+  },
+  {
+   "en": "Educational Hub Development Plan",
+   "zh-tw": "教育中心開發計畫",
+   "ja": "教育中心地開発計画",
+   "ko": "교육 중심지 개발 계획"
+  },
+  {
+   "en": "Educational District Revitalization Plan",
+   "zh-tw": "教育地區振興方案",
+   "ja": "教育地区振興案",
+   "ko": "교육지구 진흥안"
+  },
+  {
+   "en": "Bond Strengthening Training",
+   "zh-tw": "羈絆強化訓練",
+   "ja": "絆を深める訓練",
+   "ko": "유대감 증가 훈련"
+  },
+  {
+   "en": "Bond Enhancement Process",
+   "zh-tw": "凝聚力強化課程",
+   "ja": "結束強化過程",
+   "ko": "결속 강화 과정"
+  },
+  {
+   "en": "Prayer Upgrade",
+   "zh-tw": "強化祈願",
+   "ja": "祈願強化",
+   "ko": "기원 강화"
+  },
+  {
+   "en": "Mind Reading Techniques",
+   "zh-tw": "讀心法",
+   "ja": "心を読む方法",
+   "ko": "마음을 읽는 방법"
+  },
+  {
+   "en": "Mental Empathy Training",
+   "zh-tw": "同理心訓練",
+   "ja": "精神共感 訓練",
+   "ko": "정신 공감 훈련"
+  },
+  {
+   "en": "Unofficial Excursion Permit",
+   "zh-tw": "非正式外出許可書",
+   "ja": "非公式お出かけ認可書",
+   "ko": "비공식 외출 인가서"
+  },
+  {
+   "en": "Unexpected Fortune",
+   "zh-tw": "意外的幸運",
+   "ja": "偶然の幸運",
+   "ko": "우연한 행운"
+  },
+  {
+   "en": "Treatment Companion Bond Enhancement",
+   "zh-tw": "治療陪伴羈絆強化",
+   "ja": "同行治療絆強化",
+   "ko": "치료 동행 유대 강화"
+  },
+  {
+   "en": "Companion Treatment Enhancement Model",
+   "zh-tw": "同行治療強化模式",
+   "ja": "同行治療強化モデル",
+   "ko": "동행치료 강화 모델"
+  },
+  {
+   "en": "Additional Aether Storage",
+   "zh-tw": "新增埃忒耳儲存庫",
+   "ja": "エーテル保存庫追加",
+   "ko": "에테르 저장고 추가"
+  },
+  {
+   "en": "Aether Extraction Efficiency Research",
+   "zh-tw": "埃忒耳壓榨效率研究",
+   "ja": "エーテル圧出効率研究",
+   "ko": "에테르 압출 효율 연구"
+  },
+  {
+   "en": "Practical Urban Management Training",
+   "zh-tw": "實戰都市經營學教育",
+   "ja": "実戦都市の運営学教育",
+   "ko": "실전 도시 운영학 교육"
+  },
+  {
+   "en": "Public Administration Resilience Plan",
+   "zh-tw": "公共行政恢復力計畫",
+   "ja": "公共行政の回復力計画",
+   "ko": "공공행정 회복력 계획"
+  },
+  {
+   "en": "Administrative Recovery Resilience Model",
+   "zh-tw": "行政復原韌性模式",
+   "ja": "行政回復弾力性モデル",
+   "ko": "행정 회복 탄력성 모델"
+  },
+  {
+   "en": "Order Restoration Algorithm",
+   "zh-tw": "恢復秩序演算法",
+   "ja": "秩序復元アルゴリズム",
+   "ko": "질서 복원 알고리즘"
+  },
+  {
+   "en": "Social Stabilization Model",
+   "zh-tw": "社會穩定模式",
+   "ja": "社会安定化モデル",
+   "ko": "사회 안정화 모델"
+  },
+  {
+   "en": "Crisis Financial Response",
+   "zh-tw": "危機狀況財政應對",
+   "ja": "危機状況下の財政対応",
+   "ko": "위기 상황 재정 대응"
+  },
+  {
+   "en": "Financial Stabilization Manual",
+   "zh-tw": "財政穩定手冊",
+   "ja": "財政安定化マニュアル",
+   "ko": "재정 안정화 메뉴얼"
+  },
+  {
+   "en": "Tourism Crisis Management Model",
+   "zh-tw": "觀光產業危機管理模式",
+   "ja": "観光産業の危機管理モデル",
+   "ko": "관광산업 위기관리 모델"
+  },
+  {
+   "en": "Tourism Recovery Management Model",
+   "zh-tw": "觀光復甦管理模式",
+   "ja": "観光回復管理モデル",
+   "ko": "관광 회복 관리 모델"
+  },
+  {
+   "en": "Ark City",
+   "zh-tw": "方舟都市",
+   "ja": "箱舟都市",
+   "ko": "방주도시"
+  },
+  {
+   "en": "Policy",
+   "zh-tw": "政策",
+   "ja": "政策",
+   "ko": "정책"
+  },
+  {
+   "en": "Epione Center",
+   "zh-tw": "治療中心",
+   "ja": "エピオネセンター",
+   "ko": "에피오네 센터"
+  },
+  {
+   "en": "Research Facility",
+   "zh-tw": "研究設施",
+   "ja": "研究施設",
+   "ko": "연구 시설"
+  },
+  {
+   "en": "Area Production Rewards",
+   "zh-tw": "區域生產獎勵",
+   "ja": "エリア生産報酬",
+   "ko": "구역 생산 보상"
+  },
+  {
+   "en": "Excursion",
+   "zh-tw": "外出",
+   "ja": "お出かけ",
+   "ko": "외출"
+  },
+  {
+   "en": "Garden Cafe",
+   "zh-tw": "庭院咖啡廳",
+   "ja": "庭園カフェ",
+   "ko": "정원 카페"
+  },
+  {
+   "en": "Starshine Diner",
+   "zh-tw": "星光食堂",
+   "ja": "星明かり食堂",
+   "ko": "별빛 식당"
+  },
+  {
+   "en": "Disaster Preparedness Project",
+   "zh-tw": "災難應對計畫",
+   "ja": "災害対策プロジェクト",
+   "ko": "재난 대비 프로젝트"
+  },
+  {
+   "en": "Dust",
+   "zh-tw": "小灰",
+   "ja": "ホコリ",
+   "ko": "먼지"
+  },
+  {
+   "en": "Evie",
+   "zh-tw": "伊比",
+   "ja": "イビ",
+   "ko": "이비"
+  },
+  {
+   "en": "Badge",
+   "zh-tw": "貝吉",
+   "ja": "バッジ",
+   "ko": "배지"
+  },
+  {
+   "en": "Howl",
+   "zh-tw": "霍爾",
+   "ja": "ハウル​",
+   "ko": "하울"
+  },
+  {
+   "en": "The Cat’s Gratitude",
+   "zh-tw": "貓咪的報恩",
+   "ja": "ネコの恩返し",
+   "ko": "고양이 보은"
+  },
+  {
+   "en": "Unigram",
+   "zh-tw": "優尼格拉姆",
+   "ja": "ユニグラム",
+   "ko": "유니그램"
+  },
+  {
+   "en": "C-Grade",
+   "zh-tw": "三級",
+   "ja": "3級",
+   "ko": "3급"
+  },
+  {
+   "en": "A-Grade",
+   "zh-tw": "一級",
+   "ja": "1級",
+   "ko": "1급"
+  },
+  {
+   "en": "B-Grade",
+   "zh-tw": "二級",
+   "ja": "2級",
+   "ko": "2급"
+  },
+  {
+   "en": "Special Grade",
+   "zh-tw": "特級",
+   "ja": "特級",
+   "ko": "특급"
+  },
+  {
+   "en": "Affinity",
+   "zh-tw": "好感度",
+   "ja": "好感度",
+   "ko": "호감도"
+  }
+ ]
+}

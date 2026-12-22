@@ -3,7 +3,7 @@ title: "艾睿雅"
 description: "艾睿雅是支援職業為心靈術士的5星夥伴。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "心靈術士額外效果只在負責戰鬥員是心靈術士時生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Aria"
   - "阿莉娅"
@@ -15,6 +15,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：阿莉娅（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E9%98%BF%E8%8E%89%E5%A8%85
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -28,12 +30,28 @@ sources:
 | 支援職業 | 心靈術士 |
 | 所屬 | 特拉西翁 (行星之骨) |
 | 機率提升 | 2026-06-17 (機率提升招募後進入常駐卡池) |
+| 種族 | 人類 |
+| 生日 | 6 月 7 日 |
+| 異能 | 淨化之歌 |
+| 配音員（韓語） | 金侑林（音譯） |
+| 配音員（日語） | 中島愛 |
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 攻擊力 | +27 |
+| HP | +1 |
 
 ## 自我意識技能
 
 ### 專屬於你的艾睿雅
 
 技能 · 一般 · 費用 2
+
+> 負責戰鬥員的基本攻擊卡牌傷害量增加20%
+>
+> 若使用了負責戰鬥員的自我意識技能，持續1回合負責戰鬥員的基本攻擊卡牌費用減少1
 
 ## 被動技能
 
@@ -48,6 +66,24 @@ sources:
 | 5 | 負責戰鬥員的攻擊力增加24%。 / 負責戰鬥員的基本攻擊傷害量依同名的基本攻擊卡牌數量增加8%（最多48%）。 |
 
 ### 心靈術士額外效果
+
+| 等級 | 效果 |
+| --- | --- |
+| 1 | 基本攻擊卡牌觸發時，負責戰鬥員獲得【高漲的旋律】1。 / 【高漲的旋律】：負責戰鬥員的暴擊傷害+5%（最多疊加4） |
+| 2 | 基本攻擊卡牌觸發時，負責戰鬥員獲得【高漲的旋律】1。 / 【高漲的旋律】：負責戰鬥員的暴擊傷害+7%（最多疊加4） |
+| 3 | 基本攻擊卡牌觸發時，負責戰鬥員獲得【高漲的旋律】1。 / 【高漲的旋律】：負責戰鬥員的暴擊傷害+8%（最多疊加4） |
+| 4 | 基本攻擊卡牌觸發時，負責戰鬥員獲得【高漲的旋律】1。 / 【高漲的旋律】：負責戰鬥員的暴擊傷害+9%（最多疊加4） |
+| 5 | 基本攻擊卡牌觸發時，負責戰鬥員獲得【高漲的旋律】1。 / 【高漲的旋律】：負責戰鬥員的暴擊傷害+10%（最多疊加4） |
+
+## 探索被動
+
+| 名稱 | 等級 | 顯現自我意識 | 效果 |
+| --- | --- | --- | --- |
+| 氣氛製造者 | 1 | 0 | 戰鬥結束時，負責戰鬥員的壓力減少2 |
+| 彈性協商 | 1 | 0 | 在卡厄思／出擊中德朗商店折扣4% |
+| 彈性協商 | 2 | 2 | 在卡厄思／出擊中德朗商店折扣8% |
+| 籌措資金 | 1 | 0 | 進入卡厄思／出擊時，初始信用點數持有量+30 |
+| 籌措資金 | 2 | 4 | 進入卡厄思／出擊時，初始信用點數持有量+60 |
 
 ## 各語言名稱
 

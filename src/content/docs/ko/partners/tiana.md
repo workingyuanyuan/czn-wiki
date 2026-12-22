@@ -3,7 +3,7 @@ title: "티아나"
 description: "티아나는 지원 클래스가 컨트롤러인 5성 파트너다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "컨트롤러 추가 효과는 담당 전투원이 컨트롤러일 때만 적용된다."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Tiana"
   - "蒂亞娜"
@@ -15,6 +15,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：蒂亚娜（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E8%92%82%E4%BA%9A%E5%A8%9C
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ko/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -28,6 +30,19 @@ sources:
 | 지원 클래스 | 컨트롤러 |
 | 소속 | 방랑자 |
 | 픽업 | 2026-02-25 (픽업 후 상시 풀) |
+| 종족 | 인간 |
+| 생일 | 7월 3일 |
+| 이능력 | 창조계 |
+| 성우 (한국어) | 강해나 |
+| 성우 (일본어) | 카마다 호노카 |
+| 성우 (중국어) | Liu Wen |
+
+## 기본 능력치
+
+| 능력치 | 내용 |
+| --- | --- |
+| 방어력 | +9 |
+| 체력 | +1 |
 
 ## 에고 스킬
 
@@ -64,6 +79,16 @@ sources:
 | 3 | 담당 전투원이 질서 카드로 실드 획득 및 치유 모두 발동 시 1턴간 아군의 치명확률이 +9% 됩니다. (중첩 불가) |
 | 4 | 담당 전투원이 질서 카드로 실드 획득 및 치유 모두 발동 시 1턴간 아군의 치명확률이 +11% 됩니다. (중첩 불가) |
 | 5 | 담당 전투원이 질서 카드로 실드 획득 및 치유 모두 발동 시 1턴간 아군의 치명확률이 +12% 됩니다. (중첩 불가) |
+
+## 탐사 패시브
+
+| 이름 | 레벨 | 에고 발현 | 효과 |
+| --- | --- | --- | --- |
+| 전술 조정 | 1 | 0 | 카오스/출격 진행 중 담당 전투원의 실드 및 회복량 15% 증가 |
+| 자금 조달 | 1 | 0 | 카오스/출격 진입 시 최초 크레딧 보유량 +30 |
+| 자금 조달 | 2 | 2 | 카오스/출격 진입 시 최초 크레딧 보유량 +60 |
+| 카리스마 | 1 | 0 | 스트레스 증가량 6% 감소 |
+| 카리스마 | 2 | 4 | 스트레스 증가량 12% 감소 |
 
 ## 언어별 이름
 

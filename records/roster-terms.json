@@ -1,0 +1,38 @@
+{
+ "desc@partner_ego_passive_011_01": {
+  "en": "Increase chance for a Rare Unidentified Area to appear by 6%",
+  "zh-TW": "稀有級別未知區域出現機率增加6%",
+  "ja": "希少グレード未確認エリアの登場確率6%増加",
+  "ko": "희귀 등급 미확인 구역 등장 확률 6% 증가"
+ },
+ "desc@partner_ego_passive_011_02": {
+  "en": "Increase chance for a Rare Unidentified Area to appear by 12%",
+  "zh-TW": "稀有級別未知區域出現機率增加12%",
+  "ja": "希少グレード未確認エリアの登場確率12%増加",
+  "ko": "희귀 등급 미확인 구역 등장 확률 12% 증가"
+ },
+ "desc@partner_ego_passive_011_03": {
+  "en": "Increase chance for a Rare Unidentified Area to appear by 18%",
+  "zh-TW": "稀有級別未知區域出現機率增加18%",
+  "ja": "希少グレード未確認エリアの登場確率18%増加",
+  "ko": "희귀 등급 미확인 구역 등장 확률 18% 증가"
+ },
+ "desc@partner_ego_passive_011_04": {
+  "en": "Increase chance for a Rare Unidentified Area to appear by 23%",
+  "zh-TW": "稀有級別未知區域出現機率增加23%",
+  "ja": "希少グレード未確認エリアの登場確率23%増加",
+  "ko": "희귀 등급 미확인 구역 등장 확률 23% 증가"
+ },
+ "desc@partner_ego_passive_011_05": {
+  "en": "Increase chance for a Rare Unidentified Area to appear by 27%",
+  "zh-TW": "稀有級別未知區域出現機率增加27%",
+  "ja": "希少グレード未確認エリアの登場確率27%増加",
+  "ko": "희귀 등급 미확인 구역 등장 확률 27% 증가"
+ },
+ "desc@partner_ego_passive_011_06": {
+  "en": "Increase chance for a Rare Unidentified Area to appear by 30%",
+  "zh-TW": "稀有級別未知區域出現機率增加30%",
+  "ja": "希少グレード未確認エリアの登場確率30%増加",
+  "ko": "희귀 등급 미확인 구역 등장 확률 30% 증가"
+ }
+}

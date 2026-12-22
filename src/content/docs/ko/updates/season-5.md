@@ -38,10 +38,10 @@ sources:
 
 | 챕터 | 시작 |
 | --- | --- |
-| 심판을 등진 도주 | 2026-09-30 |
-| 운명을 넘어선 결의 | 2026-10-21 |
-| 눈밭 위로 피어오른 불꽃 | 2026-11-11 |
-| 그리움 저편의 겨울날 | 2026-12-02 |
+| [심판을 등진 도주](/ko/story/escape-from-judgment/) | 2026-09-30 |
+| [운명을 넘어선 결의](/ko/story/resolution-beyond-fate/) | 2026-10-21 |
+| [눈밭 위로 피어오른 불꽃](/ko/story/flames-rising-over-a-snowfield/) | 2026-11-11 |
+| [그리움 저편의 겨울날](/ko/story/a-winters-day-beyond-longing/) | 2026-12-02 |
 
 ## 업데이트
 

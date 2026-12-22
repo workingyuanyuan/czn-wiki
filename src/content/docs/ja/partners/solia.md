@@ -3,7 +3,7 @@ title: "ソリア"
 description: "ソリアはサポートクラスがレンジャーの★5パートナー。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "レンジャー追加効果は、担当戦闘員がレンジャーのときだけ有効。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Solia"
   - "索莉亞"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E7%B4%A2%E9%87%8C%E4%BA%9A
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | レアリティ | ★5 |
 | サポートクラス | レンジャー |
 | 所属 | シレイマ |
+| 種族 | シレイマ |
+| 誕生日 | 9月30日 |
+| 異能力 | 時空の歪曲 |
+| 声優（韓国語） | イ・ミナ |
+| 声優（日本語） | 島袋美由利 |
+| 声優（中国語） | Jin Miaoer |
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 攻撃力 | +19 |
 
 ## エゴスキル
 
@@ -59,6 +73,16 @@ sources:
 | 3 | 担当戦闘員がターンごとに初めて能力でドローすると、1ターンの間、攻撃カードのダメージ量が+15%になります。 |
 | 4 | 担当戦闘員がターンごとに初めて能力でドローすると、1ターンの間、攻撃カードのダメージ量が+18%になります。 |
 | 5 | 担当戦闘員がターンごとに初めて能力でドローすると、1ターンの間、攻撃カードのダメージ量が+20%になります。 |
+
+## 探査パッシブ
+
+| 名前 | レベル | エゴ発現 | 効果 |
+| --- | --- | --- | --- |
+| メンタルケア | 1 | 0 | カオス/出撃進行中、担当戦闘員の崩壊回復時に必要なカード数1枚減少 |
+| カリスマ | 1 | 0 | ストレス増加量6%減少 |
+| カリスマ | 2 | 2 | ストレス増加量12%減少 |
+| 優れた偵察 | 1 | 0 | 希少グレード未確認エリアの登場確率6%増加 |
+| 優れた偵察 | 2 | 4 | 希少グレード未確認エリアの登場確率12%増加 |
 
 ## 各言語の名前
 

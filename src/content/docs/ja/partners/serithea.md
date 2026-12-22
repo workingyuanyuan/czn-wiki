@@ -3,7 +3,7 @@ title: "セリティア"
 description: "セリティアはサポートクラスがハンターの★5パートナー。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "ハンター追加効果は、担当戦闘員がハンターのときだけ有効。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Serithea"
   - "賽麗黛亞"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%90%A8%E4%B8%BD%E7%BC%87%E9%9B%85
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | レアリティ | ★5 |
 | サポートクラス | ハンター |
 | 所属 | シレイマ |
+| 種族 | シレイマ |
+| 誕生日 | 5月11日 |
+| 異能力 | ハーモニー |
+| 声優（韓国語） | キム・ドヒ |
+| 声優（日本語） | 琴平しらべ |
+| 声優（中国語） | Liu Wen |
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 攻撃力 | +19 |
 
 ## エゴスキル
 
@@ -59,6 +73,16 @@ sources:
 | 3 | 担当戦闘員の攻撃カードで会心が発生すると、会心ダメージが+4%になります。最大5回まで重複します。 |
 | 4 | 担当戦闘員の攻撃カードで会心が発生すると、会心ダメージが+4.5%になります。最大5回まで重複します。 |
 | 5 | 担当戦闘員の攻撃カードで会心が発生すると、会心ダメージが+5%になります。最大5回まで重複します。 |
+
+## 探査パッシブ
+
+| 名前 | レベル | エゴ発現 | 効果 |
+| --- | --- | --- | --- |
+| ムードメーカー | 1 | 0 | 戦闘終了時、担当戦闘員のストレス2減少 |
+| カリスマ | 1 | 0 | ストレス増加量6%減少 |
+| カリスマ | 2 | 2 | ストレス増加量12%減少 |
+| 戦利品確保 | 1 | 0 | クレジット獲得量4%増加 |
+| 戦利品確保 | 2 | 4 | クレジット獲得量8%増加 |
 
 ## 各言語の名前
 

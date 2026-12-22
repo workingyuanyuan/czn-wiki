@@ -3,7 +3,7 @@ title: "シーズン 4：砕けた光と爪"
 description: "銀河系災害シーズン 4「砕けた光と爪」は 2026-07-29 に始まり、戦闘員 3 人を追加した。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、2026-07-29〜2026-09-09 のアップデートのお知らせ"
 caveat: "日付はグローバル版のアップデート日。中国本土のサービスは別の日程でシーズンを進める。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 aliases:
   - "Season 4: Shattered Light and Claw"
   - "第 4 季：破碎之光與利爪"
@@ -23,6 +23,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/14502236
   - title: "Client data build 166: disaster_season, story_map_chapter, piece_set_option; text/ja"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 ## シーズン
@@ -37,9 +39,9 @@ sources:
 
 | 章 | 開始 |
 | --- | --- |
-| 守れなかった拳銃 | 2026-07-29 |
-| 顧みない黒豹 | 2026-08-19 |
-| 奪うばかりの大鎌 | 2026-09-09 |
+| [守れなかった拳銃](/ja/story/the-pistol-that-failed-to-protect/) | 2026-07-29 |
+| [顧みない黒豹](/ja/story/the-black-panther-left-uncared-for/) | 2026-08-19 |
+| [奪うばかりの大鎌](/ja/story/the-scythe-that-only-takes/) | 2026-09-09 |
 
 ## アップデート
 

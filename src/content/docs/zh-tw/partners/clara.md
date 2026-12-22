@@ -3,7 +3,7 @@ title: "克拉拉"
 description: "克拉拉是支援職業為先鋒的5星夥伴。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "先鋒額外效果只在負責戰鬥員是先鋒時生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Clara"
   - "クララ"
@@ -14,6 +14,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：克拉拉（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E5%85%8B%E6%8B%89%E6%8B%89
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -27,6 +29,18 @@ sources:
 | 支援職業 | 先鋒 |
 | 所屬 | 特拉西翁 (行星之骨) |
 | 機率提升 | 2026-05-27 (機率提升招募後進入常駐卡池) |
+| 種族 | 人類 |
+| 生日 | 7 月 18 日 |
+| 異能 | 稜鏡畫布 |
+| 配音員（韓語） | 千智善（音譯） |
+| 配音員（日語） | 夏目妃菜 |
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 防禦力 | +9 |
+| HP | +1 |
 
 ## 自我意識技能
 
@@ -51,6 +65,24 @@ sources:
 | 5 | 負責戰鬥員的防禦力增加24%。 / 負責戰鬥員賦予祝福的卡牌觸發時，獲得60%的固定治癒（每回合5次）。 |
 
 ### 先鋒額外效果
+
+| 等級 | 效果 |
+| --- | --- |
+| 1 | 負責戰鬥員祝福卡牌觸發時，友軍獲得【稜鏡】1。 / 【稜鏡】：攻擊卡牌傷害量、技能卡牌護盾獲得量增加5%（最多疊加4） |
+| 2 | 負責戰鬥員祝福卡牌觸發時，友軍獲得【稜鏡】1。 / 【稜鏡】：攻擊卡牌傷害量、技能卡牌護盾獲得量增加7%（最多疊加4） |
+| 3 | 負責戰鬥員祝福卡牌觸發時，友軍獲得【稜鏡】1。 / 【稜鏡】：攻擊卡牌傷害量、技能卡牌護盾獲得量增加8%（最多疊加4） |
+| 4 | 負責戰鬥員祝福卡牌觸發時，友軍獲得【稜鏡】1。 / 【稜鏡】：攻擊卡牌傷害量、技能卡牌護盾獲得量增加9%（最多疊加4） |
+| 5 | 負責戰鬥員祝福卡牌觸發時，友軍獲得【稜鏡】1。 / 【稜鏡】：攻擊卡牌傷害量、技能卡牌護盾獲得量增加10%（最多疊加4） |
+
+## 探索被動
+
+| 名稱 | 等級 | 顯現自我意識 | 效果 |
+| --- | --- | --- | --- |
+| 戰術調整 | 1 | 0 | 進行卡厄思／出擊期間，負責戰鬥員的護盾及恢復量增加15% |
+| 萬全準備 | 1 | 0 | 進入卡厄思／出擊時，獲得1個稀有裝備 |
+| 萬全準備 | 2 | 2 | 進入卡厄思／出擊時，獲得1個傳說裝備 |
+| 獲取戰利品 | 1 | 0 | 信用點數獲得量增加4% |
+| 獲取戰利品 | 2 | 4 | 信用點數獲得量增加8% |
 
 ## 各語言名稱
 

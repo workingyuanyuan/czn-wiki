@@ -3,7 +3,7 @@ title: "シーズン 3：銀河に響く歌声"
 description: "銀河系災害シーズン 3「銀河に響く歌声」は 2026-04-29 に始まり、戦闘員 4 人を追加した。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、2026-04-29〜2026-07-08 のアップデートのお知らせ"
 caveat: "日付はグローバル版のアップデート日。中国本土のサービスは別の日程でシーズンを進める。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 aliases:
   - "Season 3: A Song Rippling Through the Stars"
   - "第 3 季：迴盪在銀河中的歌聲"
@@ -25,6 +25,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13895976
   - title: "Client data build 166: disaster_season, story_map_chapter, piece_set_option; text/ja"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI 模块:Encounter/幻象剧场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51746
 ---
 
 ## シーズン
@@ -39,9 +41,9 @@ sources:
 
 | 章 | 開始 |
 | --- | --- |
-| 贖罪の演劇 | 2026-04-29 |
-| ある少女の悪夢 | 2026-05-27 |
-| 星の輝く夜 | 2026-06-17 |
+| [贖罪の演劇](/ja/story/act-of-atonement/) | 2026-04-29 |
+| [ある少女の悪夢](/ja/story/a-girls-nightmare/) | 2026-05-27 |
+| [星の輝く夜](/ja/story/starry-night/) | 2026-06-17 |
 
 ## アップデート
 

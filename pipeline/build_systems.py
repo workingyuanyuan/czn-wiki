@@ -9,6 +9,7 @@ that holds them, and the build stops when they differ (AGENTS.md: help texts are
 A field whose unit or meaning the tables do not state is not used (SOURCES.md lists them).
 """
 
+from importlib import import_module
 import json
 import re
 import sys
@@ -39,11 +40,11 @@ def g(key, lang):
 
 L = {
     "idx_title": {"en": "Systems", "zh-TW": "系統", "zh-CN": "系统", "ja": "システム", "ko": "시스템"},
-    "idx_desc": {"en": "Chaos Zero Nightmare has five promotion stages, {n} general Memory Fragment sets, Rescue and Save Data.",
-                 "zh-TW": "《卡厄思夢境》有 5 次升階、{n} 種記憶碎片共用套裝、救援與存檔資料。",
-                 "zh-CN": "《卡厄思梦境》有 5 次升阶、{n} 种记忆碎片共用套装、救援和存档。",
-                 "ja": "『カオスゼロナイトメア』には5段階の昇格、記憶の欠片の共用セット{n}種、救出、セーブデータがある。",
-                 "ko": "《카오스 제로 나이트메어》에는 5단계 진급, 기억의 조각 공용 세트 {n}종, 구출, 세이브 데이터가 있다."},
+    "idx_desc": {"en": "Chaos Zero Nightmare systems include combatant growth, Affinity, the Archive and {n} Memory Fragment sets.",
+                 "zh-TW": "《卡厄思夢境》的系統包含戰鬥員培養、好感度、收藏圖鑑與 {n} 種共用記憶碎片套裝。",
+                 "zh-CN": "《卡厄思梦境》的系统包括战斗员培养、好感度、收藏图鉴和 {n} 种通用记忆碎片套装。",
+                 "ja": "『カオスゼロナイトメア』のシステムには戦闘員の育成、好感度、図鑑、記憶の欠片の共用セット {n} 種がある。",
+                 "ko": "《카오스 제로 나이트메어》의 시스템에는 전투원 육성, 호감도, 도감과 기억의 조각 공용 세트 {n}종이 있다."},
     "idx_caveat": {"en": "Values are those of the global client data build {b}; updates have changed some of them.",
                    "zh-TW": "數值取自國際服客戶端資料 build {b}；部分數值曾在更新中調整。",
                    "zh-CN": "数值取自国际服客户端数据 build {b}；部分数值曾在更新中调整。",
@@ -180,6 +181,8 @@ def page(title, desc, caveat, srcs, aliases, body, lang):
     aliases = [a for a in dict.fromkeys(aliases) if a and a != title]
     if aliases:
         out += ["aliases:"] + [f"  - {B.yaml_str(a)}" for a in aliases]
+    else:
+        out.append("aliases: []")
     out += ["sources:"]
     for s in srcs:
         out += [f"  - title: {B.yaml_str(s['title'])}", f"    url: {s['url']}"]
@@ -440,7 +443,16 @@ def growth_page(lang):
 SUBPAGES = ["growth", "memory-fragments", "memory-fragment-sets", "recruitment", "save-data"]
 
 
-def index_page(lang):
+def sections():
+    """One module per topic. A topic owns a landing page and all its detail pages."""
+    for path in sorted(Path(__file__).parent.glob("system_*.py")):
+        module = import_module(path.stem)
+        root = path.stem.removeprefix("system_")
+        assert root in module.PAGES and all(s == root or s.startswith(root + "-") for s in module.PAGES)
+        yield root, module
+
+
+def index_page(lang, topics):
     p = prefix(lang)
     h, s = help_numbers(), sd_numbers()
     facts = {
@@ -451,22 +463,32 @@ def index_page(lang):
         "save-data": (L["sd_title"][lang], {"en": "limit at least {m} points", "zh-TW": "上限至少 {m} 點", "zh-CN": "上限至少 {m} 点", "ja": "上限は最低 {m}", "ko": "상한 최소 {m}"}[lang].format(m=s["min"])),
     }
     body = [f"| {L['page'][lang]} | {L['fact'][lang]} |", "| --- | --- |"]
-    body += [f"| [{facts[k][0]}]({p}/systems/{k}/) | {facts[k][1]} |" for k in SUBPAGES]
+    assert list(facts) == SUBPAGES
+    for slug, module in topics:
+        facts[slug] = (module.INDEX_TITLE[lang], module.INDEX_FACT[lang])
+    body += [f"| [{facts[k][0]}]({p}/systems/{k}/) | {facts[k][1]} |" for k in facts]
     srcs = [src("piece_option, piece_reinforce, piece_set_option, gacha_pity, gacha_list, gacha_type, savedata_point_define, char_ascend, char_exp, proficiency"), text_src(lang), GROWTH.NOTICE]
+    for _, module in topics:
+        srcs += [src(module.INDEX_TABLES)]
     return page(L["idx_title"][lang], L["idx_desc"][lang].format(n=len(PUBLIC)), L["idx_caveat"][lang].format(b=PINS["build_number"]), srcs,
                 [L["idx_title"][l2] for l2 in LANGS], body, lang)
 
 
 def main():
     builders = {"growth": growth_page, "memory-fragments": mf_page, "memory-fragment-sets": sets_page, "recruitment": rescue_page, "save-data": sd_page}
+    assert list(builders) == SUBPAGES
+    topics = list(sections())
+    for _, module in topics:
+        assert not builders.keys() & module.PAGES.keys()
+        builders.update(module.PAGES)
     for lang, (folder, _) in LANGS.items():
         d = (DOCS / folder if folder else DOCS) / "systems"
         d.mkdir(parents=True, exist_ok=True)
-        (d / "index.md").write_text(index_page(lang))
+        (d / "index.md").write_text(index_page(lang, topics))
         for k, f in builders.items():
             (d / f"{k}.md").write_text(f(lang))
-    (ROOT / "src" / "systems.json").write_text(json.dumps(SUBPAGES, indent=1) + "\n")
-    print("wrote", len(SUBPAGES) + 1, "system pages x", len(LANGS))
+    (ROOT / "src" / "systems.json").write_text(json.dumps(list(builders), indent=1) + "\n")
+    print("wrote", len(builders) + 1, "system pages x", len(LANGS))
 
 
 if __name__ == "__main__":

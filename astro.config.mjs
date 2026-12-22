@@ -18,11 +18,14 @@ const json = (file, fallback) => {
 };
 // Written by pipeline/build_pages.py: combatant slugs in release order.
 const lists = json('./src/sidebar.json', { combatants: [] });
+const trauma = json('./src/trauma-code.json', []);
 // Written by pipeline/build_community.py: the combatants with a community guide page, in records/released.json order.
 const guides = json('./src/community-guides.json', []);
-// Written by pipeline/build_systems.py and build_updates.py: the pages of each section in order.
+// Each section generator writes its pages in sidebar order.
+const enemies = json('./src/enemies.json', { areas: [], enemies: [] });
 const systems = json('./src/systems.json', []);
 const updates = json('./src/updates.json', []);
+const story = json('./src/story.json', []);
 /** Sidebar items for the slugs whose page exists; a group without pages is left out. */
 const items = (slugs) => slugs.filter(has).map((slug) => ({ slug }));
 const group = (label, translations, slugs, collapsed = false) => {
@@ -56,12 +59,19 @@ export default defineConfig({
 				...group(
 					'Combatants',
 					{ 'zh-TW': '戰鬥員', 'zh-CN': '战斗员', ja: '戦闘員', ko: '전투원' },
-					['combatants', ...lists.combatants.map((s) => `combatants/${s}`)],
+					['combatants', 'trauma-code', ...lists.combatants.map((s) => `combatants/${s}`),
+						...trauma.map((s) => `trauma-code/${s}`)],
 				),
 				...group(
 					'Partners',
 					{ 'zh-TW': '夥伴', 'zh-CN': '伙伴', ja: 'パートナー', ko: '파트너' },
 					['partners', ...(lists.partners ?? []).map((s) => `partners/${s}`)],
+					true,
+				),
+				...group(
+					'Enemies',
+					{ 'zh-TW': '敵人', 'zh-CN': '敌人', ja: '敵', ko: '적' },
+					['enemies', ...[...enemies.areas, ...enemies.enemies].map((s) => `enemies/${s}`)],
 					true,
 				),
 				...group(
@@ -74,6 +84,12 @@ export default defineConfig({
 					'Update history',
 					{ 'zh-TW': '更新紀錄', 'zh-CN': '更新记录', ja: 'アップデート履歴', ko: '업데이트 기록' },
 					['updates', ...updates.map((s) => `updates/${s}`)],
+					true,
+				),
+				...group(
+					'Story',
+					{ 'zh-TW': '劇情', 'zh-CN': '剧情', ja: 'ストーリー', ko: '스토리' },
+					['story', ...story.map((s) => `story/${s}`)],
 					true,
 				),
 				...group(

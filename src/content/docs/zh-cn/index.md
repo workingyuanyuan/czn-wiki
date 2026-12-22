@@ -39,7 +39,22 @@ sources:
 | 类别 | 国际服 |
 | --- | --- |
 | [战斗员](/zh-cn/combatants/) | 40 名战斗员，2025-10-22 至 2026-11-11 推出 |
+| [Trauma Code](/zh-cn/trauma-code/) | [蕾诺娅](/zh-cn/trauma-code/renoa/) · [小春](/zh-cn/trauma-code/haru/) · [卢克](/zh-cn/trauma-code/luke/) · [娜嘉](/zh-cn/trauma-code/narja/) · [绯](/zh-cn/trauma-code/fei/) · [Rossweisse](/zh-cn/trauma-code/rossweisse/) |
 | [伙伴](/zh-cn/partners/) | 42 名伙伴 |
+
+## 敌人
+
+- [敌人](/zh-cn/enemies/)
+- [蓝罐](/zh-cn/enemies/the-blue-pot/)
+- [双星的暗影](/zh-cn/enemies/twin-stars-shadow/)
+- [雾之都市](/zh-cn/enemies/city-of-mist/)
+- [裁决之沼](/zh-cn/enemies/swamp-of-judgment/)
+- [降临的混沌](/zh-cn/enemies/the-foretold-ruin/)
+- [第零研究所](/zh-cn/enemies/laboratory-0/)
+- [无间烬土](/zh-cn/enemies/burning-life/)
+- [幻象剧场](/zh-cn/enemies/theater-of-illusions/)
+- [万花筒孵化场](/zh-cn/enemies/the-kaleidoscope-hatchery/)
+- [Celestial Bulwark](/zh-cn/enemies/celestial-bulwark/)
 
 ## 系统
 
@@ -49,6 +64,12 @@ sources:
 - [记忆碎片套装](/zh-cn/systems/memory-fragment-sets/)
 - [救援概率与保底](/zh-cn/systems/recruitment/)
 - [存档点数](/zh-cn/systems/save-data/)
+- [图鉴与点唱机](/zh-cn/systems/archive/)
+- [好感度](/zh-cn/systems/bonds/)
+- [舰长](/zh-cn/systems/captain/)
+- [探索与模式](/zh-cn/systems/explore/)
+- [装备与战斗](/zh-cn/systems/gear/)
+- [战斗员培养](/zh-cn/systems/roster/)
 
 ## 更新记录
 
@@ -59,6 +80,10 @@ sources:
 - [第 3 季：A Song Rippling Through the Stars](/zh-cn/updates/season-3/)
 - [第 4 季：Shattered Light and Claw](/zh-cn/updates/season-4/)
 - [第 5 季：A Promise Upon the Snow](/zh-cn/updates/season-5/)
+
+## 剧情章节
+
+- [剧情章节](/zh-cn/story/)
 
 ## 社群攻略
 

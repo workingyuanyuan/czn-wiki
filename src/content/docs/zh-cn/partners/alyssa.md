@@ -3,7 +3,7 @@ title: "爱丽莎"
 description: "爱丽莎是支援职业为操控师的4星伙伴。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "操控师追加效果只在负责战斗员是操控师时生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Alyssa"
   - "艾莉莎"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E7%88%B1%E4%B8%BD%E8%8E%8E
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,16 @@ sources:
 | 稀有度 | 4 星 |
 | 支援职业 | 操控师 |
 | 所属 | 铁巷联盟 (医疗救援队) |
+| 生日 | 4 月 19 日 |
+| 配音演员（韩语） | Chaeha Kim |
+| 配音演员（日语） | Ari Ozawa |
+| 配音演员（中文） | Jiang Wen |
+
+## 基础数值
+
+| 能力值 | 内容 |
+| --- | --- |
+| Defense | +6 |
 
 ## 自我意识技能
 
@@ -61,6 +73,15 @@ sources:
 | 3 | 战斗结束时，生命值恢复4.5%。 |
 | 4 | 战斗结束时，生命值恢复5.3%。 |
 | 5 | 战斗结束时，生命值恢复6%。 |
+
+## 探索被动
+
+| 名称 | 等级 | 显现自我意识 |
+| --- | --- | --- |
+| Thorough Preparation | 1 | 0 |
+| Thorough Preparation | 2 | 2 |
+| Arcane Knowledge | 1 | 0 |
+| Arcane Knowledge | 2 | 4 |
 
 ## 各语言名称
 

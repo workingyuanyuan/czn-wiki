@@ -3,7 +3,7 @@ title: "莉希尼亞"
 description: "莉希尼亞是支援職業為決鬥家的5星夥伴。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "決鬥家額外效果只在負責戰鬥員是決鬥家時生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Licinia"
   - "リキニア"
@@ -12,6 +12,8 @@ sources:
   - title: "08/19(Wed) Update Notice"
     url: https://page.onstove.com/chaoszeronightmare/en/view/14344032
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -25,6 +27,18 @@ sources:
 | 支援職業 | 決鬥家 |
 | 所屬 | 斯特拉．帕密里爾 (黑角宿一) |
 | 機率提升 | 2026-08-19 (賽季夥伴，不進入常駐卡池) |
+| 種族 | 斯特拉．帕密里爾 |
+| 生日 | 11 月 28 日 |
+| 異能 | 調配毒素 |
+| 配音員（韓語） | 郭奎媄 |
+| 配音員（日語） | 櫻川真依 |
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 攻擊力 | +27 |
+| HP | +1 |
 
 ## 自我意識技能
 
@@ -49,6 +63,24 @@ sources:
 | 5 | 負責戰鬥員的攻擊力增加24%。 / 負責戰鬥員的能力賦予龜裂時，暴擊率+20%（不可疊加）。 |
 
 ### 決鬥家額外效果
+
+| 等級 | 效果 |
+| --- | --- |
+| 1 | 負責戰鬥員的能力觸發龜裂時，對目標造成【劇毒】1。 / 【劇毒】：受到負責戰鬥員造成的傷害量增加4%（最多疊加4） |
+| 2 | 負責戰鬥員的能力觸發龜裂時，對目標造成【劇毒】1。 / 【劇毒】：受到負責戰鬥員造成的傷害量增加5%（最多疊加4） |
+| 3 | 負責戰鬥員的能力觸發龜裂時，對目標造成【劇毒】1。 / 【劇毒】：受到負責戰鬥員造成的傷害量增加6%（最多疊加4） |
+| 4 | 負責戰鬥員的能力觸發龜裂時，對目標造成【劇毒】1。 / 【劇毒】：受到負責戰鬥員造成的傷害量增加7%（最多疊加4） |
+| 5 | 負責戰鬥員的能力觸發龜裂時，對目標造成【劇毒】1。 / 【劇毒】：受到負責戰鬥員造成的傷害量增加8%（最多疊加4） |
+
+## 探索被動
+
+| 名稱 | 等級 | 顯現自我意識 | 效果 |
+| --- | --- | --- | --- |
+| 戰術調整 | 1 | 0 | 進行卡厄思／出擊期間，負責戰鬥員的傷害量增加15% |
+| 策略性建議 | 1 | 0 | 擲骰效果+1 |
+| 策略性建議 | 2 | 2 | 擲骰效果+2 |
+| 彈性協商 | 1 | 0 | 在卡厄思／出擊中德朗商店折扣4% |
+| 彈性協商 | 2 | 4 | 在卡厄思／出擊中德朗商店折扣8% |
 
 ## 各語言名稱
 
