@@ -3,7 +3,7 @@ title: "リキニア"
 description: "リキニアはサポートクラスがストライカーの★5パートナー。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "ストライカー追加効果は、担当戦闘員がストライカーのときだけ有効。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Licinia"
   - "莉希尼亞"
@@ -12,6 +12,8 @@ sources:
   - title: "08/19(Wed) Update Notice"
     url: https://page.onstove.com/chaoszeronightmare/en/view/14344032
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -25,6 +27,18 @@ sources:
 | サポートクラス | ストライカー |
 | 所属 | ステラファミリア (ブラックスピカ) |
 | ピックアップ | 2026-08-19 (シーズンパートナー、恒常プール外) |
+| 種族 | ステラファミリア |
+| 誕生日 | 11月28日 |
+| 異能力 | 毒の調合 |
+| 声優（韓国語） | クァク・ギュミ |
+| 声優（日本語） | 桜川真依 |
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 攻撃力 | +27 |
+| HP | +1 |
 
 ## エゴスキル
 
@@ -49,6 +63,24 @@ sources:
 | 5 | 担当戦闘員の攻撃力が24%増加します。 / 担当戦闘員の能力で亀裂付与時、会心率が+20%になります。(重複不可) |
 
 ### ストライカー追加効果
+
+| レベル | 効果 |
+| --- | --- |
+| 1 | 担当戦闘員の能力で亀裂発動時、対象に【劇毒】1を与えます。 / 【劇毒】：担当戦闘員から受けるダメージ量4%増加(最大4重複) |
+| 2 | 担当戦闘員の能力で亀裂発動時、対象に【劇毒】1を与えます。 / 【劇毒】：担当戦闘員から受けるダメージ量5%増加(最大4重複) |
+| 3 | 担当戦闘員の能力で亀裂発動時、対象に【劇毒】1を与えます。 / 【劇毒】：担当戦闘員から受けるダメージ量6%増加(最大4重複) |
+| 4 | 担当戦闘員の能力で亀裂発動時、対象に【劇毒】1を与えます。 / 【劇毒】：担当戦闘員から受けるダメージ量7%増加(最大4重複) |
+| 5 | 担当戦闘員の能力で亀裂発動時、対象に【劇毒】1を与えます。 / 【劇毒】：担当戦闘員から受けるダメージ量8%増加(最大4重複) |
+
+## 探査パッシブ
+
+| 名前 | レベル | エゴ発現 | 効果 |
+| --- | --- | --- | --- |
+| 戦術調整 | 1 | 0 | カオス/出撃進行中、担当戦闘員のダメージ量15%増加 |
+| 戦略的助言 | 1 | 0 | ダイスロール効果+1 |
+| 戦略的助言 | 2 | 2 | ダイスロール効果+2 |
+| 柔軟な交渉 | 1 | 0 | カオス/出撃でデランショップ4%割引 |
+| 柔軟な交渉 | 2 | 4 | カオス/出撃でデランショップ8%割引 |
 
 ## 各言語の名前
 

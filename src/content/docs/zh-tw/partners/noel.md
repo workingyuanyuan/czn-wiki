@@ -3,7 +3,7 @@ title: "諾艾爾"
 description: "諾艾爾是支援職業為控制師的5星夥伴。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "控制師額外效果只在負責戰鬥員是控制師時生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Noel"
   - "诺盈"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%AF%BA%E7%9B%88
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | 稀有度 | 5 星 |
 | 支援職業 | 控制師 |
 | 所屬 | 聖戰十字會 |
+| 種族 | 人類 |
+| 生日 | 3 月 25 日 |
+| 異能 | 祝福 |
+| 配音員（韓語） | 金律（音譯） |
+| 配音員（日語） | 椎野莉久 |
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 防禦力 | +9 |
+| HP | +1 |
 
 ## 自我意識技能
 
@@ -59,6 +73,16 @@ sources:
 | 3 | 回合結束時，依負責戰鬥員保留的卡牌數量，對所有敵人造成23%的固定傷害。目標若為本能屬性，套用為傷害量+5%。 |
 | 4 | 回合結束時，依負責戰鬥員保留的卡牌數量，對所有敵人造成27%的固定傷害。目標若為本能屬性，套用為傷害量+5%。 |
 | 5 | 回合結束時，依負責戰鬥員保留的卡牌數量，對所有敵人造成30%的固定傷害。目標若為本能屬性，套用為傷害量+5%。 |
+
+## 探索被動
+
+| 名稱 | 等級 | 顯現自我意識 | 效果 |
+| --- | --- | --- | --- |
+| 氣氛製造者 | 1 | 0 | 戰鬥結束時，負責戰鬥員的壓力減少2 |
+| 萬全準備 | 1 | 0 | 進入卡厄思／出擊時，獲得1個稀有裝備 |
+| 萬全準備 | 2 | 2 | 進入卡厄思／出擊時，獲得1個傳說裝備 |
+| 籌措資金 | 1 | 0 | 進入卡厄思／出擊時，初始信用點數持有量+30 |
+| 籌措資金 | 2 | 4 | 進入卡厄思／出擊時，初始信用點數持有量+60 |
 
 ## 各語言名稱
 

@@ -3,7 +3,7 @@ title: "시즌 4: 부서진 빛과 발톱"
 description: "은하계 재해 시즌 4 「부서진 빛과 발톱」은 2026-07-29에 시작해 전투원 3명을 추가했다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 2026-07-29~2026-09-09 업데이트 공지"
 caveat: "날짜는 글로벌 서비스의 업데이트 날짜이며, 중국 본토 서비스는 시즌을 다른 날짜에 진행한다."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 aliases:
   - "Season 4: Shattered Light and Claw"
   - "第 4 季：破碎之光與利爪"
@@ -23,6 +23,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/14502236
   - title: "Client data build 166: disaster_season, story_map_chapter, piece_set_option; text/ko"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI 模块:Encounter/万花筒孵化场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51752
 ---
 
 ## 시즌

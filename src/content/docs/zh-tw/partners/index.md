@@ -3,7 +3,7 @@ title: "夥伴"
 description: "《卡厄思夢境》國際服有 42 名夥伴，其中 34 名是 5 星。"
 appliesTo: "《卡厄思夢境》國際服"
 caveat: "賽季夥伴在機率提升招募結束後不進入常駐夥伴招募卡池。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 sources:
   - title: "03/18 (Wed) Update"
     url: https://page.onstove.com/chaoszeronightmare/en/view/12440443

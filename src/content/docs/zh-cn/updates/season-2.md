@@ -3,7 +3,7 @@ title: "第 2 季：Seed of Karmic Fire"
 description: "银河系灾害第 2 季「Seed of Karmic Fire」2026-02-04 开始，新增 4 名战斗员。"
 appliesTo: "《卡厄思梦境》国际服；2026-02-04 至 2026-04-08 的更新公告"
 caveat: "日期是国际服的更新日；国服的赛季日期不同。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 aliases:
   - "Season 2: Seed of Karmic Fire"
   - "第 2 季：業火種子"
@@ -25,6 +25,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/12945661
   - title: "Client data build 166: disaster_season, story_map_chapter, piece_set_option; text/en"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI 模块:Encounter/无间烬土 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51745
 ---
 
 ## 赛季
@@ -33,7 +35,7 @@ sources:
 | --- | --- |
 | 开始 | 2026-02-04 |
 | 结束 | 2026-04-08 |
-| 赛季卡厄思 | Burning Life |
+| 赛季卡厄思 | 无间烬土 |
 
 ## 剧情章节
 

@@ -3,7 +3,7 @@ title: "羅莎莉亞"
 description: "羅莎莉亞是支援職業為遊俠的4星夥伴。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "遊俠額外效果只在負責戰鬥員是遊俠時生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Rosaria"
   - "蔷薇夫人"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%94%B7%E8%96%87%E5%A4%AB%E4%BA%BA
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | 稀有度 | 4 星 |
 | 支援職業 | 遊俠 |
 | 所屬 | 特拉西翁 (行星之骨) |
+| 種族 | 人類 |
+| 生日 | 10 月 25 日 |
+| 異能 | 無 |
+| 配音員（韓語） | 金芽瓏 |
+| 配音員（日語） | 盧婷 |
+| 配音員（中文） | Jin Miaoer |
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 攻擊力 | +16 |
 
 ## 自我意識技能
 
@@ -59,6 +73,15 @@ sources:
 | 3 | 負責戰鬥員強化或技能卡牌觸發時，以38%的機率持續1回合，獲得士氣1。 |
 | 4 | 負責戰鬥員強化或技能卡牌觸發時，以44%的機率持續1回合，獲得士氣1。 |
 | 5 | 負責戰鬥員強化或技能卡牌觸發時，以50%的機率持續1回合，獲得士氣1。 |
+
+## 探索被動
+
+| 名稱 | 等級 | 顯現自我意識 | 效果 |
+| --- | --- | --- | --- |
+| 彈性協商 | 1 | 0 | 在卡厄思／出擊中德朗商店折扣4% |
+| 彈性協商 | 2 | 2 | 在卡厄思／出擊中德朗商店折扣8% |
+| 籌措資金 | 1 | 0 | 進入卡厄思／出擊時，初始信用點數持有量+30 |
+| 籌措資金 | 2 | 4 | 進入卡厄思／出擊時，初始信用點數持有量+60 |
 
 ## 各語言名稱
 

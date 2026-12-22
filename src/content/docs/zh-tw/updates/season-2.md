@@ -3,7 +3,7 @@ title: "第 2 季：業火種子"
 description: "銀河系災害第 2 季「業火種子」2026-02-04 開始，新增 4 名戰鬥員。"
 appliesTo: "《卡厄思夢境》國際服；2026-02-04 至 2026-04-08 的更新公告"
 caveat: "日期是國際服的更新日；中國大陸國服的賽季日期不同。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 aliases:
   - "Season 2: Seed of Karmic Fire"
   - "第 2 季：Seed of Karmic Fire"
@@ -25,6 +25,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/12945661
   - title: "Client data build 166: disaster_season, story_map_chapter, piece_set_option; text/zht"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI 模块:Encounter/无间烬土 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51745
 ---
 
 ## 賽季

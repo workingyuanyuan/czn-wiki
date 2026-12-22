@@ -41,6 +41,20 @@ sources:
 | [전투원](/ko/combatants/) | 전투원 40명, 2025-10-22~2026-11-11 출시 |
 | [파트너](/ko/partners/) | 파트너 42명 |
 
+## 적
+
+- [적](/ko/enemies/)
+- [푸른 항아리](/ko/enemies/the-blue-pot/)
+- [쌍성의 그림자](/ko/enemies/twin-stars-shadow/)
+- [안개의 도시](/ko/enemies/city-of-mist/)
+- [심판의 늪](/ko/enemies/swamp-of-judgment/)
+- [도래된 혼돈](/ko/enemies/the-foretold-ruin/)
+- [제 0 연구소](/ko/enemies/laboratory-0/)
+- [타오르는 생명](/ko/enemies/burning-life/)
+- [허상의 극장](/ko/enemies/theater-of-illusions/)
+- [만화경의 부화장](/ko/enemies/the-kaleidoscope-hatchery/)
+- [천상의 방벽](/ko/enemies/celestial-bulwark/)
+
 ## 시스템
 
 - [시스템](/ko/systems/)
@@ -48,6 +62,12 @@ sources:
 - [기억의 조각 세트](/ko/systems/memory-fragment-sets/)
 - [구출 확률과 천장](/ko/systems/recruitment/)
 - [세이브 데이터 포인트](/ko/systems/save-data/)
+- [아카이브와 주크박스](/ko/systems/archive/)
+- [호감도](/ko/systems/bonds/)
+- [함장](/ko/systems/captain/)
+- [탐사와 모드](/ko/systems/explore/)
+- [장비와 전투](/ko/systems/gear/)
+- [전투원 육성](/ko/systems/roster/)
 
 ## 업데이트 기록
 

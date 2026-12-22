@@ -2,11 +2,55 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-22: Chaos enemies, second review
+
+- Claude Opus 5.6, which wrote none of the section, recomputed all 925 pages from build 166 tables with a script of its own that imports nothing from `pipeline/`: 2,060 area rows, 1,790 phase rows with 3,330 actions, 145 monster card and cost pairs, 4,350 name cells, grades, Tenacity and the file set. No difference. The tables were downloaded again from the content server. Four log entries that the client hides (Via twice, Hunger of Loss, Suppressed Servant) stay out. All 701 Simplified Chinese names match the 46 cited BWIKI revisions, fetched again.
+- Changed after the merge with the exploration, equipment and Captain pages: `pipeline/enemy_names.py` gives every section the same Simplified Chinese name for an area, an enemy and a Monster Card; the monster and boss tables of the ten Star Memory pages link the enemy pages and the area pages link back. The sidebar lists the ten areas and, on an enemy's page, that enemy, because the whole roster with the longer Systems group pushed the answer past 5,000 characters.
+- Not checked: the game itself, and names BWIKI has no page for, which stay in English.
+
 ## 2026-12-20: story chapters
 
 - Codex generated the story index and 21 chapters per language from build 166 and the existing update records. Independent readers checked the July revision against STOVE, searched BWIKI for title mappings, and compared the five languages with the cached tables. No story dialogue or synopsis was published.
 - The independent comparison covered 105 chapter titles, dates and index entries, 1,385 episode rows, 115 prerequisites, 65 Chaos mission entries and 80 links from season pages. It found Korean particle errors and 12 extra speaker matches in three replay variants. The generator now uses the Korean topic helper and both scene groups. A second raw-table comparison checked the final 277 named episodes and 596 speaker links in each language. Build 166 leaves the Season 5 Chapter 3 episode names unresolved.
 - Codex read 189 prose units across four passes. Local Chromium and Firefox layout checks covered five languages at phone and desktop widths. `pnpm verify` passed for 765 pages and `pnpm upstream` reported the existing rescue note and held update 14659038.
+
+## 2026-12-19 — Chaos enemies
+
+- Codex wrote the enemy generator, integrated the section, and generated 174 enemy profiles, ten area lists and the index in each of five languages. An independent Sol reader checked the area releases against five STOVE notices and compared all 925 pages with build 166 by script (2,060 area rows, 3,330 phase/action pairs and 145 monster card/cost pairs across the languages). The check separates the two variants of each shared name.
+- A second Sol reader matched BWIKI names. Codex independently checked all 701 names against the 46 cited revisions and rechecked the five languages including the final Simplified Chinese area names. No new story text, descriptions of moves, weakness attributes or encounter probabilities were used.
+- A third Sol reader reviewed the code. Codex and the three readers reviewed 693 prose units including existing sentences whose masked names changed. Six flags concerned two community claims. Removed the clauses about what the Rei and Tressa guides skipped, keeping the advice and its attribution in all five languages. All 11 revised units passed the second read.
+- Checked the local build in Chromium and Firefox, including 390, 1,152, 1,920 and 2,560 px in each language. Adjusted header spacing to keep the language control and unofficial label visible. Outside the enemy section the sidebar links its areas, keeping the answers to the English Blazebell and Rossweisse guides within 5,000 characters.
+
+## 2026-12-20: Review of the five system changes
+
+- Five independent reviewers each checked one change against build 166. Corrections included diner modes, purchased Potential limits, Prayer prerequisites, Divine Epiphany weights, crafting currency and reward filters. Two flags on the Rei guide were checked against the attributed farming recommendation.
+- The exploration review checked 1,220 localized equipment and card-copy filter occurrences. A missing label for one equipment filter leaves the outcome generic in all five languages. A rendering check compared the range markers in 85 detail pages with their Markdown twins and checked for strikethrough and joined choice numbers.
+
+## 2026-12-20: Exploration and permanent modes
+
+- Claude Opus drafted the exploration generators. GPT-6.2 Sol checked all 360 event names and point values and 1,518 result branches against raw tables, including 77 explicit battle starts, 320 fixed credit outcomes and 93 fixed HP outcomes, then checked selected gates for Battle Missions, Manifestation, Codex merges, Tower and Save Data. Codex integrated the generators and checked index reachability.
+- Three GPT-6.2 Sol readers read 2,561 units. The three flags describe the Heidemarie player's reason for recommending the builds in the original video and were accepted after checking the full sentences. The five localized landing pages passed local Firefox layout checks from 390 to 2560 pixels.
+
+## 2026-12-20: Equipment, battle and fragment crafting
+
+- Claude Opus drafted eight generators. GPT-6.2 Sol checked the two equipment logs, all 83 cards, Divine Epiphany eligibility, battle values and 40 preset groups and revised the joins and qualifiers. Codex integrated the generators and verified the output against the system index. Local Firefox layout checks cover the five landing pages at widths from 390 to 2560 pixels.
+- Three GPT-6.2 Sol readers read 2,026 units. Two flags on the Rei community guide describe the original creator’s recommendation and were accepted after checking the surrounding table.
+
+## 2026-12-20: Captain levels, missions and rewards
+
+- Claude Opus drafted the Captain generators. GPT-6.2 Sol checked build 166 and revised Simulation costs, Prayer research, contradictory gates, Aether Cells and recruitment timing. Codex integrated the five editions and checked the generated indexes. Neither unlock conflict was tested in a live game.
+- GPT-6.2 Sol reviewed 1,581 units across three readers. Codex reviewed eight edited units, checked the 72-hour reassignment warning in all four client languages and split long level tables after extraction tests. Local Firefox checks cover the five landing pages at 390, 1440, 1920 and 2560 pixels.
+
+## 2026-12-20: Affinity, Ark City and the Archive
+
+- Claude Opus drafted seven Affinity and Ark City page generators. Codex integrated them, wrote the Archive, matched 33 item names, added the set rewards, café amounts and story gates and fixed research and Excursion conditions.
+- GPT-6.2 Sol independently reviewed the Archive and the 35 Affinity and city pages against build 166. The city review checked the original 29 Chinese item names. The ID and icon match also ran for the four added shop names. The generator checks all 40 counseling sets and the four localized dish effects per dish.
+- GPT-6.2 Sol read 713 units for the Archive change and 917 on the second pass. Codex reviewed the follow-up edits. Two flags on the Rei community guide referred to the player's original chart. Local Firefox layout checks cover the two landing pages in all five languages.
+
+## 2026-12-20: Combatant and partner growth
+
+- Claude Opus drafted the roster generators and compared the previous output with new profiles and card text. Codex reviewed the changes, removed unconfirmed substitutions and duplicate promotion cost tables, checked percentages across the four client languages and added the Tenebria discrepancy. The new indexes cover classes, factions, attributes, birthdays, Mental Breakdown names, Team Talents, levels, potentials, Ego Manifestation and partner growth.
+- Three GPT-6.2 Sol readers reviewed 1,800 prose units. Codex revised the flagged text and read the 30 follow-up units. Checks used the local build and the pinned client tables.
 
 ## 2026-12-12: the daily watch for this site
 

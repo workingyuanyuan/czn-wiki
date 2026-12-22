@@ -3,7 +3,7 @@ title: "伊馮娜"
 description: "伊馮娜是支援職業為控制師的3星夥伴。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "控制師額外效果只在負責戰鬥員是控制師時生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Yvonne"
   - "伊万娜"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E4%BC%8A%E4%B8%87%E5%A8%9C
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | 稀有度 | 3 星 |
 | 支援職業 | 控制師 |
 | 所屬 | 聖戰十字會 |
+| 種族 | 人類 |
+| 生日 | 4 月 6 日 |
+| 異能 | 祝福 |
+| 配音員（韓語） | 鄭侑廷 |
+| 配音員（日語） | 薄井友里 |
+| 配音員（中文） | Wang Yaxin |
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 防禦力 | +5 |
 
 ## 自我意識技能
 

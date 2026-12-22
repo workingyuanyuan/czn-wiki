@@ -3,7 +3,7 @@ title: "Season 3: A Song Rippling Through the Stars"
 description: "Galactic Disaster Season 3, A Song Rippling Through the Stars, opened on 2026-04-29 and added 4 combatants."
 appliesTo: "Chaos Zero Nightmare, global service; update notices 2026-04-29 to 2026-07-08"
 caveat: "Dates are the global service's update dates; the mainland China service runs the seasons on its own dates."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 aliases:
   - "第 3 季：迴盪在銀河中的歌聲"
   - "第 3 季：A Song Rippling Through the Stars"
@@ -25,6 +25,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/13895976
   - title: "Client data build 166: disaster_season, story_map_chapter, piece_set_option; text/en"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI 模块:Encounter/幻象剧场 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51746
 ---
 
 ## Season

@@ -3,7 +3,7 @@ title: "파트너"
 description: "《카오스 제로 나이트메어》 글로벌 서비스의 파트너는 42명이며 그중 5성은 34명이다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스"
 caveat: "시즌 파트너는 픽업이 끝난 뒤 상시 파트너 구출 풀에 들어가지 않는다."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 sources:
   - title: "03/18 (Wed) Update"
     url: https://page.onstove.com/chaoszeronightmare/en/view/12440443

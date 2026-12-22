@@ -3,7 +3,7 @@ title: "莉莉安"
 description: "莉莉安是支援職業為決鬥家的4星夥伴。"
 appliesTo: "《卡厄思夢境》國際服；客戶端資料 build 166"
 caveat: "決鬥家額外效果只在負責戰鬥員是決鬥家時生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Lillian"
   - "リリアン"
@@ -14,6 +14,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：莉莉安（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E8%8E%89%E8%8E%89%E5%AE%89
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/zht/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -26,6 +28,18 @@ sources:
 | 稀有度 | 4 星 |
 | 支援職業 | 決鬥家 |
 | 所屬 | 特拉西翁 (特殊事件調查部) |
+| 種族 | 人類 |
+| 生日 | 7 月 9 日 |
+| 異能 | 靈體騷動 |
+| 配音員（韓語） | 金星姬 |
+| 配音員（日語） | 涼本秋穗 |
+| 配音員（中文） | Jin Na |
+
+## 基礎數值
+
+| 能力值 | 內容 |
+| --- | --- |
+| 攻擊力 | +16 |
 
 ## 自我意識技能
 
@@ -58,6 +72,15 @@ sources:
 | 3 | 負責戰鬥員技能卡牌觸發時，持續1回合，使攻擊卡牌傷害量+15%。最多疊加3次。 |
 | 4 | 負責戰鬥員技能卡牌觸發時，持續1回合，使攻擊卡牌傷害量+18%。最多疊加3次。 |
 | 5 | 負責戰鬥員技能卡牌觸發時，持續1回合，使攻擊卡牌傷害量+20%。最多疊加3次。 |
+
+## 探索被動
+
+| 名稱 | 等級 | 顯現自我意識 | 效果 |
+| --- | --- | --- | --- |
+| 策略性建議 | 1 | 0 | 擲骰效果+1 |
+| 策略性建議 | 2 | 2 | 擲骰效果+2 |
+| 奇異知識 | 1 | 0 | 獲得怪物卡牌機率增加6% |
+| 奇異知識 | 2 | 4 | 獲得怪物卡牌機率增加12% |
 
 ## 各語言名稱
 

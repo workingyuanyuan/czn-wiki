@@ -3,7 +3,7 @@ title: "威斯特马科特"
 description: "威斯特马科特是支援职业为前锋的5星伙伴。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "前锋追加效果只在负责战斗员是前锋时生效。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Westmacott"
   - "威斯特馬科特"
@@ -15,6 +15,8 @@ sources:
   - title: "卡厄思梦境 BWIKI：威斯特马科特（CC BY-NC-SA 3.0）"
     url: https://wiki.biligame.com/czn/%E5%A8%81%E6%96%AF%E7%89%B9%E9%A9%AC%E7%A7%91%E7%89%B9
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -28,6 +30,16 @@ sources:
 | 支援职业 | 前锋 |
 | 所属 | 希安联邦 (正义号) |
 | 概率提升 | 2025-11-12 (概率提升招募后进入常驻卡池) |
+| 生日 | 9 月 15 日 |
+| 配音演员（韩语） | Bora You |
+| 配音演员（日语） | Mai Kanno |
+
+## 基础数值
+
+| 能力值 | 内容 |
+| --- | --- |
+| Attack | +27 |
+| Health | +1 |
 
 ## 自我意识技能
 
@@ -60,6 +72,16 @@ sources:
 | 3 | 使搭档主战员持有的灵感效果卡牌伤害总量提升30%。 |
 | 4 | 使搭档主战员持有的灵感效果卡牌伤害总量提升35%。 |
 | 5 | 使搭档主战员持有的灵感效果卡牌伤害总量提升40%。 |
+
+## 探索被动
+
+| 名称 | 等级 | 显现自我意识 |
+| --- | --- | --- |
+| Mental Care | 1 | 0 |
+| Fundraising | 1 | 0 |
+| Fundraising | 2 | 2 |
+| Strategic Advice | 1 | 0 |
+| Strategic Advice | 2 | 4 |
 
 ## 各语言名称
 
