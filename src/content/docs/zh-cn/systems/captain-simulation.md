@@ -16,16 +16,18 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI 模块:Encounter/蓝罐 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51739
 ---
 
 | Simulation | 关卡 | 难度数 | Aether | 超过次数上限后的 Aether | 次数上限 | 条件 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Growth | 3 | 6 | 20 |  |  | 首次进行卡厄思显现「The Blue Pot」 |
-| Combatants | 6 | 6 | 20 |  |  | 首次进行卡厄思显现「The Blue Pot」、升阶任务：Beginner Captain |
-| Partners | 6 | 6 | 20 |  |  | 首次进行卡厄思显现「The Blue Pot」、升阶任务：Beginner Captain |
-| Potential | 5 | 6 | 20 |  |  | 首次进行卡厄思显现「The Blue Pot」、舰长等级 10 |
-| Memory Fragments | 11 | 10 | 60 |  |  | 首次进行卡厄思显现「The Blue Pot」、舰长等级 25 |
-| Challenges | 2 | 10 | 0 | 30 | 每周 3 次 | 首次进行卡厄思显现「The Blue Pot」、第 3 章 #06 Omens of Calamity |
+| Growth | 3 | 6 | 20 |  |  | 首次进行卡厄思显现「蓝罐」 |
+| Combatants | 6 | 6 | 20 |  |  | 首次进行卡厄思显现「蓝罐」、升阶任务：Beginner Captain |
+| Partners | 6 | 6 | 20 |  |  | 首次进行卡厄思显现「蓝罐」、升阶任务：Beginner Captain |
+| Potential | 5 | 6 | 20 |  |  | 首次进行卡厄思显现「蓝罐」、舰长等级 10 |
+| Memory Fragments | 11 | 10 | 60 |  |  | 首次进行卡厄思显现「蓝罐」、舰长等级 25 |
+| Challenges | 2 | 10 | 0 | 30 | 每周 3 次 | 首次进行卡厄思显现「蓝罐」、第 3 章 #06 Omens of Calamity |
 
 ## 难度解锁条件
 
@@ -161,11 +163,11 @@ sources:
 
 | 关卡 | 难度 | 显示的奖励 | 条件 |
 | --- | --- | --- | --- |
-| Wailing Prodigal | 1–2 | Eye of Wailing Prodigal、Advanced Battle Memory、Advanced Support Data、Unit、Coordinates of Record | 首次进行卡厄思显现「The Blue Pot」、第 3 章 #06 Omens of Calamity |
+| Wailing Prodigal | 1–2 | Eye of Wailing Prodigal、Advanced Battle Memory、Advanced Support Data、Unit、Coordinates of Record | 首次进行卡厄思显现「蓝罐」、第 3 章 #06 Omens of Calamity |
 |  | 3 | Eye of Wailing Prodigal、Premium Battle Memory、Premium Support Data、Unit、Coordinates of Record |  |
 |  | 4 | Eye of Wailing Prodigal、Premium Battle Memory、Premium Support Data、Particles of Memory、Unit、Coordinates of Record |  |
 |  | 5–10 | Eye of Wailing Prodigal、Premium Battle Memory、Premium Support Data、Traces of Memory、Core of Memory、Particles of Memory、Unit、Coordinates of Record |  |
-| Fear Encountered | 1–2 | Shards of Condemnation、Advanced Battle Memory、Advanced Support Data、Unit、Coordinates of Record | 首次进行卡厄思显现「The Blue Pot」、第 5 章 #05 Requiem |
+| Fear Encountered | 1–2 | Shards of Condemnation、Advanced Battle Memory、Advanced Support Data、Unit、Coordinates of Record | 首次进行卡厄思显现「蓝罐」、第 5 章 #05 Requiem |
 |  | 3 | Shards of Condemnation、Premium Battle Memory、Premium Support Data、Unit、Coordinates of Record |  |
 |  | 4 | Shards of Condemnation、Premium Battle Memory、Premium Support Data、Particles of Memory、Unit、Coordinates of Record |  |
 |  | 5–10 | Shards of Condemnation、Premium Battle Memory、Premium Support Data、Traces of Memory、Core of Memory、Particles of Memory、Unit、Coordinates of Record |  |

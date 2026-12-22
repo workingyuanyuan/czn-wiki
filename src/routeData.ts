@@ -6,8 +6,8 @@ import enemies from './enemies.json';
 /** Ids of every page that exists, in every language (`index`, `zh-tw`, `ja/agents/ellen`). */
 const existing = new Set((await getCollection('docs', (doc) => !doc.data.draft)).map((doc) => doc.id));
 
-// The sidebar lists the areas and, on an enemy's page, that enemy: the whole roster (it is on the
-// Enemies index) would push the answer past 5,000 characters in a fetch that includes the sidebar.
+// The sidebar lists the areas and, on an enemy's page, that enemy: the whole roster (each
+// area page lists its own enemies) would push the answer past 5,000 characters in a fetch that includes the sidebar.
 const enemyDetails = new Set(enemies.enemies.map((slug) => `enemies/${slug}`));
 
 /** Page id behind a site path such as `/czn-wiki/ja/combatants/` (with or without BASE). */
