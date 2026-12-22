@@ -79,6 +79,10 @@ sources:
 - [シーズン 4：砕けた光と爪](/ja/updates/season-4/)
 - [シーズン 5：雪に交わした約束](/ja/updates/season-5/)
 
+## ストーリーの章
+
+- [ストーリーの章](/ja/story/)
+
 ## コミュニティ攻略
 
 - [コミュニティ攻略](/ja/community/)

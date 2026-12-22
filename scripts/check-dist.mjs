@@ -56,7 +56,7 @@ const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const LIMIT = 5000;
 // The top-level sidebar groups, in order, by the id of their first page (astro.config.mjs).
 const hasPage = (id) => ['.md', '/index.md'].some((ext) => existsSync(new URL(`../src/content/docs/${id}${ext}`, import.meta.url)));
-const SECTIONS = ['combatants', 'partners', 'enemies', 'systems', 'updates', 'community'].filter(hasPage);
+const SECTIONS = ['combatants', 'partners', 'enemies', 'systems', 'updates', 'story', 'community'].filter(hasPage);
 
 const read = (path) => readFileSync(join(DIST, path), 'utf8');
 const normalize = (text) => text.replace(/\s+/g, ' ').trim();

@@ -38,10 +38,10 @@ sources:
 
 | 章 | 開始 |
 | --- | --- |
-| 裁きに背を向けた逃走 | 2026-09-30 |
-| 運命を越えた決意 | 2026-10-21 |
-| 雪原に咲く炎 | 2026-11-11 |
-| 想いの彼方の冬の日 | 2026-12-02 |
+| [裁きに背を向けた逃走](/ja/story/escape-from-judgment/) | 2026-09-30 |
+| [運命を越えた決意](/ja/story/resolution-beyond-fate/) | 2026-10-21 |
+| [雪原に咲く炎](/ja/story/flames-rising-over-a-snowfield/) | 2026-11-11 |
+| [想いの彼方の冬の日](/ja/story/a-winters-day-beyond-longing/) | 2026-12-02 |
 
 ## アップデート
 

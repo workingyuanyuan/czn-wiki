@@ -39,9 +39,9 @@ sources:
 
 | 章節 | 開始 |
 | --- | --- |
-| 無法守護任何人的手槍 | 2026-07-29 |
-| 不眷顧任何人的黑豹 | 2026-08-19 |
-| 唯有奪取的巨鐮 | 2026-09-09 |
+| [無法守護任何人的手槍](/zh-tw/story/the-pistol-that-failed-to-protect/) | 2026-07-29 |
+| [不眷顧任何人的黑豹](/zh-tw/story/the-black-panther-left-uncared-for/) | 2026-08-19 |
+| [唯有奪取的巨鐮](/zh-tw/story/the-scythe-that-only-takes/) | 2026-09-09 |
 
 ## 更新
 

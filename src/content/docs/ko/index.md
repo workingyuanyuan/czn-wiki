@@ -79,6 +79,10 @@ sources:
 - [시즌 4: 부서진 빛과 발톱](/ko/updates/season-4/)
 - [시즌 5: 눈 위에 맺힌 약속](/ko/updates/season-5/)
 
+## 스토리 챕터
+
+- [스토리 챕터](/ko/story/)
+
 ## 커뮤니티 공략
 
 - [커뮤니티 공략](/ko/community/)

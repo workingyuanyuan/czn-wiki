@@ -806,6 +806,9 @@ def home(lang):
             subs = subs[::-1]
         body += [f"- [{page_title(base / sec / (s_ + '.md'))}]({prefix}/{sec}/{s_}/)" for s_ in subs if (base / sec / (s_ + ".md")).exists()]
         body += [""]
+    story = base / "story" / "index.md"
+    if story.exists():
+        body += [f"## {page_title(story)}", "", f"- [{page_title(story)}]({prefix}/story/)", ""]
     # The community section, once pipeline/build_community.py has written its index.
     if (DOCS / "community" / "index.md").exists():
         body += [f"## {SEC['community'][lang]}", "", f"- [{SEC['community'][lang]}]({prefix}/community/)", ""]

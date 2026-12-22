@@ -8,6 +8,24 @@ Steps, in order:
 4. `python3 -I pipeline/build_systems.py` writes `systems/` (Memory Fragments, sets, rescue rates, Save Data points) from `db/piece_option@piece_option.db`, `db/piece_reinforce@piece_reinforce.db`, `db/piece_set_option@piece_set_option.db`, `db/gacha_pity@gacha_pity.db`, `db/gacha_list@gacha_list.db`, `db/gacha_type@gacha_type.db` and `db/savedata_point_define@savedata_point_define.db`; it checks the help texts' numbers against these tables and stops on a difference. `python3 -I pipeline/build_updates.py` writes `updates/` from `records/updates.json`. Both write the sidebar order (`src/systems.json`, `src/updates.json`); run them before `build_pages.py`, whose home page links them.
 5. `python3 -I pipeline/build_pages.py` writes the combatant and partner pages, their indexes, the home page in every language, `src/sidebar.json` (newest first) and `cache/candidates.json` (every named combatant of the client, for the unreleased-name check).
 
+## Story chapters
+
+Run `python3 -I pipeline/build_story.py` after the combatant pages and BWIKI cache are in sync. It writes `story/` in all languages, `src/story.json` in chapter order, and `records/story-names.json` with the two episode names whose words also occur in editorial hedges. Regenerate the home pages with `build_pages.py` and the season links with `build_updates.py`.
+
+In addition to the base and text tables above, use `cdn.py get` with these names from the build 166 manifest (Bash brace expansion). On a build change, check the dated suffixes again.
+
+```bash
+python3 -I pipeline/cdn.py "$(node -p 'require("./records/pins.json").build')" get \
+  db/story_map{,'(story)'}@{story_map_chapter,story_map_node,unlock_condition_state}.db \
+  db/story_map_contents{,'(story)'}@story_map_contents.db \
+  db/story_map_chaos_mission@story_map_chaos_mission.db \
+  db/story_main_part{1new_261111,2_260708,3_260729,4_260930,5_260909,6_261111}@story.db \
+  db/story_sub_part{1_260114,1new_261111,2_260708,3_260708,4_260729,5_260909,6_261111}@story.db \
+  db/story_etc_261111@story.db
+```
+
+The July revision still links some original Act 1 side scenes. For each chapter the chapter key selects the nodes, `main_episode` separates main from side episodes and the printed episode number sets the order. S5 Ch1 #10 has a lower map sort key than #01. Follow the unlock condition's target even when its key refers to an older episode. A new build with S5 Ch3 episode names must also have the corresponding scene groups before regeneration.
+
 ## Records
 
 - `records/pins.json`: the build folder every page cites.

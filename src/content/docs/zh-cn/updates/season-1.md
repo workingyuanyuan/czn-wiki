@@ -41,9 +41,9 @@ sources:
 
 | 章节 | 开始 |
 | --- | --- |
-| Unwelcome Visitor from Afar | 2025-11-12 |
-| Seals and Forbidden | 2025-12-03 |
-| Catalyst of Evolution | 2025-12-24 |
+| [Unwelcome Visitor from Afar](/zh-cn/story/unwelcome-visitor-from-afar/) | 2025-11-12 |
+| [Seals and Forbidden](/zh-cn/story/seals-and-forbidden/) | 2025-12-03 |
+| [Catalyst of Evolution](/zh-cn/story/catalyst-of-evolution/) | 2025-12-24 |
 
 ## 更新
 

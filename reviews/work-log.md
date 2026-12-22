@@ -2,12 +2,26 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-22: story chapters, second review
+
+- Claude Opus 5.6, which wrote none of the section, recomputed the 21 chapters in five languages from build 166 with a script of its own: 1,385 episode rows, 2,980 combatant links, 65 Chaos missions, titles, dates and notices. No difference. The prerequisites of the 21 chapters were compared with the tables by eye, in English.
+- Changed after the merge with the enemy pages: the Chaos mission tables link the area pages and use their names, so that Simplified Chinese has one name for an area. The merge keeps `AGENTS.md` as it is on main.
+- With Enemies and Story the header has seven section links, and the language menu left the window by up to 22 px in English and 8 px in Japanese. Narrowed the links below 98rem and measured the header in Chromium in five languages at every eighth pixel from 1,152 to 1,936.
+- A second Claude Opus 5.6, which wrote none of the changes, reviewed them: the 65 mission links are right by table ID. It found the header overflow.
+- Not checked: the chapters in the game itself.
+
 ## 2026-12-22: Chaos enemies, second review
 
 - Claude Opus 5.6, which wrote none of the section, recomputed all 925 pages from build 166 tables with a script of its own that imports nothing from `pipeline/`: 2,060 area rows, 1,790 phase rows with 3,330 actions, 145 monster card and cost pairs, 4,350 name cells, grades, Tenacity and the file set. No difference. The tables were downloaded again from the content server. Four log entries that the client hides (Via twice, Hunger of Loss, Suppressed Servant) stay out. All 701 Simplified Chinese names match the 46 cited BWIKI revisions, fetched again.
 - Changed after the merge with the exploration, equipment and Captain pages: `pipeline/enemy_names.py` gives the enemy, system and update pages the same Simplified Chinese name for an area, an enemy and a Monster Card (the community pages still show area names in English, except in a creator's own words); the monster and boss tables of the ten Star Memory pages link the enemy pages and the area pages link back. The sidebar lists the ten areas and, on an enemy's page, that enemy, because the whole roster with the longer Systems group pushed the answer past 5,000 characters.
 - A second Claude Opus 5.6, which wrote none of the changes, reviewed them: 2,065 links by table ID and 692 names by ID had no error. It found the area name in the Captain pages, a wrong comment and an undated source, now corrected.
 - Not checked: the game itself, and names BWIKI has no page for, which stay in English.
+
+## 2026-12-20: story chapters
+
+- Codex generated the story index and 21 chapters per language from build 166 and the existing update records. Independent readers checked the July revision against STOVE, searched BWIKI for title mappings, and compared the five languages with the cached tables. No story dialogue or synopsis was published.
+- The independent comparison covered 105 chapter titles, dates and index entries, 1,385 episode rows, 115 prerequisites, 65 Chaos mission entries and 80 links from season pages. It found Korean particle errors and 12 extra speaker matches in three replay variants. The generator now uses the Korean topic helper and both scene groups. A second raw-table comparison checked the final 277 named episodes and 596 speaker links in each language. Build 166 leaves the Season 5 Chapter 3 episode names unresolved.
+- Codex read 189 prose units across four passes. Local Chromium and Firefox layout checks covered five languages at phone and desktop widths. `pnpm verify` passed for 765 pages and `pnpm upstream` reported the existing rescue note and held update 14659038.
 
 ## 2026-12-19 — Chaos enemies
 

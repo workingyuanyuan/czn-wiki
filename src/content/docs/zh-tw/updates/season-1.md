@@ -41,9 +41,9 @@ sources:
 
 | 章節 | 開始 |
 | --- | --- |
-| 外地來的不速之客 | 2025-11-12 |
-| 封印與禁忌 | 2025-12-03 |
-| 進化的催化劑 | 2025-12-24 |
+| [外地來的不速之客](/zh-tw/story/unwelcome-visitor-from-afar/) | 2025-11-12 |
+| [封印與禁忌](/zh-tw/story/seals-and-forbidden/) | 2025-12-03 |
+| [進化的催化劑](/zh-tw/story/catalyst-of-evolution/) | 2025-12-24 |
 
 ## 更新
 
