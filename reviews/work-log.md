@@ -6,6 +6,7 @@ Who wrote and checked what. Newest first.
 
 - Claude Opus 5.6, which wrote none of the section, recomputed the six chapters in five languages from build 166 with a script of its own: 500 episode, ending and battle rows with their entry conditions, 87 battle objectives and 330 reward cells. No difference. The hints that contradict the choices (Luke #03, Narja #05 and #06) were confirmed in the tables, and the unlock terms in the notices of January 14, April 29 and October 21.
 - Changed: the Simplified Chinese item names come from BWIKI, 18 of 19 matched by item ID and icon; the page text already said 水晶 where its table said Crystals.
+- A second Claude Opus 5.6, which wrote none of the changes, matched the item names with IDs and icons again; no name was wrong.
 - Not checked: a campaign played in the game.
 
 ## 2026-12-22: story chapters, second review
