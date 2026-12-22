@@ -13,6 +13,12 @@ What each source allows a program to fetch and what may be reused, read before f
 
 ## What was checked
 
+### Season 6 notice, not yet on the pages (2026-12-23)
+
+- The [December 23 update](https://page.onstove.com/chaoszeronightmare/en/view/14690654) opens Galactic Disaster Season 6 "Immortality: A Hypothesis" with Chapter 1 "Unidentified Substances and the Rules of Survival" and the Chaos "Seeded Evolution", and ends Season 5, whose story moves to Act 6. It adds the combatant Ethea, the partner Tonya and the Memory Fragment sets "Research and Proof" and "Night Sky Lotus" (4 pieces each).
+- Build 166 has none of the season, Chaos, chapter and set keys that would follow its last ones (`chaos@title@disaster_s06`, `disaster_chaos_list@title@disaster_s06`, `chaos@title@chaos_11`, `story_map_chapter@name@m0122`, `set_public_032`) in English, Traditional Chinese, Japanese or Korean. `build_updates.py` stops on a trial record of the season, and its `unlinked` shows combatants and partners only, not chapters or sets.
+- When a build with Season 6 is pinned, give Season 5 its end date, 2026-12-23, together with this notice as a source, and recheck what the notice changes on existing pages: the 4-piece effect of Orb of Inhibition, the ranks and costs of the Prayer nodes and Clockwork of Time Research, Shortwave Capture Anchor as the currency of partner rate-up rescues, Nebula Distortion (five waves, the Singularity mode), the Disaster difficulty of the seasonal Chaos, the Zero System upgrade Broadened Horizons in place of Identification Signal Duplication, the Sortie Fates and Risk Modifier stages, two jukebox albums, and Rossweisse's Radiant Sword Flow Epiphany.
+
 ### Exploration and permanent modes (2026-12-20)
 
 - Build 166 has 360 exploration encounters in ten Chaos areas. The five seasonal associations use their STOVE update notices. The event index uses the 1,518 success and failure branches that map to choices. A missing reward ID alone cannot rule out a battle. Event narrative and dialogue are excluded.

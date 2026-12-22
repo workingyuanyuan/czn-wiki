@@ -2,6 +2,11 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-23: daily watch, the Season 6 notice held
+
+- Claude Opus 5.6 read the 12/23 update notice (14690654) and held it: build 166 lacks the names of Season 6 in all four client languages, and `pipeline/build_updates.py` stops on a trial record of the season. No page changed. `SOURCES.md` lists what the notice adds and which pages to recheck once a build with Season 6 is pinned.
+- `build_systems.py`, `build_updates.py` and `build_pages.py` on a scratch copy, with the tables of build 166 and BWIKI read again, gave the committed pages and sidebar files (2,017 files compared) apart from `lastVerified`. No second reader checked the summary of the notice.
+
 ## 2026-12-22: Level EXP and Promotion costs, second review
 
 - Claude Opus 5.6, which wrote none of the section, recomputed every table of the page in five languages from build 166 with a script of its own: EXP bands, awakening levels, items, five promotion gates with their mission entry conditions, and the prices and materials of all 40 combatants and 42 partners. The Simplified Chinese item names match BWIKI Item/data revision 24262 by ID and icon, fetched again.
