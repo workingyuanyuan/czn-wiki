@@ -42,6 +42,20 @@ sources:
 | [Trauma Code](/trauma-code/) | [Renoa](/trauma-code/renoa/) · [Haru](/trauma-code/haru/) · [Luke](/trauma-code/luke/) · [Narja](/trauma-code/narja/) · [Fei](/trauma-code/fei/) · [Rossweisse](/trauma-code/rossweisse/) |
 | [Partners](/partners/) | 42 partners |
 
+## Enemies
+
+- [Enemies](/enemies/)
+- [The Blue Pot](/enemies/the-blue-pot/)
+- [Twin Star's Shadow](/enemies/twin-stars-shadow/)
+- [City of Mist](/enemies/city-of-mist/)
+- [Swamp of Judgment](/enemies/swamp-of-judgment/)
+- [The Foretold Ruin](/enemies/the-foretold-ruin/)
+- [Laboratory 0](/enemies/laboratory-0/)
+- [Burning Life](/enemies/burning-life/)
+- [Theater of Illusions](/enemies/theater-of-illusions/)
+- [The Kaleidoscope Hatchery](/enemies/the-kaleidoscope-hatchery/)
+- [Celestial Bulwark](/enemies/celestial-bulwark/)
+
 ## Systems
 
 - [Systems](/systems/)
@@ -49,6 +63,12 @@ sources:
 - [Memory Fragment sets](/systems/memory-fragment-sets/)
 - [Rescue rates and pity](/systems/recruitment/)
 - [Save Data points](/systems/save-data/)
+- [Archive and jukebox](/systems/archive/)
+- [Affinity](/systems/bonds/)
+- [Captain](/systems/captain/)
+- [Exploration and modes](/systems/explore/)
+- [Equipment and battle](/systems/gear/)
+- [Combatant growth](/systems/roster/)
 
 ## Update history
 
@@ -59,6 +79,10 @@ sources:
 - [Season 3: A Song Rippling Through the Stars](/updates/season-3/)
 - [Season 4: Shattered Light and Claw](/updates/season-4/)
 - [Season 5: A Promise Upon the Snow](/updates/season-5/)
+
+## Story chapters
+
+- [Story chapters](/story/)
 
 ## Community guides
 

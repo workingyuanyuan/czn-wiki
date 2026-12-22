@@ -3,7 +3,7 @@ title: "パートナー"
 description: "『カオスゼロナイトメア』グローバル版のパートナーは 42 人で、うち ★5 は 34 人。"
 appliesTo: "『カオスゼロナイトメア』グローバル版"
 caveat: "シーズンパートナーはピックアップ後に恒常のパートナー救出プールに入らない。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 sources:
   - title: "03/18 (Wed) Update"
     url: https://page.onstove.com/chaoszeronightmare/en/view/12440443

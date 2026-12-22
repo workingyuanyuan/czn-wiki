@@ -65,6 +65,22 @@
    "title": "【卡厄思梦境】正义舰队起飞！达莉安保姆级一图流攻略：记忆碎片/删卡/灵光一闪/装备/配队/伙伴全指南",
    "reason": "waits on Dahlia (达莉安, added by the 2026-12-02 update notice 14659038) in records/released.json: the pinned build 166 lacks her, and pinning a later build needs a device's patch-meta.json, which an unattended run cannot read (upstream/held.json: unpinned: 14659038)",
    "held": true
+  },
+  {
+   "id": "BV1aCUVzcEbz",
+   "published": "2026-12-19",
+   "decided": "2026-12-22 05:12",
+   "creator": "Veacle今天喝咖啡了吗",
+   "title": "【卡厄思梦境】玩法内容拉满但是立绘质量拉闸！12/19路线图总结",
+   "reason": "not a guide: a summary of the 2026-12-19 roadmap news; also a creator outside the two series the site's AGENTS.md names"
+  },
+  {
+   "id": "BV1jKUHzbEkD",
+   "published": "2026-12-20",
+   "decided": "2026-12-22 05:12",
+   "creator": "松鼠年糕鱼",
+   "title": "【卡厄思梦境】S6赛季更新内容浓缩汇总，难道卡厄思梦境真的是款好游戏？",
+   "reason": "not a guide: a summary of the Season 6 update news, not a combatant guide of the 保姆级一图流 series"
   }
  ]
 }

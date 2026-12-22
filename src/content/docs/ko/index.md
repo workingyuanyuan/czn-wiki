@@ -42,6 +42,20 @@ sources:
 | [트라우마 코드](/ko/trauma-code/) | [레노아](/ko/trauma-code/renoa/) · [하루](/ko/trauma-code/haru/) · [루크](/ko/trauma-code/luke/) · [나르쟈](/ko/trauma-code/narja/) · [페이](/ko/trauma-code/fei/) · [로스바이세](/ko/trauma-code/rossweisse/) |
 | [파트너](/ko/partners/) | 파트너 42명 |
 
+## 적
+
+- [적](/ko/enemies/)
+- [푸른 항아리](/ko/enemies/the-blue-pot/)
+- [쌍성의 그림자](/ko/enemies/twin-stars-shadow/)
+- [안개의 도시](/ko/enemies/city-of-mist/)
+- [심판의 늪](/ko/enemies/swamp-of-judgment/)
+- [도래된 혼돈](/ko/enemies/the-foretold-ruin/)
+- [제 0 연구소](/ko/enemies/laboratory-0/)
+- [타오르는 생명](/ko/enemies/burning-life/)
+- [허상의 극장](/ko/enemies/theater-of-illusions/)
+- [만화경의 부화장](/ko/enemies/the-kaleidoscope-hatchery/)
+- [천상의 방벽](/ko/enemies/celestial-bulwark/)
+
 ## 시스템
 
 - [시스템](/ko/systems/)
@@ -49,6 +63,12 @@ sources:
 - [기억의 조각 세트](/ko/systems/memory-fragment-sets/)
 - [구출 확률과 천장](/ko/systems/recruitment/)
 - [세이브 데이터 포인트](/ko/systems/save-data/)
+- [아카이브와 주크박스](/ko/systems/archive/)
+- [호감도](/ko/systems/bonds/)
+- [함장](/ko/systems/captain/)
+- [탐사와 모드](/ko/systems/explore/)
+- [장비와 전투](/ko/systems/gear/)
+- [전투원 육성](/ko/systems/roster/)
 
 ## 업데이트 기록
 
@@ -59,6 +79,10 @@ sources:
 - [시즌 3: 은하에 울리는 노랫소리](/ko/updates/season-3/)
 - [시즌 4: 부서진 빛과 발톱](/ko/updates/season-4/)
 - [시즌 5: 눈 위에 맺힌 약속](/ko/updates/season-5/)
+
+## 스토리 챕터
+
+- [스토리 챕터](/ko/story/)
 
 ## 커뮤니티 공략
 

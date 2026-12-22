@@ -42,6 +42,20 @@ sources:
 | [トラウマコード](/ja/trauma-code/) | [レノア](/ja/trauma-code/renoa/) · [ハル](/ja/trauma-code/haru/) · [ルーク](/ja/trauma-code/luke/) · [ナージャ](/ja/trauma-code/narja/) · [フェイ](/ja/trauma-code/fei/) · [ロスヴァイセ](/ja/trauma-code/rossweisse/) |
 | [パートナー](/ja/partners/) | パートナー 42 人 |
 
+## 敵
+
+- [敵](/ja/enemies/)
+- [青い壺](/ja/enemies/the-blue-pot/)
+- [連星の影](/ja/enemies/twin-stars-shadow/)
+- [霧の都市](/ja/enemies/city-of-mist/)
+- [裁きの沼](/ja/enemies/swamp-of-judgment/)
+- [到来した混沌](/ja/enemies/the-foretold-ruin/)
+- [第0研究所](/ja/enemies/laboratory-0/)
+- [燃ゆる生命](/ja/enemies/burning-life/)
+- [虚像の劇場](/ja/enemies/theater-of-illusions/)
+- [万華鏡の孵化場](/ja/enemies/the-kaleidoscope-hatchery/)
+- [天上の防壁](/ja/enemies/celestial-bulwark/)
+
 ## システム
 
 - [システム](/ja/systems/)
@@ -49,6 +63,12 @@ sources:
 - [記憶の欠片のセット](/ja/systems/memory-fragment-sets/)
 - [救出の確率と天井](/ja/systems/recruitment/)
 - [セーブデータのポイント](/ja/systems/save-data/)
+- [アーカイブとジュークボックス](/ja/systems/archive/)
+- [好感度](/ja/systems/bonds/)
+- [艦長](/ja/systems/captain/)
+- [探索とモード](/ja/systems/explore/)
+- [装備と戦闘](/ja/systems/gear/)
+- [戦闘員の育成](/ja/systems/roster/)
 
 ## アップデート履歴
 
@@ -59,6 +79,10 @@ sources:
 - [シーズン 3：銀河に響く歌声](/ja/updates/season-3/)
 - [シーズン 4：砕けた光と爪](/ja/updates/season-4/)
 - [シーズン 5：雪に交わした約束](/ja/updates/season-5/)
+
+## ストーリーの章
+
+- [ストーリーの章](/ja/story/)
 
 ## コミュニティ攻略
 

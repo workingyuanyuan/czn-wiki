@@ -21,9 +21,11 @@ const lists = json('./src/sidebar.json', { combatants: [] });
 const trauma = json('./src/trauma-code.json', []);
 // Written by pipeline/build_community.py: the combatants with a community guide page, in records/released.json order.
 const guides = json('./src/community-guides.json', []);
-// Written by pipeline/build_systems.py and build_updates.py: the pages of each section in order.
+// Each section generator writes its pages in sidebar order.
+const enemies = json('./src/enemies.json', { areas: [], enemies: [] });
 const systems = json('./src/systems.json', []);
 const updates = json('./src/updates.json', []);
+const story = json('./src/story.json', []);
 /** Sidebar items for the slugs whose page exists; a group without pages is left out. */
 const items = (slugs) => slugs.filter(has).map((slug) => ({ slug }));
 const group = (label, translations, slugs, collapsed = false) => {
@@ -67,6 +69,12 @@ export default defineConfig({
 					true,
 				),
 				...group(
+					'Enemies',
+					{ 'zh-TW': '敵人', 'zh-CN': '敌人', ja: '敵', ko: '적' },
+					['enemies', ...[...enemies.areas, ...enemies.enemies].map((s) => `enemies/${s}`)],
+					true,
+				),
+				...group(
 					'Systems',
 					{ 'zh-TW': '系統', 'zh-CN': '系统', ja: 'システム', ko: '시스템' },
 					['systems', ...systems.map((s) => `systems/${s}`)],
@@ -76,6 +84,12 @@ export default defineConfig({
 					'Update history',
 					{ 'zh-TW': '更新紀錄', 'zh-CN': '更新记录', ja: 'アップデート履歴', ko: '업데이트 기록' },
 					['updates', ...updates.map((s) => `updates/${s}`)],
+					true,
+				),
+				...group(
+					'Story',
+					{ 'zh-TW': '劇情', 'zh-CN': '剧情', ja: 'ストーリー', ko: '스토리' },
+					['story', ...story.map((s) => `story/${s}`)],
 					true,
 				),
 				...group(

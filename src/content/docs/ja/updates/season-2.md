@@ -3,7 +3,7 @@ title: "シーズン 2：業火の種"
 description: "銀河系災害シーズン 2「業火の種」は 2026-02-04 に始まり、戦闘員 4 人を追加した。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、2026-02-04〜2026-04-08 のアップデートのお知らせ"
 caveat: "日付はグローバル版のアップデート日。中国本土のサービスは別の日程でシーズンを進める。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 aliases:
   - "Season 2: Seed of Karmic Fire"
   - "第 2 季：業火種子"
@@ -25,6 +25,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/12945661
   - title: "Client data build 166: disaster_season, story_map_chapter, piece_set_option; text/ja"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI 模块:Encounter/无间烬土 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51745
 ---
 
 ## シーズン
@@ -39,9 +41,9 @@ sources:
 
 | 章 | 開始 |
 | --- | --- |
-| 闘技場の戦士たち | 2026-02-04 |
-| 砂漠王国の遺跡 | 2026-02-25 |
-| 心、約束 | 2026-03-18 |
+| [闘技場の戦士たち](/ja/story/warriors-of-the-arena/) | 2026-02-04 |
+| [砂漠王国の遺跡](/ja/story/desert-kingdom-ruins/) | 2026-02-25 |
+| [心、約束](/ja/story/heart-promise/) | 2026-03-18 |
 
 ## アップデート
 

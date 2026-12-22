@@ -10301,10 +10301,10 @@
    "topic": "deck",
    "reply": "283526890672",
    "text": {
-    "en": "Replying to a viewer who said {card:c_1009_uni3} matters when {com:1009} is the main damage dealer in ABYSS without {com:1043}, the creator agrees: it is a standard 2-cost single-target card and a very good 2-cost burst after an Epiphany, mentioned little only because it is less card-efficient than her own cards.",
-    "zh-tw": "有觀眾說沒有{com:1043}、要用{com:1009}當主C打深淵時{card:c_1009_uni3}還挺重要，創作者回覆同意：這是標準的2費單體牌，靈光一閃後算是很優秀的2費爆發，只是牌效比她自己的牌差一點，所以影片中沒怎麼提。",
-    "ja": "{com:1043}なしで{com:1009}をメインアタッカーにしてABYSSに挑むなら{card:c_1009_uni3}はかなり重要、という視聴者に制作者は同意する。標準的な2コスト単体カードで、ヒラメキ後は優秀な2コストバーストだが、彼女自身のカードよりカード効率が少し劣るのであまり触れなかったという。",
-    "ko": "{com:1043} 없이 {com:1009}을(를) 메인 딜러로 ABYSS에 도전한다면 {card:c_1009_uni3}이(가) 꽤 중요하다는 시청자에게 제작자는 동의한다. 표준적인 2코스트 단일 대상 카드이고 번뜩임 후에는 우수한 2코스트 버스트지만, 그녀 자신의 카드보다 카드 효율이 조금 떨어져 영상에서 별로 언급하지 않았다고 한다."
+    "en": "Replying to a viewer who said {card:c_1009_uni3} matters when {com:1009} is the main damage dealer in ABYSS without {com:1043}, the creator agrees: it is a standard 2-cost single-target card and a very good 2-cost burst after an Epiphany, though less card-efficient than her own cards.",
+    "zh-tw": "有觀眾說沒有{com:1043}、要用{com:1009}當主C打深淵時{card:c_1009_uni3}還挺重要，創作者回覆同意：這是標準的2費單體牌，靈光一閃後算是很優秀的2費爆發，只是牌效比她自己的牌差一點。",
+    "ja": "{com:1043}なしで{com:1009}をメインアタッカーにしてABYSSに挑むなら{card:c_1009_uni3}はかなり重要、という視聴者に制作者は同意する。標準的な2コスト単体カードで、ヒラメキ後は優秀な2コストバーストだが、彼女自身のカードよりカード効率が少し劣るという。",
+    "ko": "{com:1043} 없이 {com:1009}을(를) 메인 딜러로 ABYSS에 도전한다면 {card:c_1009_uni3}이(가) 꽤 중요하다는 시청자에게 제작자는 동의한다. 표준적인 2코스트 단일 대상 카드이고 번뜩임 후에는 우수한 2코스트 버스트지만, 그녀 자신의 카드보다 카드 효율이 조금 떨어진다고 한다."
    }
   },
   {
@@ -31127,10 +31127,10 @@
    "topic": "deck",
    "at": 168,
    "text": {
-    "en": "Another Neutral Card to consider is the Monster Card Dominion, farmed in {map:05}; the creator's chart recommends farming in {map:06} instead, so the creator does not go into it.",
-    "zh-tw": "另一張可以考慮的中立卡牌是怪物卡牌主宰者，需要去{map:05}刷取；創作者的一圖流推薦去{map:06}刷，所以不多贅述。",
-    "ja": "ほかに検討できる共用カードはモンスターカードのドミニオンで、{map:05}で集める必要がある。制作者の一枚絵は{map:06}での周回を推しているので、詳しくは触れていない。",
-    "ko": "그 밖에 고려할 만한 중립 카드는 몬스터 카드 도미니온으로, {map:05}에서 파밍해야 한다. 제작자의 요약 이미지는 {map:06} 파밍을 추천하므로 자세히 다루지 않는다."
+    "en": "Another Neutral Card to consider is the Monster Card Dominion, farmed in {map:05}. The creator's chart recommends farming in {map:06} instead.",
+    "zh-tw": "另一張可以考慮的中立卡牌是怪物卡牌主宰者，需要去{map:05}刷取；創作者的一圖流推薦去{map:06}刷。",
+    "ja": "ほかに検討できる共用カードはモンスターカードのドミニオンで、{map:05}で集める必要がある。制作者の一枚絵は{map:06}での周回を推している。",
+    "ko": "그 밖에 고려할 만한 중립 카드는 몬스터 카드 도미니온으로, {map:05}에서 파밍해야 한다. 제작자의 요약 이미지는 {map:06} 파밍을 추천한다."
    }
   },
   {

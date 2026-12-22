@@ -42,6 +42,20 @@ sources:
 | [創傷單元碼](/zh-tw/trauma-code/) | [蕾歐娜](/zh-tw/trauma-code/renoa/) · [小春](/zh-tw/trauma-code/haru/) · [路克](/zh-tw/trauma-code/luke/) · [娜嘉](/zh-tw/trauma-code/narja/) · [菲](/zh-tw/trauma-code/fei/) · [羅斯薇瑟](/zh-tw/trauma-code/rossweisse/) |
 | [夥伴](/zh-tw/partners/) | 42 名夥伴 |
 
+## 敵人
+
+- [敵人](/zh-tw/enemies/)
+- [藍壺](/zh-tw/enemies/the-blue-pot/)
+- [雙星之影](/zh-tw/enemies/twin-stars-shadow/)
+- [霧之城市](/zh-tw/enemies/city-of-mist/)
+- [審判之沼](/zh-tw/enemies/swamp-of-judgment/)
+- [降臨的混沌](/zh-tw/enemies/the-foretold-ruin/)
+- [第0研究所](/zh-tw/enemies/laboratory-0/)
+- [燃燒的生命](/zh-tw/enemies/burning-life/)
+- [虛像劇場](/zh-tw/enemies/theater-of-illusions/)
+- [萬花筒孵化場](/zh-tw/enemies/the-kaleidoscope-hatchery/)
+- [天上防護牆](/zh-tw/enemies/celestial-bulwark/)
+
 ## 系統
 
 - [系統](/zh-tw/systems/)
@@ -49,6 +63,12 @@ sources:
 - [記憶碎片套裝](/zh-tw/systems/memory-fragment-sets/)
 - [救援機率與保底](/zh-tw/systems/recruitment/)
 - [存檔資料點數](/zh-tw/systems/save-data/)
+- [圖鑑與點唱機](/zh-tw/systems/archive/)
+- [好感度](/zh-tw/systems/bonds/)
+- [艦長](/zh-tw/systems/captain/)
+- [探索與模式](/zh-tw/systems/explore/)
+- [裝備與戰鬥](/zh-tw/systems/gear/)
+- [戰鬥員培養](/zh-tw/systems/roster/)
 
 ## 更新紀錄
 
@@ -59,6 +79,10 @@ sources:
 - [第 3 季：迴盪在銀河中的歌聲](/zh-tw/updates/season-3/)
 - [第 4 季：破碎之光與利爪](/zh-tw/updates/season-4/)
 - [第 5 季：雪上凝結的約定](/zh-tw/updates/season-5/)
+
+## 劇情章節
+
+- [劇情章節](/zh-tw/story/)
 
 ## 社群攻略
 

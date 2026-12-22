@@ -16,7 +16,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_pages as B
+import enemy_names as EN
 import tables as T
+from pagetext import cell, slug
 
 ROOT = B.ROOT
 DOCS = B.DOCS
@@ -174,8 +176,12 @@ def season_page(s, lang):
     applies = L["applies"][lang].format(a=ups[0]["date"], b=ups[-1]["date"])
     aliases = [L["title"][l2].format(n=n, name=season_name(s, l2) or season_name(s, "en")) for l2 in LANGS] + [L["alias"][l2].format(n=n) for l2 in LANGS]
     srcs = [u["notice"] for u in ups] + [client_src("disaster_season, story_map_chapter, piece_set_option; text/" + (LANGS[lang][1] or "en"))]
-    fm = frontmatter(title, desc, applies, L["caveat"][lang], srcs, aliases)
     chaos = key_name(s["chaos"], lang) or key_name(s["chaos"], "en")
+    area = EN.area_key(s["chaos"])
+    if lang == "zh-CN":
+        chaos = EN.word(area, lang)
+    srcs += EN.sources([area])
+    fm = frontmatter(title, desc, applies, L["caveat"][lang], srcs, aliases)
     body = [f"## {L['season'][lang]}", "", f"| {B.L['item'][lang]} | {B.L['value'][lang]} |", "| --- | --- |",
             f"| {L['opened'][lang]} | {s['opened']} |"]
     if s.get("ended"):
@@ -184,7 +190,11 @@ def season_page(s, lang):
     chapters = [(u["date"], c) for u in ups for c in u["chapters"]]
     if chapters:
         body += [f"## {L['story'][lang]}", "", f"| {L['chapter'][lang]} | {L['opened'][lang]} |", "| --- | --- |"]
-        body += [f"| {chapter_name(c, lang) or chapter_name(c, 'en')} | {d} |" for d, c in chapters] + [""]
+        for date, cid in chapters:
+            english = chapter_name(cid, "en")
+            label = cell(chapter_name(cid, lang) or english)
+            body.append(f"| [{label}]({p}/story/{slug(english)}/) | {date} |")
+        body.append("")
     cols = [("combatants", lambda u: [f"[{cname(cid, lang)}]({p}/combatants/{r['slug']}/)" for cid, r in combatants_of(u)] + [x["en"] for x in u.get("unlinked", []) if x["kind"] == "combatant"]),
             ("partners", lambda u: [f"[{pname(pid, lang)}]({p}/partners/{r['slug']}/)" for pid, r in partners_of(u)] + [x["en"] for x in u.get("unlinked", []) if x["kind"] == "partner"]),
             ("sets", lambda u: [set_name(x, lang) or set_name(x, "en") for x in u["sets"]]),

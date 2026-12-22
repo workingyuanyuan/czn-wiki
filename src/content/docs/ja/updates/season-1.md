@@ -3,7 +3,7 @@ title: "シーズン 1：禁忌のカタリスト"
 description: "銀河系災害シーズン 1「禁忌のカタリスト」は 2025-11-12 に始まり、戦闘員 4 人を追加した。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、2025-11-12〜2026-01-14 のアップデートのお知らせ"
 caveat: "日付はグローバル版のアップデート日。中国本土のサービスは別の日程でシーズンを進める。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 aliases:
   - "Season 1: Forbidden Catalyst"
   - "第 1 季：禁忌催化劑"
@@ -25,6 +25,8 @@ sources:
     url: https://page.onstove.com/chaoszeronightmare/en/view/11778007
   - title: "Client data build 166: disaster_season, story_map_chapter, piece_set_option; text/ja"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI 模块:Encounter/第零研究所 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51744
 ---
 
 ## シーズン
@@ -39,9 +41,9 @@ sources:
 
 | 章 | 開始 |
 | --- | --- |
-| 異邦から来た招かれざる客 | 2025-11-12 |
-| 封印と禁忌 | 2025-12-03 |
-| 進化の触媒 | 2025-12-24 |
+| [異邦から来た招かれざる客](/ja/story/unwelcome-visitor-from-afar/) | 2025-11-12 |
+| [封印と禁忌](/ja/story/seals-and-forbidden/) | 2025-12-03 |
+| [進化の触媒](/ja/story/catalyst-of-evolution/) | 2025-12-24 |
 
 ## アップデート
 

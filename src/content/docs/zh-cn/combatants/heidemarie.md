@@ -3,7 +3,7 @@ title: "海德玛丽"
 description: "海德玛丽是热情属性的5星游侠战斗员，所属希安联邦。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "卡牌文字是国服文本；国服与国际服的个别卡牌数值不同。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Heidemarie"
   - "海德瑪麗"
@@ -18,6 +18,8 @@ sources:
   - title: "04/29 (Wed) Update Notice"
     url: https://page.onstove.com/chaoszeronightmare/en/view/13168282
   - title: "Client data build 166: char_base, char_combatant, card, card_r_spark, skill_eff, cs tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: combatant_info, stat_list, potential_node, potential_node_effect, potential_node_type_define, char_growth_material, combatant_limit_break, collapse_passive, dice_technique tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -36,6 +38,10 @@ sources:
 | 属性 | 热情 |
 | 所属 | 希安联邦 (乐园号) |
 | 国际服推出 | 2026-04-29 (赛季战斗员，不进入常驻卡池) |
+| 生日 | 2 月 4 日 |
+| 配音演员（韩语） | Hari Choi |
+| 配音演员（日语） | Momoko Seto |
+| 队伍特性 | Dexterous +3 |
 
 ## 基本卡牌
 
@@ -71,9 +77,27 @@ sources:
 >
 > 感应：生成2张极光剑加入手牌
 
+**灵光一闪 2** · 费用 2
+
+> 伤害180%
+>
+> 发动前手牌中每有1张极光剑，即可使伤害次数增加1
+>
+> 感应：生成1张极光剑加入手牌
+
+**灵光一闪 3** · 费用 1
+
+> 以额外攻击的形式，对目标发动墓地中最多5张极光剑
+
 **灵光一闪 4** · 费用 1
 
 > 生成2张极光剑加入手牌，赋予其回收
+
+**灵光一闪 5** · 费用 3
+
+> 对全体敌人造成伤害500%
+>
+> 若手牌中存在解放极光，则将其消耗，此时墓地中每有1张极光剑，即可使伤害量+100%
 
 ## 独特卡牌
 
@@ -173,6 +197,10 @@ sources:
 >
 > 下2次极光剑的伤害量+200%
 
+**灵光一闪 3** · 费用 2
+
+> 手牌中每有1张连接卡牌，即可生成1张极光剑加入手牌
+
 **灵光一闪 4** · 费用 2
 
 > 在弃牌堆中生成6张极光剑
@@ -218,6 +246,66 @@ sources:
 ### 解放极光
 
 攻击 · 神话 · 费用 0
+
+> 伤害500%
+>
+> 消耗墓地中的所有极光剑，每消耗1张，即可使基础伤害量+100%
+>
+> 回合结束时，此卡变更为凝聚极光
+
+## 基础数值
+
+| 能力值 | 内容 |
+| --- | --- |
+| Attack | 180 |
+| Defense | 40 |
+| Health | 75 |
+| Critical Chance | 3% |
+| Critical Damage | 125% |
+| Weakness Damage | 125% |
+
+- [等级与升阶的能力值成长](/zh-cn/systems/roster-levels/)
+
+## 潜力
+
+| 节点 | 各等级数值 | 升阶 |
+| --- | --- | --- |
+| Epiphany Bonus |  | 1 |
+| Basic Card Upgrade | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>显现自我意识第 5 阶段：22 / 24 / 26 | 1 (Lv. 1–5), 2 (Lv. 6–10) |
+| Common Card Upgrade | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>显现自我意识第 5 阶段：22 / 24 / 26 | 2 (Lv. 1–2), 3 (Lv. 3–6), 4 (Lv. 7–10) |
+| Basic Card Proficiency |  | 2 |
+| Signature Card Upgrade | 2 / 4 / 6 / 8 / 10 / 12 / 14 / 16 / 18 / 20<br>显现自我意识第 5 阶段：22 / 24 / 26 | 3 (Lv. 1–5), 4 (Lv. 6–8), 5 (Lv. 9–10) |
+| Critical Damage Proficiency | 2.4 / 4.8 / 7.2 / 9.6 / 12 | 4 (Lv. 1–2), 5 (Lv. 3–5) |
+| Basic Card Proficiency |  | 4 |
+| Divine Epiphany Adaptation |  | 4 |
+| Critical Chance Proficiency | 2 / 4 / 6 / 8 / 10 | 5 |
+| Unique Stat Upgrade |  | 5 |
+
+| 材料 | 道具 |
+| --- | --- |
+| 材料 1 | Common Growth Stone of Passion |
+| 材料 2 | Great Growth Stone of Passion |
+| 材料 3 | Premium Growth Stone of Passion |
+| 材料 4 | Eye of Wailing Prodigal |
+| 材料 5 | Shards of Condemnation |
+| 材料 6 | Undetermined Ego Crystal |
+
+- [潜力](/zh-cn/systems/roster-potential/)
+
+## 显现自我意识
+
+| 阶段 | 名称 | 类型 |
+| --- | --- | --- |
+| 1 | Sleeping Memory | Mythic Card Upgrade |
+| 2 | Awakening Memory | Battle Passive Upgrade |
+| 3 | Vivid Memory | Ego Skill Upgrade |
+| 4 | Inner Memory | Battle Passive Upgrade |
+| 5 | Complete Memory | Stat Upgrade |
+| 6 | Liberated Memory | Battle Passive Upgrade |
+
+## 崩溃
+
+### Guilt
 
 ## 各语言名称
 

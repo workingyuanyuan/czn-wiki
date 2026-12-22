@@ -49,7 +49,7 @@ sources:
 | Tip | The creator gives two builds: a basic-attack build (平A流) that gives basic-attack combatants damage boosts and draw, and a general build (通用流) that fits almost any team. |
 | Tip | The creator's general build save costs 140 PT of Faint Memory: Resonating Darkness and Snack Time with the same Epiphanies as the basic-attack build, plus three Gear Bag. |
 | Tip | If the Common Epiphany that comes out is not the right one, the creator edits the card with a Colorless Core to try to get the Morale entry. |
-| Tip | Another Neutral Card to consider is the Monster Card Dominion, farmed in The Foretold Ruin; the creator's chart recommends farming in Laboratory 0 instead, so the creator does not go into it. |
+| Tip | Another Neutral Card to consider is the Monster Card Dominion, farmed in The Foretold Ruin. The creator's chart recommends farming in Laboratory 0 instead. |
 | Tip | Remove all three basic cards. |
 | Tip | The creator calls the general build more universal: every card in it is one-use and not drawn back after it is played, so it is in effect an empty deck; almost any multi-hit attacker can take it for a fair lasting damage boost and good draw. |
 | Tip | You can also remove all of Rei's cards and bring her as an empty deck. |

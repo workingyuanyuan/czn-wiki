@@ -3,7 +3,7 @@ title: "エリカ"
 description: "エリカはサポートクラスがヴァンガードの★5パートナー。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "ヴァンガード追加効果は、担当戦闘員がヴァンガードのときだけ有効。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-20
 aliases:
   - "Erica"
   - "艾莉卡"
@@ -16,6 +16,8 @@ sources:
     url: https://wiki.biligame.com/czn/%E8%89%BE%E8%8E%89%E5%8F%AF
   - title: "Client data build 166: char_base, char_partner, card, partner_passive tables"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "Client data build 166: supporter_info, stat_list, partner_ego_passive, partner_ego_passive_eff tables"
+    url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/ja/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
 ---
@@ -27,6 +29,18 @@ sources:
 | レアリティ | ★5 |
 | サポートクラス | ヴァンガード |
 | 所属 | テラシオン |
+| 種族 | 人間 |
+| 誕生日 | 10月13日 |
+| 異能力 | なし |
+| 声優（韓国語） | パク・リナ |
+| 声優（日本語） | 佐々木えみ |
+
+## 基礎ステータス
+
+| ステータス | 内容 |
+| --- | --- |
+| 防御力 | +9 |
+| HP | +1 |
 
 ## エゴスキル
 
@@ -61,6 +75,16 @@ sources:
 | 3 | 担当戦闘員がスキルまたは強化カード発動時、75%の確率で反撃を獲得します。 |
 | 4 | 担当戦闘員がスキルまたは強化カード発動時、88%の確率で反撃を獲得します。 |
 | 5 | 担当戦闘員がスキルまたは強化カード発動時、100%の確率で反撃を獲得します。 |
+
+## 探査パッシブ
+
+| 名前 | レベル | エゴ発現 | 効果 |
+| --- | --- | --- | --- |
+| 揺るぎない信頼 | 1 | 0 | 戦闘中、担当戦闘員のカードの神ヒラメキ率20%増加 |
+| 戦利品確保 | 1 | 0 | クレジット獲得量4%増加 |
+| 戦利品確保 | 2 | 2 | クレジット獲得量8%増加 |
+| 優れた偵察 | 1 | 0 | 希少グレード未確認エリアの登場確率6%増加 |
+| 優れた偵察 | 2 | 4 | 希少グレード未確認エリアの登場確率12%増加 |
 
 ## 各言語の名前
 
