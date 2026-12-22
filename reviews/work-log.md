@@ -12,12 +12,15 @@ Who wrote and checked what. Newest first.
 
 - Claude Opus 5.6, which wrote none of the section, recomputed the 21 chapters in five languages from build 166 with a script of its own: 1,385 episode rows, 2,980 combatant links, 65 Chaos missions, titles, dates and notices. No difference. The prerequisites of the 21 chapters were compared with the tables by eye, in English.
 - Changed after the merge with the enemy pages: the Chaos mission tables link the area pages and use their names, so that Simplified Chinese has one name for an area. The merge keeps `AGENTS.md` as it is on main.
+- With Enemies and Story the header has seven section links, and the language menu left the window by up to 22 px in English and 8 px in Japanese. Narrowed the links below 98rem and measured the header in Chromium in five languages at every eighth pixel from 1,152 to 1,936.
+- A second Claude Opus 5.6, which wrote none of the changes, reviewed them: the 65 mission links are right by table ID. It found the header overflow.
 - Not checked: the chapters in the game itself.
 
 ## 2026-12-22: Chaos enemies, second review
 
 - Claude Opus 5.6, which wrote none of the section, recomputed all 925 pages from build 166 tables with a script of its own that imports nothing from `pipeline/`: 2,060 area rows, 1,790 phase rows with 3,330 actions, 145 monster card and cost pairs, 4,350 name cells, grades, Tenacity and the file set. No difference. The tables were downloaded again from the content server. Four log entries that the client hides (Via twice, Hunger of Loss, Suppressed Servant) stay out. All 701 Simplified Chinese names match the 46 cited BWIKI revisions, fetched again.
-- Changed after the merge with the exploration, equipment and Captain pages: `pipeline/enemy_names.py` gives every section the same Simplified Chinese name for an area, an enemy and a Monster Card; the monster and boss tables of the ten Star Memory pages link the enemy pages and the area pages link back. The sidebar lists the ten areas and, on an enemy's page, that enemy, because the whole roster with the longer Systems group pushed the answer past 5,000 characters.
+- Changed after the merge with the exploration, equipment and Captain pages: `pipeline/enemy_names.py` gives the enemy, system and update pages the same Simplified Chinese name for an area, an enemy and a Monster Card (the community pages still show area names in English); the monster and boss tables of the ten Star Memory pages link the enemy pages and the area pages link back. The sidebar lists the ten areas and, on an enemy's page, that enemy, because the whole roster with the longer Systems group pushed the answer past 5,000 characters.
+- A second Claude Opus 5.6, which wrote none of the changes, reviewed them: 2,065 links by table ID and 692 names by ID had no error. It found the area name in the Captain pages, a wrong comment and an undated source, now corrected.
 - Not checked: the game itself, and names BWIKI has no page for, which stay in English.
 
 ## 2026-12-20: Trauma Code

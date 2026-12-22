@@ -20,15 +20,17 @@ sources:
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
   - title: "Client data build 166: text/en/text.db"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
+  - title: "BWIKI 模块:Encounter/蓝罐 (CC BY-NC-SA 3.0)"
+    url: https://wiki.biligame.com/czn/?oldid=51739
 ---
 
 ## 依舰长等级
 
 | 舰长等级 | 解锁内容 |
 | --- | --- |
-| 10 | Simulation：Potential（另需首次进行卡厄思显现「The Blue Pot」） |
-| 20 | 记忆碎片（另需首次进行卡厄思显现「The Blue Pot」）、Protos Synchronization 第 1 阶段 |
-| 25 | Simulation：Memory Fragments（另需首次进行卡厄思显现「The Blue Pot」） |
+| 10 | Simulation：Potential（另需首次进行卡厄思显现「蓝罐」） |
+| 20 | 记忆碎片（另需首次进行卡厄思显现「蓝罐」）、Protos Synchronization 第 1 阶段 |
+| 25 | Simulation：Memory Fragments（另需首次进行卡厄思显现「蓝罐」） |
 | 30 | Codex、Archive、Protos Synchronization 第 2 阶段 |
 | 32 | Sortie |
 | 35 | Galactic Disaster |
@@ -40,10 +42,10 @@ sources:
 
 | 条件 | 解锁内容 |
 | --- | --- |
-| 首次进行卡厄思显现「The Blue Pot」 | Simulation |
-| 首次进行卡厄思显现「The Blue Pot」、升阶任务：Beginner Captain | Simulation：Combatants、Simulation：Partners |
-| 首次进行卡厄思显现「The Blue Pot」、第 3 章 #06 Omens of Calamity | Simulation：Wailing Prodigal |
-| 首次进行卡厄思显现「The Blue Pot」、第 5 章 #05 Requiem | Simulation：Fear Encountered |
+| 首次进行卡厄思显现「蓝罐」 | Simulation |
+| 首次进行卡厄思显现「蓝罐」、升阶任务：Beginner Captain | Simulation：Combatants、Simulation：Partners |
+| 首次进行卡厄思显现「蓝罐」、第 3 章 #06 Omens of Calamity | Simulation：Wailing Prodigal |
+| 首次进行卡厄思显现「蓝罐」、第 5 章 #05 Requiem | Simulation：Fear Encountered |
 | 第 1 章 #06 Returned Home | Battle Missions、Lobby、Combatants、Partners、Storage、Achievement、Agent Collection、Card Collection |
 | 第 1 章 #07 A Promise Renewed | Chaos、Chaos Manifestation |
 | 第 2 章 EP Ark City | Ark City、Unigram |
