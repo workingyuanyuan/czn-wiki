@@ -2,6 +2,12 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-22: Level EXP and Promotion costs, second review
+
+- Claude Opus 5.6, which wrote none of the section, recomputed every table of the page in five languages from build 166 with a script of its own: EXP bands, awakening levels, items, five promotion gates with their mission entry conditions, and the prices and materials of all 40 combatants and 42 partners. The Simplified Chinese item names match BWIKI Item/data revision 24262 by ID and icon, fetched again.
+- Changed after the merge: `roster-levels` (stats per level) and `captain-promotion-rewards` cover other parts of the same subject, so the page has a title of its own and the three link each other. The former titles stay as aliases. The answer line gives the totals.
+- Not checked: an awakening rank in the game, and the Units that leveling itself takes.
+
 ## 2026-12-22: Trauma Code, second review
 
 - Claude Opus 5.6, which wrote none of the section, recomputed the six chapters in five languages from build 166 with a script of its own: 500 episode, ending and battle rows with their entry conditions, 87 battle objectives and 330 reward cells. No difference. The hints that contradict the choices (Luke #03, Narja #05 and #06) were confirmed in the tables, and the unlock terms in the notices of January 14, April 29 and October 21.

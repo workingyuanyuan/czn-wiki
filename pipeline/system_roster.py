@@ -22,6 +22,7 @@ from collections import defaultdict
 
 import build_pages as B
 import build_systems as S
+import growth as GROWTH
 import tables as T
 
 LANGS = B.LANGS
@@ -324,7 +325,7 @@ def levels_page(lang):
         lg = level_gains(B.combatants[cid]["link_combatant_level_group"], CLEVEL, top)
         assert B.combatants[cid]["link_combatant_ascend_group"] == "dev_ascend"
         rows.append([comb_link(cid, lang)] + ["+" + num(lg[s]) for s in stats] + ["+" + num(asc[s]) for s in stats])
-    body += table(heads, rows) + [""]
+    body += table(heads, rows) + ["", f"- [{GROWTH.TITLE[lang]}]({S.prefix(lang)}/systems/growth/)", ""]
     desc = lab("lv_desc", lang, max=top, p=pc)
     return page("roster-levels", lang, "lv_title", desc, lab("lv_caveat", lang),
                 "char_ascend, combatant_ascend, combatant_level, char_combatant", body,

@@ -1,14 +1,19 @@
 ---
-title: "레벨 업과 진급"
-description: "전투원과 파트너는 각각 1레벨에서 60레벨까지 진급을 5번 해야 한다."
+title: "레벨 업 경험치와 진급 재료"
+description: "60레벨까지 전투원은 경험치 720,000과 진급용 유닛 1,000,000, 파트너는 346,000과 400,000이 필요하다."
 appliesTo: "《카오스 제로 나이트메어》 글로벌 서비스, 클라이언트 데이터 build 166"
 caveat: "진급 비용에는 레벨 업에 쓰는 유닛이 포함되지 않는다. 교본은 전투원의 클래스에, 인증서는 파트너의 지원 클래스에 맞춰 사용한다."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
+  - "Level EXP and Promotion costs"
+  - "升級經驗值與升階材料"
+  - "升级经验值与升阶材料"
+  - "レベルアップ経験値と昇格素材"
   - "Leveling and promotions"
   - "升級與升階"
   - "升级与升阶"
   - "レベルアップと昇格"
+  - "레벨 업과 진급"
 sources:
   - title: "Client data build 166: proficiency, char_ascend, account_title, unlock_condition_state, story_map_node, char_exp, constant_metagame, char_base, char_combatant, char_partner, combatant_ascend, partner_ascend, char_growth_material, base_class_define, currency_define, item_material, item_currency"
     url: https://czn-live-down.game.playstove.com/patch/1.0.85302/5P340UKEBKQV/pack-166-a248701680af/main/manifest.ssra.zst
@@ -115,3 +120,6 @@ sources:
 | 헌터 | 하급 헌터 인증서 | 중급 헌터 인증서 | 상급 헌터 인증서 |
 | 사이오닉 | 하급 사이오닉 인증서 | 중급 사이오닉 인증서 | 상급 사이오닉 인증서 |
 | 컨트롤러 | 하급 컨트롤러 인증서 | 중급 컨트롤러 인증서 | 상급 컨트롤러 인증서 |
+
+- [레벨과 진급으로 오르는 스탯](/ko/systems/roster-levels/)
+- [진급 보상](/ko/systems/captain-promotion-rewards/)

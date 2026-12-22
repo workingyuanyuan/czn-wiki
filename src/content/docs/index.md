@@ -3,7 +3,7 @@ title: "Chaos Zero Nightmare"
 description: "Chaos Zero Nightmare is a roguelike deck-building RPG by Super Creative, launched globally on 2025-10-22."
 appliesTo: "Chaos Zero Nightmare, global service"
 caveat: "The mainland China service, run by Tencent from 2026-05-28, gives many combatants other names than the global service."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-22
 aliases:
   - "卡厄思夢境"
   - "卡厄思梦境"
@@ -59,7 +59,7 @@ sources:
 ## Systems
 
 - [Systems](/systems/)
-- [Leveling and promotions](/systems/growth/)
+- [Level EXP and Promotion costs](/systems/growth/)
 - [Memory Fragments](/systems/memory-fragments/)
 - [Memory Fragment sets](/systems/memory-fragment-sets/)
 - [Rescue rates and pity](/systems/recruitment/)

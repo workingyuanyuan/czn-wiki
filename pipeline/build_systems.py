@@ -434,8 +434,8 @@ def sd_page(lang):
 
 def growth_page(lang):
     srcs = [src(GROWTH.TABLES), text_src(lang), GROWTH.NOTICE, GROWTH.CN["source"]]
-    return page(GROWTH.TITLE[lang], GROWTH.DESC[lang], GROWTH.CAVEAT[lang], srcs,
-                list(GROWTH.TITLE.values()), GROWTH.body(lang, prefix(lang)), lang)
+    return page(GROWTH.TITLE[lang], GROWTH.description(lang), GROWTH.CAVEAT[lang], srcs,
+                [*GROWTH.TITLE.values(), *GROWTH.ALIASES], GROWTH.body(lang, prefix(lang)), lang)
 
 
 # ---- Index ----

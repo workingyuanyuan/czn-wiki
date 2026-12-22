@@ -32,7 +32,7 @@ sources:
 
 | System | Key values |
 | --- | --- |
-| [Leveling and promotions](/systems/growth/) | Combatants up to Lv. 62, partners up to Lv. 60 |
+| [Level EXP and Promotion costs](/systems/growth/) | Combatants up to Lv. 62, partners up to Lv. 60 |
 | [Memory Fragments](/systems/memory-fragments/) | 6 slots, 5 rarities |
 | [Memory Fragment sets](/systems/memory-fragment-sets/) | 22 general sets |
 | [Rescue rates and pity](/systems/recruitment/) | ★5 base 1%, guaranteed at the 70th |

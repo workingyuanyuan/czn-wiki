@@ -1,13 +1,18 @@
 ---
-title: "レベルアップと昇格"
-description: "戦闘員とパートナーは、レベル1から60までにそれぞれ5回の昇格が必要。"
+title: "レベルアップ経験値と昇格素材"
+description: "レベル60までに戦闘員は経験値720,000と昇格用1,000,000ユニット、パートナーは346,000と400,000が必要。"
 appliesTo: "『カオスゼロナイトメア』グローバル版、クライアントデータ build 166"
 caveat: "昇格費用にレベルアップで消費するユニットは含まれない。教本は戦闘員のクラス、認定書はパートナーの支援クラスに対応する。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
+  - "Level EXP and Promotion costs"
+  - "升級經驗值與升階材料"
+  - "升级经验值与升阶材料"
+  - "레벨 업 경험치와 진급 재료"
   - "Leveling and promotions"
   - "升級與升階"
   - "升级与升阶"
+  - "レベルアップと昇格"
   - "레벨 업과 진급"
 sources:
   - title: "Client data build 166: proficiency, char_ascend, account_title, unlock_condition_state, story_map_node, char_exp, constant_metagame, char_base, char_combatant, char_partner, combatant_ascend, partner_ascend, char_growth_material, base_class_define, currency_define, item_material, item_currency"
@@ -115,3 +120,6 @@ sources:
 | ハンター | ハンター認定書(下級) | ハンター認定書(中級) | ハンター認定書(上級) |
 | サイオニック | サイオニック認定書(下級) | サイオニック認定書(中級) | サイオニック認定書(上級) |
 | コントローラー | コントローラー認定書(下級) | コントローラー認定書(中級) | コントローラー認定書(上級) |
+
+- [レベルと昇格で上がるステータス](/ja/systems/roster-levels/)
+- [昇格報酬](/ja/systems/captain-promotion-rewards/)

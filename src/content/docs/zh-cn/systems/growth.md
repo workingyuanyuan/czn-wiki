@@ -1,12 +1,17 @@
 ---
-title: "升级与升阶"
-description: "战斗员和伙伴从 1 级升到 60 级都要升阶 5 次。"
+title: "升级经验值与升阶材料"
+description: "升到 60 级，战斗员需 720,000 经验值和升阶用 1,000,000 单元币，伙伴需 346,000 和 400,000。"
 appliesTo: "《卡厄思梦境》国际服；客户端数据 build 166"
 caveat: "升阶费用不含升级消耗的单元币。教科书按战斗员的职业选用，认证书按伙伴的支援职业选用。"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
+  - "Level EXP and Promotion costs"
+  - "升級經驗值與升階材料"
+  - "レベルアップ経験値と昇格素材"
+  - "레벨 업 경험치와 진급 재료"
   - "Leveling and promotions"
   - "升級與升階"
+  - "升级与升阶"
   - "レベルアップと昇格"
   - "레벨 업과 진급"
 sources:
@@ -115,3 +120,6 @@ sources:
 | 猎人 | 初阶猎人认证书 | 中阶猎人认证书 | 高阶猎人认证书 |
 | 奥义师 | 初阶奥义师认证书 | 中阶奥义师认证书 | 高阶奥义师认证书 |
 | 操控师 | 初阶操控师认证书 | 中阶操控师认证书 | 高阶操控师认证书 |
+
+- [等级与升阶增加的数值](/zh-cn/systems/roster-levels/)
+- [升阶奖励](/zh-cn/systems/captain-promotion-rewards/)

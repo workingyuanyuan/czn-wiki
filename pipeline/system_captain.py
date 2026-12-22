@@ -22,6 +22,7 @@ from pathlib import Path
 
 import build_pages as B
 import build_systems as S
+import growth as GROWTH
 import tables as T
 
 ROOT, LANGS, PINS = B.ROOT, B.LANGS, B.PINS
@@ -926,7 +927,8 @@ def promo_page(lang):
     assert "{0}" in en["ui_char_level_reward_desc"] and "{1}" in en["ui_char_level_reward_desc"]
     rows = [[r["ascend"], r["level"], rewards(slots(r, "item_{}_link_item_id", "item_{}_count", 2), lang)]
             for r in sorted(CLR.values(), key=lambda r: int(r["ascend"]))]
-    body = table([lab("promo_stage", lang), lab("lvcap", lang), lab("reward", lang)], rows) + [""]
+    body = table([lab("promo_stage", lang), lab("lvcap", lang), lab("reward", lang)], rows)
+    body += ["", f"- [{GROWTH.TITLE[lang]}]({S.prefix(lang)}/systems/growth/)", ""]
     units = sum(int(r["item_1_count"]) for r in CLR.values() if r["item_1_link_item_id"] == "2000001")
     anchors = sum(int(r["item_2_count"]) for r in CLR.values() if r["item_2_link_item_id"] == "2000016")
     u, a = item("2000001", lang), item("2000016", lang)

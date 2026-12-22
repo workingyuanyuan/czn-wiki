@@ -20,13 +20,22 @@ AWAKENING = {
     "ja": "出撃で無意識開花が進むのは所持している戦闘員のみ。無意識開花が1段階進むごとに、戦闘員のレベル上限が1上がる。開始時のメンバーは出撃スコアが全て反映され、途中参加のメンバーには参加時点に応じた倍率がかかる。",
     "ko": "보유한 전투원만 출격을 통해 무의식 개화를 진행할 수 있다. 무의식 개화가 한 단계 오를 때마다 전투원의 레벨 상한이 1씩 오른다. 처음부터 편성한 전투원은 출격 점수가 전부 반영되고 중간에 합류한 전투원은 합류 시점에 따라 배율이 달라진다.",
 }
-TITLE = {"en": "Leveling and promotions", "zh-TW": "升級與升階", "zh-CN": "升级与升阶", "ja": "レベルアップと昇格", "ko": "레벨 업과 진급"}
+TITLE = {"en": "Level EXP and Promotion costs", "zh-TW": "升級經驗值與升階材料", "zh-CN": "升级经验值与升阶材料", "ja": "レベルアップ経験値と昇格素材", "ko": "레벨 업 경험치와 진급 재료"}
+ALIASES = ["Leveling and promotions", "升級與升階", "升级与升阶", "レベルアップと昇格", "레벨 업과 진급"]
 DESC = {
-    "en": "Combatants and partners each need five promotions to reach level 60.",
-    "zh-TW": "戰鬥員和夥伴從 1 級升到 60 級都要升階 5 次。",
-    "zh-CN": "战斗员和伙伴从 1 级升到 60 级都要升阶 5 次。",
-    "ja": "戦闘員とパートナーは、レベル1から60までにそれぞれ5回の昇格が必要。",
-    "ko": "전투원과 파트너는 각각 1레벨에서 60레벨까지 진급을 5번 해야 한다.",
+    "en": "Level 60 takes {ce} EXP and {cu} promotion Units for a combatant, {pe} and {pu} for a partner.",
+    "zh-TW": "升到 60 級，戰鬥員需 {ce} 經驗值與升階用 {cu} 單元幣，夥伴需 {pe} 與 {pu}。",
+    "zh-CN": "升到 60 级，战斗员需 {ce} 经验值和升阶用 {cu} 单元币，伙伴需 {pe} 和 {pu}。",
+    "ja": "レベル60までに戦闘員は経験値{ce}と昇格用{cu}ユニット、パートナーは{pe}と{pu}が必要。",
+    "ko": "60레벨까지 전투원은 경험치 {ce}과 진급용 유닛 {cu}, 파트너는 {pe}과 {pu}이 필요하다.",
+}
+# Other pages with a part of the subject: what a level and a promotion give.
+RELATED = {
+    "en": ("Stats per level and promotion", "Promotion rewards"),
+    "zh-TW": ("等級與升階增加的數值", "升階獎勵"),
+    "zh-CN": ("等级与升阶增加的数值", "升阶奖励"),
+    "ja": ("レベルと昇格で上がるステータス", "昇格報酬"),
+    "ko": ("레벨과 진급으로 오르는 스탯", "진급 보상"),
 }
 CAVEAT = {
     "en": "Promotion costs exclude the Units spent on leveling. Manuals match the combatant’s class and certificates match the partner’s support class.",
@@ -181,6 +190,13 @@ def table(headers, rows, total=None):
     return [line(headers), line(["---"] * len(headers)), *map(line, rows), ""]
 
 
+def description(lang):
+    """The totals up to level 60, from the same rows as the tables."""
+    units = [f"{sum(price[-1] for price in promotions(partner)[0].values()):,}" for partner in (False, True)]
+    exp = [f"{sum(list(experience(partner))[:59]):,}" for partner in (False, True)]
+    return DESC[lang].format(ce=exp[0], pe=exp[1], cu=units[0], pu=units[1])
+
+
 def body(lang, prefix):
     (conditions, cap, world, mission, exp, levels, combatant, partner, per_item,
      combatant_cost, partner_cost, manuals, certificates, total, *tiers) = LABELS[lang]
@@ -221,4 +237,5 @@ def body(lang, prefix):
             assert all(role in n and tier in n for tier, n in zip(tiers, names)), names
             rows.append((role, *names))
         out += table([B.L["class"][lang], *tiers], rows)
-    return out[:-1]
+    stats, rewards = RELATED[lang]
+    return out + [f"- [{stats}]({prefix}/systems/roster-levels/)", f"- [{rewards}]({prefix}/systems/captain-promotion-rewards/)"]

@@ -32,7 +32,7 @@ sources:
 
 | 系統 | 主要數值 |
 | --- | --- |
-| [升級與升階](/zh-tw/systems/growth/) | 戰鬥員最高 62 級，夥伴最高 60 級 |
+| [升級經驗值與升階材料](/zh-tw/systems/growth/) | 戰鬥員最高 62 級，夥伴最高 60 級 |
 | [記憶碎片](/zh-tw/systems/memory-fragments/) | 6 個欄位、5 種稀有度 |
 | [記憶碎片套裝](/zh-tw/systems/memory-fragment-sets/) | 22 種共用套裝 |
 | [救援機率與保底](/zh-tw/systems/recruitment/) | ★5 基礎 1%，第 70 抽必得 |

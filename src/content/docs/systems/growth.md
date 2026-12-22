@@ -1,10 +1,15 @@
 ---
-title: "Leveling and promotions"
-description: "Combatants and partners each need five promotions to reach level 60."
+title: "Level EXP and Promotion costs"
+description: "Level 60 takes 720,000 EXP and 1,000,000 promotion Units for a combatant, 346,000 and 400,000 for a partner."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Promotion costs exclude the Units spent on leveling. Manuals match the combatant’s class and certificates match the partner’s support class."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
+  - "升級經驗值與升階材料"
+  - "升级经验值与升阶材料"
+  - "レベルアップ経験値と昇格素材"
+  - "레벨 업 경험치와 진급 재료"
+  - "Leveling and promotions"
   - "升級與升階"
   - "升级与升阶"
   - "レベルアップと昇格"
@@ -115,3 +120,6 @@ Only owned combatants gain Unconscious Awakening progress in Sortie. Each rank r
 | Hunter | Common Hunter Certificate | Advanced Hunter Certificate | Premium Hunter Certificate |
 | Psionic | Common Psionic Certificate | Advanced Psionic Certificate | Premium Psionic Certificate |
 | Controller | Common Controller Certificate | Advanced Controller Certificate | Premium Controller Certificate |
+
+- [Stats per level and promotion](/systems/roster-levels/)
+- [Promotion rewards](/systems/captain-promotion-rewards/)

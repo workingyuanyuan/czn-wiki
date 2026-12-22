@@ -3,7 +3,7 @@ title: "Levels and Promotions"
 description: "Combatants reach level 60 through 5 Promotions, each raising the level cap by 10 and adding stats."
 appliesTo: "Chaos Zero Nightmare, global service; global client data build 166"
 caveat: "Stat gains are added to a combatant's base stats; potentials, Memory Fragments and partners add more."
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 aliases:
   - "等級與升階"
   - "等级与升阶"
@@ -62,3 +62,5 @@ sources:
 | [Tressa](/combatants/tressa/) | +196 | +82 | +234 | +80 | +30 | +20 |
 | [Veronica](/combatants/veronica/) | +255 | +71 | +222 | +80 | +30 | +20 |
 | [Yuki](/combatants/yuki/) | +227 | +80 | +266 | +80 | +30 | +20 |
+
+- [Level EXP and Promotion costs](/systems/growth/)
