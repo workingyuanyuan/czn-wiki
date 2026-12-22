@@ -355,7 +355,7 @@ def cards_page(lang):
     desc = L["cd_desc"][lang].format(p=len(AP), m=len(AM), k=len({s for r in AM.values() for s in lst(r["link_archive_card_sub_category_id"])}))
     srcs = [S.src("archive_card(public), archive_card(monster), base_class_define, card, card skill_eff"), S.text_src(lang)]
     # One index for the 28 card pages; records/enemy-names-zh-cn.json holds each page's revision.
-    srcs.append({"title": "BWIKI Card:card mon, read 2026-12-19 (CC BY-NC-SA 3.0)", "url": "https://wiki.biligame.com/czn/Special:PrefixIndex/Card:card_mon"})
+    srcs.append({"title": "BWIKI Card:card mon, read 2026-12-22 (CC BY-NC-SA 3.0)", "url": "https://wiki.biligame.com/czn/Special:PrefixIndex/Card:card_mon"})
     al = aliases_of("cd_title") + [g("archive_card@title@public", l2) for l2 in LANGS] + [g("archive_card@title@monster", l2) for l2 in LANGS]
     return S.page(title, desc, L["cd_caveat"][lang].format(a=every, b=len(AP) - every), srcs, al, body, lang).rstrip() + "\n"
 

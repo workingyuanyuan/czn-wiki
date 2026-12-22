@@ -693,7 +693,7 @@ def unlock_page(lang):
            "ja": "3つの祈願は、艦長レベルに加えてアークシティでの研究を必要とする。",
            "ko": "기원 3종에는 함장 레벨 조건과 함께 아크 시티 연구가 필요하다."}[lang]
     al = aliases("t_unlock", ["unlock levels", "content unlock", "Prayer", "祈願", "기원", "account skills"])
-    return page(lab("t_unlock", lang), desc, cav, srcs("unlock, unlock_condition_state, story_map_node, account_title, account_skill, synchro, town_research, town_research_node_level, hyperspace_content_define", lang, AREA_SRC), al, body, lang)
+    return page(lab("t_unlock", lang), desc, cav, srcs("unlock, unlock_condition_state, story_map_node, account_title, account_skill, synchro, town_research, town_research_node_level, hyperspace_content_define, chaos", lang, AREA_SRC), al, body, lang)
 
 
 L.update({
