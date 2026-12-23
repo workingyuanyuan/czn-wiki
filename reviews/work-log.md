@@ -7,7 +7,9 @@ Who wrote and checked what. Newest first.
 - Written by a cloud session (Claude): `pipeline/combat.py`, `systems/combat` in five languages, its row in the system index and link on the home page, a line in `llms.txt`. The rows and links were put in by a one-off script in the form `build_systems.py` and `build_pages.py` write, since the download server was not reachable.
 - Sources: a player wiki's published tests with numbers from the screen, two guides, a post that reads the client's constants, GameWith's copy of an update notice. What each gives, what disagrees and what was left out is in `SOURCES.md` ("Damage formula").
 - Recomputed: ten hits on one enemy fit one multiplier (constant × enemy defense) with decimals cut; the five sums of card percentages come within 1 point of the screen. `pipeline/combat.py` stops when one no longer fits.
-- Prose: the session that wrote the page read its new units itself by the rubric. No second reader has checked the page.
+- Prose: the session that wrote the page read its new units itself by the rubric.
+- A second Claude session opened every source again (through a fetch tool) and recomputed every number with its own script. Corrected: potentials' card upgrades are their own factor, not part of the sum (two cards of the 2026-11 test, build 166); the worked example uses only the measured product, not 0.35 × 0.383; the product is per enemy; the evidence for Ballista and Agony.
+- That session read the changed prose itself; no hit after the 2026-04-08 update and no official formula was found.
 - Not checked: the client's `stat_formula` table at build 166, a hit in the game after the 2026-04-08 update, the official notices of 2026-02-04 and 2026-04-08 (their pages did not load).
 
 ## 2026-12-23: Controls

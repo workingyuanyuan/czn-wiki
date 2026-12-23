@@ -59,11 +59,11 @@ Damage = Attack × card % × 0.35 or 0.36 × (1 + attribute damage %) × (1 + Ex
 | Attribute bonus | 1 + damage % of the card's attribute, such as Increase Passion Damage by % | Player test[^element] |
 | Extra Damage bonus | 1 + Extra Damage %, only for Extra Attacks | Player analysis[^pryd][^taptap] |
 | DoT bonus | 1 + DoT damage %, only for damage over time | Player test[^agony2] |
-| Enemy defense | A multiplier between 0 and 1, lower in harder stages | Player test[^agony] |
+| Enemy defense | A multiplier between 0 and 1, lower in harder stages | Player test, only as a product with the constant[^agony] |
 | Critical Damage | Critical Damage % ÷ 100 on a critical hit: the base 125% is ×1.25 | Base value: game data; multiplication: player test[^crit] |
 
 - Every combatant starts with 3% Critical Chance, 125% Critical Damage and 125% Weakness Damage (game data).
-- A hit of 313 became 453 as a critical hit, ×1.45.[^crit]
+- A hit of 313 became 453 as a critical hit, ×1.45.[^crit] The Critical Damage % is therefore the whole multiplier: added to 100%, even the base 125% would give ×2.25.
 - The average over many hits is multiplied by 1 + Critical Chance × (Critical Damage − 100%): 50% chance with 150% damage gives ×1.25.
 - One analysis multiplies the Attack % of potentials separately from that of Memory Fragments instead of adding the two.[^taptap]
 
@@ -73,15 +73,17 @@ Each step works on the result of the step before.
 
 | Step | Effect | Calculation | Example, with the % shown on the card |
 | --- | --- | --- | --- |
-| 1 | "+X% base Damage Amount" | Added to the card's base % | Player analysis[^taptap] |
-| 2 | "Increase Damage Amount by X%" | All added together, then multiplied | 110% with 12% and 10%, then +25%: 159.2%, shown 159%[^sum] |
-| 3 | "+X% Damage Amount", such as [Morale](/systems/gear-battle/), and "+X% Damage Amount taken" on the target | Added; step 2 does not raise it | (132% + 100%) × 1.25 × 1.5 × 1.2 = 522%, shown 522%[^taken] |
-| 4 | Final damage increase, such as the 20% of [Rossweisse](/combatants/rossweisse/) at Ego Manifestation stage 2 | Multiplied | 132% with 3 Morale: (132% + 60%) × 1.2 = 230.4%, shown 231%[^taken] |
-| 5 | Weakness: the enemy is weak to the card's attribute | × Weakness Damage % | 102% × 1.25 = 127.5%, shown 128%[^weak] |
-| 6 | Vulnerable (+50%) and other effects that increase damage taken by X% | All added together, then multiplied | 605% × (1 + 50% + 20% + 10%) = 1,089%, shown 1,089%[^taken] |
-| 7 | Weaken on the attacker, damage reduction on the target | × 0.75; × (1 − reduction) | Player analysis[^pryd] |
+| 1 | "+X% base Damage Amount"; the "+X% Damage Amount" that [potentials](/systems/roster-potential/) give to one card | Added to the card's base % | 100% + 10% = 110% for Rossweisse's Sword Slash |
+| 2 | Card upgrades of potentials, "Increase Damage, Shield Gain, and Heal Amounts by X%" | Multiplied separately from step 3[^pryd][^taptap] | 110% × 1.2 = 132%, shown 132%[^taken] |
+| 3 | "Increase Damage Amount by X%" | All added together, then multiplied | 110% with 12% and 10%, then +25%: 159.2%, shown 159%[^sum] |
+| 4 | "+X% Damage Amount", such as [Morale](/systems/gear-battle/), and "+X% Damage Amount taken" on the target | Added; step 3 does not raise it | (132% + 100%) × 1.25 × 1.5 × 1.2 = 522%, shown 522%[^taken] |
+| 5 | Final damage increase, such as the 20% of [Rossweisse](/combatants/rossweisse/) at Ego Manifestation stage 2 | Multiplied | 132% with 3 Morale: (132% + 60%) × 1.2 = 230.4%, shown 231%[^taken] |
+| 6 | Weakness: the enemy is weak to the card's attribute | × Weakness Damage % | 102% × 1.25 = 127.5%, shown 128%[^weak] |
+| 7 | Vulnerable (+50%) and other effects that increase damage taken by X% | All added together, then multiplied | 605% × (1 + 50% + 20% + 10%) = 1,089%, shown 1,089%[^taken] |
+| 8 | Weaken on the attacker, damage reduction on the target | × 0.75; × (1 − reduction) | Player analysis[^pryd] |
 
-- The card upgrades of [potentials](/systems/roster-potential/) join the sum of step 2: with 16% from potentials, a hit of 268 became 303 under a 15% set effect, and 231 × (1 + 16% + 15%) = 302.6.[^set] One analysis multiplies them separately, which would give 308.[^pryd]
+- With a 30% increase from step 3 and the 20% final damage of step 5, the same Sword Slash gives 132% × 1.3 × 1.2 = 205.9%, shown 207%.[^taken] If potentials joined the sum of step 3, it would be 110% × (1 + 20% + 30%) × 1.2 = 198%.
+- An older test fits that sum instead: in 2025-11, with 16% from potentials, a hit of 268 became 303 under a 15% set effect; 231 × (1 + 16% + 15%) = 302.6, separate multiplication gives 308.[^set]
 - On a card with a base of 278%, "+20%" gives 298% and "increase by 20%" gives 333.6%. The two are equal at a base of 100%; below it "+20%" adds more.
 
 ## Enemy defense
@@ -91,38 +93,40 @@ Each step works on the result of the step before.
 | [The Foretold Ruin](/enemies/the-foretold-ruin/), difficulty 1 | Steeler, Saint Hound | 0.180 | 0.513 | 0.499 |
 | [The Blue Pot](/enemies/the-blue-pot/), difficulty 6 | Hunchback, Saint Hound | 0.134 | 0.383 | 0.372 |
 
-- Both enemies of a stage had the same multiplier.[^agony]
-- Damage on the screen depends only on the product of the constant and enemy defense, so 0.35 and 0.36 lead to the same damage when both are used throughout.
-- One hit gives the product for a stage: damage ÷ (Attack × card %), with no critical hit and no attribute bonus. For the second stage, 97 ÷ (658 × 110%) = 0.134.
+- Both enemies of a stage had the same multiplier.[^agony] One analysis has it differ from monster to monster.[^taptap]
+- Damage on the screen gives only the product of the constant and enemy defense. 0.35 × 0.383 and 0.36 × 0.372 are both 0.134 and lead to the same damage.
+- One hit gives the product for that enemy in that stage: damage ÷ (Attack × card %), with no critical hit and no attribute bonus. For the second stage, 97 ÷ (658 × 110%) = 0.134.
 - The 2026-04-08 update changed the stats of monsters at every level;[^gw] both values are from before it.
 
 ## Worked example
 
-[Veronica](/combatants/veronica/) with 669 Attack hits a Hunchback, which is weak to Passion, with Rapid Fire (102%) in The Blue Pot at difficulty 6. The enemy defense of 0.383 comes from the hit of 97 that another combatant dealt there.
+[Veronica](/combatants/veronica/) with 669 Attack hits a Hunchback, which is weak to Passion, with Rapid Fire (102%) in The Blue Pot at difficulty 6. Constant × enemy defense comes from the hit of 97 that Tressa dealt there with 658 Attack and a card of 110%.
 
 | Step | Calculation | Result |
 | --- | --- | --- |
 | Card % | 102% × 1.25 | 127.5% |
 | Attack × card % | 669 × 127.5% | 852.98 |
-| Constant × enemy defense | 0.35 × 0.383 | 0.13405 |
-| Damage | 852.98 × 0.13405 | 114.34, shown 114[^weak] |
-| Damage with 16% Passion damage | 114.34 × 1.16 | 132.64, shown 132[^element] |
+| Constant × enemy defense | 97 ÷ (658 × 110%) | 0.13402 |
+| Damage | 852.98 × 0.13402 | 114.31, shown 114[^weak] |
+| Damage with 16% Passion damage | 114.31 × 1.16 | 132.60, shown 132[^element] |
 
-The same 0.13405 fits other hits on that enemy:
+The same 0.13402 fits other hits on that enemy:
 
 | Hit | Calculation | Shown |
 | --- | --- | --- |
-| [Tressa](/combatants/tressa/), Dagger Throw 110%, 1,163 Attack | 1,163 × 110% × 0.13405 = 171.49 | 171[^agony2] |
-| Tressa, Dagger Throw 110%, 1,044 Attack, 16% Void damage | 1,044 × 110% × 0.13405 × 1.16 = 178.57 | 178[^agony2] |
-| Agony 50%, 1,163 Attack, 31.5% DoT damage | 1,163 × 50% × 0.13405 × 1.315 = 102.50 | 102[^agony2] |
-| Agony 50%, 1,044 Attack, 24.8% DoT and 16% Void damage | 1,044 × 50% × 0.13405 × 1.248 × 1.16 = 101.30 | 101[^agony2] |
+| [Tressa](/combatants/tressa/), Dagger Throw 110%, 1,163 Attack | 1,163 × 110% × 0.13402 = 171.45 | 171[^agony2] |
+| Tressa, Dagger Throw 110%, 1,044 Attack, 16% Void damage | 1,044 × 110% × 0.13402 × 1.16 = 178.53 | 178[^agony2] |
+| Agony 50%, 1,163 Attack, 31.5% DoT damage | 1,163 × 50% × 0.13402 × 1.315 = 102.48 | 102[^agony2] |
+| Agony 50%, 1,044 Attack, 24.8% DoT and 16% Void damage | 1,044 × 50% × 0.13402 × 1.248 × 1.16 = 101.27 | 101[^agony2] |
+
+The last hit shows that DoT and attribute damage multiply: added together, 1 + 24.8% + 16% would give 98.
 
 ## Damage that skips a step
 
 | Damage | Rule | Evidence |
 | --- | --- | --- |
-| Agony | No effect from damage increases, Morale, weakness, Vulnerable, Critical Damage or Extra Damage % | Player test[^agony2] |
-| Extra Attack | Weakness counts for Veronica's Ballista since the 2026-02-04 update;[^weak] one analysis denies it for Extra Attacks[^pryd] | Player test |
+| Agony | No effect from damage increases, Morale, weakness, Vulnerable, Critical Damage or Extra Damage % | Player test[^agony2]; Critical Damage and Extra Damage %: player analysis[^taptap] |
+| Extra Attack | Veronica's Ballista ignored weakness in a test of late 2025 and has counted it since the 2026-02-04 update;[^weak] one analysis denies it for Extra Attacks[^pryd] | Before the update: player test; since: player report |
 | Fixed Damage | Not changed by any step under Card %, unless the effect says so | Player analysis[^pryd] |
 
 [^pryd]: [Prydwen: Damage, Shielding & Healing Formula (11/04/2026)](https://www.prydwen.gg/chaos-zero-nightmare/guides/damage-formula)
