@@ -33,6 +33,7 @@ sources:
 | システム | 主な数値 |
 | --- | --- |
 | [操作方法](/ja/systems/controls/) | カード 1〜8、エゴスキル F1〜F3、ターン終了 E（2026-05-05） |
+| [ダメージ計算式](/ja/systems/combat/) | 攻撃力 × カード% × 定数 × 補正 × 敵の防御係数 × 会心ダメージ |
 | [レベルアップ経験値と昇格素材](/ja/systems/growth/) | 戦闘員は最大レベル62、パートナーは最大レベル60 |
 | [記憶の欠片](/ja/systems/memory-fragments/) | 6 枠、レアリティ 5 段階 |
 | [記憶の欠片のセット](/ja/systems/memory-fragment-sets/) | 共用セット 22 種 |

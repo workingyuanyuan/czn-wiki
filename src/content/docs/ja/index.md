@@ -60,6 +60,7 @@ sources:
 
 - [システム](/ja/systems/)
 - [操作方法](/ja/systems/controls/)
+- [ダメージ計算式](/ja/systems/combat/)
 - [レベルアップ経験値と昇格素材](/ja/systems/growth/)
 - [記憶の欠片](/ja/systems/memory-fragments/)
 - [記憶の欠片のセット](/ja/systems/memory-fragment-sets/)

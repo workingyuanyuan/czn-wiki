@@ -56,6 +56,10 @@ The generator checks each name against the combatant page, writes `trauma-code/`
 
 `python3 -I pipeline/controls.py` writes `systems/controls.md` in every language without a cache; its facts, sentences and sources are in the script. `build_systems.py` runs it too and takes its row of the system index. When an update notice changes the keybinds, change the script, `VERIFIED` and `SOURCES.md` ("Controls").
 
+## Damage formula
+
+`python3 -I pipeline/combat.py` writes `systems/combat.md` in every language without a cache; its facts, sentences and sources are in the script, and `check()` works out again the numbers that a test showed in the game. `build_systems.py` runs it too and takes its row of the system index. With the download server in reach, read `db/constant_meta(stat_formula)@constant_meta.db` of the pinned build (`dmg_revise_rate`) and change the row on the constant.
+
 ## Systems and character data
 
 Run `python3 -I pipeline/build_systems.py` before `python3 -I pipeline/build_pages.py`. The former writes topic pages and the system index, the latter reads that index for the home pages. For the inputs below, match each pattern containing an asterisk against the pinned manifest in `files.txt`. Give `cdn.py get` the exact matching paths, quoted separately. It does not expand patterns.
