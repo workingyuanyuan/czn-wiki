@@ -32,7 +32,7 @@ sources:
 
 | System | Key values |
 | --- | --- |
-| [Controls](/systems/controls/) | Cards 1–8, Ego Skills F1–F3, end turn E |
+| [Controls](/systems/controls/) | Cards 1–8, Ego Skills F1–F3, end turn E (2026-05-05) |
 | [Level EXP and Promotion costs](/systems/growth/) | Combatants up to Lv. 62, partners up to Lv. 60 |
 | [Memory Fragments](/systems/memory-fragments/) | 6 slots, 5 rarities |
 | [Memory Fragment sets](/systems/memory-fragment-sets/) | 22 general sets |
