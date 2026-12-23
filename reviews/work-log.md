@@ -10,6 +10,12 @@ Who wrote and checked what. Newest first.
 - Prose: the session that wrote the page read the 264 new units itself by the rubric; one Japanese sentence was reworded before the pass, none flagged.
 - Community pages are unchanged: their guides advise on decks and equipment and give no order of keys. `tests/agent-eval/questions.json` does not exist, so no questions were added.
 - Not checked: the client's `keyboard_list` table, a screen of the PC client after 2026-09-30, the keys on the mainland service.
+## 2026-12-23: daily watch, the Season 6 notice held
+
+- Claude Opus 5.6 read the 12/23 update notice (14690654) and held it: build 166 lacks the names of Season 6 in all four client languages, and `pipeline/build_updates.py` stops on a trial record of the season. No page changed. `SOURCES.md` lists what the notice adds and which pages to recheck once a build with Season 6 is pinned.
+- `build_systems.py`, `build_updates.py` and `build_pages.py` on a scratch copy, with the tables of build 166 and BWIKI read again, gave the committed pages and sidebar files (2,017 files compared) apart from `lastVerified`.
+- Second reader, attended (Claude Opus 5.6, which wrote none of the above): read the whole notice again through the STOVE API (updated 12/23 02:41) and compared every name, count and date of the summary: all correct. The hold stands: the four client texts of build 166 lack the Season 6 keys and names, and a trial record stops `build_updates.py`. Added to `SOURCES.md` what the summary left out that touches existing pages.
+- Season 5's end date, 2026-12-23, added by the same reader: `ended` in `records/updates.json`, then `build_updates.py`; the Season 5 page and the update index changed in five languages. The 10/21 notice that both pages cite ends the season's Supply Store on 12/23/2026 before maintenance, and the 12/23 notice confirms the end of the season. Of the other update pages only `lastVerified` would have moved, so they stay as they were.
 
 ## 2026-12-22: Level EXP and Promotion costs, second review
 

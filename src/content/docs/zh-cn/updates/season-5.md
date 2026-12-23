@@ -3,7 +3,7 @@ title: "第 5 季：A Promise Upon the Snow"
 description: "银河系灾害第 5 季「A Promise Upon the Snow」2026-09-30 开始，新增 4 名战斗员。"
 appliesTo: "《卡厄思梦境》国际服；2026-09-30 至 2026-12-02 的更新公告"
 caveat: "日期是国际服的更新日；国服的赛季日期不同。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-23
 aliases:
   - "Season 5: A Promise Upon the Snow"
   - "第 5 季：雪上凝結的約定"
@@ -32,6 +32,7 @@ sources:
 | 项目 | 内容 |
 | --- | --- |
 | 开始 | 2026-09-30 |
+| 结束 | 2026-12-23 |
 | 赛季卡厄思 | Celestial Bulwark |
 
 ## 剧情章节

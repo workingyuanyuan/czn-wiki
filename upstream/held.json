@@ -1,3 +1,4 @@
 {
-	"unpinned: 14659038": "the notice adds a combatant and a partner that the pinned build 166 lacks; a later build's folder is read only from a device's patch-meta.json (SOURCES.md), which an unattended run cannot do"
+	"unpinned: 14659038": "the notice adds a combatant and a partner that the pinned build 166 lacks; a later build's folder is read only from a device's patch-meta.json (SOURCES.md), which an unattended run cannot do",
+	"notice: 14690654": "the notice opens Galactic Disaster Season 6, whose name, Chaos, chapter and Memory Fragment sets the pinned build 166 lacks in every language; pipeline/build_updates.py stops on a season the client cannot name, so the notice cannot go into records/updates.json. Waits on a pinned build that has Season 6 (read from a device's patch-meta.json) or on a change to that script (SOURCES.md, Season 6 notice)"
 }

@@ -22,6 +22,20 @@ What each source allows a program to fetch and what may be reused, read before f
 - Keys read from a player's screens (post 13246291, 2026-05-05, Korean client): the Keybinds tab shows the arrows, Enter, Esc, 1 and 2, each with a lock; the battle screen shows 1 to 8 on eight cards, F1 to F3, A, S, K, E, Esc, and also Shift (a button with crossed swords, upper right) and L (an item at the left), which are left out because nothing names them. Post 13196804 shows the same tab. No screen later than 2026-09-30 was found, so A, S, K, E and F1 to F3 are not confirmed after that update. Keys for cards 9 and 10 were not seen. A player's post of 2026-10-15 says that keyboard shortcuts cannot be changed.
 - Turn rules: 3 AP, hand of 10, Action Count, Ravage and Stress from [Prydwen](https://www.prydwen.gg/chaos-zero-nightmare/guides/combat-explained) against GameWith, Playforum and Gamerch; 0.5 EP per turn from Gamerch and a DCinside post. EP per card differs between them and is left out. Prydwen counts 5, 6, 8, 10 and 12 Breakdown Cards in Deep Trauma; the page links the client's 5 and +1. The hourglasses per Prayer are Prydwen's 1, 2 and 3; Playforum agrees on the numbers and calls the third a restart of the battle, the client Undo Current Turn.
 
+### Season 6 notice, not yet on the pages (2026-12-23)
+
+- The [December 23 update](https://page.onstove.com/chaoszeronightmare/en/view/14690654) opens Galactic Disaster Season 6 "Immortality: A Hypothesis" with Chapter 1 "Unidentified Substances and the Rules of Survival" and the Chaos "Seeded Evolution", and ends Season 5, whose story moves to Act 6. It adds the combatant Ethea, the partner Tonya and the Memory Fragment sets "Research and Proof" and "Night Sky Lotus" (4 pieces each).
+- Build 166 has none of the season, Chaos, chapter and set keys that would follow its last ones (`chaos@title@disaster_s06`, `disaster_chaos_list@title@disaster_s06`, `chaos@title@chaos_11`, `story_map_chapter@name@m0122`, `set_public_032`) in English, Traditional Chinese, Japanese or Korean. `build_updates.py` stops on a trial record of the season, and its `unlinked` shows combatants and partners only, not chapters or sets.
+- Season 5's end date, 2026-12-23, is on its page and the update index: the 10/21 notice both cite ends the season's Supply Store that day.
+- When a build with Season 6 is pinned, recheck what the notice changes on existing pages:
+  - Research and Prayers (`bonds-research`, `captain-unlocks`): Undo Current Turn costs 3 instead of 5, Reroll Dice 5 instead of 10, EP Skill Redraw 5 instead of 15, each Clockwork of Time Research rank 1 instead of 3; a new Prayer, Restart Current Battle.
+  - Fragments: a bonus added to the 4-piece effect of Orb of Inhibition; the two new sets in crafting and in a new Simulation stage, Proof and Lotus.
+  - Zero System: Broadened Horizons in place of Identification Signal Duplication; Celestial Bulwark among the Codices.
+  - Sortie: Celestial Bulwark with two Depths bosses, Exclusive Fates, Chaos Fates, The Wanderer's Path, Risk Modifiers up to 40, new Fluid Tactics skills.
+  - Chaos: the Disaster difficulty of the seasonal Chaos, Nebula Distortion (five waves, the Singularity mode).
+  - Rescue: Shortwave Capture Anchor for partner rate-ups; Dahlia and Edelyn in the standard pool.
+  - Cards: Kayron's Oath of Vanity and the Void attribute of the Futility status card, Rossweisse's Radiant Sword Flow Epiphany, reworded effect texts. Archive: two new jukebox tracks.
+
 ### Exploration and permanent modes (2026-12-20)
 
 - Build 166 has 360 exploration encounters in ten Chaos areas. The five seasonal associations use their STOVE update notices. The event index uses the 1,518 success and failure branches that map to choices. A missing reward ID alone cannot rule out a battle. Event narrative and dialogue are excluded.
