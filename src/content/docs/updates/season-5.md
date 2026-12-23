@@ -3,7 +3,7 @@ title: "Season 5: A Promise Upon the Snow"
 description: "Galactic Disaster Season 5, A Promise Upon the Snow, opened on 2026-09-30 and added 4 combatants."
 appliesTo: "Chaos Zero Nightmare, global service; update notices 2026-09-30 to 2026-12-02"
 caveat: "Dates are the global service's update dates; the mainland China service runs the seasons on its own dates."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-23
 aliases:
   - "第 5 季：雪上凝結的約定"
   - "第 5 季：A Promise Upon the Snow"
@@ -32,6 +32,7 @@ sources:
 | Item | Value |
 | --- | --- |
 | Opened | 2026-09-30 |
+| Ended | 2026-12-23 |
 | Seasonal Chaos | Celestial Bulwark |
 
 ## Story chapters

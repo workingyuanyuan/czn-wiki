@@ -3,7 +3,7 @@ title: "更新记录"
 description: "《卡厄思梦境》国际服自 2025-10-22 上线至 2026-12-02 的更新，分 5 个银河系灾害赛季。"
 appliesTo: "《卡厄思梦境》国际服"
 caveat: "第 5 季在 2026-09-30 以第 0 章开始，比第 1 章与赛季卡厄思（2026-10-21）早三周。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-23
 aliases:
   - "Update history"
   - "更新紀錄"
@@ -61,4 +61,4 @@ sources:
 | [第 2 季：Seed of Karmic Fire](/zh-cn/updates/season-2/) | 2026-02-04 | 2026-04-08 | 4 |
 | [第 3 季：A Song Rippling Through the Stars](/zh-cn/updates/season-3/) | 2026-04-29 | 2026-07-08 | 4 |
 | [第 4 季：Shattered Light and Claw](/zh-cn/updates/season-4/) | 2026-07-29 | 2026-09-30 | 3 |
-| [第 5 季：A Promise Upon the Snow](/zh-cn/updates/season-5/) | 2026-09-30 |  | 4 |
+| [第 5 季：A Promise Upon the Snow](/zh-cn/updates/season-5/) | 2026-09-30 | 2026-12-23 | 4 |

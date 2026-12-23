@@ -3,7 +3,7 @@ title: "Update history"
 description: "Chaos Zero Nightmare's global updates, 2025-10-22 to 2026-12-02, across 5 Galactic Disaster seasons."
 appliesTo: "Chaos Zero Nightmare, global service"
 caveat: "Season 5 opened on 2026-09-30 with its Chapter 0, three weeks before its Chapter 1 and its Chaos on 2026-10-21."
-lastVerified: 2026-12-11
+lastVerified: 2026-12-23
 aliases:
   - "更新紀錄"
   - "更新记录"
@@ -61,4 +61,4 @@ sources:
 | [Season 2: Seed of Karmic Fire](/updates/season-2/) | 2026-02-04 | 2026-04-08 | 4 |
 | [Season 3: A Song Rippling Through the Stars](/updates/season-3/) | 2026-04-29 | 2026-07-08 | 4 |
 | [Season 4: Shattered Light and Claw](/updates/season-4/) | 2026-07-29 | 2026-09-30 | 3 |
-| [Season 5: A Promise Upon the Snow](/updates/season-5/) | 2026-09-30 |  | 4 |
+| [Season 5: A Promise Upon the Snow](/updates/season-5/) | 2026-09-30 | 2026-12-23 | 4 |
