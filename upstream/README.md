@@ -15,4 +15,4 @@
 
 ## After updating
 
-`python3 -I pipeline/build_systems.py`, `python3 -I pipeline/build_pages.py`, `pnpm build`, `node scripts/prose-review.mjs run`, `pnpm verify`, then `pnpm upstream` exits 0.
+Run the page scripts whose records or tables changed, in the order `pipeline/README.md` gives: `build_systems.py`, `build_updates.py` (after a change of `records/updates.json`) and `build_enemies.py` before `build_pages.py`; `build_story.py` and `build_trauma.py` as their sections say. Then `pnpm build`, `node scripts/prose-review.mjs run`, `pnpm verify`, then `pnpm upstream` exits 0.
