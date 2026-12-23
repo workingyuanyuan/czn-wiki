@@ -60,6 +60,7 @@ sources:
 
 - [Systems](/systems/)
 - [Controls](/systems/controls/)
+- [Damage formula](/systems/combat/)
 - [Level EXP and Promotion costs](/systems/growth/)
 - [Memory Fragments](/systems/memory-fragments/)
 - [Memory Fragment sets](/systems/memory-fragment-sets/)

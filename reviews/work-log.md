@@ -2,6 +2,14 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-23: Damage formula
+
+- Written by a cloud session (Claude): `pipeline/combat.py`, `systems/combat` in five languages, its row in the system index and link on the home page, a line in `llms.txt`. The rows and links were put in by a one-off script in the form `build_systems.py` and `build_pages.py` write, since the download server was not reachable.
+- Sources: a player wiki's published tests with numbers from the screen, two guides, a post that reads the client's constants, GameWith's copy of an update notice. What each gives, what disagrees and what was left out is in `SOURCES.md` ("Damage formula").
+- Recomputed: ten hits on one enemy fit one multiplier (constant × enemy defense) with decimals cut; the five sums of card percentages come within 1 point of the screen. `pipeline/combat.py` stops when one no longer fits.
+- Prose: the session that wrote the page read its new units itself by the rubric. No second reader has checked the page.
+- Not checked: the client's `stat_formula` table at build 166, a hit in the game after the 2026-04-08 update, the official notices of 2026-02-04 and 2026-04-08 (their pages did not load).
+
 ## 2026-12-23: Controls
 
 - Written by a cloud session: `pipeline/controls.py`, `systems/controls` in five languages, its row in the system index and link on the home page, the pointer in `llms.txt`. The page scripts could not run there (no cache, the download server not reachable), so the rows and links were put in by a one-off script in the form `build_systems.py` and `build_pages.py` write; the next full run should change nothing but dates.

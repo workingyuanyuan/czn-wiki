@@ -2,7 +2,7 @@
 
   python3 -I pipeline/build_systems.py
 
-Pages: controls (controls.py), leveling and promotions (growth.py), Memory Fragments (piece_option, piece_reinforce), Memory Fragment sets (piece_set_option, the
+Pages: controls (controls.py), the damage formula (combat.py), leveling and promotions (growth.py), Memory Fragments (piece_option, piece_reinforce), Memory Fragment sets (piece_set_option, the
 general sets `set_public_*`), rescue rates (gacha_pity, gacha_list, gacha_type) and Save Data points
 (savedata_point_define). Numbers that the client's help text states are checked against the table
 that holds them, and the build stops when they differ (AGENTS.md: help texts are not shown).
@@ -17,6 +17,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_pages as B
+import combat as COMBAT
 import controls as CONTROLS
 import growth as GROWTH
 import tables as T
@@ -441,7 +442,7 @@ def growth_page(lang):
 
 # ---- Index ----
 
-SUBPAGES = ["controls", "growth", "memory-fragments", "memory-fragment-sets", "recruitment", "save-data"]
+SUBPAGES = ["controls", "combat", "growth", "memory-fragments", "memory-fragment-sets", "recruitment", "save-data"]
 
 
 def sections():
@@ -458,6 +459,7 @@ def index_page(lang, topics):
     h, s = help_numbers(), sd_numbers()
     facts = {
         "controls": (CONTROLS.TITLE[lang], CONTROLS.FACT[lang]),
+        "combat": (COMBAT.TITLE[lang], COMBAT.FACT[lang]),
         "growth": (GROWTH.TITLE[lang], {"en": "Combatants up to Lv. 62, partners up to Lv. 60", "zh-TW": "戰鬥員最高 62 級，夥伴最高 60 級", "zh-CN": "战斗员最高 62 级，伙伴最高 60 级", "ja": "戦闘員は最大レベル62、パートナーは最大レベル60", "ko": "전투원 최대 62레벨, 파트너 최대 60레벨"}[lang]),
         "memory-fragments": (g("ui_piece", lang), {"en": "6 slots, 5 rarities", "zh-TW": "6 個欄位、5 種稀有度", "zh-CN": "6 个栏位、5 种稀有度", "ja": "6 枠、レアリティ 5 段階", "ko": "슬롯 6개, 등급 5단계"}[lang]),
         "memory-fragment-sets": (L["set_title"][lang], {"en": "{n} general sets", "zh-TW": "{n} 種共用套裝", "zh-CN": "{n} 种共用套装", "ja": "共用セット {n} 種", "ko": "공용 세트 {n}종"}[lang].format(n=len(PUBLIC))),
@@ -477,7 +479,7 @@ def index_page(lang, topics):
 
 
 def main():
-    builders = {"controls": CONTROLS.page, "growth": growth_page, "memory-fragments": mf_page, "memory-fragment-sets": sets_page, "recruitment": rescue_page, "save-data": sd_page}
+    builders = {"controls": CONTROLS.page, "combat": COMBAT.page, "growth": growth_page, "memory-fragments": mf_page, "memory-fragment-sets": sets_page, "recruitment": rescue_page, "save-data": sd_page}
     assert list(builders) == SUBPAGES
     topics = list(sections())
     for _, module in topics:

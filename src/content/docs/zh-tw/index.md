@@ -60,6 +60,7 @@ sources:
 
 - [系統](/zh-tw/systems/)
 - [操作方法](/zh-tw/systems/controls/)
+- [傷害公式](/zh-tw/systems/combat/)
 - [升級經驗值與升階材料](/zh-tw/systems/growth/)
 - [記憶碎片](/zh-tw/systems/memory-fragments/)
 - [記憶碎片套裝](/zh-tw/systems/memory-fragment-sets/)
