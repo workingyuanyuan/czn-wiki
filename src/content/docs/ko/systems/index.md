@@ -32,6 +32,7 @@ sources:
 
 | 시스템 | 주요 수치 |
 | --- | --- |
+| [조작법](/ko/systems/controls/) | 카드 1–8, 에고 스킬 F1–F3, 턴 종료 E |
 | [레벨 업 경험치와 진급 재료](/ko/systems/growth/) | 전투원 최대 62레벨, 파트너 최대 60레벨 |
 | [기억의 조각](/ko/systems/memory-fragments/) | 슬롯 6개, 등급 5단계 |
 | [기억의 조각 세트](/ko/systems/memory-fragment-sets/) | 공용 세트 22종 |

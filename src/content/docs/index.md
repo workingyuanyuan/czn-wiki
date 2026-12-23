@@ -59,6 +59,7 @@ sources:
 ## Systems
 
 - [Systems](/systems/)
+- [Controls](/systems/controls/)
 - [Level EXP and Promotion costs](/systems/growth/)
 - [Memory Fragments](/systems/memory-fragments/)
 - [Memory Fragment sets](/systems/memory-fragment-sets/)

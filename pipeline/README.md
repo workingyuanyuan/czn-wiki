@@ -52,6 +52,10 @@ python3 -I pipeline/build_trauma.py
 
 The generator checks each name against the combatant page, writes `trauma-code/` in each language and orders the chapters in `src/trauma-code.json`. Run `build_pages.py` again for links from the combatant profiles and home pages. On a build change, check the Luke and Narja hints again, including whether the repeat-choice messages still agree with the choice effects. Keep the access and branch conditions in sync with the update notices. `records/trauma-zh-cn.json` holds the Simplified Chinese item names from BWIKI Item/data, matched by item ID and icon.
 
+## Controls
+
+`python3 -I pipeline/controls.py` writes `systems/controls.md` in every language without a cache; its facts, sentences and sources are in the script. `build_systems.py` runs it too and takes its row of the system index. When an update notice changes the keybinds, change the script, `VERIFIED` and `SOURCES.md` ("Controls").
+
 ## Systems and character data
 
 Run `python3 -I pipeline/build_systems.py` before `python3 -I pipeline/build_pages.py`. The former writes topic pages and the system index, the latter reads that index for the home pages. For the inputs below, match each pattern containing an asterisk against the pinned manifest in `files.txt`. Give `cdn.py get` the exact matching paths, quoted separately. It does not expand patterns.
