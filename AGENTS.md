@@ -33,10 +33,13 @@ Restates the game's combatant Details screen and battle tooltips; the header com
 
 ```
 python3 -I pipeline/cdn.py <build> manifest | get <file> ...   # tables of a build into cache/cdn/
-python3 -I pipeline/build_pages.py   # combatant and partner pages, indexes, home page, sidebar, in every language
-python3 -I pipeline/build_community.py   # community section from records/community/ (pipeline/README.md)
+python3 -I pipeline/build_systems.py   # systems pages; this and the next two run before build_pages.py
 python3 -I pipeline/build_updates.py   # update history by season from records/updates.json
-python3 -I pipeline/build_systems.py   # Memory Fragments, sets, recruitment, Save Data
+python3 -I pipeline/build_enemies.py   # enemies by area
+python3 -I pipeline/build_pages.py   # combatant and partner pages, indexes, home page, sidebar, in every language
+python3 -I pipeline/build_story.py   # story chapters; what to run again after it: pipeline/README.md
+python3 -I pipeline/build_trauma.py   # Trauma Code; what to run again after it: pipeline/README.md
+python3 -I pipeline/build_community.py   # community section from records/community/ (pipeline/README.md)
 pnpm build; pnpm preview             # build; serve dist/ with charset=utf-8
 pnpm verify                          # the checks; must pass before a change is done
 pnpm upstream                        # sources against the pages; upstream/README.md
@@ -46,7 +49,7 @@ node scripts/prose-review.mjs run    # after pnpm build: a reader (PROSE_READER)
 ## Content rules
 
 - Pages live in `src/content/docs/` and its language folders. Addresses use the client's English name in lower case with hyphens: `combatants/renoa`.
-- Written by script, never by hand: `combatants/`, `partners/`, `community/`, `updates/`, `systems/` and the home page in every language.
+- Written by script, never by hand: `combatants/`, `partners/`, `community/`, `updates/`, `systems/`, `enemies/`, `story/`, `trauma-code/` and the home page in every language.
 - Partners (agent): a partner gets a page once an official notice names it (`records/partners.json`); its date is shown only where an update notice adds it.
 - Every page has `aliases`; title and aliases are the same set in every language.
 - Description limits: English 110, Chinese 70, Japanese 70, Korean 90 characters.
