@@ -2,6 +2,16 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-23: Controls
+
+- Written by a cloud session: `pipeline/controls.py`, `systems/controls` in five languages, its row in the system index and link on the home page, the pointer in `llms.txt`. The page scripts could not run there (no cache, the download server not reachable), so the rows and links were put in by a one-off script in the form `build_systems.py` and `build_pages.py` write; the next full run should change nothing but dates.
+- Sources: update notices read in a browser, whole passages on keys only; a player's screens of the Keybinds tab and of a battle; four guide sites. What each gives, what disagrees and what was left out is in `SOURCES.md` ("Controls").
+- Every key cell was compared once more with its notice or screen by the same session. No second reader has checked the page.
+- Prose: the session that wrote the page read the 264 new units itself by the rubric; one Japanese sentence was reworded before the pass, none flagged.
+- Community pages are unchanged: their guides advise on decks and equipment and give no order of keys. `tests/agent-eval/questions.json` does not exist, so no questions were added.
+- Not checked: the client's `keyboard_list` table, a screen of the PC client after 2026-09-30, the keys on the mainland service.
+- Second reading by a second Claude session, which wrote none of the page: every key cell, condition and footnote against its notice, screen or guide, opened again. No key was wrong. Nothing after 2026-09-30 confirms or contradicts E, K, A, S or F1 to F3.
+- Changed after it: each key has the date it was seen, in the tables, the description, the system index and `llms.txt`; an Ego Skill takes Enter after F1 to F3, and the number keys do not pick in a choice of cards (both as of 2026-05-28); an Ego Skill can be used again after a Breakdown; the mobile client lacks the Keybinds tab, not every shortcut; three phrases in Simplified Chinese.
 ## 2026-12-23: daily watch, the Season 6 notice held
 
 - Claude Opus 5.6 read the 12/23 update notice (14690654) and held it: build 166 lacks the names of Season 6 in all four client languages, and `pipeline/build_updates.py` stops on a trial record of the season. No page changed. `SOURCES.md` lists what the notice adds and which pages to recheck once a build with Season 6 is pinned.

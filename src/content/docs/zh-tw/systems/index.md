@@ -32,6 +32,7 @@ sources:
 
 | 系統 | 主要數值 |
 | --- | --- |
+| [操作方法](/zh-tw/systems/controls/) | 卡牌 1–8、自我意識技能 F1–F3、結束回合 E（2026-05-05） |
 | [升級經驗值與升階材料](/zh-tw/systems/growth/) | 戰鬥員最高 62 級，夥伴最高 60 級 |
 | [記憶碎片](/zh-tw/systems/memory-fragments/) | 6 個欄位、5 種稀有度 |
 | [記憶碎片套裝](/zh-tw/systems/memory-fragment-sets/) | 22 種共用套裝 |

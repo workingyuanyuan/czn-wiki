@@ -59,6 +59,7 @@ sources:
 ## 시스템
 
 - [시스템](/ko/systems/)
+- [조작법](/ko/systems/controls/)
 - [레벨 업 경험치와 진급 재료](/ko/systems/growth/)
 - [기억의 조각](/ko/systems/memory-fragments/)
 - [기억의 조각 세트](/ko/systems/memory-fragment-sets/)
