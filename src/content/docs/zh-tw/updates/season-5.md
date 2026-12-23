@@ -3,7 +3,7 @@ title: "第 5 季：雪上凝結的約定"
 description: "銀河系災害第 5 季「雪上凝結的約定」2026-09-30 開始，新增 4 名戰鬥員。"
 appliesTo: "《卡厄思夢境》國際服；2026-09-30 至 2026-12-02 的更新公告"
 caveat: "日期是國際服的更新日；中國大陸國服的賽季日期不同。"
-lastVerified: 2026-12-11
+lastVerified: 2026-12-23
 aliases:
   - "Season 5: A Promise Upon the Snow"
   - "第 5 季：A Promise Upon the Snow"
@@ -32,6 +32,7 @@ sources:
 | 項目 | 內容 |
 | --- | --- |
 | 開始 | 2026-09-30 |
+| 結束 | 2026-12-23 |
 | 賽季卡厄思 | 天上防護牆 |
 
 ## 劇情章節
