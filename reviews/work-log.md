@@ -5,7 +5,8 @@ Who wrote and checked what. Newest first.
 ## 2026-12-23: daily watch, the Season 6 notice held
 
 - Claude Opus 5.6 read the 12/23 update notice (14690654) and held it: build 166 lacks the names of Season 6 in all four client languages, and `pipeline/build_updates.py` stops on a trial record of the season. No page changed. `SOURCES.md` lists what the notice adds and which pages to recheck once a build with Season 6 is pinned.
-- `build_systems.py`, `build_updates.py` and `build_pages.py` on a scratch copy, with the tables of build 166 and BWIKI read again, gave the committed pages and sidebar files (2,017 files compared) apart from `lastVerified`. No second reader checked the summary of the notice.
+- `build_systems.py`, `build_updates.py` and `build_pages.py` on a scratch copy, with the tables of build 166 and BWIKI read again, gave the committed pages and sidebar files (2,017 files compared) apart from `lastVerified`.
+- Second reader, attended (Claude Opus 5.6, which wrote none of the above): read the whole notice again through the STOVE API (updated 12/23 02:41) and compared every name, count and date of the summary: all correct. The hold stands: the four client texts of build 166 lack the Season 6 keys and names, and a trial record stops `build_updates.py`. Added to `SOURCES.md` what the summary left out that touches existing pages, and that Season 5's end date does not have to wait for a build. No page changed.
 
 ## 2026-12-22: Level EXP and Promotion costs, second review
 
