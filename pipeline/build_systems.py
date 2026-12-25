@@ -22,10 +22,9 @@ import controls as CONTROLS
 import growth as GROWTH
 import tables as T
 import wikitext as W
+from build_updates import BW_PIECES, client_src as src, prefix
 
 ROOT, DOCS, LANGS, PINS = B.ROOT, B.DOCS, B.LANGS, B.PINS
-_bwp = ROOT / "cache" / "bwiki" / "pages.json"
-BW_PIECES = (json.loads(_bwp.read_text()).get("pieces") or {}) if _bwp.exists() else {}
 BW_PIECE_URL = "https://wiki.biligame.com/czn/%E8%AE%B0%E5%BF%86%E7%A2%8E%E7%89%87"
 RARITIES = ["common", "uncommon", "rare", "legend", "unique"]
 # Simplified Chinese words: BWIKI's rarity words (its card pages); the rest are the site's own labels.
@@ -165,15 +164,6 @@ def label(k, lang, game_key=None):
     if v is None and game_key:
         v = g(game_key, lang)
     return v or L[k]["en"]
-
-
-def prefix(lang):
-    folder = LANGS[lang][0]
-    return f"/{folder}" if folder else ""
-
-
-def src(tables):
-    return {"title": f"Client data build {PINS['build_number']}: {tables}", "url": PINS["host"] + PINS["build"] + "/main/manifest.ssra.zst"}
 
 
 def page(title, desc, caveat, srcs, aliases, body, lang):
