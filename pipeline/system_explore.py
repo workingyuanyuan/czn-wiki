@@ -19,9 +19,7 @@ words where the mainland service gives no name (BWIKI for cards).
 
 import json
 import re
-import sys
 from collections import Counter, defaultdict
-from pathlib import Path
 
 import build_pages as B
 import build_systems as S
@@ -30,7 +28,6 @@ import tables as T
 
 ROOT, LANGS, PINS = B.ROOT, B.LANGS, B.PINS
 table, ids = S.table, S.ids
-LANG_ORDER = list(LANGS)
 # Option labels are the game's own expression; the owner has not chosen to show them (../AGENTS.md).
 SHOW_OPTION_LABELS = False
 
@@ -130,7 +127,6 @@ for chaos in CHAOS:
         raise ValueError(f"Changed Save Data season for {chaos['id']}")
 EXP = rows("chaos_exploration@chaos_exploration.db")
 DISC = rows("chaos_exploration@discovery.db")
-COLL = rows("chaos_collection@chaos_collection.db")
 C_ENC = rows("chaos_collection_encounter@chaos_collection_encounter.db")
 C_MON = rows("chaos_collection_monster@chaos_collection_monster.db")
 C_BOSS = rows("chaos_collection_boss@chaos_collection_boss.db")
@@ -192,18 +188,15 @@ def unlock(cond_ids, lang):
 # ---------- labels the site writes ----------
 
 L = {
-    "applies": S.L["applies"],
     "acc_lv": {"en": "Account Lv. {n}", "zh-TW": "帳號 Lv.{n}", "zh-CN": "账号 Lv.{n}", "ja": "アカウント Lv.{n}", "ko": "계정 Lv.{n}"},
     "prev_clear": {"en": "previous level cleared", "zh-TW": "通關前一難度", "zh-CN": "通关前一难度", "ja": "前の難易度をクリア", "ko": "이전 난이도 클리어"},
     "chaos": {"en": "Chaos", "zh-TW": "卡厄思", "zh-CN": "卡厄思", "ja": "カオス", "ko": "카오스"},
     "size": {"en": "Size", "zh-TW": "規模", "zh-CN": "规模", "ja": "規模", "ko": "규모"},
     "sizes": {"CHAOS_S": {"en": "S", "zh-TW": "S", "zh-CN": "S", "ja": "S", "ko": "S"}, "CHAOS_M": {"en": "M", "zh-TW": "M", "zh-CN": "M", "ja": "M", "ko": "M"}, "CHAOS_XL": {"en": "XL", "zh-TW": "XL", "zh-CN": "XL", "ja": "XL", "ko": "XL"}},
     "season": {"en": "Season", "zh-TW": "賽季", "zh-CN": "赛季", "ja": "シーズン", "ko": "시즌"},
-    "fact": S.L["fact"],
     "level": {"en": "Level", "zh-TW": "等級", "zh-CN": "等级", "ja": "レベル", "ko": "레벨"},
     "next": {"en": "Points to next level", "zh-TW": "升至下一級所需點數", "zh-CN": "升至下一级所需点数", "ja": "次のレベルまでのポイント", "ko": "다음 레벨까지 포인트"},
     "total": {"en": "Total points", "zh-TW": "累計點數", "zh-CN": "累计点数", "ja": "累計ポイント", "ko": "누적 포인트"},
-    "reward": {"en": "Reward", "zh-TW": "獎勵", "zh-CN": "奖励", "ja": "報酬", "ko": "보상"},
     "rewards": {"en": "Rewards", "zh-TW": "獎勵", "zh-CN": "奖励", "ja": "報酬", "ko": "보상"},
     "type": {"en": "Type", "zh-TW": "類型", "zh-CN": "类型", "ja": "種類", "ko": "종류"},
     "name": B.L["name"],
@@ -239,10 +232,8 @@ L = {
     "difficulty": {"en": "Difficulty", "zh-TW": "難度", "zh-CN": "难度", "ja": "難易度", "ko": "난이도"},
     "unlock": {"en": "Unlock", "zh-TW": "解鎖條件", "zh-CN": "解锁条件", "ja": "解放条件", "ko": "해금 조건"},
     "enemy_lv": {"en": "Enemy level", "zh-TW": "敵人等級", "zh-CN": "敌人等级", "ja": "敵レベル", "ko": "적 레벨"},
-    "cost": B.L["cost"],
     "floor": {"en": "Floor", "zh-TW": "樓層", "zh-CN": "楼层", "ja": "階層", "ko": "층"},
     "floors": {"en": "Floors", "zh-TW": "樓層", "zh-CN": "楼层", "ja": "階層", "ko": "층"},
-    "wave": {"en": "Wave battle", "zh-TW": "波次戰鬥", "zh-CN": "波次战斗", "ja": "ウェーブ戦", "ko": "웨이브 전투"},
     "stage_kind": {"en": "Stage", "zh-TW": "關卡", "zh-CN": "关卡", "ja": "ステージ", "ko": "스테이지"},
     "chapter": {"en": "Chapter", "zh-TW": "章節", "zh-CN": "章节", "ja": "章", "ko": "챕터"},
     "stages": {"en": "Stages", "zh-TW": "關卡數", "zh-CN": "关卡数", "ja": "ステージ数", "ko": "스테이지 수"},
@@ -280,7 +271,6 @@ L = {
     "drops": {"en": "Drops shown", "zh-TW": "顯示的掉落", "zh-CN": "显示的掉落", "ja": "表示されるドロップ", "ko": "표시 드롭"},
     "bg_sd": {"en": "Save Data background", "zh-TW": "存檔資料背景", "zh-CN": "存档背景", "ja": "セーブデータの背景", "ko": "세이브 데이터 배경"},
     "bg_id": {"en": "ID Card background", "zh-TW": "身分證背景", "zh-CN": "身份证背景", "ja": "IDカードの背景", "ko": "ID 카드 배경"},
-    "tier_title": {"en": "Promotion title", "zh-TW": "升階稱號", "zh-CN": "升阶称号", "ja": "昇級称号", "ko": "승급 칭호"},
 }
 
 
@@ -682,7 +672,6 @@ L.update({
 
 EMB = rows("embody_chaos_define@embody_chaos_define.db")
 EMB_L = rows("embody_chaos_list@embody_chaos_list.db")
-EMB_R = rows("embody_chaos_reward@embody_chaos_reward.db")
 
 
 def manifestation_page(lang):
