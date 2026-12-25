@@ -31,10 +31,6 @@ table = S.table
 
 # ---------------------------------------------------------------- helpers
 
-def tags(s):
-    return re.sub(r"<[^>]*>", "", s.replace("<br>", " ")).strip() if s else s
-
-
 def tx(lang):
     tl = LANGS[lang][1]
     return T.text(tl) if tl else None
@@ -90,10 +86,6 @@ def rewards(pairs, lang):
 
 def slots(row, item_key, count_key, k):
     return [(row[item_key.format(i)], row[count_key.format(i)]) for i in range(1, k + 1)]
-
-
-def P(lang):
-    return S.prefix(lang)
 
 
 def lab(k, lang, **kw):
@@ -863,11 +855,11 @@ def pool_page(lang):
     assert all(c in RELEASED for c in ssr_c) and all(c in RELEASED for c in sr_c), "unreleased combatant in the standard pool"
     assert all(p in PARTNERS for p in ssr_s), "unpublished ★5 partner in the standard pool"
     named_s = {"sr": all(p in PARTNERS for p in sr_s), "r": all(p in PARTNERS for p in r_s)}
-    p = P(lang)
+    p = S.prefix(lang)
     star = B.L["star"][lang]
     cname = lambda c: f"[{B.names_of(c)[lang] or B.names_of(c)['en']}]({p}/combatants/{RELEASED[c]['slug']}/)"
     pname = lambda c: f"[{B.pnames(c)[lang] or B.pnames(c)['en']}]({p}/partners/{PARTNERS[c]['slug']}/)"
-    rc, rs = tags(gw(gc["name"], lang)), tags(gw(gs["name"], lang))
+    rc, rs = gw(gc["name"], lang), gw(gs["name"], lang)
     pools = [[star.format(n=5) + " " + lab("combatant", lang), len(ssr_c), rc],
              [star.format(n=5) + " " + lab("partner", lang), len(ssr_s), rs],
              [star.format(n=4) + " " + lab("combatant", lang), len(sr_c), f"{rc}{SEP[lang]}{rs}"],
@@ -981,7 +973,7 @@ TITLE = {"captain-level": "t_level", "captain-tasks": "t_tasks", "captain-achiev
 
 
 def hub_page(lang):
-    p = P(lang)
+    p = S.prefix(lang)
     _, dt = task_rows(DA, lang)
     _, wt = task_rows(WA, lang)
     sync = sync_rows()
