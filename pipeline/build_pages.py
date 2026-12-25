@@ -1066,7 +1066,6 @@ def main_partners():
 def main_sidebar():
     """src/sidebar.json: the pages of each sidebar group in order, newest first (astro.config.mjs)."""
     comb = sorted(RELEASED.values(), key=lambda r: (r["date"], r["slug"]), reverse=True)
-    comb = sorted(comb, key=lambda r: r["date"], reverse=True)
     part = sorted(PARTNERS.items(), key=lambda x: (x[1].get("date") or "", RARITY_STARS.get(pbase[x[0]]["rarity"]) or 0), reverse=True)
     out = {"combatants": [r["slug"] for r in comb], "partners": [r["slug"] for _, r in part]}
     (ROOT / "src" / "sidebar.json").write_text(json.dumps(out, indent=1) + "\n")
