@@ -12,7 +12,7 @@ import tables as T
 from pagetext import cell
 
 
-labels = B.labels
+labels, table = B.labels, S.GROWTH.table
 
 
 def text(key, lang):
@@ -214,12 +214,6 @@ def stage_rewards(nodes):
     # Only combine stages with identical rewards, including hidden endings.
     common, = amounts
     return dict(common)
-
-
-def table(labels, rows):
-    def line(values):
-        return "| " + " | ".join(values) + " |"
-    return [line(labels), line(["---"] * len(labels)), *map(line, rows), ""]
 
 
 def sources(ids):
