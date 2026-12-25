@@ -17,7 +17,6 @@ that no official notice names (their counts are given).
 import glob
 import json
 import re
-import sys
 from pathlib import Path
 
 import build_pages as B
@@ -28,7 +27,6 @@ import tables as T
 
 ROOT, LANGS, PINS = B.ROOT, B.LANGS, B.PINS
 table = S.table
-DOCS = B.DOCS
 
 
 # ---------------------------------------------------------------- helpers
@@ -49,7 +47,6 @@ def gw(key, lang):
     if not v:
         raise SystemExit(f"captain: no text for {key} in {lang}")
     v = re.sub(r"<[^>]*>", "", v.replace("<br>", " ")).strip()
-    USED.setdefault(lang, set()).add(v)
     return v
 
 
@@ -61,9 +58,6 @@ assert PINS["build_number"] == VERIFIED_BUILD, "recheck Captain facts and verifi
 def page(*args):
     markdown = S.page(*args).rstrip() + "\n"
     return markdown.replace(f"lastVerified: {B.TODAY}\n", f"lastVerified: {VERIFIED_ON}\n", 1)
-
-
-USED = {}  # every client string the pages show, per language (for check_prose's list of client text)
 
 
 ITEM = {}
@@ -151,7 +145,6 @@ L = {
     "ch": {"en": "Ch. {0} {1} {2}", "zh-TW": "第 {0} 章 {1} {2}", "zh-CN": "第 {0} 章 {1} {2}", "ja": "第{0}章 {1} {2}", "ko": "{0}장 {1} {2}"},
     "promo_mission": {"en": "Promotion Mission: {0}", "zh-TW": "升階任務：{0}", "zh-CN": "升阶任务：{0}", "ja": "昇格任務：{0}", "ko": "진급 임무: {0}"},
     "first_chaos": {"en": "First run of Chaos Manifestation: {0}", "zh-TW": "首次進行卡厄思顯現「{0}」", "zh-CN": "首次进行卡厄思显现「{0}」", "ja": "カオス顕現「{0}」の初回プレイ", "ko": "카오스 현현 ‘{0}’ 첫 진행"},
-    "clear_diff": {"en": "clear difficulty {0}", "zh-TW": "通關難度 {0}", "zh-CN": "通关难度 {0}", "ja": "難易度 {0} をクリア", "ko": "난이도 {0} 클리어"},
     "basin_clear": {"en": "Clear Basin {0} of {1}", "zh-TW": "通關{1}第 {0} 流域", "zh-CN": "通关{1}第 {0} 流域", "ja": "{1}の第 {0} 流域をクリア", "ko": "{1} {0}번째 유역 클리어"},
     "from_start": {"en": "From the start", "zh-TW": "一開始即可使用", "zh-CN": "一开始即可使用", "ja": "最初から使用可能", "ko": "처음부터 사용 가능"},
     "sync_stage": {"en": "Stage {0}", "zh-TW": "第 {0} 階段", "zh-CN": "第 {0} 阶段", "ja": "ステージ {0}", "ko": "{0}단계"},
@@ -178,7 +171,6 @@ SP = {lv: int(AL[str(lv)]["skill_point_count"]) for lv in LEVELS}
 assert all(AL[str(lv)]["fuel_reward_count"] == "0" for lv in LEVELS), "account_level now raises max Aether"
 assert all(AL[str(lv)][f"reward_{i}_link_item_id"] == "-1" for lv in LEVELS for i in (1, 2, 3)), "account_level now carries rewards"
 TOTAL_EXP = sum(EXP[lv] for lv in LEVELS if lv < MAX_LV)
-TOTAL_SP = sum(SP.values())
 assert CM["account_exp_item_id"] == "3900013"  # Coordinates of Record
 
 
