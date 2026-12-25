@@ -283,7 +283,6 @@ LF = {
                  "收集奖励每种礼物只给一次，在战斗员首次收到该礼物时发放。",
                  "収集報酬は、戦闘員がそのプレゼントを初めて受け取ったときに 1 回だけもらえる。",
                  "수집 보상은 전투원이 그 선물을 처음 받을 때 선물마다 한 번 받는다."),
-    "gifts": L5("Favorite gifts", "偏好禮物", "偏好礼物", "好みのプレゼント", "선호 선물"),
     "lv": L5("Affinity Lv {n}", "好感度 {n} 級", "好感度 {n} 级", "好感度 {n}", "호감도 {n}레벨"),
     "unigram": L5("{u} at Affinity Lv", "{u}解鎖的好感度等級", "{u}解锁的好感度等级", "{u}が開く好感度", "{u} 해금 호감도 레벨"),
     "rewards": L5("Rewards", "獎勵", "奖励", "報酬", "보상"),
@@ -321,7 +320,7 @@ def favorites_page(lang):
         pet = PETITE.get(cid)
         rows.append([combatant(cid, lang), sep(lang).join(item(g, lang) for g in gifts), item(pet[1], lang) if pet else "",
                      sep(lang).join(str(x) for x in sorted(UNIGRAM.get(cid, [])))])
-    body = table([L["combatant"][lang], LF["gifts"][lang], LF["lv"][lang].format(n=PETITE_LV), LF["unigram"][lang].format(u=uni)], rows)
+    body = table([L["combatant"][lang], LF["title"][lang], LF["lv"][lang].format(n=PETITE_LV), LF["unigram"][lang].format(u=uni)], rows)
     body += ["", f"## {LF['rewards'][lang]}", ""] + table([L["item"][lang], L["reward"][lang]],
                                                          [[LF["each"][lang], f"{item(ei, lang)} ×{ec}"], [LF["set"][lang].format(k=k), f"{item(si, lang)} ×{sc}"]]) + [""]
     desc = LF["desc"][lang].format(n=len(SETS), k=k, c=ec, s=sc, ci=item(ei, lang), si=item(si, lang))
