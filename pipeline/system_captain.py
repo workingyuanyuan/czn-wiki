@@ -27,6 +27,7 @@ import growth as GROWTH
 import tables as T
 
 ROOT, LANGS, PINS = B.ROOT, B.LANGS, B.PINS
+table = S.table
 DOCS = B.DOCS
 
 
@@ -99,10 +100,6 @@ def slots(row, item_key, count_key, k):
 
 def P(lang):
     return S.prefix(lang)
-
-
-def table(head, rows):
-    return ["| " + " | ".join(head) + " |", "|" + " --- |" * len(head)] + ["| " + " | ".join(str(c) for c in r) + " |" for r in rows]
 
 
 def lab(k, lang, **kw):

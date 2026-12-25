@@ -27,6 +27,7 @@ import tables as T
 
 LANGS = B.LANGS
 LANG_KEYS = list(LANGS)
+table = S.table
 
 CEXP = T.rows("char_growth@char_exp.db")
 CASC = T.rows("char_growth@char_ascend.db")
@@ -256,10 +257,6 @@ def part_link(pid, lang):
 def gw(key, lang):
     """A game word: the client's text in the page's language, English on Simplified Chinese pages."""
     return T.text(tl_of(lang) or "en").get(key)
-
-
-def table(heads, rows):
-    return ["| " + " | ".join(heads) + " |", "|" + " --- |" * len(heads)] + ["| " + " | ".join(str(c) for c in r) + " |" for r in rows]
 
 
 def page(slug, lang, title_key, desc, caveat, tables, body, aliases=()):

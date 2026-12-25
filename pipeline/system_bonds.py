@@ -28,7 +28,7 @@ import tables as T
 
 ROOT, DOCS, LANGS, PINS = B.ROOT, B.DOCS, B.LANGS, B.PINS
 RELEASED = B.RELEASED
-page, src, text_src, prefix, num = S.page, S.src, S.text_src, S.prefix, S.num
+page, src, text_src, prefix, num, table = S.page, S.src, S.text_src, S.prefix, S.num, S.table
 
 
 def tx(lang):
@@ -80,10 +80,6 @@ def by_cid(cids):
 
 def sep(lang):
     return "、" if lang in ("zh-TW", "zh-CN", "ja") else ", "
-
-
-def table(head, rows):
-    return ["| " + " | ".join(head) + " |", "|" + " --- |" * len(head)] + ["| " + " | ".join(str(c) for c in r) + " |" for r in rows]
 
 
 def plain(key, lang="en"):

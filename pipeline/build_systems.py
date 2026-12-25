@@ -200,6 +200,10 @@ def text_src(lang):
     return src(f"text/{LANGS[lang][1] or 'en'}/text.db")
 
 
+def table(head, rows):
+    return ["| " + " | ".join(head) + " |", "|" + " --- |" * len(head)] + ["| " + " | ".join(str(c) for c in r) + " |" for r in rows]
+
+
 # ---- Memory Fragments ----
 
 PO = T.rows("piece_option@piece_option.db")
