@@ -89,7 +89,6 @@ def ints(s):
 L5 = lambda en, tw, cn, ja, ko: {"en": en, "zh-TW": tw, "zh-CN": cn, "ja": ja, "ko": ko}
 
 L = {
-    "applies": S.L["applies"],
     "level": L5("Level", "等級", "等级", "レベル", "레벨"),
     "exp_next": L5("Affinity EXP to next level", "升至下一級的好感度經驗", "升至下一级的好感度经验", "次のレベルまでの好感度経験値", "다음 레벨까지 호감도 경험치"),
     "exp_total": L5("Total Affinity EXP", "累計好感度經驗", "累计好感度经验", "累計好感度経験値", "누적 호감도 경험치"),
@@ -103,7 +102,6 @@ L = {
     "value": B.L["value"],
     "rarity": B.L["rarity"],
     "combatant": L5("Combatant", "戰鬥員", "战斗员", "戦闘員", "전투원"),
-    "per_rank": L5("by rank", "依階級", "依阶级", "ランク別", "랭크별"),
 }
 
 PCT = lambda v: f"{num(v)}%"
@@ -156,7 +154,6 @@ def bonus_cell(r, lang):
 
 # Simplified Chinese stat words: the site's own labels (BWIKI gives none for these).
 ZH_STAT = {"S_ATK_INC_ADD_OUT": "攻击力", "S_DEF_INC_ADD_OUT": "防御力", "S_HP_INC_ADD_OUT": "生命值"}
-CN_WORD = {"ui_text_friendship": "好感度"}
 
 
 def word(key, lang, cn):
@@ -165,7 +162,6 @@ def word(key, lang, cn):
 
 
 LA = {
-    "title": None,  # client word ui_text_friendship
     "desc": L5("Affinity with the Captain ranges from 1 to {m}, and each level gained gives a stat bonus and {i} ×{c}.",
                "好感度是戰鬥員與艦長的羈絆，從 1 級到 {m} 級；每升一級獲得能力值加成與{i} ×{c}。",
                "好感度是战斗员与舰长的羁绊，从 1 级到 {m} 级；每升一级获得属性加成与 {i} ×{c}。",
@@ -438,7 +434,6 @@ def level_values():
 LEVEL_VALUES = level_values()
 
 LR = {
-    "title": None,  # client tt_outgame@title@ref@town_07
     "desc": L5("Ark City's Research Facility has {n} nodes with {r} ranks in all, each rank bought with {i}.",
                "方舟都市的研究設施共有 {n} 個節點、{r} 個階級，每個階級以{i}解鎖。",
                "方舟都市的研究设施共有 {n} 个节点、{r} 个阶级，每个阶级以 {i} 解锁。",
@@ -619,7 +614,6 @@ def research_page(lang):
 POL = T.rows("town_policy@town_policy.db")
 CAL = T.rows("town_policy_calamity@town_policy_calamity.db")
 LK = {
-    "title": None,  # client tt_outgame@title@ref@town_01
     "desc": L5("Ark City, on the SS Nightmare, is where the Captain takes combatants on Excursions and approves policies.",
                "方舟都市是夢境號上的都市，艦長在此帶戰鬥員外出並批准政策。",
                "方舟都市是梦境号上的都市，舰长在此带战斗员外出并批准政策。",
@@ -634,21 +628,17 @@ LK = {
     "area": L5("Area", "區域", "区域", "エリア", "구역"),
     "places": L5("Places", "地點", "地点", "場所", "장소"),
     "gifts": L5("Excursion rewards", "外出獎勵", "外出奖励", "お出かけ報酬", "외출 보상"),
-    "produce": L5("Area production", "區域生產", "区域生产", "エリア生産", "구역 생산"),
     "open": L5("open from the start", "一開始即開放", "一开始即开放", "最初から開放", "처음부터 개방"),
-    "excursion": None,  # client tt_outgame@title@ref@town_09
     "ok": L5("Affinity EXP on success", "成功時的好感度經驗", "成功时的好感度经验", "成功時の好感度経験値", "성공 시 호감도 경험치"),
     "fail": L5("Affinity EXP on failure", "失敗時的好感度經驗", "失败时的好感度经验", "失敗時の好感度経験値", "실패 시 호감도 경험치"),
     "passes": L5("{0} held at most", "{0}持有上限", "{0}持有上限", "{0}の所持上限", "{0} 보유 상한"),
     "appear": L5("Combatants appearing", "出現的戰鬥員", "出现的战斗员", "現れる戦闘員", "나오는 전투원"),
     "guide": L5("Confirm all Excursions in one combatant’s Collection", "在圖鑑確認一名戰鬥員的全部外出", "在图鉴确认一名战斗员的全部外出", "戦闘員 1 人のお出かけを図鑑ですべて確認", "전투원 1명의 모든 외출을 도감에서 확인"),
-    "policies": L5("Policies", "政策", "政策", "政策", "정책"),
     "grade": L5("Grade", "等級", "等级", "等級", "등급"),
     "share": L5("Base share at Administrative Index level {0}", "行政指數 {0} 級時的基礎比例", "行政指数 {0} 级时的基础比例", "行政指数レベル {0} の基本割合", "행정 지수 {0}레벨 기본 비율"),
     "slots": L5("Policy slots", "政策欄位", "政策栏位", "政策枠", "정책 슬롯"),
     "charge": L5("Minutes per new policy", "產生新政策所需分鐘", "产生新政策所需分钟", "新しい政策までの分", "새 정책까지 분"),
     "start_max": L5("{0} at start, {1} with research", "初始 {0}，研究後 {1}", "初始 {0}，研究后 {1}", "最初 {0}、研究で {1}", "처음 {0}, 연구 후 {1}"),
-    "calamity": None,  # client tt_outgame@title@ref@town_13
     "cal": L5("Calamity", "災難", "灾难", "災害", "재난"),
     "days": L5("Days", "天數", "天数", "日数", "일수"),
     "goals": L5("Objectives: keep at or above", "目標：維持在以下數值以上", "目标：维持在以下数值以上", "目標：次の数値以上を維持", "목표: 이상 유지"),
