@@ -27,7 +27,7 @@ import enemy_names as EN
 import tables as T
 
 ROOT, LANGS, PINS = B.ROOT, B.LANGS, B.PINS
-table, ids = S.table, S.ids
+rows, table, ids = T.rows, S.table, S.ids
 # Option labels are the game's own expression; the owner has not chosen to show them (../AGENTS.md).
 SHOW_OPTION_LABELS = False
 
@@ -91,10 +91,6 @@ def card_name(cid, lang):
     if cid in B.cards:
         return B.card_name(cid, tl(lang)) or B.card_name(cid, "en")
     return G(f"card@name@{cid}", lang) or cid
-
-
-def rows(pattern):
-    return T.rows(pattern)
 
 
 def cell(s):
@@ -457,12 +453,8 @@ def options_cell(enc_id, lang, unknown):
 
 # ---------- common page parts ----------
 
-def text_src(lang):
-    return S.text_src(lang)
-
-
 def page(title, desc, caveat, tables, aliases, body, lang, extra_sources=()):
-    srcs = [S.src(tables), text_src(lang), *extra_sources]
+    srcs = [S.src(tables), S.text_src(lang), *extra_sources]
     return S.page(title, desc, caveat, srcs, aliases, body, lang).rstrip() + "\n"
 
 
