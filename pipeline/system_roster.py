@@ -227,22 +227,14 @@ def tl_of(lang):
     return LANGS[lang][1]
 
 
-def prefix(lang):
-    return S.prefix(lang)
-
-
-def num(x):
-    return S.num(x)
-
-
 def comb_link(cid, lang):
     names = B.names_of(cid)
-    return f"[{names[lang] or names['en']}]({prefix(lang)}/combatants/{B.RELEASED[cid]['slug']}/)"
+    return f"[{names[lang] or names['en']}]({S.prefix(lang)}/combatants/{B.RELEASED[cid]['slug']}/)"
 
 
 def part_link(pid, lang):
     names = B.pnames(pid)
-    return f"[{names[lang] or names['en']}]({prefix(lang)}/partners/{B.PARTNERS[pid]['slug']}/)"
+    return f"[{names[lang] or names['en']}]({S.prefix(lang)}/partners/{B.PARTNERS[pid]['slug']}/)"
 
 
 def gw(key, lang):
@@ -312,7 +304,7 @@ def levels_page(lang):
     for cid in released():
         lg = level_gains(B.combatants[cid]["link_combatant_level_group"], CLEVEL, top)
         assert B.combatants[cid]["link_combatant_ascend_group"] == "dev_ascend"
-        rows.append([comb_link(cid, lang)] + ["+" + num(lg[s]) for s in stats] + ["+" + num(asc[s]) for s in stats])
+        rows.append([comb_link(cid, lang)] + ["+" + S.num(lg[s]) for s in stats] + ["+" + S.num(asc[s]) for s in stats])
     body += table(heads, rows) + ["", f"- [{GROWTH.TITLE[lang]}]({S.prefix(lang)}/systems/growth/)", ""]
     desc = lab("lv_desc", lang, max=top, p=pc)
     return page("roster-levels", lang, "lv_title", desc, lab("lv_caveat", lang),
@@ -352,8 +344,8 @@ def potential_page(lang):
             totals["cur"] += int(q["require_basic_currency_count"])
             for n, m in enumerate(mats, 1):
                 totals[n] += int(m or 0)
-            rows.append([num_.replace("_", "-"), lv, asc, num(q["require_basic_currency_count"])] + mats)
-    rows.append([f"**{lab('total', lang)}**", "", "", num(totals["cur"])] + [str(totals[n]) if totals[n] else "" for n in range(1, 7)])
+            rows.append([num_.replace("_", "-"), lv, asc, S.num(q["require_basic_currency_count"])] + mats)
+    rows.append([f"**{lab('total', lang)}**", "", "", S.num(totals["cur"])] + [str(totals[n]) if totals[n] else "" for n in range(1, 7)])
     body += table(heads, rows) + ["", f"## {lab('slots', lang)}", ""]
     by_attr = {}
     for cid in released():
@@ -554,7 +546,7 @@ def partners_page(lang):
         lg = level_gains(c["link_partner_level_group"], PLEVEL, top)
         ag = ascend_gains(c["link_partner_ascend_group"], PASCEND)
         rows.append([part_link(p, lang)] + [B.stat_value(s, c[defaults[s]]) for s in stats] +
-                    ["+" + num(lg[s]) for s in stats] + ["+" + num(ag[s]) for s in stats])
+                    ["+" + S.num(lg[s]) for s in stats] + ["+" + S.num(ag[s]) for s in stats])
     body += table(heads, rows)
     body += ["", f"## {lab('explore', lang)}", ""]
     users = defaultdict(list)
@@ -653,7 +645,7 @@ def fact(slug, lang, k):
 
 def landing_page(lang):
     k = counts()
-    rows = [[f"[{lab(key, lang)}]({prefix(lang)}/systems/{slug}/)", fact(slug, lang, k)] for slug, (key, _) in SUBPAGES.items()]
+    rows = [[f"[{lab(key, lang)}]({S.prefix(lang)}/systems/{slug}/)", fact(slug, lang, k)] for slug, (key, _) in SUBPAGES.items()]
     body = table([lab("page", lang), lab("fact", lang)], rows) + [""]
     desc = lab("desc", lang, max=k["max"], p=k["p"], n=k["n_nodes"], s=k["s"])
     tables = "char_ascend, combatant_ascend, potential_node, combatant_limit_break, dice_technique, collapse_passive, char_partner"
