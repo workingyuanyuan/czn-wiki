@@ -45,8 +45,6 @@ const VIEW = /^https:\/\/page\.onstove\.com\/chaoszeronightmare\/en\/view\/(\d+)
 
 const json = (path, fallback) => (existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : fallback);
 
-class NotMade extends Error {}
-
 async function fetchOk(url, init = {}) {
 	let last;
 	for (let attempt = 0; attempt < 2; attempt++) {
@@ -57,18 +55,18 @@ async function fetchOk(url, init = {}) {
 			last = e;
 		}
 	}
-	throw new NotMade(`${url}: ${last?.message}`);
+	throw new Error(`${url}: ${last?.message}`);
 }
 
 async function getJson(url) {
 	const res = await fetchOk(url);
-	if (!res.ok) throw new NotMade(`${url} answered ${res.status}`);
+	if (!res.ok) throw new Error(`${url} answered ${res.status}`);
 	return res.json();
 }
 
 async function board(id) {
 	const data = await getJson(`${API}/article_group/BOARD/${id}/article/list?content_yn=N&summary_yn=N&sort_type_code=LATEST&translation_yn=N&page=1&size=30`);
-	if (data.code !== 0 || !Array.isArray(data.value?.list)) throw new NotMade(`board ${id}: unexpected answer`);
+	if (data.code !== 0 || !Array.isArray(data.value?.list)) throw new Error(`board ${id}: unexpected answer`);
 	return data.value.list.map((a) => String(a.article_id));
 }
 
