@@ -21,9 +21,7 @@ trigger token is left out.
 
 import json
 import re
-import sys
 from collections import Counter
-from pathlib import Path
 
 import build_pages as B
 import build_systems as S
