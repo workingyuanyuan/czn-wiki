@@ -784,7 +784,7 @@ def aether_page(lang):
     body = [f"## {lab('refill', lang)}", ""] + table([lab("spend", lang), lab("amount", lang), a, lab("limit_day", lang)], refill) + ["",
             f"### {lab('cry_steps', lang)}", ""] + table([lab("nth", lang), cry], [[i + 1, x] for i, x in enumerate(steps)]) + ["",
             f"## {lab('exchange', lang)}", ""] + table([lab("get", lang), lab("amount", lang), a, lab("hold", lang)], exch) + ["",
-            f"## {lab('holdlim', lang)}", ""] + table([lab("item_col", lang), lab("hold", lang)], [[item(k, lang), n(v["amount_limit_count"])] for k, v in LIM.items() if k not in exchange_caps]) + [""]
+            f"## {lab('holdlim', lang)}", ""] + table([lab("get", lang), lab("hold", lang)], [[item(k, lang), n(v["amount_limit_count"])] for k, v in LIM.items() if k not in exchange_caps]) + [""]
     body += [f"## {item('3930007', lang)}", "",
              {"en": "Aether Cells accumulate only while normal Aether is full, at one per 18 minutes, up to 2,400. They can be spent once normal Aether drops below its cap.",
               "zh-TW": "一般埃忒耳滿額期間，每 18 分鐘補充 1 個埃忒耳槽，最多存放 2,400 個。一般埃忒耳低於上限才可使用埃忒耳槽。",
@@ -800,11 +800,9 @@ def aether_page(lang):
     gain = int(r["recharge_count"])
     desc = {"en": f"Aether is the stamina of Simulation and other modes; {k} daily refills of {gain} cost {min(steps)} to {max(steps)} Crystals each.",
             "zh-TW": f"埃忒耳是模擬等模式消耗的體力；每天可用水晶補充 {k} 次，每次 {gain}，花費 {min(steps)} 至 {max(steps)} 水晶。",
-            "zh-CN": f"Aether 是模拟等模式消耗的体力；每天可用水晶补充 {k} 次，每次 {gain}，花费 {min(steps)} 至 {max(steps)} 水晶。",
+            "zh-CN": f"「{a}」是模拟等模式消耗的体力；每天可用「{cry}」补充 {k} 次，每次 {gain}，每次 {min(steps)} 至 {max(steps)} 个。",
             "ja": f"エーテルはシミュレーションなどのスタミナ。クリスタルでの回復は 1 日 {k} 回、1 回 {gain}、{min(steps)}～{max(steps)} 個。",
             "ko": f"에테르는 시뮬레이션 등의 스태미나다. 크리스탈 충전은 하루 {k}회, 1회 {gain}, 크리스탈 {min(steps)}~{max(steps)}개가 든다."}[lang]
-    if lang == "zh-CN":
-        desc = f"「{a}」是模拟等模式消耗的体力；每天可用「{cry}」补充 {k} 次，每次 {gain}，每次 {min(steps)} 至 {max(steps)} 个。"
     cav = {"en": f"The Crystal price increases after every two refills. All {k} cost {total} Crystals.",
            "zh-TW": f"每補充兩次後，水晶價格提高。{k} 次合計 {total} 水晶。",
            "zh-CN": f"每补充两次后，用「{cry}」补充的价格提高。{k} 次合计 {total} 个。",
@@ -824,7 +822,6 @@ L.update({
     "nth": {"en": "Refill", "zh-TW": "次數", "zh-CN": "次数", "ja": "回数", "ko": "횟수"},
     "exchange": {"en": "Items bought with Aether", "zh-TW": "以埃忒耳兌換的道具", "zh-CN": "以 Aether 兑换的道具", "ja": "エーテルで交換するアイテム", "ko": "에테르로 교환하는 아이템"},
     "get": {"en": "Item", "zh-TW": "道具", "zh-CN": "道具", "ja": "アイテム", "ko": "아이템"},
-    "item_col": {"en": "Item", "zh-TW": "道具", "zh-CN": "道具", "ja": "アイテム", "ko": "아이템"},
     "hold": {"en": "Hold limit", "zh-TW": "持有上限", "zh-CN": "持有上限", "ja": "所持上限", "ko": "보유 한도"},
     "holdlim": {"en": "Hold limits on purchases", "zh-TW": "購買時的持有上限", "zh-CN": "购买时的持有上限",
                 "ja": "購入時の所持上限", "ko": "구매 시 보유 한도"},
