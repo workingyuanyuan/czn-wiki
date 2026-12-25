@@ -270,20 +270,11 @@ def promo_count():
     return max(int(r["ascend"]) for r in CASC.values())
 
 
-def level_gains(group, rows, top):
-    """Sums of the stat values of a level group's rows for levels 2 to `top`, by stat."""
+def gains(group, rows, field, low, high=float("inf")):
+    """Sums of the stat values of a group's rows whose `field` (level or ascend) is `low` to `high`, by stat."""
     out = defaultdict(float)
     for r in rows.values():
-        if r["group"] == group and 2 <= int(r["level"]) <= top:
-            for n in (1, 2, 3):
-                out[r[f"stat{n}_link_stat_list_id"]] += float(r[f"stat{n}_value"])
-    return out
-
-
-def ascend_gains(group, rows):
-    out = defaultdict(float)
-    for r in rows.values():
-        if r["group"] == group and int(r["ascend"]) >= 1:
+        if r["group"] == group and low <= int(r[field]) <= high:
             for n in (1, 2, 3):
                 out[r[f"stat{n}_link_stat_list_id"]] += float(r[f"stat{n}_value"])
     return out
@@ -300,9 +291,9 @@ def levels_page(lang):
     heads = [lab("combatant", lang)] + [f"{stat_name(s, lang)} ({lab('levels_gain', lang, m=top)})" for s in stats] + \
             [f"{stat_name(s, lang)} ({lab('promos_gain', lang, p=pc)})" for s in stats]
     rows = []
-    asc = ascend_gains("dev_ascend", CASCEND)
+    asc = gains("dev_ascend", CASCEND, "ascend", 1)
     for cid in released():
-        lg = level_gains(B.combatants[cid]["link_combatant_level_group"], CLEVEL, top)
+        lg = gains(B.combatants[cid]["link_combatant_level_group"], CLEVEL, "level", 2, top)
         assert B.combatants[cid]["link_combatant_ascend_group"] == "dev_ascend"
         rows.append([comb_link(cid, lang)] + ["+" + S.num(lg[s]) for s in stats] + ["+" + S.num(asc[s]) for s in stats])
     body += table(heads, rows) + ["", f"- [{GROWTH.TITLE[lang]}]({S.prefix(lang)}/systems/growth/)", ""]
@@ -543,8 +534,8 @@ def partners_page(lang):
     rows = []
     for p in partners():
         c = B.pchar[p]
-        lg = level_gains(c["link_partner_level_group"], PLEVEL, top)
-        ag = ascend_gains(c["link_partner_ascend_group"], PASCEND)
+        lg = gains(c["link_partner_level_group"], PLEVEL, "level", 2, top)
+        ag = gains(c["link_partner_ascend_group"], PASCEND, "ascend", 1)
         rows.append([part_link(p, lang)] + [B.stat_value(s, c[defaults[s]]) for s in stats] +
                     ["+" + S.num(lg[s]) for s in stats] + ["+" + S.num(ag[s]) for s in stats])
     body += table(heads, rows)
