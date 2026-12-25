@@ -446,7 +446,6 @@ PARTNER_GROWTH_TABLES = "supporter_info, stat_list, partner_ego_passive, partner
 GL = {
     "base": {"en": "Base stats", "zh-TW": "基礎數值", "zh-CN": "基础数值", "ja": "基礎ステータス", "ko": "기본 능력치"},
     "stat": {"en": "Stat", "zh-TW": "能力值", "zh-CN": "能力值", "ja": "ステータス", "ko": "능력치"},
-    "growth": {"en": "Level and Promotion gains", "zh-TW": "等級與升階成長", "zh-CN": "等级与升阶成长", "ja": "レベルと昇格の成長", "ko": "레벨과 진급 성장"},
     "node": {"en": "Node", "zh-TW": "節點", "zh-CN": "节点", "ja": "ノード", "ko": "노드"},
     "values": {"en": "Value by level", "zh-TW": "各等級數值", "zh-CN": "各等级数值", "ja": "レベルごとの値", "ko": "레벨별 수치"},
     "promo": {"en": "Promotion", "zh-TW": "升階", "zh-CN": "升阶", "ja": "昇格", "ko": "진급"},
@@ -462,7 +461,6 @@ GL = {
     "lv1": {"en": "Lv. {a}", "zh-TW": "Lv. {a}", "zh-CN": "Lv. {a}", "ja": "Lv. {a}", "ko": "Lv. {a}"},
     "raised": {"en": "{label} stage {n}: {v}", "zh-TW": "{label}第 {n} 階段：{v}", "zh-CN": "{label}第 {n} 阶段：{v}", "ja": "{label}第{n}段階：{v}", "ko": "{label} {n}단계: {v}"},
     "level": {"en": "Level", "zh-TW": "等級", "zh-CN": "等级", "ja": "レベル", "ko": "레벨"},
-    "from_stage": {"en": "From stage", "zh-TW": "起始階段", "zh-CN": "起始阶段", "ja": "開始段階", "ko": "시작 단계"},
     "cv": {"en": "Voice actor ({0})", "zh-TW": "配音員（{0}）", "zh-CN": "配音演员（{0}）", "ja": "声優（{0}）", "ko": "성우 ({0})"},
     "vo_ko": {"en": "Korean", "zh-TW": "韓語", "zh-CN": "韩语", "ja": "韓国語", "ko": "한국어"},
     "vo_ja": {"en": "Japanese", "zh-TW": "日語", "zh-CN": "日语", "ja": "日本語", "ko": "일본어"},
@@ -474,7 +472,6 @@ GL = {
     "limit": {"zh-CN": "显现自我意识"},
     "collapse": {"zh-CN": "崩溃"},
     "exploration": {"zh-CN": "探索被动"},
-    "promotions": {"zh-CN": "升阶"},
     "date": {"en": "{m} {d}", "zh-TW": "{n} 月 {d} 日", "zh-CN": "{n} 月 {d} 日", "ja": "{n}月{d}日", "ko": "{n}월 {d}일"},
     "stat_link": {"en": "Stat gains by level and Promotion", "zh-TW": "等級與升階的能力值成長", "zh-CN": "等级与升阶的能力值成长", "ja": "レベルと昇格によるステータス成長", "ko": "레벨과 진급에 따른 능력치 성장"},
 }
