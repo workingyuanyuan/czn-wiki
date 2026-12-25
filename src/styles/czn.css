@@ -700,8 +700,7 @@ header.header .sl-flex svg {
 		background: transparent;
 	}
 }
-.sidebar-content .large,
-.sidebar-content summary .large {
+.sidebar-content .large {
 	font-family: var(--czn-display);
 	font-size: 0.85rem;
 	font-weight: 600;
