@@ -56,7 +56,6 @@ PATTERNS_JAKO = {
 }
 # Pages that explain a pattern on purpose.
 ALLOW = {
-    'systems/servers-and-time.md': {'SERVER'},
     'index.md': {'SERVER'},
 }
 
