@@ -49,8 +49,7 @@ async function fetchOk(url, init = {}) {
 	let last;
 	for (let attempt = 0; attempt < 2; attempt++) {
 		try {
-			const res = await fetch(url, { ...init, headers: { 'User-Agent': 'docs-site-upstream-check', ...(init.headers || {}) }, signal: AbortSignal.timeout(60_000) });
-			return res;
+			return await fetch(url, { ...init, headers: { 'User-Agent': 'docs-site-upstream-check', ...(init.headers || {}) }, signal: AbortSignal.timeout(60_000) });
 		} catch (e) {
 			last = e;
 		}
