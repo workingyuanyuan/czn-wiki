@@ -7,31 +7,21 @@ import { sitemapOptions } from './src/lib/sitemap.mjs';
 import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
 import { hastBase, hastFootnotes } from './src/lib/hast-base.mjs';
-import { existsSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { anchorLabel } from './src/lib/anchor-label.mjs';
 
-const has = (slug) =>
-	[`${slug}.md`, `${slug}/index.md`].some((f) => existsSync(new URL(`./src/content/docs/${f}`, import.meta.url)));
-const json = (file, fallback) => {
-	const url = new URL(file, import.meta.url);
-	return existsSync(url) ? JSON.parse(readFileSync(url, 'utf-8')) : fallback;
-};
+const json = (file) => JSON.parse(readFileSync(new URL(file, import.meta.url), 'utf-8'));
 // Written by pipeline/build_pages.py: combatant slugs in release order.
-const lists = json('./src/sidebar.json', { combatants: [] });
-const trauma = json('./src/trauma-code.json', []);
+const lists = json('./src/sidebar.json');
+const trauma = json('./src/trauma-code.json');
 // Written by pipeline/build_community.py: the combatants with a community guide page, in records/released.json order.
-const guides = json('./src/community-guides.json', []);
+const guides = json('./src/community-guides.json');
 // Each section generator writes its pages in sidebar order.
-const enemies = json('./src/enemies.json', { areas: [], enemies: [] });
-const systems = json('./src/systems.json', []);
-const updates = json('./src/updates.json', []);
-const story = json('./src/story.json', []);
-/** Sidebar items for the slugs whose page exists; a group without pages is left out. */
-const items = (slugs) => slugs.filter(has).map((slug) => ({ slug }));
-const group = (label, translations, slugs, collapsed = false) => {
-	const list = items(slugs);
-	return list.length ? [{ label, translations, collapsed, items: list }] : [];
-};
+const enemies = json('./src/enemies.json');
+const systems = json('./src/systems.json');
+const updates = json('./src/updates.json');
+const story = json('./src/story.json');
+const group = (label, translations, slugs, collapsed = false) => ({ label, translations, collapsed, items: slugs.map((slug) => ({ slug })) });
 
 export default defineConfig({
 	site: ORIGIN,
@@ -56,43 +46,43 @@ export default defineConfig({
 				ko: { label: '한국어', lang: 'ko' },
 			},
 			sidebar: [
-				...group(
+				group(
 					'Combatants',
 					{ 'zh-TW': '戰鬥員', 'zh-CN': '战斗员', ja: '戦闘員', ko: '전투원' },
 					['combatants', 'trauma-code', ...lists.combatants.map((s) => `combatants/${s}`),
 						...trauma.map((s) => `trauma-code/${s}`)],
 				),
-				...group(
+				group(
 					'Partners',
 					{ 'zh-TW': '夥伴', 'zh-CN': '伙伴', ja: 'パートナー', ko: '파트너' },
-					['partners', ...(lists.partners ?? []).map((s) => `partners/${s}`)],
+					['partners', ...lists.partners.map((s) => `partners/${s}`)],
 					true,
 				),
-				...group(
+				group(
 					'Enemies',
 					{ 'zh-TW': '敵人', 'zh-CN': '敌人', ja: '敵', ko: '적' },
 					['enemies', ...[...enemies.areas, ...enemies.enemies].map((s) => `enemies/${s}`)],
 					true,
 				),
-				...group(
+				group(
 					'Systems',
 					{ 'zh-TW': '系統', 'zh-CN': '系统', ja: 'システム', ko: '시스템' },
 					['systems', ...systems.map((s) => `systems/${s}`)],
 					true,
 				),
-				...group(
+				group(
 					'Update history',
 					{ 'zh-TW': '更新紀錄', 'zh-CN': '更新记录', ja: 'アップデート履歴', ko: '업데이트 기록' },
 					['updates', ...updates.map((s) => `updates/${s}`)],
 					true,
 				),
-				...group(
+				group(
 					'Story',
 					{ 'zh-TW': '劇情', 'zh-CN': '剧情', ja: 'ストーリー', ko: '스토리' },
 					['story', ...story.map((s) => `story/${s}`)],
 					true,
 				),
-				...group(
+				group(
 					'Community guides',
 					{ 'zh-TW': '社群攻略', 'zh-CN': '社群攻略', ja: 'コミュニティ攻略', ko: '커뮤니티 공략' },
 					['community', ...guides.map((s) => `community/${s}`)],
