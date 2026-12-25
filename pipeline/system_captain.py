@@ -17,7 +17,6 @@ that no official notice names (their counts are given).
 import glob
 import json
 import re
-import sys
 from pathlib import Path
 
 import build_pages as B
@@ -27,14 +26,10 @@ import growth as GROWTH
 import tables as T
 
 ROOT, LANGS, PINS = B.ROOT, B.LANGS, B.PINS
-DOCS = B.DOCS
+table = S.table
 
 
 # ---------------------------------------------------------------- helpers
-
-def tags(s):
-    return re.sub(r"<[^>]*>", "", s.replace("<br>", " ")).strip() if s else s
-
 
 def tx(lang):
     tl = LANGS[lang][1]
@@ -48,7 +43,6 @@ def gw(key, lang):
     if not v:
         raise SystemExit(f"captain: no text for {key} in {lang}")
     v = re.sub(r"<[^>]*>", "", v.replace("<br>", " ")).strip()
-    USED.setdefault(lang, set()).add(v)
     return v
 
 
@@ -60,9 +54,6 @@ assert PINS["build_number"] == VERIFIED_BUILD, "recheck Captain facts and verifi
 def page(*args):
     markdown = S.page(*args).rstrip() + "\n"
     return markdown.replace(f"lastVerified: {B.TODAY}\n", f"lastVerified: {VERIFIED_ON}\n", 1)
-
-
-USED = {}  # every client string the pages show, per language (for check_prose's list of client text)
 
 
 ITEM = {}
@@ -95,14 +86,6 @@ def rewards(pairs, lang):
 
 def slots(row, item_key, count_key, k):
     return [(row[item_key.format(i)], row[count_key.format(i)]) for i in range(1, k + 1)]
-
-
-def P(lang):
-    return S.prefix(lang)
-
-
-def table(head, rows):
-    return ["| " + " | ".join(head) + " |", "|" + " --- |" * len(head)] + ["| " + " | ".join(str(c) for c in r) + " |" for r in rows]
 
 
 def lab(k, lang, **kw):
@@ -154,7 +137,6 @@ L = {
     "ch": {"en": "Ch. {0} {1} {2}", "zh-TW": "第 {0} 章 {1} {2}", "zh-CN": "第 {0} 章 {1} {2}", "ja": "第{0}章 {1} {2}", "ko": "{0}장 {1} {2}"},
     "promo_mission": {"en": "Promotion Mission: {0}", "zh-TW": "升階任務：{0}", "zh-CN": "升阶任务：{0}", "ja": "昇格任務：{0}", "ko": "진급 임무: {0}"},
     "first_chaos": {"en": "First run of Chaos Manifestation: {0}", "zh-TW": "首次進行卡厄思顯現「{0}」", "zh-CN": "首次进行卡厄思显现「{0}」", "ja": "カオス顕現「{0}」の初回プレイ", "ko": "카오스 현현 ‘{0}’ 첫 진행"},
-    "clear_diff": {"en": "clear difficulty {0}", "zh-TW": "通關難度 {0}", "zh-CN": "通关难度 {0}", "ja": "難易度 {0} をクリア", "ko": "난이도 {0} 클리어"},
     "basin_clear": {"en": "Clear Basin {0} of {1}", "zh-TW": "通關{1}第 {0} 流域", "zh-CN": "通关{1}第 {0} 流域", "ja": "{1}の第 {0} 流域をクリア", "ko": "{1} {0}번째 유역 클리어"},
     "from_start": {"en": "From the start", "zh-TW": "一開始即可使用", "zh-CN": "一开始即可使用", "ja": "最初から使用可能", "ko": "처음부터 사용 가능"},
     "sync_stage": {"en": "Stage {0}", "zh-TW": "第 {0} 階段", "zh-CN": "第 {0} 阶段", "ja": "ステージ {0}", "ko": "{0}단계"},
@@ -181,7 +163,6 @@ SP = {lv: int(AL[str(lv)]["skill_point_count"]) for lv in LEVELS}
 assert all(AL[str(lv)]["fuel_reward_count"] == "0" for lv in LEVELS), "account_level now raises max Aether"
 assert all(AL[str(lv)][f"reward_{i}_link_item_id"] == "-1" for lv in LEVELS for i in (1, 2, 3)), "account_level now carries rewards"
 TOTAL_EXP = sum(EXP[lv] for lv in LEVELS if lv < MAX_LV)
-TOTAL_SP = sum(SP.values())
 assert CM["account_exp_item_id"] == "3900013"  # Coordinates of Record
 
 
@@ -803,7 +784,7 @@ def aether_page(lang):
     body = [f"## {lab('refill', lang)}", ""] + table([lab("spend", lang), lab("amount", lang), a, lab("limit_day", lang)], refill) + ["",
             f"### {lab('cry_steps', lang)}", ""] + table([lab("nth", lang), cry], [[i + 1, x] for i, x in enumerate(steps)]) + ["",
             f"## {lab('exchange', lang)}", ""] + table([lab("get", lang), lab("amount", lang), a, lab("hold", lang)], exch) + ["",
-            f"## {lab('holdlim', lang)}", ""] + table([lab("item_col", lang), lab("hold", lang)], [[item(k, lang), n(v["amount_limit_count"])] for k, v in LIM.items() if k not in exchange_caps]) + [""]
+            f"## {lab('holdlim', lang)}", ""] + table([lab("get", lang), lab("hold", lang)], [[item(k, lang), n(v["amount_limit_count"])] for k, v in LIM.items() if k not in exchange_caps]) + [""]
     body += [f"## {item('3930007', lang)}", "",
              {"en": "Aether Cells accumulate only while normal Aether is full, at one per 18 minutes, up to 2,400. They can be spent once normal Aether drops below its cap.",
               "zh-TW": "一般埃忒耳滿額期間，每 18 分鐘補充 1 個埃忒耳槽，最多存放 2,400 個。一般埃忒耳低於上限才可使用埃忒耳槽。",
@@ -819,11 +800,9 @@ def aether_page(lang):
     gain = int(r["recharge_count"])
     desc = {"en": f"Aether is the stamina of Simulation and other modes; {k} daily refills of {gain} cost {min(steps)} to {max(steps)} Crystals each.",
             "zh-TW": f"埃忒耳是模擬等模式消耗的體力；每天可用水晶補充 {k} 次，每次 {gain}，花費 {min(steps)} 至 {max(steps)} 水晶。",
-            "zh-CN": f"Aether 是模拟等模式消耗的体力；每天可用水晶补充 {k} 次，每次 {gain}，花费 {min(steps)} 至 {max(steps)} 水晶。",
+            "zh-CN": f"「{a}」是模拟等模式消耗的体力；每天可用「{cry}」补充 {k} 次，每次 {gain}，每次 {min(steps)} 至 {max(steps)} 个。",
             "ja": f"エーテルはシミュレーションなどのスタミナ。クリスタルでの回復は 1 日 {k} 回、1 回 {gain}、{min(steps)}～{max(steps)} 個。",
             "ko": f"에테르는 시뮬레이션 등의 스태미나다. 크리스탈 충전은 하루 {k}회, 1회 {gain}, 크리스탈 {min(steps)}~{max(steps)}개가 든다."}[lang]
-    if lang == "zh-CN":
-        desc = f"「{a}」是模拟等模式消耗的体力；每天可用「{cry}」补充 {k} 次，每次 {gain}，每次 {min(steps)} 至 {max(steps)} 个。"
     cav = {"en": f"The Crystal price increases after every two refills. All {k} cost {total} Crystals.",
            "zh-TW": f"每補充兩次後，水晶價格提高。{k} 次合計 {total} 水晶。",
            "zh-CN": f"每补充两次后，用「{cry}」补充的价格提高。{k} 次合计 {total} 个。",
@@ -843,7 +822,6 @@ L.update({
     "nth": {"en": "Refill", "zh-TW": "次數", "zh-CN": "次数", "ja": "回数", "ko": "횟수"},
     "exchange": {"en": "Items bought with Aether", "zh-TW": "以埃忒耳兌換的道具", "zh-CN": "以 Aether 兑换的道具", "ja": "エーテルで交換するアイテム", "ko": "에테르로 교환하는 아이템"},
     "get": {"en": "Item", "zh-TW": "道具", "zh-CN": "道具", "ja": "アイテム", "ko": "아이템"},
-    "item_col": {"en": "Item", "zh-TW": "道具", "zh-CN": "道具", "ja": "アイテム", "ko": "아이템"},
     "hold": {"en": "Hold limit", "zh-TW": "持有上限", "zh-CN": "持有上限", "ja": "所持上限", "ko": "보유 한도"},
     "holdlim": {"en": "Hold limits on purchases", "zh-TW": "購買時的持有上限", "zh-CN": "购买时的持有上限",
                 "ja": "購入時の所持上限", "ko": "구매 시 보유 한도"},
@@ -874,11 +852,11 @@ def pool_page(lang):
     assert all(c in RELEASED for c in ssr_c) and all(c in RELEASED for c in sr_c), "unreleased combatant in the standard pool"
     assert all(p in PARTNERS for p in ssr_s), "unpublished ★5 partner in the standard pool"
     named_s = {"sr": all(p in PARTNERS for p in sr_s), "r": all(p in PARTNERS for p in r_s)}
-    p = P(lang)
+    p = S.prefix(lang)
     star = B.L["star"][lang]
     cname = lambda c: f"[{B.names_of(c)[lang] or B.names_of(c)['en']}]({p}/combatants/{RELEASED[c]['slug']}/)"
     pname = lambda c: f"[{B.pnames(c)[lang] or B.pnames(c)['en']}]({p}/partners/{PARTNERS[c]['slug']}/)"
-    rc, rs = tags(gw(gc["name"], lang)), tags(gw(gs["name"], lang))
+    rc, rs = gw(gc["name"], lang), gw(gs["name"], lang)
     pools = [[star.format(n=5) + " " + lab("combatant", lang), len(ssr_c), rc],
              [star.format(n=5) + " " + lab("partner", lang), len(ssr_s), rs],
              [star.format(n=4) + " " + lab("combatant", lang), len(sr_c), f"{rc}{SEP[lang]}{rs}"],
@@ -984,15 +962,13 @@ L.update({
 
 # ---------------------------------------------------------------- hub
 
-SUB = ["captain-level", "captain-tasks", "captain-achievements", "captain-simulation", "captain-unlocks",
-       "captain-protos-synchronization", "captain-aether", "captain-standard-pool", "captain-promotion-rewards", "captain-partner-dismantling"]
 TITLE = {"captain-level": "t_level", "captain-tasks": "t_tasks", "captain-achievements": "t_ach", "captain-simulation": "t_sim",
          "captain-unlocks": "t_unlock", "captain-protos-synchronization": "t_sync", "captain-aether": "t_aether",
          "captain-standard-pool": "t_pool", "captain-promotion-rewards": "t_promo", "captain-partner-dismantling": "t_dismantle"}
 
 
 def hub_page(lang):
-    p = P(lang)
+    p = S.prefix(lang)
     _, dt = task_rows(DA, lang)
     _, wt = task_rows(WA, lang)
     sync = sync_rows()
@@ -1020,7 +996,7 @@ def hub_page(lang):
     ssr_c = pool(GL["gacha_general"]["ssr_pool_link_gacha_pool_group"])
     ssr_s = pool(GL["gacha_general_supporter"]["ssr_pool_link_gacha_pool_group"])
     assert (len(ssr_c), len(ssr_s)) == (23, 23), "standard pool size changed: update the hub fact"
-    body = table([lab("page", lang), lab("fact", lang)], [[f"[{lab(TITLE[k], lang)}]({p}/systems/{k}/)", facts[k][lang]] for k in SUB]) + [""]
+    body = table([lab("page", lang), lab("fact", lang)], [[f"[{lab(TITLE[k], lang)}]({p}/systems/{k}/)", facts[k][lang]] for k in TITLE]) + [""]
     desc = {"en": f"The Captain is the player in Chaos Zero Nightmare; Captain level runs 1 to {MAX_LV} and unlocks modes.",
             "zh-TW": f"《卡厄思夢境》的玩家身分是艦長，艦長等級 1 至 {MAX_LV}，用來解鎖各模式。",
             "zh-CN": f"《卡厄思梦境》的玩家身份是舰长，舰长等级 1 至 {MAX_LV}，用来解锁各模式。",
@@ -1043,7 +1019,7 @@ PAGES = {"captain": hub_page, "captain-level": level_page, "captain-tasks": task
          "captain-simulation": sim_page, "captain-unlocks": unlock_page, "captain-protos-synchronization": sync_page,
          "captain-aether": aether_page, "captain-standard-pool": pool_page, "captain-promotion-rewards": promo_page,
          "captain-partner-dismantling": dis_page}
-assert set(SUB) | {"captain"} == set(PAGES)
+assert set(TITLE) | {"captain"} == set(PAGES)
 
 INDEX_TITLE = L["t_hub"]
 INDEX_FACT = {"en": "60 levels, 300 achievements", "zh-TW": "60 級、300 項成就", "zh-CN": "60 级、300 项成就", "ja": "60レベル、実績300件", "ko": "60레벨, 업적 300개"}

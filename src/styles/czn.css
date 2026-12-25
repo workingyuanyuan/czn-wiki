@@ -47,7 +47,6 @@
 	--czn-star: #ffffff;
 	--czn-sky: linear-gradient(100deg, #101a4e 0%, #1f3a96 52%, #3d66cc 100%);
 	--czn-tri: polygon(50% 0, 100% 100%, 0 100%);
-	--czn-display: 'Saira Variable', 'Noto Sans Variable', 'Noto Sans TC', system-ui, sans-serif;
 	--czn-cjk: 'Noto Sans TC';
 
 	--sl-color-accent-low: #3b2418;
@@ -475,9 +474,6 @@ header.header .sl-flex svg {
 		linear-gradient(var(--czn-orange), var(--czn-orange)) 0 0 / 3.5rem 3px no-repeat,
 		linear-gradient(var(--czn-line), var(--czn-line)) 0 1px / 100% 1px no-repeat;
 }
-[dir='rtl'] .content-panel + .content-panel > .sl-container::before {
-	background-position: 100% 0, 0 1px;
-}
 
 /* The one-sentence answer: a Memory Fragment card, white and rounded, with the orange of a
    highlighted value at its start. */
@@ -700,8 +696,7 @@ header.header .sl-flex svg {
 		background: transparent;
 	}
 }
-.sidebar-content .large,
-.sidebar-content summary .large {
+.sidebar-content .large {
 	font-family: var(--czn-display);
 	font-size: 0.85rem;
 	font-weight: 600;
@@ -804,7 +799,6 @@ starlight-toc a[aria-current='true'] {
 			url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='290' height='370'%3E%3Ccircle cx='210' cy='90' r='1.1' fill='%23fff'/%3E%3Ccircle cx='60' cy='300' r='1.5' fill='%23c9b6ff'/%3E%3C/svg%3E"),
 			url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='770' height='950'%3E%3Cpath d='M520 230 522.2 237.8 530 240 522.2 242.2 520 250 517.8 242.2 510 240 517.8 237.8Z' fill='%23ffc79a'/%3E%3Ccircle cx='150' cy='700' r='1.8' fill='%23ffc79a'/%3E%3C/svg%3E");
 		background-size: 410px 530px, 530px 670px, 290px 370px, 770px 950px;
-		opacity: 0.5;
 		-webkit-mask-image: var(--czn-sides);
 		mask-image: var(--czn-sides);
 		animation:

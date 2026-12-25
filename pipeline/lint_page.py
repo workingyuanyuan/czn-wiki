@@ -29,7 +29,6 @@ from pagetext import MAX_DESC, headings  # noqa: E402
 # aliases is optional, as in src/content.config.ts: an index page has none.
 REQUIRED = ['title', 'description', 'appliesTo', 'caveat', 'lastVerified', 'sources']
 DOCS = pathlib.Path(ROOT, 'src', 'content', 'docs')
-PREFIXES = ('zh-tw', 'zh-cn', 'ja', 'ko')
 
 
 def verified_date(value):

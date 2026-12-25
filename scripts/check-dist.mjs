@@ -281,9 +281,8 @@ async function main() {
 		// name: the reader is on that game's wiki (root AGENTS.md, Content contract).
 		{
 			const loc = localeOf(id);
-			const bare = loc.dir && id.startsWith(loc.dir + '/') ? id.slice(loc.dir.length + 1) : id;
 			const home = byId.get(loc.dir || 'index')?.data;
-			if (home && /^(combatants|partners|enemies)\/./.test(bare)) {
+			if (home && /^(combatants|partners|enemies)\/./.test(bareId(id))) {
 				const names = [home.title, ...(home.aliases ?? [])].map((n) => String(n).replace(/\s*(wiki|위키)$/i, '')).filter((n) => n.length >= 3);
 				const hit = names.find((n) => String(data.description).includes(n));
 				if (hit) failHere(id, `the answer line repeats the game's name (${hit}); the page is about one thing of the game`);
@@ -429,9 +428,7 @@ async function main() {
 	for (const locale of LOCALES) {
 		const name = llmsPath(locale);
 		const head = llmsTxt.get(locale).slice(0, LIMIT);
-		// The community note (src/lib/llms.mjs) once the section has a page.
-		const notes = [...LLMS_NOTES[locale.lang].notes, ...(SECTIONS.includes('community') ? [LLMS_NOTES[locale.lang].community] : [])];
-		for (const note of notes) {
+		for (const note of [...LLMS_NOTES[locale.lang].notes, LLMS_NOTES[locale.lang].community]) {
 			if (!head.includes(note)) fail(name, `a note is not within the first ${LIMIT} characters`);
 		}
 		const links = [

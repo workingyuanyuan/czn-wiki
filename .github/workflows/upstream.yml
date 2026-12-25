@@ -34,8 +34,6 @@ jobs:
       # Exit 0: no difference. 1: differences. Anything else: the check was not made, and
       # the job fails here, before the issue is touched.
       - id: check
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
         run: |
           set +e
           node scripts/upstream.mjs > report.txt 2>&1

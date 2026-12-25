@@ -19,9 +19,7 @@ words where the mainland service gives no name (BWIKI for cards).
 
 import json
 import re
-import sys
 from collections import Counter, defaultdict
-from pathlib import Path
 
 import build_pages as B
 import build_systems as S
@@ -29,7 +27,7 @@ import enemy_names as EN
 import tables as T
 
 ROOT, LANGS, PINS = B.ROOT, B.LANGS, B.PINS
-LANG_ORDER = list(LANGS)
+rows, table, ids = T.rows, S.table, S.ids
 # Option labels are the game's own expression; the owner has not chosen to show them (../AGENTS.md).
 SHOW_OPTION_LABELS = False
 
@@ -95,24 +93,8 @@ def card_name(cid, lang):
     return G(f"card@name@{cid}", lang) or cid
 
 
-def rows(pattern):
-    return T.rows(pattern)
-
-
-def ids(v):
-    return [x for x in (v or "").strip("[]").split(",") if x]
-
-
-def table(head, body):
-    return ["| " + " | ".join(head) + " |", "|" + " --- |" * len(head)] + ["| " + " | ".join(str(c) for c in r) + " |" for r in body]
-
-
 def cell(s):
     return (s or "").replace("|", "／").replace("\n", " ")
-
-
-def slugify(s):
-    return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", s.lower().replace("'", "").replace("\u2019", ""))).strip("-")
 
 
 def link(slug, lang):
@@ -137,7 +119,6 @@ for chaos in CHAOS:
         raise ValueError(f"Changed Save Data season for {chaos['id']}")
 EXP = rows("chaos_exploration@chaos_exploration.db")
 DISC = rows("chaos_exploration@discovery.db")
-COLL = rows("chaos_collection@chaos_collection.db")
 C_ENC = rows("chaos_collection_encounter@chaos_collection_encounter.db")
 C_MON = rows("chaos_collection_monster@chaos_collection_monster.db")
 C_BOSS = rows("chaos_collection_boss@chaos_collection_boss.db")
@@ -199,18 +180,15 @@ def unlock(cond_ids, lang):
 # ---------- labels the site writes ----------
 
 L = {
-    "applies": S.L["applies"],
     "acc_lv": {"en": "Account Lv. {n}", "zh-TW": "帳號 Lv.{n}", "zh-CN": "账号 Lv.{n}", "ja": "アカウント Lv.{n}", "ko": "계정 Lv.{n}"},
     "prev_clear": {"en": "previous level cleared", "zh-TW": "通關前一難度", "zh-CN": "通关前一难度", "ja": "前の難易度をクリア", "ko": "이전 난이도 클리어"},
     "chaos": {"en": "Chaos", "zh-TW": "卡厄思", "zh-CN": "卡厄思", "ja": "カオス", "ko": "카오스"},
     "size": {"en": "Size", "zh-TW": "規模", "zh-CN": "规模", "ja": "規模", "ko": "규모"},
     "sizes": {"CHAOS_S": {"en": "S", "zh-TW": "S", "zh-CN": "S", "ja": "S", "ko": "S"}, "CHAOS_M": {"en": "M", "zh-TW": "M", "zh-CN": "M", "ja": "M", "ko": "M"}, "CHAOS_XL": {"en": "XL", "zh-TW": "XL", "zh-CN": "XL", "ja": "XL", "ko": "XL"}},
     "season": {"en": "Season", "zh-TW": "賽季", "zh-CN": "赛季", "ja": "シーズン", "ko": "시즌"},
-    "fact": S.L["fact"],
     "level": {"en": "Level", "zh-TW": "等級", "zh-CN": "等级", "ja": "レベル", "ko": "레벨"},
     "next": {"en": "Points to next level", "zh-TW": "升至下一級所需點數", "zh-CN": "升至下一级所需点数", "ja": "次のレベルまでのポイント", "ko": "다음 레벨까지 포인트"},
     "total": {"en": "Total points", "zh-TW": "累計點數", "zh-CN": "累计点数", "ja": "累計ポイント", "ko": "누적 포인트"},
-    "reward": {"en": "Reward", "zh-TW": "獎勵", "zh-CN": "奖励", "ja": "報酬", "ko": "보상"},
     "rewards": {"en": "Rewards", "zh-TW": "獎勵", "zh-CN": "奖励", "ja": "報酬", "ko": "보상"},
     "type": {"en": "Type", "zh-TW": "類型", "zh-CN": "类型", "ja": "種類", "ko": "종류"},
     "name": B.L["name"],
@@ -246,10 +224,8 @@ L = {
     "difficulty": {"en": "Difficulty", "zh-TW": "難度", "zh-CN": "难度", "ja": "難易度", "ko": "난이도"},
     "unlock": {"en": "Unlock", "zh-TW": "解鎖條件", "zh-CN": "解锁条件", "ja": "解放条件", "ko": "해금 조건"},
     "enemy_lv": {"en": "Enemy level", "zh-TW": "敵人等級", "zh-CN": "敌人等级", "ja": "敵レベル", "ko": "적 레벨"},
-    "cost": B.L["cost"],
     "floor": {"en": "Floor", "zh-TW": "樓層", "zh-CN": "楼层", "ja": "階層", "ko": "층"},
     "floors": {"en": "Floors", "zh-TW": "樓層", "zh-CN": "楼层", "ja": "階層", "ko": "층"},
-    "wave": {"en": "Wave battle", "zh-TW": "波次戰鬥", "zh-CN": "波次战斗", "ja": "ウェーブ戦", "ko": "웨이브 전투"},
     "stage_kind": {"en": "Stage", "zh-TW": "關卡", "zh-CN": "关卡", "ja": "ステージ", "ko": "스테이지"},
     "chapter": {"en": "Chapter", "zh-TW": "章節", "zh-CN": "章节", "ja": "章", "ko": "챕터"},
     "stages": {"en": "Stages", "zh-TW": "關卡數", "zh-CN": "关卡数", "ja": "ステージ数", "ko": "스테이지 수"},
@@ -287,7 +263,6 @@ L = {
     "drops": {"en": "Drops shown", "zh-TW": "顯示的掉落", "zh-CN": "显示的掉落", "ja": "表示されるドロップ", "ko": "표시 드롭"},
     "bg_sd": {"en": "Save Data background", "zh-TW": "存檔資料背景", "zh-CN": "存档背景", "ja": "セーブデータの背景", "ko": "세이브 데이터 배경"},
     "bg_id": {"en": "ID Card background", "zh-TW": "身分證背景", "zh-CN": "身份证背景", "ja": "IDカードの背景", "ko": "ID 카드 배경"},
-    "tier_title": {"en": "Promotion title", "zh-TW": "升階稱號", "zh-CN": "升阶称号", "ja": "昇級称号", "ko": "승급 칭호"},
 }
 
 
@@ -378,8 +353,8 @@ def named(rtype, link, lang):
     return None
 
 
-def result(eff_id, lang, unknown):
-    """The results of one option effect in the page's language; a reward kind without own words is counted in `unknown`."""
+def result(eff_id, lang):
+    """The results of one option effect in the page's language; a reward kind without own words is left out."""
     ef = EFF.get(eff_id or "")
     if not ef:
         return "—"
@@ -389,7 +364,6 @@ def result(eff_id, lang, unknown):
             continue
         rw = ERW.get(ef.get(f"reward{i}_multiple_link"))
         if not rw:
-            unknown["missing reward row"] += 1
             continue
         t = rw["reward_type"]
         n = rw["amount_min"] if rw["amount_min"] == rw["amount_max"] else f"{rw['amount_min']}–{rw['amount_max']}"
@@ -409,7 +383,6 @@ def result(eff_id, lang, unknown):
             out.append(RES[t][lang].format(x=epiphany_name(rw, lang)))
             continue
         if t not in RES:
-            unknown[t] += 1
             continue
         if t in SIGNED and rw["amount_min"] == rw["amount_max"]:
             v = int(rw["amount_min"])
@@ -419,7 +392,6 @@ def result(eff_id, lang, unknown):
             link_id = rw.get("opt2_multiple_link") if rw.get("opt2_multiple_link") not in (None, "none") else link_id
         x = named(t, link_id, lang)
         if "{x}" in RES[t][lang] and not x:
-            unknown[t + " (unnamed)"] += 1
             continue
         wording = RES[t][lang].format(n=n, x=x)
         if t in ("CARD_COPY_SELECT_3_1", "CARD_COPY_CHAR_SELECT_3_1"):
@@ -444,7 +416,7 @@ def result(eff_id, lang, unknown):
     return "; ".join(out) or "—"
 
 
-def options_cell(enc_id, lang, unknown):
+def options_cell(enc_id, lang):
     lines = []
     for o in sorted(OPTS[enc_id], key=lambda o: int(o.get("order") or 0)):
         kind = o["option_type"]
@@ -457,10 +429,10 @@ def options_cell(enc_id, lang, unknown):
         if SHOW_OPTION_LABELS and kind != "ATTACK":
             lab = G(o.get("simple_flavor_text"), lang)
             head = f"{head} {lab}" if lab else head
-        res = result(o.get("success_link_encounter_option_eff_id"), lang, unknown)
+        res = result(o.get("success_link_encounter_option_eff_id"), lang)
         fail = o.get("fail_link_encounter_option_eff_id")
         if o.get("dice_value") not in (None, "", "-1", "0") and fail not in (None, "", "none"):
-            res = f"{W('dice', lang, n=o['dice_value'])}: {res}; {W('fail', lang)}: {result(fail, lang, unknown)}"
+            res = f"{W('dice', lang, n=o['dice_value'])}: {res}; {W('fail', lang)}: {result(fail, lang)}"
         notes = []
         if o["appear_link_encounter_trigger_id"] != "[]" or o["select_link_nb_condition_id"] != "[]":
             notes.append(W("conditional", lang))
@@ -474,12 +446,8 @@ def options_cell(enc_id, lang, unknown):
 
 # ---------- common page parts ----------
 
-def text_src(lang):
-    return S.text_src(lang)
-
-
 def page(title, desc, caveat, tables, aliases, body, lang, extra_sources=()):
-    srcs = [S.src(tables), text_src(lang), *extra_sources]
+    srcs = [S.src(tables), S.text_src(lang), *extra_sources]
     return S.page(title, desc, caveat, srcs, aliases, body, lang).rstrip() + "\n"
 
 
@@ -493,7 +461,7 @@ def enemy_link(r, lang):
 
 
 def zone_slug(c):
-    return "systems/explore-" + slugify(T.text("en")[c["title"]])
+    return "systems/explore-" + EN.slug(T.text("en")[c["title"]])
 
 
 # ---------- checks against help text ----------
@@ -611,7 +579,6 @@ def coll_rows(table_rows, c):
 
 
 def zone_page(c, lang):
-    unknown = Counter()
     name = chaos_name(c, lang)
     body = []
     enc = coll_rows(C_ENC, c)
@@ -619,7 +586,7 @@ def zone_page(c, lang):
     trs = []
     for r in enc:
         e = ENC[r["link_encounter_id"]]
-        trs.append([int(r["id"].rsplit("_", 1)[1]), cell(G(e["name"], lang)), r["point"], options_cell(e["id"], lang, unknown)])
+        trs.append([int(r["id"].rsplit("_", 1)[1]), cell(G(e["name"], lang)), r["point"], options_cell(e["id"], lang)])
     for i in range(0, len(trs), 12):
         section = trs[i:i + 12]
         body += [f"### {W('enc', lang)} {section[0][0]}–{section[-1][0]}", ""]
@@ -666,12 +633,9 @@ def zone_page(c, lang):
     desc = W("zone_desc", lang, c=name, e=len(enc), m=len(mons), b=len(boss), r=len(rel))
     cav = W("zone_cav", lang)
     aliases = [W("zone_title", l2, c=chaos_name(c, l2)) for l2 in LANGS]
-    zone_page.unknown.update(unknown)
     return page(title, desc, cav, "chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item", aliases, body, lang,
                 EN.sources([c["title"], *(MON[r["link_monster_id"]]["name"] for r in mons + boss)]))
 
-
-zone_page.unknown = Counter()
 
 L.update({
     "zone_notation": {"en": "Option numbers are ordering values within an event. A dash marks a branch with no specified reward or action.", "zh-TW": "選項號碼是事件內的識別序號。破折號表示分支沒有指定的獎勵或動作。", "zh-CN": "选项号码是事件内的识别序号。破折号表示分支没有指定的奖励或动作。", "ja": "選択肢の番号はイベント内の識別番号。ダッシュは報酬や行動の指定がない分岐を表す。", "ko": "선택지 번호는 이벤트 내 식별 번호다. 대시는 보상이나 행동이 지정되지 않은 분기를 뜻한다."},
@@ -689,7 +653,6 @@ L.update({
 
 EMB = rows("embody_chaos_define@embody_chaos_define.db")
 EMB_L = rows("embody_chaos_list@embody_chaos_list.db")
-EMB_R = rows("embody_chaos_reward@embody_chaos_reward.db")
 
 
 def manifestation_page(lang):

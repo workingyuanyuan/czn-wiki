@@ -27,8 +27,8 @@ import tables as T
 
 LANGS = B.LANGS
 LANG_KEYS = list(LANGS)
+table = S.table
 
-CEXP = T.rows("char_growth@char_exp.db")
 CASC = T.rows("char_growth@char_ascend.db")
 CLEVEL = T.rows("char_base@combatant_level.db")
 CASCEND = T.rows("char_base@combatant_ascend.db")
@@ -70,9 +70,7 @@ L = {
     "partners": t5("Partners", "夥伴", "伙伴", "パートナー", "파트너"),
     "level": t5("Level", "等級", "等级", "レベル", "레벨"),
     "max_level": t5("Highest level", "等級上限", "等级上限", "最大レベル", "최대 레벨"),
-    "world": t5("World level", "世界等級", "世界等级", "ワールドレベル", "월드 레벨"),
     "currency": t5("Basic currency", "基本貨幣", "基本货币", "基本通貨", "기본 재화"),
-    "tier": t5("Tier {n} material", "第 {n} 級材料", "第 {n} 级材料", "素材 {n} 段階", "{n}단계 재료"),
     "class": B.L["class"],
     "rarity": B.L["rarity"],
     "attribute": B.L["attribute"],
@@ -85,7 +83,6 @@ L = {
     "total": t5("Total", "合計", "合计", "合計", "합계"),
     "effect": t5("Effect", "效果", "效果", "効果", "효과"),
     "name": t5("Name", "名稱", "名称", "名前", "이름"),
-    "stat_gain": t5("{s} gain", "{s}成長", "{s}成长", "{s}の上昇", "{s} 상승"),
     "levels_gain": t5("Levels 2–{m}", "等級 2–{m}", "等级 2–{m}", "レベル 2–{m}", "레벨 2–{m}"),
     "promos_gain": t5("Promotions 1–{p}", "升階 1–{p}", "升阶 1–{p}", "昇格 1–{p}", "진급 1–{p}"),
     # levels
@@ -100,11 +97,6 @@ L = {
                     "能力值成长加在战斗员的基础数值上；潜力、记忆碎片与伙伴另有加成。",
                     "ステータスの上昇は戦闘員の基礎ステータスに加わり、潜在力・記憶の欠片・パートナーがさらに加える。",
                     "능력치 상승은 전투원의 기본 능력치에 더해지며, 잠재력·기억의 조각·파트너가 추가로 더한다."),
-    "promos": t5("Promotions", "升階", "升阶", "昇格", "진급"),
-    "manuals": t5("Promotion materials by class", "各職業的升階材料", "各职业的升阶材料", "クラスごとの昇格素材", "클래스별 진급 재료"),
-    "exp": t5("EXP to the next level", "升到下一級的經驗值", "升到下一级的经验值", "次のレベルまでの経験値", "다음 레벨까지의 경험치"),
-    "exp_total": t5("EXP from level 1 to {m}", "等級 1 至 {m} 的經驗值", "等级 1 至 {m} 的经验值", "レベル 1 から {m} までの経験値", "레벨 1부터 {m}까지의 경험치"),
-    "by_combatant": t5("Stat gains by combatant", "各戰鬥員的能力值成長", "各战斗员的能力值成长", "戦闘員ごとのステータス上昇", "전투원별 능력치 상승"),
     # potential
     "pt_title": t5("Potential", "潛力", "潜力", "潜在力", "잠재력"),
     "pt_desc": t5("A combatant's potential tree has {n} nodes, levelled with currency and growth materials after Promotions.",
@@ -235,31 +227,19 @@ def tl_of(lang):
     return LANGS[lang][1]
 
 
-def prefix(lang):
-    return S.prefix(lang)
-
-
-def num(x):
-    return S.num(x)
-
-
 def comb_link(cid, lang):
     names = B.names_of(cid)
-    return f"[{names[lang] or names['en']}]({prefix(lang)}/combatants/{B.RELEASED[cid]['slug']}/)"
+    return f"[{names[lang] or names['en']}]({S.prefix(lang)}/combatants/{B.RELEASED[cid]['slug']}/)"
 
 
 def part_link(pid, lang):
     names = B.pnames(pid)
-    return f"[{names[lang] or names['en']}]({prefix(lang)}/partners/{B.PARTNERS[pid]['slug']}/)"
+    return f"[{names[lang] or names['en']}]({S.prefix(lang)}/partners/{B.PARTNERS[pid]['slug']}/)"
 
 
 def gw(key, lang):
     """A game word: the client's text in the page's language, English on Simplified Chinese pages."""
     return T.text(tl_of(lang) or "en").get(key)
-
-
-def table(heads, rows):
-    return ["| " + " | ".join(heads) + " |", "|" + " --- |" * len(heads)] + ["| " + " | ".join(str(c) for c in r) + " |" for r in rows]
 
 
 def page(slug, lang, title_key, desc, caveat, tables, body, aliases=()):
@@ -290,20 +270,11 @@ def promo_count():
     return max(int(r["ascend"]) for r in CASC.values())
 
 
-def level_gains(group, rows, top):
-    """Sums of the stat values of a level group's rows for levels 2 to `top`, by stat."""
+def gains(group, rows, field, low, high=float("inf")):
+    """Sums of the stat values of a group's rows whose `field` (level or ascend) is `low` to `high`, by stat."""
     out = defaultdict(float)
     for r in rows.values():
-        if r["group"] == group and 2 <= int(r["level"]) <= top:
-            for n in (1, 2, 3):
-                out[r[f"stat{n}_link_stat_list_id"]] += float(r[f"stat{n}_value"])
-    return out
-
-
-def ascend_gains(group, rows):
-    out = defaultdict(float)
-    for r in rows.values():
-        if r["group"] == group and int(r["ascend"]) >= 1:
+        if r["group"] == group and low <= int(r[field]) <= high:
             for n in (1, 2, 3):
                 out[r[f"stat{n}_link_stat_list_id"]] += float(r[f"stat{n}_value"])
     return out
@@ -320,11 +291,11 @@ def levels_page(lang):
     heads = [lab("combatant", lang)] + [f"{stat_name(s, lang)} ({lab('levels_gain', lang, m=top)})" for s in stats] + \
             [f"{stat_name(s, lang)} ({lab('promos_gain', lang, p=pc)})" for s in stats]
     rows = []
-    asc = ascend_gains("dev_ascend", CASCEND)
+    asc = gains("dev_ascend", CASCEND, "ascend", 1)
     for cid in released():
-        lg = level_gains(B.combatants[cid]["link_combatant_level_group"], CLEVEL, top)
+        lg = gains(B.combatants[cid]["link_combatant_level_group"], CLEVEL, "level", 2, top)
         assert B.combatants[cid]["link_combatant_ascend_group"] == "dev_ascend"
-        rows.append([comb_link(cid, lang)] + ["+" + num(lg[s]) for s in stats] + ["+" + num(asc[s]) for s in stats])
+        rows.append([comb_link(cid, lang)] + ["+" + S.num(lg[s]) for s in stats] + ["+" + S.num(asc[s]) for s in stats])
     body += table(heads, rows) + ["", f"- [{GROWTH.TITLE[lang]}]({S.prefix(lang)}/systems/growth/)", ""]
     desc = lab("lv_desc", lang, max=top, p=pc)
     return page("roster-levels", lang, "lv_title", desc, lab("lv_caveat", lang),
@@ -364,8 +335,8 @@ def potential_page(lang):
             totals["cur"] += int(q["require_basic_currency_count"])
             for n, m in enumerate(mats, 1):
                 totals[n] += int(m or 0)
-            rows.append([num_.replace("_", "-"), lv, asc, num(q["require_basic_currency_count"])] + mats)
-    rows.append([f"**{lab('total', lang)}**", "", "", num(totals["cur"])] + [str(totals[n]) if totals[n] else "" for n in range(1, 7)])
+            rows.append([num_.replace("_", "-"), lv, asc, S.num(q["require_basic_currency_count"])] + mats)
+    rows.append([f"**{lab('total', lang)}**", "", "", S.num(totals["cur"])] + [str(totals[n]) if totals[n] else "" for n in range(1, 7)])
     body += table(heads, rows) + ["", f"## {lab('slots', lang)}", ""]
     by_attr = {}
     for cid in released():
@@ -472,7 +443,6 @@ def tt_page(lang):
 # ---- Mental Breakdown ----
 
 def mb_page(lang):
-    tl = tl_of(lang)
     rows, kinds = [], set()
     for cid in released():
         r = B.COLL.get(B.combatants[cid].get("link_collapse_passive_id"))
@@ -563,10 +533,10 @@ def partners_page(lang):
     rows = []
     for p in partners():
         c = B.pchar[p]
-        lg = level_gains(c["link_partner_level_group"], PLEVEL, top)
-        ag = ascend_gains(c["link_partner_ascend_group"], PASCEND)
+        lg = gains(c["link_partner_level_group"], PLEVEL, "level", 2, top)
+        ag = gains(c["link_partner_ascend_group"], PASCEND, "ascend", 1)
         rows.append([part_link(p, lang)] + [B.stat_value(s, c[defaults[s]]) for s in stats] +
-                    ["+" + num(lg[s]) for s in stats] + ["+" + num(ag[s]) for s in stats])
+                    ["+" + S.num(lg[s]) for s in stats] + ["+" + S.num(ag[s]) for s in stats])
     body += table(heads, rows)
     body += ["", f"## {lab('explore', lang)}", ""]
     users = defaultdict(list)
@@ -665,7 +635,7 @@ def fact(slug, lang, k):
 
 def landing_page(lang):
     k = counts()
-    rows = [[f"[{lab(key, lang)}]({prefix(lang)}/systems/{slug}/)", fact(slug, lang, k)] for slug, (key, _) in SUBPAGES.items()]
+    rows = [[f"[{lab(key, lang)}]({S.prefix(lang)}/systems/{slug}/)", fact(slug, lang, k)] for slug, (key, _) in SUBPAGES.items()]
     body = table([lab("page", lang), lab("fact", lang)], rows) + [""]
     desc = lab("desc", lang, max=k["max"], p=k["p"], n=k["n_nodes"], s=k["s"])
     tables = "char_ascend, combatant_ascend, potential_node, combatant_limit_break, dice_technique, collapse_passive, char_partner"

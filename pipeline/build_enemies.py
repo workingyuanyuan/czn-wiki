@@ -22,11 +22,7 @@ NOTICES = {u["notice"]["url"].split("/")[-1]: u["notice"] for u in UPDATES}
 GRADES = ("GRADE_BOSS", "GRADE_ELITE", "GRADE_NORMAL")
 TABLES = "chaos, chaos_collection, chaos_collection_monster, chaos_collection_boss, monster"
 PATTERNS = "monster_pattern_set, monster_pattern, monster_pattern_card, monster_card"
-LANGS = B.LANGS
-
-
-def labels(en, tw, cn, ja, ko):
-    return dict(zip(LANGS, (en, tw, cn, ja, ko), strict=True))
+LANGS, labels, table = B.LANGS, B.labels, S.table
 
 
 INDEX = labels("Enemies", "敵人", "敌人", "敵", "적")
@@ -83,11 +79,6 @@ COST = B.L["cost"]
 NAMES = labels("Names", "各語言名稱", "各语言名称", "各言語の名称", "언어별 이름")
 LANGUAGE = labels("Language", "語言", "语言", "言語", "언어")
 LOCALES = labels("English", "繁體中文", "简体中文", "日本語", "한국어")
-
-
-def table(headers, rows):
-    return ["| " + " | ".join(headers) + " |", "|" + " --- |" * len(headers),
-            *("| " + " | ".join(row) + " |" for row in rows)]
 
 
 def group(rows):

@@ -13,8 +13,7 @@ import tables as T
 from pagetext import cell, slug
 
 
-def labels(en, tw, cn, ja, ko):
-    return {"en": en, "zh-TW": tw, "zh-CN": cn, "ja": ja, "ko": ko}
+labels = B.labels
 
 
 INDEX = U.L["story"]

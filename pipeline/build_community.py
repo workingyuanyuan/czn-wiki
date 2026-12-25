@@ -138,19 +138,6 @@ T_ = {
         role="역할과 평가", deck="덱과 번뜩임", gear="장비", fragments="기억의 조각",
         potential="잠재력", partners="파트너", teams="파티", pulls="구출", play="카드 운용"),
 }
-# Words of a guide page's description, for the sections (h2) the page has.
-TOPIC_WORD = {
-    "en": {"role": "role", "deck": "deck", "gear": "equipment", "fragments": "memory fragments", "potential": "potential",
-           "partners": "partners", "teams": "teams", "pulls": "pulls", "play": "card play"},
-    "zh-tw": {"role": "定位", "deck": "牌組", "gear": "裝備", "fragments": "記憶碎片", "potential": "潛力",
-              "partners": "夥伴", "teams": "配隊", "pulls": "招募", "play": "出牌"},
-    "zh-cn": {"role": "定位", "deck": "牌组", "gear": "装备", "fragments": "记忆碎片", "potential": "潜力",
-              "partners": "伙伴", "teams": "配队", "pulls": "招募", "play": "出牌"},
-    "ja": {"role": "役割", "deck": "デッキ", "gear": "装備", "fragments": "記憶の欠片", "potential": "潜在力",
-           "partners": "パートナー", "teams": "編成", "pulls": "救出", "play": "カードの使い方"},
-    "ko": {"role": "역할", "deck": "덱", "gear": "장비", "fragments": "기억의 조각", "potential": "잠재력",
-           "partners": "파트너", "teams": "파티", "pulls": "구출", "play": "카드 운용"},
-}
 INDEX_ALIASES = ["CZN guides", "卡厄思夢境攻略", "卡厄思梦境攻略", "カオスゼロナイトメア攻略", "카오스 제로 나이트메어 공략"]
 KO_JOSA = {p: pair for pair in (("은", "는"), ("이", "가"), ("을", "를"), ("과", "와")) for p in pair}
 

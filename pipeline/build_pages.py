@@ -47,6 +47,11 @@ TODAY = date.today().isoformat()
 # Page language -> (folder, client text language or None)
 LANGS = {"en": ("", "en"), "zh-TW": ("zh-tw", "zht"), "zh-CN": ("zh-cn", None), "ja": ("ja", "ja"), "ko": ("ko", "ko")}
 
+
+def labels(en, tw, cn, ja, ko):
+    return {"en": en, "zh-TW": tw, "zh-CN": cn, "ja": ja, "ko": ko}
+
+
 # Labels the site writes itself. Labels the game has are read from its text (GAME_LABEL).
 L = {
     "profile": {"en": "Profile", "zh-TW": "基本資料", "zh-CN": "基本资料", "ja": "基本情報", "ko": "기본 정보"},
@@ -323,8 +328,7 @@ def page(cid, lang):
         {"title": f"Client data build {PINS['build_number']}: char_base, char_combatant, card, card_r_spark, skill_eff, cs tables", "url": PINS["host"] + PINS["build"] + "/main/manifest.ssra.zst"},
         {"title": f"Client data build {PINS['build_number']}: {GROWTH_TABLES} tables", "url": PINS["host"] + PINS["build"] + "/main/manifest.ssra.zst"},
     ]
-    if True:
-        srcs.append({"title": f"Client data build {PINS['build_number']}: text/{tl or 'en'}/text.db", "url": PINS["host"] + PINS["build"] + "/main/manifest.ssra.zst"})
+    srcs.append({"title": f"Client data build {PINS['build_number']}: text/{tl or 'en'}/text.db", "url": PINS["host"] + PINS["build"] + "/main/manifest.ssra.zst"})
     if rel.get("notice"):
         srcs.insert(0, rel["notice"])
     # The names table shows the mainland name in every language; zh-CN shows BWIKI's card text.
@@ -364,30 +368,29 @@ def page(cid, lang):
         prefix = f"/{folder}" if folder else ""
         body += [f"- [{page_title(trauma)}]({prefix}/trauma-code/{rel['slug']}/)", ""]
 
-    if True:
-        tx = T.text(tl) if tl else None
-        label = (lambda k: tx.get(GAME_LABEL[k])) if tl else (lambda k: ZHCN_LABEL[k])
-        start = [c[f"start_{n}_link_card_id"] for n in range(1, 5) if c.get(f"start_{n}_link_card_id") not in (None, "none")]
-        uniq = [c[f"spark_card_{n}_link_card_id"] for n in range(1, 5) if c.get(f"spark_card_{n}_link_card_id") not in (None, "none")]
-        # Starting cards 1 and 2 are the same card; list each card once.
-        seen, start1 = set(), []
-        for i in start:
-            key = (card_name(i, "en"), tuple(card_text(i, "en") or ()))
-            if key not in seen:
-                seen.add(key)
-                start1.append(i)
-        body += section_cards(cid, start1, lang, tl, label("basic"))
-        body += section_cards(cid, uniq, lang, tl, label("unique"))
-        ego = c.get("collapse_skill_link_card_id")
-        if ego and ego in cards:
-            body += [f"## {label('ego')}", ""] + card_block(ego, lang, tl, level=3)
-        made = []
-        for i in start1 + uniq + ([ego] if ego else []):
-            for ch in children(i):
-                if ch not in made:
-                    made.append(ch)
-        if made:
-            body += section_cards(cid, made, lang, tl, L["generated"][lang])
+    tx = T.text(tl) if tl else None
+    label = (lambda k: tx.get(GAME_LABEL[k])) if tl else (lambda k: ZHCN_LABEL[k])
+    start = [c[f"start_{n}_link_card_id"] for n in range(1, 5) if c.get(f"start_{n}_link_card_id") not in (None, "none")]
+    uniq = [c[f"spark_card_{n}_link_card_id"] for n in range(1, 5) if c.get(f"spark_card_{n}_link_card_id") not in (None, "none")]
+    # Starting cards 1 and 2 are the same card; list each card once.
+    seen, start1 = set(), []
+    for i in start:
+        key = (card_name(i, "en"), tuple(card_text(i, "en") or ()))
+        if key not in seen:
+            seen.add(key)
+            start1.append(i)
+    body += section_cards(cid, start1, lang, tl, label("basic"))
+    body += section_cards(cid, uniq, lang, tl, label("unique"))
+    ego = c.get("collapse_skill_link_card_id")
+    if ego and ego in cards:
+        body += [f"## {label('ego')}", ""] + card_block(ego, lang, tl, level=3)
+    made = []
+    for i in start1 + uniq + ([ego] if ego else []):
+        for ch in children(i):
+            if ch not in made:
+                made.append(ch)
+    if made:
+        body += section_cards(cid, made, lang, tl, L["generated"][lang])
 
     prefix = f"/{folder}" if folder else ""
     body += base_stats(cid, lang, tl, prefix) + potential_section(cid, lang, tl) + limit_section(cid, lang, tl) + collapse_section(cid, lang, tl)
@@ -441,7 +444,6 @@ PARTNER_GROWTH_TABLES = "supporter_info, stat_list, partner_ego_passive, partner
 GL = {
     "base": {"en": "Base stats", "zh-TW": "基礎數值", "zh-CN": "基础数值", "ja": "基礎ステータス", "ko": "기본 능력치"},
     "stat": {"en": "Stat", "zh-TW": "能力值", "zh-CN": "能力值", "ja": "ステータス", "ko": "능력치"},
-    "growth": {"en": "Level and Promotion gains", "zh-TW": "等級與升階成長", "zh-CN": "等级与升阶成长", "ja": "レベルと昇格の成長", "ko": "레벨과 진급 성장"},
     "node": {"en": "Node", "zh-TW": "節點", "zh-CN": "节点", "ja": "ノード", "ko": "노드"},
     "values": {"en": "Value by level", "zh-TW": "各等級數值", "zh-CN": "各等级数值", "ja": "レベルごとの値", "ko": "레벨별 수치"},
     "promo": {"en": "Promotion", "zh-TW": "升階", "zh-CN": "升阶", "ja": "昇格", "ko": "진급"},
@@ -451,13 +453,11 @@ GL = {
     "slot": {"en": "Material {n}", "zh-TW": "材料 {n}", "zh-CN": "材料 {n}", "ja": "素材 {n}", "ko": "재료 {n}"},
     "item": {"en": "Item", "zh-TW": "道具", "zh-CN": "道具", "ja": "アイテム", "ko": "아이템"},
     "stage": {"en": "Stage", "zh-TW": "階段", "zh-CN": "阶段", "ja": "段階", "ko": "단계"},
-    "name": {"en": "Name", "zh-TW": "名稱", "zh-CN": "名称", "ja": "名前", "ko": "이름"},
     "kind": {"en": "Kind", "zh-TW": "類型", "zh-CN": "类型", "ja": "種類", "ko": "종류"},
     "lv": {"en": "Lv. {a}–{b}", "zh-TW": "Lv. {a}–{b}", "zh-CN": "Lv. {a}–{b}", "ja": "Lv. {a}–{b}", "ko": "Lv. {a}–{b}"},
     "lv1": {"en": "Lv. {a}", "zh-TW": "Lv. {a}", "zh-CN": "Lv. {a}", "ja": "Lv. {a}", "ko": "Lv. {a}"},
     "raised": {"en": "{label} stage {n}: {v}", "zh-TW": "{label}第 {n} 階段：{v}", "zh-CN": "{label}第 {n} 阶段：{v}", "ja": "{label}第{n}段階：{v}", "ko": "{label} {n}단계: {v}"},
     "level": {"en": "Level", "zh-TW": "等級", "zh-CN": "等级", "ja": "レベル", "ko": "레벨"},
-    "from_stage": {"en": "From stage", "zh-TW": "起始階段", "zh-CN": "起始阶段", "ja": "開始段階", "ko": "시작 단계"},
     "cv": {"en": "Voice actor ({0})", "zh-TW": "配音員（{0}）", "zh-CN": "配音演员（{0}）", "ja": "声優（{0}）", "ko": "성우 ({0})"},
     "vo_ko": {"en": "Korean", "zh-TW": "韓語", "zh-CN": "韩语", "ja": "韓国語", "ko": "한국어"},
     "vo_ja": {"en": "Japanese", "zh-TW": "日語", "zh-CN": "日语", "ja": "日本語", "ko": "일본어"},
@@ -469,7 +469,6 @@ GL = {
     "limit": {"zh-CN": "显现自我意识"},
     "collapse": {"zh-CN": "崩溃"},
     "exploration": {"zh-CN": "探索被动"},
-    "promotions": {"zh-CN": "升阶"},
     "date": {"en": "{m} {d}", "zh-TW": "{n} 月 {d} 日", "zh-CN": "{n} 月 {d} 日", "ja": "{n}月{d}日", "ko": "{n}월 {d}일"},
     "stat_link": {"en": "Stat gains by level and Promotion", "zh-TW": "等級與升階的能力值成長", "zh-CN": "等级与升阶的能力值成长", "ja": "レベルと昇格によるステータス成長", "ko": "레벨과 진급에 따른 능력치 성장"},
 }
@@ -672,7 +671,7 @@ def limit_section(cid, lang, tl):
         return []
     label = gl("limit", lang, tl)
     trs = [[r["break_level"], game_word(r["title"], tl) or "", game_word(r["sub_title"], tl) or ""] for r in rows]
-    return [f"## {label}", ""] + table([GL["stage"][lang], GL["name"][lang], GL["kind"][lang]], trs, True) + [""]
+    return [f"## {label}", ""] + table([GL["stage"][lang], L["name"][lang], GL["kind"][lang]], trs, True) + [""]
 
 
 def collapse_section(cid, lang, tl):
@@ -702,7 +701,7 @@ def exploration_section(pid, lang, tl):
         e = EGOE.get(f"{r['link_partner_ego_passive_eff_key']}_{int(r['level']):02d}")
         if e:
             trs.append([game_word(e["name"], tl) or "", r["level"], r["limit_break"], cell_text(text_lines(e["description"], tl))])
-    heads = [GL["name"][lang], GL["level"][lang], gl("limit", lang, tl), GL["effect"][lang]]
+    heads = [L["name"][lang], GL["level"][lang], gl("limit", lang, tl), GL["effect"][lang]]
     return [f"## {gl('exploration', lang, tl)}", ""] + table(heads, trs, tl) + [""]
 
 
@@ -874,7 +873,6 @@ PL = {
     "passive": {"zh-CN": "被动技能"},
     "extra": {"zh-CN": "{0}追加效果"},
     "level": {"zh-CN": "等级"},
-    "effect": {"en": "Effect", "zh-TW": "效果", "zh-CN": "效果", "ja": "効果", "ko": "효과"},
     "idx_title": {"en": "Partners", "zh-TW": "夥伴", "zh-CN": "伙伴", "ja": "パートナー", "ko": "파트너"},
     "idx_desc": {"en": "Chaos Zero Nightmare's global service has {n} partners, {k} of them 5-star.",
                  "zh-TW": "《卡厄思夢境》國際服有 {n} 名夥伴，其中 {k} 名是 5 星。",
@@ -1014,7 +1012,7 @@ def partner_page(pid, lang):
         rows = passive_rows(pid, n, tl)
         body += [f"### {head}", ""]
         if rows and all(t for _, t in rows):
-            body += [f"| {lv} | {PL['effect'][lang]} |", "| --- | --- |"]
+            body += [f"| {lv} | {GL['effect'][lang]} |", "| --- | --- |"]
             body += [f"| {l} | {md_escape(' / '.join(t)).replace('|', '／')} |" for l, t in rows]
             body += [""]
     body += exploration_section(pid, lang, tl)
@@ -1066,7 +1064,6 @@ def main_partners():
 def main_sidebar():
     """src/sidebar.json: the pages of each sidebar group in order, newest first (astro.config.mjs)."""
     comb = sorted(RELEASED.values(), key=lambda r: (r["date"], r["slug"]), reverse=True)
-    comb = sorted(comb, key=lambda r: r["date"], reverse=True)
     part = sorted(PARTNERS.items(), key=lambda x: (x[1].get("date") or "", RARITY_STARS.get(pbase[x[0]]["rarity"]) or 0), reverse=True)
     out = {"combatants": [r["slug"] for r in comb], "partners": [r["slug"] for _, r in part]}
     (ROOT / "src" / "sidebar.json").write_text(json.dumps(out, indent=1) + "\n")

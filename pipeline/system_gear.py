@@ -21,9 +21,7 @@ trigger token is left out.
 
 import json
 import re
-import sys
 from collections import Counter
-from pathlib import Path
 
 import build_pages as B
 import build_systems as S
@@ -31,6 +29,7 @@ import enemy_names as EN
 import tables as T
 
 ROOT, LANGS, PINS = B.ROOT, B.LANGS, B.PINS
+tx, lst = S.tx, S.ids
 RELEASED = json.loads((ROOT / "records" / "released.json").read_text())["combatants"]
 SETS = json.loads((ROOT / "records" / "sets.json").read_text())["sets"]
 
@@ -42,10 +41,6 @@ def required_rows(name):
     return rows
 
 
-def tx(lang):
-    return T.text(LANGS[lang][1] or "en")
-
-
 def g(key, lang):
     """A game word in the page's language (Simplified Chinese: English, as build_systems.g)."""
     return S.g(key, lang) or T.text("en").get(key)
@@ -53,10 +48,6 @@ def g(key, lang):
 
 def strip(s):
     return re.sub(r"<[^>]*>", "", s or "")
-
-
-def lst(v):
-    return [x for x in (v or "").strip("[]").split(",") if x]
 
 
 def join(items, lang):
@@ -217,13 +208,6 @@ L = {
 }
 
 
-def lab(k, lang, game_key=None):
-    v = L[k].get(lang)
-    if v is None and game_key:
-        v = g(game_key, lang)
-    return v or L[k]["en"]
-
-
 # ---------------- Equipment ----------------
 
 REL = {}
@@ -277,7 +261,7 @@ def zone_name(z, lang):
 
 def equipment_page(lang):
     title = L["eq_title"][lang]
-    eqh = lab("equipment", lang, "ui_collect_relic")
+    eqh = L["equipment"][lang] or g("ui_collect_relic", lang)
     per = Counter(z for zs in zone_of.values() for z in zs)
     body = [f"## {L['by_chaos'][lang]}", ""] + table([L["chaos"][lang], L["pieces"][lang]], [(zone_name(z, lang), per[z]) for z in ZONES if per[z]])
     body += [f"## {eqh}", ""]
@@ -295,7 +279,7 @@ def equipment_page(lang):
 
 def sortie_equipment_page(lang):
     title = L["se_title"][lang]
-    eqh = lab("equipment", lang, "ui_collect_relic")
+    eqh = L["equipment"][lang] or g("ui_collect_relic", lang)
     rows = [(eq_name(i, lang), eq_type(i, lang), g(RAR_KEY[REL[i]["rarity"]], lang)) for i in sorted(SORTIE_EQ, key=eq_sort)]
     body = table([eqh, L["type"][lang], L["rarity"][lang]], rows)
     desc = L["se_desc"][lang].format(n=len(SORTIE_EQ), **type_counts(SORTIE_EQ))

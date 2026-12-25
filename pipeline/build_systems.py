@@ -22,10 +22,9 @@ import controls as CONTROLS
 import growth as GROWTH
 import tables as T
 import wikitext as W
+from build_updates import BW_PIECES, client_src as src, frontmatter, prefix
 
 ROOT, DOCS, LANGS, PINS = B.ROOT, B.DOCS, B.LANGS, B.PINS
-_bwp = ROOT / "cache" / "bwiki" / "pages.json"
-BW_PIECES = (json.loads(_bwp.read_text()).get("pieces") or {}) if _bwp.exists() else {}
 BW_PIECE_URL = "https://wiki.biligame.com/czn/%E8%AE%B0%E5%BF%86%E7%A2%8E%E7%89%87"
 RARITIES = ["common", "uncommon", "rare", "legend", "unique"]
 # Simplified Chinese words: BWIKI's rarity words (its card pages); the rest are the site's own labels.
@@ -167,28 +166,9 @@ def label(k, lang, game_key=None):
     return v or L[k]["en"]
 
 
-def prefix(lang):
-    folder = LANGS[lang][0]
-    return f"/{folder}" if folder else ""
-
-
-def src(tables):
-    return {"title": f"Client data build {PINS['build_number']}: {tables}", "url": PINS["host"] + PINS["build"] + "/main/manifest.ssra.zst"}
-
-
 def page(title, desc, caveat, srcs, aliases, body, lang):
     applies = L["applies"][lang].format(b=PINS["build_number"])
-    out = ["---", f"title: {B.yaml_str(title)}", f"description: {B.yaml_str(desc)}", f"appliesTo: {B.yaml_str(applies)}",
-           f"caveat: {B.yaml_str(caveat)}", f"lastVerified: {B.TODAY}"]
-    aliases = [a for a in dict.fromkeys(aliases) if a and a != title]
-    if aliases:
-        out += ["aliases:"] + [f"  - {B.yaml_str(a)}" for a in aliases]
-    else:
-        out.append("aliases: []")
-    out += ["sources:"]
-    for s in srcs:
-        out += [f"  - title: {B.yaml_str(s['title'])}", f"    url: {s['url']}"]
-    return "\n".join(out + ["---", ""] + body + [""])
+    return "\n".join(frontmatter(title, desc, applies, caveat, srcs, aliases) + body + [""])
 
 
 def num(x):
@@ -198,6 +178,19 @@ def num(x):
 
 def text_src(lang):
     return src(f"text/{LANGS[lang][1] or 'en'}/text.db")
+
+
+def table(head, rows):
+    return ["| " + " | ".join(head) + " |", "|" + " --- |" * len(head)] + ["| " + " | ".join(str(c) for c in r) + " |" for r in rows]
+
+
+def tx(lang):
+    """The client text of the page's language; Simplified Chinese pages take English names (AGENTS.md)."""
+    return T.text(LANGS[lang][1] or "en")
+
+
+def ids(v):
+    return [x for x in (v or "").strip("[]").split(",") if x]
 
 
 # ---- Memory Fragments ----

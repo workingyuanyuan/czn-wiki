@@ -42,7 +42,6 @@ L = {
                    "zh-CN": "第 5 季在 2026-09-30 以第 0 章开始，比第 1 章与赛季卡厄思（2026-10-21）早三周。",
                    "ja": "シーズン 5 は 2026-09-30 に第 0 章で始まり、第 1 章とシーズンのカオス（2026-10-21）より 3 週間早い。",
                    "ko": "시즌 5는 2026-09-30에 0장으로 시작했으며, 1장과 시즌 카오스(2026-10-21)보다 3주 이르다."},
-    "season_n": {"en": "Season {n}", "zh-TW": "第 {n} 季", "zh-CN": "第 {n} 季", "ja": "シーズン {n}", "ko": "시즌 {n}"},
     "title": {"en": "Season {n}: {name}", "zh-TW": "第 {n} 季：{name}", "zh-CN": "第 {n} 季：{name}", "ja": "シーズン {n}：{name}", "ko": "시즌 {n}: {name}"},
     "alias": {"en": "Galactic Disaster Season {n}", "zh-TW": "銀河系災害第 {n} 季", "zh-CN": "银河系灾害第 {n} 季", "ja": "銀河系災害 シーズン {n}", "ko": "은하계 재해 시즌 {n}"},
     "desc": {"en": "Galactic Disaster Season {n}, {name}, opened on {a} and added {k} combatants.",
@@ -145,6 +144,8 @@ def frontmatter(title, desc, applies, caveat, srcs, aliases=()):
     aliases = [a for a in dict.fromkeys(aliases) if a and a != title]
     if aliases:
         fm += ["aliases:"] + [f"  - {B.yaml_str(a)}" for a in aliases]
+    else:
+        fm.append("aliases: []")
     fm += ["sources:"]
     seen = set()
     for s in srcs:
