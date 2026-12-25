@@ -475,9 +475,6 @@ header.header .sl-flex svg {
 		linear-gradient(var(--czn-orange), var(--czn-orange)) 0 0 / 3.5rem 3px no-repeat,
 		linear-gradient(var(--czn-line), var(--czn-line)) 0 1px / 100% 1px no-repeat;
 }
-[dir='rtl'] .content-panel + .content-panel > .sl-container::before {
-	background-position: 100% 0, 0 1px;
-}
 
 /* The one-sentence answer: a Memory Fragment card, white and rounded, with the orange of a
    highlighted value at its start. */
