@@ -6,11 +6,8 @@ import build_systems as S
 import tables as T
 from pagetext import cell
 
+words = S.B.labels
 INDEX_TABLES = "archive_universe, archive_universe_category, archive_illust, archive_illust_sub_category, music_box, music_box_album"
-
-
-def words(en, tw, cn, ja, ko):
-    return dict(zip(("en", "zh-TW", "zh-CN", "ja", "ko"), (en, tw, cn, ja, ko)))
 
 
 INDEX_TITLE = words("Archive and jukebox", "圖鑑與點唱機", "图鉴与点唱机", "アーカイブとジュークボックス", "아카이브와 주크박스")

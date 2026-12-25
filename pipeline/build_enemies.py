@@ -22,11 +22,7 @@ NOTICES = {u["notice"]["url"].split("/")[-1]: u["notice"] for u in UPDATES}
 GRADES = ("GRADE_BOSS", "GRADE_ELITE", "GRADE_NORMAL")
 TABLES = "chaos, chaos_collection, chaos_collection_monster, chaos_collection_boss, monster"
 PATTERNS = "monster_pattern_set, monster_pattern, monster_pattern_card, monster_card"
-LANGS, table = B.LANGS, S.table
-
-
-def labels(en, tw, cn, ja, ko):
-    return dict(zip(LANGS, (en, tw, cn, ja, ko), strict=True))
+LANGS, labels, table = B.LANGS, B.labels, S.table
 
 
 INDEX = labels("Enemies", "敵人", "敌人", "敵", "적")

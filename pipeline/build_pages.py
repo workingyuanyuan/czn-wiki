@@ -47,6 +47,11 @@ TODAY = date.today().isoformat()
 # Page language -> (folder, client text language or None)
 LANGS = {"en": ("", "en"), "zh-TW": ("zh-tw", "zht"), "zh-CN": ("zh-cn", None), "ja": ("ja", "ja"), "ko": ("ko", "ko")}
 
+
+def labels(en, tw, cn, ja, ko):
+    return {"en": en, "zh-TW": tw, "zh-CN": cn, "ja": ja, "ko": ko}
+
+
 # Labels the site writes itself. Labels the game has are read from its text (GAME_LABEL).
 L = {
     "profile": {"en": "Profile", "zh-TW": "基本資料", "zh-CN": "基本资料", "ja": "基本情報", "ko": "기본 정보"},
