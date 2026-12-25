@@ -81,6 +81,24 @@
    "creator": "松鼠年糕鱼",
    "title": "【卡厄思梦境】S6赛季更新内容浓缩汇总，难道卡厄思梦境真的是款好游戏？",
    "reason": "not a guide: a summary of the Season 6 update news, not a combatant guide of the 保姆级一图流 series"
+  },
+  {
+   "id": "BV1jLUUzTEFZ",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 04:47",
+   "creator": "松鼠年糕鱼",
+   "title": "【卡厄思梦境】琳重焕荣光！艾瑟娅保姆级一图流攻略：记忆碎片/删卡/灵光一闪/装备/配队/伙伴全指南",
+   "reason": "waits on Ethea (艾瑟娅, added by the 2026-12-23 update notice 14690654) in records/released.json and on Season 6: the pinned build 166 lacks both, and pinning a later build needs a device's patch-meta.json, which an unattended run cannot read (upstream/held.json: notice: 14690654). The pinned comment also has a Rin chart updated 2026-12-23, whose team needs Ethea",
+   "held": true
+  },
+  {
+   "id": "BV1rUUDzpEkt",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 04:47",
+   "creator": "是Nathan鸭",
+   "title": "艾瑟雅：一眼纯真，鉴别为好奶妈【一图流攻略/灵光分析/配队思路/抽取建议】【卡厄思梦境角色简评#32】",
+   "reason": "waits on Ethea (艾瑟娅, added by the 2026-12-23 update notice 14690654) in records/released.json and on Season 6: the pinned build 166 lacks both, and pinning a later build needs a device's patch-meta.json, which an unattended run cannot read (upstream/held.json: notice: 14690654)",
+   "held": true
   }
  ]
 }

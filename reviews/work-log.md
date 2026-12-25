@@ -2,6 +2,10 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-25: guide watch, two Ethea guides held
+
+- Claude Opus 5.6 read the descriptions, the creators' comments and the pinned charts of BV1rUUDzpEkt (是Nathan鸭) and BV1jLUUzTEFZ (松鼠年糕鱼). Both are guides to Ethea, whom the 12/23 notice adds. The English text of build 166 has no Ethea and no Tonya, so both guides are held in `records/community/seen.json`, as the Dahlia guide is. No claim was written, no page changed, and the videos were not watched.
+
 ## 2026-12-23: Damage formula
 
 - Written by a cloud session (Claude): `pipeline/combat.py`, `systems/combat` in five languages, its row in the system index and link on the home page, a line in `llms.txt`. The rows and links were put in by a one-off script in the form `build_systems.py` and `build_pages.py` write, since the download server was not reachable.
