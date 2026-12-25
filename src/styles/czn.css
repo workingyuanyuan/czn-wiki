@@ -799,7 +799,6 @@ starlight-toc a[aria-current='true'] {
 			url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='290' height='370'%3E%3Ccircle cx='210' cy='90' r='1.1' fill='%23fff'/%3E%3Ccircle cx='60' cy='300' r='1.5' fill='%23c9b6ff'/%3E%3C/svg%3E"),
 			url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='770' height='950'%3E%3Cpath d='M520 230 522.2 237.8 530 240 522.2 242.2 520 250 517.8 242.2 510 240 517.8 237.8Z' fill='%23ffc79a'/%3E%3Ccircle cx='150' cy='700' r='1.8' fill='%23ffc79a'/%3E%3C/svg%3E");
 		background-size: 410px 530px, 530px 670px, 290px 370px, 770px 950px;
-		opacity: 0.5;
 		-webkit-mask-image: var(--czn-sides);
 		mask-image: var(--czn-sides);
 		animation:
