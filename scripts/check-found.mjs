@@ -11,7 +11,6 @@
 
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { createRequire } from 'node:module';
 import { SITE, LOCALES, localeOf, idInLocale, htmlPath, isoDate } from '../src/lib/site.mjs';
 
 /** What check a reads from a page's <head>: title, description, canonical and hreflang links. */
@@ -22,12 +21,6 @@ export function headFacts(head) {
 		canonical: head.querySelector('link[rel="canonical"]')?.getAttribute('href'),
 		hreflang: [...head.querySelectorAll('link[rel="alternate"][hreflang]')].map((link) => [link.getAttribute('hreflang'), link.getAttribute('href')]),
 	};
-}
-
-/** The <head> of a page's HTML, parsed alone. */
-function parseHead(html) {
-	const { JSDOM } = createRequire(import.meta.url)('jsdom');
-	return new JSDOM(html.slice(0, html.indexOf('</head>') + '</head>'.length)).window.document.head;
 }
 
 /**
@@ -51,9 +44,8 @@ export function checkFound(DIST, pages, fail, { mayShareDescription = () => fals
 	const seen = { title: new Map(), description: new Map() };
 	for (const page of pages) {
 		const { id } = page;
-		const file = (htmlPath(id) + 'index.html').slice(1);
-		if (!existsSync(join(DIST, file))) continue; // check-dist.mjs reports the missing page
-		const facts = heads.get(id) ?? headFacts(parseHead(read(file)));
+		const facts = heads.get(id);
+		if (!facts) continue; // check-dist.mjs reports the missing page
 		const own = { title: facts.title, description: facts.description };
 		for (const [name, text] of Object.entries(own)) {
 			if (!text) {
