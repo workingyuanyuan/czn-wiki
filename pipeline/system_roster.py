@@ -443,7 +443,6 @@ def tt_page(lang):
 # ---- Mental Breakdown ----
 
 def mb_page(lang):
-    tl = tl_of(lang)
     rows, kinds = [], set()
     for cid in released():
         r = B.COLL.get(B.combatants[cid].get("link_collapse_passive_id"))
