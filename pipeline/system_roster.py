@@ -29,7 +29,6 @@ LANGS = B.LANGS
 LANG_KEYS = list(LANGS)
 table = S.table
 
-CEXP = T.rows("char_growth@char_exp.db")
 CASC = T.rows("char_growth@char_ascend.db")
 CLEVEL = T.rows("char_base@combatant_level.db")
 CASCEND = T.rows("char_base@combatant_ascend.db")
