@@ -28,8 +28,8 @@
 //   7. An update notice whose additions the pinned build lacks (records/updates.json `unlinked`):
 //      `unpinned`, until a build that has them is pinned and the pages link them.
 
-import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -150,7 +150,6 @@ async function main() {
 		// arrived during the run (site-watch-classify.mjs, manifestNew).
 		for (const id of updates) if (!citedNotices.has(id) && !held[`notice: ${id}`]) manifest.notices[id] ??= 'update';
 		for (const id of rescue) if (!citedNotices.has(id)) manifest.notices[id] ??= 'rescue';
-		mkdirSync(dirname(MANIFEST), { recursive: true });
 		writeFileSync(MANIFEST, JSON.stringify(manifest, null, '\t') + '\n');
 		process.exit(0);
 	}
