@@ -89,10 +89,6 @@ export function llmsPath(locale) {
  * The opening of each language's llms.txt: what a reader gets wrong without being told.
  * Site-specific. Keep it short: it shares the first 5,000 characters with the page list.
  */
-/**
- * The opening of each language's llms.txt: what a reader gets wrong without being told.
- * Site-specific. Keep it short: it shares the first 5,000 characters with the page list.
- */
 export const LLMS_NOTES = {
 	en: {
 		summary: DESCRIPTION,
