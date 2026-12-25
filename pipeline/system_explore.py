@@ -97,10 +97,6 @@ def cell(s):
     return (s or "").replace("|", "／").replace("\n", " ")
 
 
-def slugify(s):
-    return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", s.lower().replace("'", "").replace("\u2019", ""))).strip("-")
-
-
 def link(slug, lang):
     return f"{S.prefix(lang)}/{slug}/"
 
@@ -468,7 +464,7 @@ def enemy_link(r, lang):
 
 
 def zone_slug(c):
-    return "systems/explore-" + slugify(T.text("en")[c["title"]])
+    return "systems/explore-" + EN.slug(T.text("en")[c["title"]])
 
 
 # ---------- checks against help text ----------
