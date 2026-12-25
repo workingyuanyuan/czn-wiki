@@ -455,7 +455,6 @@ GL = {
     "slot": {"en": "Material {n}", "zh-TW": "材料 {n}", "zh-CN": "材料 {n}", "ja": "素材 {n}", "ko": "재료 {n}"},
     "item": {"en": "Item", "zh-TW": "道具", "zh-CN": "道具", "ja": "アイテム", "ko": "아이템"},
     "stage": {"en": "Stage", "zh-TW": "階段", "zh-CN": "阶段", "ja": "段階", "ko": "단계"},
-    "name": {"en": "Name", "zh-TW": "名稱", "zh-CN": "名称", "ja": "名前", "ko": "이름"},
     "kind": {"en": "Kind", "zh-TW": "類型", "zh-CN": "类型", "ja": "種類", "ko": "종류"},
     "lv": {"en": "Lv. {a}–{b}", "zh-TW": "Lv. {a}–{b}", "zh-CN": "Lv. {a}–{b}", "ja": "Lv. {a}–{b}", "ko": "Lv. {a}–{b}"},
     "lv1": {"en": "Lv. {a}", "zh-TW": "Lv. {a}", "zh-CN": "Lv. {a}", "ja": "Lv. {a}", "ko": "Lv. {a}"},
@@ -674,7 +673,7 @@ def limit_section(cid, lang, tl):
         return []
     label = gl("limit", lang, tl)
     trs = [[r["break_level"], game_word(r["title"], tl) or "", game_word(r["sub_title"], tl) or ""] for r in rows]
-    return [f"## {label}", ""] + table([GL["stage"][lang], GL["name"][lang], GL["kind"][lang]], trs, True) + [""]
+    return [f"## {label}", ""] + table([GL["stage"][lang], L["name"][lang], GL["kind"][lang]], trs, True) + [""]
 
 
 def collapse_section(cid, lang, tl):
@@ -704,7 +703,7 @@ def exploration_section(pid, lang, tl):
         e = EGOE.get(f"{r['link_partner_ego_passive_eff_key']}_{int(r['level']):02d}")
         if e:
             trs.append([game_word(e["name"], tl) or "", r["level"], r["limit_break"], cell_text(text_lines(e["description"], tl))])
-    heads = [GL["name"][lang], GL["level"][lang], gl("limit", lang, tl), GL["effect"][lang]]
+    heads = [L["name"][lang], GL["level"][lang], gl("limit", lang, tl), GL["effect"][lang]]
     return [f"## {gl('exploration', lang, tl)}", ""] + table(heads, trs, tl) + [""]
 
 
@@ -876,7 +875,6 @@ PL = {
     "passive": {"zh-CN": "被动技能"},
     "extra": {"zh-CN": "{0}追加效果"},
     "level": {"zh-CN": "等级"},
-    "effect": {"en": "Effect", "zh-TW": "效果", "zh-CN": "效果", "ja": "効果", "ko": "효과"},
     "idx_title": {"en": "Partners", "zh-TW": "夥伴", "zh-CN": "伙伴", "ja": "パートナー", "ko": "파트너"},
     "idx_desc": {"en": "Chaos Zero Nightmare's global service has {n} partners, {k} of them 5-star.",
                  "zh-TW": "《卡厄思夢境》國際服有 {n} 名夥伴，其中 {k} 名是 5 星。",
@@ -1016,7 +1014,7 @@ def partner_page(pid, lang):
         rows = passive_rows(pid, n, tl)
         body += [f"### {head}", ""]
         if rows and all(t for _, t in rows):
-            body += [f"| {lv} | {PL['effect'][lang]} |", "| --- | --- |"]
+            body += [f"| {lv} | {GL['effect'][lang]} |", "| --- | --- |"]
             body += [f"| {l} | {md_escape(' / '.join(t)).replace('|', '／')} |" for l, t in rows]
             body += [""]
     body += exploration_section(pid, lang, tl)
