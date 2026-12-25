@@ -145,6 +145,8 @@ def frontmatter(title, desc, applies, caveat, srcs, aliases=()):
     aliases = [a for a in dict.fromkeys(aliases) if a and a != title]
     if aliases:
         fm += ["aliases:"] + [f"  - {B.yaml_str(a)}" for a in aliases]
+    else:
+        fm.append("aliases: []")
     fm += ["sources:"]
     seen = set()
     for s in srcs:

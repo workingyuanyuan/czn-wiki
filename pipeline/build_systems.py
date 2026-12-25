@@ -22,7 +22,7 @@ import controls as CONTROLS
 import growth as GROWTH
 import tables as T
 import wikitext as W
-from build_updates import BW_PIECES, client_src as src, prefix
+from build_updates import BW_PIECES, client_src as src, frontmatter, prefix
 
 ROOT, DOCS, LANGS, PINS = B.ROOT, B.DOCS, B.LANGS, B.PINS
 BW_PIECE_URL = "https://wiki.biligame.com/czn/%E8%AE%B0%E5%BF%86%E7%A2%8E%E7%89%87"
@@ -168,17 +168,7 @@ def label(k, lang, game_key=None):
 
 def page(title, desc, caveat, srcs, aliases, body, lang):
     applies = L["applies"][lang].format(b=PINS["build_number"])
-    out = ["---", f"title: {B.yaml_str(title)}", f"description: {B.yaml_str(desc)}", f"appliesTo: {B.yaml_str(applies)}",
-           f"caveat: {B.yaml_str(caveat)}", f"lastVerified: {B.TODAY}"]
-    aliases = [a for a in dict.fromkeys(aliases) if a and a != title]
-    if aliases:
-        out += ["aliases:"] + [f"  - {B.yaml_str(a)}" for a in aliases]
-    else:
-        out.append("aliases: []")
-    out += ["sources:"]
-    for s in srcs:
-        out += [f"  - title: {B.yaml_str(s['title'])}", f"    url: {s['url']}"]
-    return "\n".join(out + ["---", ""] + body + [""])
+    return "\n".join(frontmatter(title, desc, applies, caveat, srcs, aliases) + body + [""])
 
 
 def num(x):
