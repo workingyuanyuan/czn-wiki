@@ -29,7 +29,7 @@ import enemy_names as EN
 import tables as T
 
 ROOT, LANGS, PINS = B.ROOT, B.LANGS, B.PINS
-table = S.table
+table, ids = S.table, S.ids
 LANG_ORDER = list(LANGS)
 # Option labels are the game's own expression; the owner has not chosen to show them (../AGENTS.md).
 SHOW_OPTION_LABELS = False
@@ -98,10 +98,6 @@ def card_name(cid, lang):
 
 def rows(pattern):
     return T.rows(pattern)
-
-
-def ids(v):
-    return [x for x in (v or "").strip("[]").split(",") if x]
 
 
 def cell(s):

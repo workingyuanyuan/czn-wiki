@@ -28,12 +28,7 @@ import tables as T
 
 ROOT, DOCS, LANGS, PINS = B.ROOT, B.DOCS, B.LANGS, B.PINS
 RELEASED = B.RELEASED
-page, src, text_src, prefix, num, table = S.page, S.src, S.text_src, S.prefix, S.num, S.table
-
-
-def tx(lang):
-    """The client text of the page's language; Simplified Chinese pages take English names (AGENTS.md)."""
-    return T.text(LANGS[lang][1] or "en")
+page, src, text_src, prefix, num, table, tx = S.page, S.src, S.text_src, S.prefix, S.num, S.table, S.tx
 
 
 USED = set()  # client text keys the pages show, written to records/bonds-names.json for pipeline/check_prose.py

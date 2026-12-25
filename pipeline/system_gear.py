@@ -31,6 +31,7 @@ import enemy_names as EN
 import tables as T
 
 ROOT, LANGS, PINS = B.ROOT, B.LANGS, B.PINS
+tx, lst = S.tx, S.ids
 RELEASED = json.loads((ROOT / "records" / "released.json").read_text())["combatants"]
 SETS = json.loads((ROOT / "records" / "sets.json").read_text())["sets"]
 
@@ -42,10 +43,6 @@ def required_rows(name):
     return rows
 
 
-def tx(lang):
-    return T.text(LANGS[lang][1] or "en")
-
-
 def g(key, lang):
     """A game word in the page's language (Simplified Chinese: English, as build_systems.g)."""
     return S.g(key, lang) or T.text("en").get(key)
@@ -53,10 +50,6 @@ def g(key, lang):
 
 def strip(s):
     return re.sub(r"<[^>]*>", "", s or "")
-
-
-def lst(v):
-    return [x for x in (v or "").strip("[]").split(",") if x]
 
 
 def join(items, lang):

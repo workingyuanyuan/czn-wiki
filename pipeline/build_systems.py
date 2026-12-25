@@ -204,6 +204,15 @@ def table(head, rows):
     return ["| " + " | ".join(head) + " |", "|" + " --- |" * len(head)] + ["| " + " | ".join(str(c) for c in r) + " |" for r in rows]
 
 
+def tx(lang):
+    """The client text of the page's language; Simplified Chinese pages take English names (AGENTS.md)."""
+    return T.text(LANGS[lang][1] or "en")
+
+
+def ids(v):
+    return [x for x in (v or "").strip("[]").split(",") if x]
+
+
 # ---- Memory Fragments ----
 
 PO = T.rows("piece_option@piece_option.db")
