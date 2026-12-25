@@ -962,8 +962,6 @@ L.update({
 
 # ---------------------------------------------------------------- hub
 
-SUB = ["captain-level", "captain-tasks", "captain-achievements", "captain-simulation", "captain-unlocks",
-       "captain-protos-synchronization", "captain-aether", "captain-standard-pool", "captain-promotion-rewards", "captain-partner-dismantling"]
 TITLE = {"captain-level": "t_level", "captain-tasks": "t_tasks", "captain-achievements": "t_ach", "captain-simulation": "t_sim",
          "captain-unlocks": "t_unlock", "captain-protos-synchronization": "t_sync", "captain-aether": "t_aether",
          "captain-standard-pool": "t_pool", "captain-promotion-rewards": "t_promo", "captain-partner-dismantling": "t_dismantle"}
@@ -998,7 +996,7 @@ def hub_page(lang):
     ssr_c = pool(GL["gacha_general"]["ssr_pool_link_gacha_pool_group"])
     ssr_s = pool(GL["gacha_general_supporter"]["ssr_pool_link_gacha_pool_group"])
     assert (len(ssr_c), len(ssr_s)) == (23, 23), "standard pool size changed: update the hub fact"
-    body = table([lab("page", lang), lab("fact", lang)], [[f"[{lab(TITLE[k], lang)}]({p}/systems/{k}/)", facts[k][lang]] for k in SUB]) + [""]
+    body = table([lab("page", lang), lab("fact", lang)], [[f"[{lab(TITLE[k], lang)}]({p}/systems/{k}/)", facts[k][lang]] for k in TITLE]) + [""]
     desc = {"en": f"The Captain is the player in Chaos Zero Nightmare; Captain level runs 1 to {MAX_LV} and unlocks modes.",
             "zh-TW": f"《卡厄思夢境》的玩家身分是艦長，艦長等級 1 至 {MAX_LV}，用來解鎖各模式。",
             "zh-CN": f"《卡厄思梦境》的玩家身份是舰长，舰长等级 1 至 {MAX_LV}，用来解锁各模式。",
@@ -1021,7 +1019,7 @@ PAGES = {"captain": hub_page, "captain-level": level_page, "captain-tasks": task
          "captain-simulation": sim_page, "captain-unlocks": unlock_page, "captain-protos-synchronization": sync_page,
          "captain-aether": aether_page, "captain-standard-pool": pool_page, "captain-promotion-rewards": promo_page,
          "captain-partner-dismantling": dis_page}
-assert set(SUB) | {"captain"} == set(PAGES)
+assert set(TITLE) | {"captain"} == set(PAGES)
 
 INDEX_TITLE = L["t_hub"]
 INDEX_FACT = {"en": "60 levels, 300 achievements", "zh-TW": "60 級、300 項成就", "zh-CN": "60 级、300 项成就", "ja": "60レベル、実績300件", "ko": "60레벨, 업적 300개"}
