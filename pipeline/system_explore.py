@@ -353,8 +353,8 @@ def named(rtype, link, lang):
     return None
 
 
-def result(eff_id, lang, unknown):
-    """The results of one option effect in the page's language; a reward kind without own words is counted in `unknown`."""
+def result(eff_id, lang):
+    """The results of one option effect in the page's language; a reward kind without own words is left out."""
     ef = EFF.get(eff_id or "")
     if not ef:
         return "—"
@@ -364,7 +364,6 @@ def result(eff_id, lang, unknown):
             continue
         rw = ERW.get(ef.get(f"reward{i}_multiple_link"))
         if not rw:
-            unknown["missing reward row"] += 1
             continue
         t = rw["reward_type"]
         n = rw["amount_min"] if rw["amount_min"] == rw["amount_max"] else f"{rw['amount_min']}–{rw['amount_max']}"
@@ -384,7 +383,6 @@ def result(eff_id, lang, unknown):
             out.append(RES[t][lang].format(x=epiphany_name(rw, lang)))
             continue
         if t not in RES:
-            unknown[t] += 1
             continue
         if t in SIGNED and rw["amount_min"] == rw["amount_max"]:
             v = int(rw["amount_min"])
@@ -394,7 +392,6 @@ def result(eff_id, lang, unknown):
             link_id = rw.get("opt2_multiple_link") if rw.get("opt2_multiple_link") not in (None, "none") else link_id
         x = named(t, link_id, lang)
         if "{x}" in RES[t][lang] and not x:
-            unknown[t + " (unnamed)"] += 1
             continue
         wording = RES[t][lang].format(n=n, x=x)
         if t in ("CARD_COPY_SELECT_3_1", "CARD_COPY_CHAR_SELECT_3_1"):
@@ -419,7 +416,7 @@ def result(eff_id, lang, unknown):
     return "; ".join(out) or "—"
 
 
-def options_cell(enc_id, lang, unknown):
+def options_cell(enc_id, lang):
     lines = []
     for o in sorted(OPTS[enc_id], key=lambda o: int(o.get("order") or 0)):
         kind = o["option_type"]
@@ -432,10 +429,10 @@ def options_cell(enc_id, lang, unknown):
         if SHOW_OPTION_LABELS and kind != "ATTACK":
             lab = G(o.get("simple_flavor_text"), lang)
             head = f"{head} {lab}" if lab else head
-        res = result(o.get("success_link_encounter_option_eff_id"), lang, unknown)
+        res = result(o.get("success_link_encounter_option_eff_id"), lang)
         fail = o.get("fail_link_encounter_option_eff_id")
         if o.get("dice_value") not in (None, "", "-1", "0") and fail not in (None, "", "none"):
-            res = f"{W('dice', lang, n=o['dice_value'])}: {res}; {W('fail', lang)}: {result(fail, lang, unknown)}"
+            res = f"{W('dice', lang, n=o['dice_value'])}: {res}; {W('fail', lang)}: {result(fail, lang)}"
         notes = []
         if o["appear_link_encounter_trigger_id"] != "[]" or o["select_link_nb_condition_id"] != "[]":
             notes.append(W("conditional", lang))
@@ -582,7 +579,6 @@ def coll_rows(table_rows, c):
 
 
 def zone_page(c, lang):
-    unknown = Counter()
     name = chaos_name(c, lang)
     body = []
     enc = coll_rows(C_ENC, c)
@@ -590,7 +586,7 @@ def zone_page(c, lang):
     trs = []
     for r in enc:
         e = ENC[r["link_encounter_id"]]
-        trs.append([int(r["id"].rsplit("_", 1)[1]), cell(G(e["name"], lang)), r["point"], options_cell(e["id"], lang, unknown)])
+        trs.append([int(r["id"].rsplit("_", 1)[1]), cell(G(e["name"], lang)), r["point"], options_cell(e["id"], lang)])
     for i in range(0, len(trs), 12):
         section = trs[i:i + 12]
         body += [f"### {W('enc', lang)} {section[0][0]}–{section[-1][0]}", ""]
@@ -637,12 +633,9 @@ def zone_page(c, lang):
     desc = W("zone_desc", lang, c=name, e=len(enc), m=len(mons), b=len(boss), r=len(rel))
     cav = W("zone_cav", lang)
     aliases = [W("zone_title", l2, c=chaos_name(c, l2)) for l2 in LANGS]
-    zone_page.unknown.update(unknown)
     return page(title, desc, cav, "chaos_collection, chaos_collection_encounter, chaos_collection_monster, chaos_collection_boss, chaos_collection_relic, chaos_collection_card, chaos_collection_fate, chaos_collection_reward, encounter, encounter_option, encounter_option_eff, encounter_reward, monster, relic, fate, card, item", aliases, body, lang,
                 EN.sources([c["title"], *(MON[r["link_monster_id"]]["name"] for r in mons + boss)]))
 
-
-zone_page.unknown = Counter()
 
 L.update({
     "zone_notation": {"en": "Option numbers are ordering values within an event. A dash marks a branch with no specified reward or action.", "zh-TW": "選項號碼是事件內的識別序號。破折號表示分支沒有指定的獎勵或動作。", "zh-CN": "选项号码是事件内的识别序号。破折号表示分支没有指定的奖励或动作。", "ja": "選択肢の番号はイベント内の識別番号。ダッシュは報酬や行動の指定がない分岐を表す。", "ko": "선택지 번호는 이벤트 내 식별 번호다. 대시는 보상이나 행동이 지정되지 않은 분기를 뜻한다."},
