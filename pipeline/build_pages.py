@@ -328,8 +328,7 @@ def page(cid, lang):
         {"title": f"Client data build {PINS['build_number']}: char_base, char_combatant, card, card_r_spark, skill_eff, cs tables", "url": PINS["host"] + PINS["build"] + "/main/manifest.ssra.zst"},
         {"title": f"Client data build {PINS['build_number']}: {GROWTH_TABLES} tables", "url": PINS["host"] + PINS["build"] + "/main/manifest.ssra.zst"},
     ]
-    if True:
-        srcs.append({"title": f"Client data build {PINS['build_number']}: text/{tl or 'en'}/text.db", "url": PINS["host"] + PINS["build"] + "/main/manifest.ssra.zst"})
+    srcs.append({"title": f"Client data build {PINS['build_number']}: text/{tl or 'en'}/text.db", "url": PINS["host"] + PINS["build"] + "/main/manifest.ssra.zst"})
     if rel.get("notice"):
         srcs.insert(0, rel["notice"])
     # The names table shows the mainland name in every language; zh-CN shows BWIKI's card text.
@@ -369,30 +368,29 @@ def page(cid, lang):
         prefix = f"/{folder}" if folder else ""
         body += [f"- [{page_title(trauma)}]({prefix}/trauma-code/{rel['slug']}/)", ""]
 
-    if True:
-        tx = T.text(tl) if tl else None
-        label = (lambda k: tx.get(GAME_LABEL[k])) if tl else (lambda k: ZHCN_LABEL[k])
-        start = [c[f"start_{n}_link_card_id"] for n in range(1, 5) if c.get(f"start_{n}_link_card_id") not in (None, "none")]
-        uniq = [c[f"spark_card_{n}_link_card_id"] for n in range(1, 5) if c.get(f"spark_card_{n}_link_card_id") not in (None, "none")]
-        # Starting cards 1 and 2 are the same card; list each card once.
-        seen, start1 = set(), []
-        for i in start:
-            key = (card_name(i, "en"), tuple(card_text(i, "en") or ()))
-            if key not in seen:
-                seen.add(key)
-                start1.append(i)
-        body += section_cards(cid, start1, lang, tl, label("basic"))
-        body += section_cards(cid, uniq, lang, tl, label("unique"))
-        ego = c.get("collapse_skill_link_card_id")
-        if ego and ego in cards:
-            body += [f"## {label('ego')}", ""] + card_block(ego, lang, tl, level=3)
-        made = []
-        for i in start1 + uniq + ([ego] if ego else []):
-            for ch in children(i):
-                if ch not in made:
-                    made.append(ch)
-        if made:
-            body += section_cards(cid, made, lang, tl, L["generated"][lang])
+    tx = T.text(tl) if tl else None
+    label = (lambda k: tx.get(GAME_LABEL[k])) if tl else (lambda k: ZHCN_LABEL[k])
+    start = [c[f"start_{n}_link_card_id"] for n in range(1, 5) if c.get(f"start_{n}_link_card_id") not in (None, "none")]
+    uniq = [c[f"spark_card_{n}_link_card_id"] for n in range(1, 5) if c.get(f"spark_card_{n}_link_card_id") not in (None, "none")]
+    # Starting cards 1 and 2 are the same card; list each card once.
+    seen, start1 = set(), []
+    for i in start:
+        key = (card_name(i, "en"), tuple(card_text(i, "en") or ()))
+        if key not in seen:
+            seen.add(key)
+            start1.append(i)
+    body += section_cards(cid, start1, lang, tl, label("basic"))
+    body += section_cards(cid, uniq, lang, tl, label("unique"))
+    ego = c.get("collapse_skill_link_card_id")
+    if ego and ego in cards:
+        body += [f"## {label('ego')}", ""] + card_block(ego, lang, tl, level=3)
+    made = []
+    for i in start1 + uniq + ([ego] if ego else []):
+        for ch in children(i):
+            if ch not in made:
+                made.append(ch)
+    if made:
+        body += section_cards(cid, made, lang, tl, L["generated"][lang])
 
     prefix = f"/{folder}" if folder else ""
     body += base_stats(cid, lang, tl, prefix) + potential_section(cid, lang, tl) + limit_section(cid, lang, tl) + collapse_section(cid, lang, tl)
