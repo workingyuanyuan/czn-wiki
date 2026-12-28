@@ -2,6 +2,10 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-29: guide watch, one news video declined
+
+- Claude Opus 5.6 read the title, tags and comments of BV1shy6zJEdQ (Veacle今天喝咖啡了吗), a reading of the 11/25 developer note; it has no description and no pinned comment. It is declined in `records/community/seen.json`. No claim was written, no page changed, and the video was not watched.
+
 ## 2026-12-25: guide watch, two Ethea guides held
 
 - Claude Opus 5.6 read the descriptions, the creators' comments and the pinned charts of BV1rUUDzpEkt (是Nathan鸭) and BV1jLUUzTEFZ (松鼠年糕鱼). Both are guides to Ethea, whom the 12/23 notice adds. The English text of build 166 has no Ethea and no Tonya, so both guides are held in `records/community/seen.json`, as the Dahlia guide is. No claim was written, no page changed, and the videos were not watched.
