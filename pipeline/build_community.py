@@ -437,9 +437,11 @@ def main():
             fm = ["---", f"title: {yaml_str(title)}", f"description: {yaml_str(desc)}", "aliases:"]
             fm += [f"  - {yaml_str(a)}" for a in aliases if a != title]
             fm += [f"appliesTo: {yaml_str(appl)}", f"lastVerified: {max(s['read'] for s in srcs)}", f"caveat: {yaml_str(caveat)}", "sources:"]
-            for s in srcs:
-                fm += [f"  - title: {yaml_str(t['src_title'].format(title=s['title'], platform=s['platform'], creator=s['creator'], date=s['published']))}",
-                       f"    url: {s['url']}"]
+            # A video can cover two combatants. Keep distinct creator credits on a joint video.
+            citations = ((s["url"], t["src_title"].format(title=s["title"], platform=s["platform"],
+                                                         creator=s["creator"], date=s["published"])) for s in srcs)
+            for url, credit in dict.fromkeys(citations):
+                fm += [f"  - title: {yaml_str(credit)}", f"    url: {url}"]
             return fm + ["---", ""]
 
         def write(rel, fm, body):
@@ -508,7 +510,8 @@ def main():
             rows.append([who, f"[{s['title']}]({s['url']})", s["published"], where_one(t, s),
                          f"[{names.name('com', str(s['subject']), lang)}](/{p}community/{RELEASED[str(s['subject'])]['slug']}/)"])
         body += [f"## {t['sources']}", "", table([t["creator"], t["video"], t["published"], t["where"], t["subject"]], rows)]
-        n, v = len(subjects), len(srcs)
+        # Each row links a subject, but the description counts videos.
+        n, v = len(subjects), len({s["url"] for s in srcs})
         desc = t["idx_desc"].format(n=n, s="" if n == 1 else "s", v=v, vs="" if v == 1 else "s", platforms=platforms(srcs))
         if len(desc) > DESC_MAX[lang]:
             die(f"{lang} index description is longer than {DESC_MAX[lang]}: {desc}")
