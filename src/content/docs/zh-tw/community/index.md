@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《卡厄思夢境》玩家攻略：Bilibili 上 52 部攻略影片對 33 名戰鬥員的建議。"
+description: "《卡厄思夢境》玩家攻略：Bilibili 上 51 部攻略影片對 33 名戰鬥員的建議。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -86,8 +86,6 @@ sources:
     url: https://www.bilibili.com/video/BV1xsGm6yEhz/
   - title: "【卡厄思梦境】入坑攻略第五期 | 绯全方位养成一图流攻略，挑战全网绯最高输出构筑（Bilibili，松鼠年糕鱼，2026-05-29）"
     url: https://www.bilibili.com/video/BV1KWVh6NE3a/
-  - title: "【卡厄思梦境】天使返场值不值得抽？安妮卡+天使保姆级一图流攻略：记忆碎片/删卡/灵光一闪/装备/配队/伙伴全指南（Bilibili，松鼠年糕鱼，2026-09-30）"
-    url: https://www.bilibili.com/video/BV1RFad6aEaY/
   - title: "蒂菲拉：米卡 ，我为你带来毁灭了！【卡厄思梦境角色简评#22】【一图流攻略/灵光一闪分析/配队思路/抽取建议】（Bilibili，是Nathan鸭，2026-02-25）"
     url: https://www.bilibili.com/video/BV1g3fhBpEfW/
   - title: "【卡厄思梦境】蒂菲拉两套构筑，保姆级一图流攻略：记忆碎片/删卡/灵光一闪/装备/配队/伙伴全指南（Bilibili，松鼠年糕鱼，2026-02-28）"

@@ -137,7 +137,8 @@ Codex wrote the systems generator extension and five localized growth pages, che
 
 ## 2026-12-11: community section (社群攻略)
 
-- Guides: 60 Bilibili videos (61 records; one video covers two combatants) of two series, 松鼠年糕鱼's 保姆级一图流 and 是Nathan鸭's 角色简评; 2,890 claims on 33 combatant pages in five languages. Pages show each combatant's newest season, so 52 videos appear.
+- Guides: 60 Bilibili videos (61 records; one video covers two combatants) of two series, 松鼠年糕鱼's 保姆级一图流 and 是Nathan鸭's 角色简评; 2,890 claims on 33 combatant pages in five languages. Pages show each combatant's newest season, so 52 guide records appear.
+- Correction (2026-12-29, Codex). The 52 records cover 51 distinct videos. BV1RFad6aEaY covers both Anika and Sereniel. Codex updated `pipeline/build_community.py` and regenerated the five indexes from the checked-in records. In all five languages `node --test tests/community-index.test.mjs` failed before the fix and passed afterwards. The built tables retain both links and all 52 rows.
 - Each video: speech recognition, frames and the creator's pinned comment and replies read by one Claude Opus subagent (effort high), whose claims file a second Claude Opus subagent (effort high) checked against the frames, subtitles and client text and corrected in place. Checkers changed 2 to 15 claims a video, removed mainland names taken from creators' own charts (only names a mainland-client frame shows are kept) and links to partners no frame shows.
 - Nicknames resolved from client text or frames: 市长 Hedemarie, 天使 Sereniel, 鼠兔 Veronica, 狼哥 Hugo, 小丑 Cassius, 吉他 Nia, 修女 Orlea, 百合 Yuri, 亚文 Arwen. Left in the creator's words where nothing fixes them (e.g. 炎拳, 章鱼枪).
 - 49 claims with "as of now" words (目前, まだ, 아직) reworded by a Claude Opus subagent; `check_claims.py` now rejects the page check's disclaimer and time-limited words. One login-reward clause removed by hand.
